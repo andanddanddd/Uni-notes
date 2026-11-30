@@ -13,7 +13,7 @@
 ### Forløb
 #### Udspring
 - Hvor udspringer m. abductor hallucis?:: Medialt på tuber calcanei (se [[Calcaneus]]) samt forsiden af retinaculum flexorum (fod)
-<!--SR:!2026-11-30,14,290-->
+<!--SR:!2027-01-23,54,310-->
 #### Insertion
 - Hvor har m. abductor hallucis insertion?:: Basis af phalinx proximale I (medialsiden)
 <!--SR:!2026-12-04,9,250-->

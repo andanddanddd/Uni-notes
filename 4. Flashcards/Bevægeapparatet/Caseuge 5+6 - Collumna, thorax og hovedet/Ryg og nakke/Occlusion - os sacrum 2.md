@@ -9,6 +9,7 @@
 ![[Os sacrum 2|800]]D?:: Facies auricularis
 <!--SR:!2026-12-04,7,250-->
 ![[Os sacrum 2|800]]E?:: Crista sacralis lateralis
+<!--SR:!2026-12-01,1,230-->
 ![[Os sacrum 2|800]]F?:: Foramen sacrale post.
 ![[Os sacrum 2|800]]G?:: Cornu sacrale
 <!--SR:!2026-12-06,8,250-->

@@ -10,4 +10,5 @@
 ![[Diagfragma 1|700]]E?:: Pars costalis
 <!--SR:!2026-12-01,4,270-->
 ![[Diagfragma 1|700]]F?:: Centrum tendineum
+<!--SR:!2026-12-03,3,250-->
 ![[Diagfragma 1|700]]G?:: Hiatus aorticus

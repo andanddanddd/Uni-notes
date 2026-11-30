@@ -8,6 +8,7 @@
 ### Lokation
 - Hvor er mm. interossei (fod) overordnet?:: Mellem tærene
 - Hvor dybt ligger mm. interossei (fod)?:: Dybt
+<!--SR:!2026-12-04,4,270-->
 
 ### Form
 - Hvilken form har mm. interossei planatris?:: Semipennant

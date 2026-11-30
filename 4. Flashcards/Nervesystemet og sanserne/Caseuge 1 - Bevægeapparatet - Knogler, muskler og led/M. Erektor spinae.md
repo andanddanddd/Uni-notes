@@ -16,7 +16,7 @@
 - Hvor er m. erektor spinae overordnet?:: Temmelig dybt i ryggen
 <!--SR:!2026-11-29,3,250-->
 - Hvor dybt ligger m. erektor spinae?:: Temmelig superficielt
-<!--SR:!2026-11-28,4,270-->
+<!--SR:!2026-12-16,16,290-->
 
 ### Form
 - Hvilken form har m. erektor spinae?

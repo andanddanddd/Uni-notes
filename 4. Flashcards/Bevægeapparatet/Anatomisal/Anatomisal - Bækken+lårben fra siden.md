@@ -19,3 +19,4 @@
 <!--SR:!2026-12-11,16,290-->
 ![[Pasted image 20261112112413.png]]9?:: Lig. inguinale
 ![[Pasted image 20261112112413.png]]10?:: Os pubis
+<!--SR:!2026-12-03,3,250-->

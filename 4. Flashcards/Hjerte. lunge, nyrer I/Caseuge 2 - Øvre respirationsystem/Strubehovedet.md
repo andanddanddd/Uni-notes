@@ -62,6 +62,7 @@
 ![[Strubehovedet 1]]D:: Cartilage triticea
 ![[Strubehovedet 1]]E:: Cartilago corniculata
 ![[Strubehovedet 1]]F:: Cartilago arytenoidea
+<!--SR:!2026-12-03,3,250-->
 ![[Strubehovedet 1]]G:: Cartilago cricothyroidea
 <!--SR:!2026-11-30,3,250-->
 

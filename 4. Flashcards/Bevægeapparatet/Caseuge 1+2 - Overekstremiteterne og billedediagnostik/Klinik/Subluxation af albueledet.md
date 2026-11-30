@@ -2,6 +2,7 @@
 
 - Hvad sker overordnet i en subluxation af albueledet?:: [[Radius]] trækkes ud af [[Ligamentum anulare radii]]
 - Hvilken "faldsmekanisme" fører oftest til en subluxation af albueledet?:: Træk i børns arme eller man svinger dem rundt
+<!--SR:!2026-12-04,4,270-->
 - Hvem får oftest subluxation af albueledet?:: Børn i alderen 2-4
 - Hvordan holdes armen typisk under en subluxation af albueledet?:: Armen holdes tæt mod kroppen med let bøjet albue, underarmen er typisk proneret
 <!--SR:!2026-12-16,16,290-->

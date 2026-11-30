@@ -12,5 +12,6 @@
 <!--SR:!2026-12-13,16,290-->
 ![[Underbenets muskler 3|600]]E?:: [[M. plantaris]]
 ![[Underbenets muskler 3|600]]F?:: [[M. gastrocnemius]]
+<!--SR:!2026-12-04,4,270-->
 ![[Underbenets muskler 3|600]]G?:: [[M. soleus]]
 ![[Underbenets muskler 3|600]]H?:: [[M. peroneus longus]]
