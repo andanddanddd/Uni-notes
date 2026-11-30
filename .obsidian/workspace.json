@@ -52,9 +52,21 @@
               "icon": "lucide-file-text",
               "title": "Slides - statistik_intro E26"
             }
+          },
+          {
+            "id": "f91533932852e706",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "Externe dokumenter/Statistik/Opgaver/Statistik - Opgaver kursusgang 1.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "Statistik - Opgaver kursusgang 1"
+            }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -245,12 +257,12 @@
       "obsidian-spaced-repetition:Review flashcards": false
     }
   },
-  "active": "e6c0b8e9b359bd4c",
+  "active": "f91533932852e706",
   "lastOpenFiles": [
     "Externe dokumenter/Statistik/Slides/Slides - statistik_intro E26.pdf",
+    "Externe dokumenter/Statistik/Opgaver/Statistik - Opgaver kursusgang 1.pdf",
     "3. Forelæsninger/Statistik/Forelæsning - Kursusintro, Stata-intro, deskriptiv beskrivelse, visua-lisering.md",
     "1. Fag/Statistik.md",
-    "Externe dokumenter/Statistik/Opgaver/Statistik - Opgaver kursusgang 1.pdf",
     "Externe dokumenter/Statistik/Statistik - opgaver kursusgang 1.pdf",
     "Externe dokumenter/Statistik/Opgaver",
     "Externe dokumenter/Statistik/Slides",

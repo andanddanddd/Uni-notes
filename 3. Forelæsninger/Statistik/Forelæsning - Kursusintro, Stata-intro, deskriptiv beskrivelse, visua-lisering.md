@@ -13,7 +13,8 @@
 	- [ ] Vi ved ikke hvor langt der er mellem godt og meget godt eller godt og middel (der kan være forskellig afstand)
 	- [ ] Kan være tal (eks ved nyfødte hvor de får point, APGAR score) men her kan man stadig ikke ved hvor lang der er mellem de forskellige point
 	- [ ] VAS-skala (smerte) er en ordinal skala på trods af at der er en scala
-		- [ ] PÅ slide 14/15 er der sejt studie der viser hvordan en rapoteret VAS-score kan ændre sig og dermed hvorfor det er ordinal
+		- [ ] PÅ slide 14/15 er der sejt studie der viser hvordan en rapoteret VAS-score kan ændre sig og dermed hvorfor det er ordinalt
+		- [ ] Man er mest intereteret i ændringer ved VAS-scala (da det er så subjektivt)
 - [ ] Ratio-interval-skala-mål
 	- [ ] Alle de egentlige tal
 	- [ ] Her er 20 det doppelte af 10
