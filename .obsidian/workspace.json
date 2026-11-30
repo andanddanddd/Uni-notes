@@ -17,37 +17,8 @@
               "icon": "lucide-file",
               "title": "New tab"
             }
-          },
-          {
-            "id": "e3085b340749bfb9",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "0. De allervigtigste/Eksamensplan 5 sem.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Eksamensplan 5 sem"
-            }
-          },
-          {
-            "id": "c43991dd17facfe1",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "3. Forelæsninger/Bevægeapparatet/Caseuge 5+6 - Collumna, thorax og hovedet/Forelæsning - Hovedet og halsens anatomi.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Forelæsning - Hovedet og halsens anatomi"
-            }
           }
-        ],
-        "currentTab": 2
+        ]
       },
       {
         "id": "d6a845a27b882733",
@@ -313,19 +284,18 @@
       "command-palette:Open command palette": false,
       "bases:Create new base": false,
       "obsidian-excalidraw-plugin:New drawing": false,
-      "obsidian-git:Open Git source control": false,
-      "obsidian-spaced-repetition:Review flashcards": false
+      "obsidian-git:Open Git source control": false
     }
   },
-  "active": "c43991dd17facfe1",
+  "active": "0620d66ef0f3a4b2",
   "lastOpenFiles": [
+    "3. Forelæsninger/Bevægeapparatet/Caseuge 5+6 - Collumna, thorax og hovedet/Forelæsning - Hovedet og halsens anatomi.md",
     "Ansigtsmusklerne.md",
     "M. buccinator.md",
     "M. orbicularis oculi.md",
     "M. zygomaticus (major-minor).md",
     "M. orbicularis oris.md",
     "M. frontalis.md",
-    "3. Forelæsninger/Bevægeapparatet/Caseuge 5+6 - Collumna, thorax og hovedet/Forelæsning - Hovedet og halsens anatomi.md",
     "4. Flashcards/Nervesystemet og sanserne/Caseuge 1 - Bevægeapparatet - Knogler, muskler og led/Kraniet.md",
     "4. Flashcards/Nervesystemet og sanserne/Caseuge 1 - Bevægeapparatet - Knogler, muskler og led/Viscerokraniet.md",
     "Os hyoideum.md",

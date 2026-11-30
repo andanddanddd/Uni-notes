@@ -4,6 +4,6 @@
 - Hvilke niveuer af rygmarven giver fibre til plexus cervicalis?:: C1-C4
 <!--SR:!2026-11-30,3,250-->
 - Hvilke muskelgrupper innerveres af plexus cervicalis?:: Dybe halsmuskler og de infrahyoide tungebensmuskler
-<!--SR:!2026-11-27,4,270-->
+<!--SR:!2026-12-14,16,290-->
 - Hvilke 3 muskler innerveres delvist af plexus cervicalis?:: [[M. levator scapulae]], [[M. trapezius]] og [[M. sternocleidomasteoideus]]
 - Hvad hedder de 2 vigtisgte muskulære nervegrane der afgår fra plexus cervcalis?:: [[Ansa cervicalis]] og [[N. phrenicus]]

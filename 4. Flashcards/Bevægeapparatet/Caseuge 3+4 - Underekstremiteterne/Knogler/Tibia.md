@@ -5,7 +5,7 @@
 
 #### Placering og orientering
 - Hvor i underbenet er tibia?:: Medialt
-<!--SR:!2026-11-27,4,270-->
+<!--SR:!2026-12-14,16,290-->
 #### Form og størrelse
 - Hvad kaldes de 2 store dele af den proximale ekstremitet af tibia?:: Condylus medialis/lateralis
 <!--SR:!2026-11-30,4,270-->

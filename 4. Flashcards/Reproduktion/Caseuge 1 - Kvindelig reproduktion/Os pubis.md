@@ -6,7 +6,7 @@
 - Hvor er os pubis overordnet?:: Over [[Foramen obturatum]]
 <!--SR:!2027-01-26,62,310-->
 - Hvad kaldes os pubis på dansk?:: Skambenet
-<!--SR:!2026-11-27,16,290-->
+<!--SR:!2027-02-03,67,310-->
 #### Form og størrelse
 - Hvilke 3 dele består os pubis af?
 ?

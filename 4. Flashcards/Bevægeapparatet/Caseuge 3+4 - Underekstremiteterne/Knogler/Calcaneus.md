@@ -3,7 +3,7 @@
 
 ### Generalt
 - Hvad hedder calcaneus på dansk?:: Hælbenet
-<!--SR:!2026-11-28,12,270-->
+<!--SR:!2027-01-10,43,290-->
 - Hvilken underbensknogle tilhører calcaneus?:: [[Fibula]]
 <!--SR:!2027-02-01,67,310-->
 

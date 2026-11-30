@@ -11,7 +11,7 @@
 - Hvad betyder Supination?:: Udadrotation af underarmen (tilbagerotation så de 2 underarmsknogler ikke længere krydser over)
 <!--SR:!2027-01-12,57,310-->
 - Hvad hedder forlængelsen af fascia antebrachii?:: [[Retinaculum extensorum]]
-<!--SR:!2026-11-28,19,250-->
+<!--SR:!2027-02-03,67,270-->
 - Hvad hedder ligamentet der distalt binder [[Radius]] og [[Ulna]] sammen?:: [[Discus articularis]]
 <!--SR:!2026-11-30,5,230-->
 

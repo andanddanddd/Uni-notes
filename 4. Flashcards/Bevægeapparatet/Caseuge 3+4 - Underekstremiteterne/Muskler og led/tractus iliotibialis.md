@@ -1,7 +1,7 @@
 #flashcards/5/Bevægeapparatet 
 
 - Hvad er tractus iliotibialis overordnet?:: En forstærkning af fascia lata
-<!--SR:!2026-11-27,4,270-->
+<!--SR:!2026-12-14,16,290-->
 - Hvilke funkler giver fibre til tractus iliotibialis?
 ?
 - [[M. gluteus maximus]]

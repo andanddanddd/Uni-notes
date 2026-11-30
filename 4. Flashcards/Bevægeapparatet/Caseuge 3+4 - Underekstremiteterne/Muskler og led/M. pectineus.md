@@ -3,7 +3,7 @@
 
 ### Lokation
 - Hvor er m. pectinus overordnet?:: Lårets mediale muskelgruppe
-<!--SR:!2026-11-28,4,270-->
+<!--SR:!2026-12-10,12,270-->
 - Hvor dybt ligger m. pectinus?:: Superficielt
 <!--SR:!2026-12-13,19,250-->
 
@@ -14,7 +14,7 @@
 ### Forløb
 #### Udspring
 - Hvor udspringer m. pectinus?:: Pecten ossis pubis (se [[Os pubis]])
-<!--SR:!2026-11-27,4,230-->
+<!--SR:!2026-12-10,12,250-->
 #### Insertion
 - Hvor har m. pectinus insertion?:: Linea pectinea (forlængelse af linea asparta se [[Femoris]]])
 <!--SR:!2026-12-03,17,250-->
