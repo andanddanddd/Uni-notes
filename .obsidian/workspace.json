@@ -6,7 +6,7 @@
       {
         "id": "15c23a5854216dd3",
         "type": "tabs",
-        "dimension": 47.54566210045662,
+        "dimension": 40.21369596891695,
         "children": [
           {
             "id": "e6c0b8e9b359bd4c",
@@ -14,12 +14,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "3. Forelæsninger/Statistik/Forelæsning - Valg af metode, styrkeberegning.md",
+                "file": "1. Fag/Statistik.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Forelæsning - Valg af metode, styrkeberegning"
+              "title": "Statistik"
             }
           }
         ]
@@ -27,7 +27,7 @@
       {
         "id": "d6a845a27b882733",
         "type": "tabs",
-        "dimension": 52.45433789954338,
+        "dimension": 59.78630403108305,
         "children": [
           {
             "id": "714fcb5e056f2a6d",
@@ -40,8 +40,21 @@
               "icon": "lucide-git-fork",
               "title": "Graph view"
             }
+          },
+          {
+            "id": "5dd4bb2a4dba0c69",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "Externe dokumenter/Statistik/Slides/Slides - statistik_intro E26.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "Slides - statistik_intro E26"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -231,10 +244,17 @@
       "obsidian-spaced-repetition:Review flashcards": false
     }
   },
-  "active": "714fcb5e056f2a6d",
+  "active": "750616f935318b58",
   "lastOpenFiles": [
-    "3. Forelæsninger/Statistik/Forelæsning - Valg af metode, styrkeberegning.md",
+    "Externe dokumenter/Statistik/Opgaver",
+    "Externe dokumenter/Statistik/Slides",
+    "3. Forelæsninger/Statistik/Forelæsning - Kursusintro, Stata-intro, deskriptiv beskrivelse, visua-lisering.md",
+    "Externe dokumenter/Statistik/Slides/Slides - statistik_intro E26.pdf",
     "1. Fag/Statistik.md",
+    "3. Forelæsninger/Statistik/Forelæsning - Valg af metode, styrkeberegning.md",
+    "Externe dokumenter/Slides - statistik_intro E26.pdf",
+    "Slides - statistik_intro E26.pdf",
+    "Externe dokumenter/Statistik",
     "3. Forelæsninger/Statistik/Forelæsning - Krydstabulering.md",
     "3. Forelæsninger/Statistik/Forelæsning - Overlevelsesanalyse.md",
     "3. Forelæsninger/Statistik/Forelæsning - Regressionsanalyse.md",
@@ -243,7 +263,6 @@
     "3. Forelæsninger/Statistik/Forelæsning - Signifikanstests, store grupper.md",
     "3. Forelæsninger/Statistik/Forelæsning - Normalfordeling og konfidensintervaller.md",
     "3. Forelæsninger/Statistik/Forelæsning - Studiedesigns.md",
-    "3. Forelæsninger/Statistik/Forelæsning - Kursusintro, Stata-intro, deskriptiv beskrivelse, visua-lisering.md",
     "3. Forelæsninger/Statistik",
     "4. Flashcards/Batcherprojet/Projektkatalog.md",
     "3. Forelæsninger/Bevægeapparatet/Caseuge 3+4 - Underekstremiteterne/Forelæsning - Underekstremitetens anatomi.md",
@@ -262,13 +281,7 @@
     "4. Flashcards/Nervesystemet og sanserne/Caseuge 1 - Bevægeapparatet - Knogler, muskler og led/Viscerokraniet.md",
     "4. Flashcards/Bevægeapparatet/Caseuge 5+6 - Collumna, thorax og hovedet/Hals/Os hyoideum.md",
     "4. Flashcards/Bevægeapparatet/Caseuge 5+6 - Collumna, thorax og hovedet/Hals/Mandibula.md",
-    "4. Flashcards/Bevægeapparatet/Caseuge 5+6 - Collumna, thorax og hovedet/Hals/Concha nasalis inferior.md",
     "Externe dokumenter/Bevægeapparatet/Pensumliste 5.3 Bevægeapparatet 2026-27 DCA.pdf",
-    "Externe dokumenter/Batchlorprojekt",
-    "4. Flashcards/Batcherprojet",
-    "Externe dokumenter/Bevægeapparatet/Gamle eksamensæt BA.pdf",
-    "Externe dokumenter/Bevægeapparatet/msoB9EA.tmp",
-    "Externe dokumenter/Bevægeapparatet/mso8C61.tmp",
     "Billeder/Bevægeapparatet/Overekstremiteterne/Pasted image 20261123104845.png",
     "Billeder/Bevægeapparatet/Overekstremiteterne/Pasted image 20261123100131.png",
     "Billeder/Bevægeapparatet/Thorax/sternum 1.png",
