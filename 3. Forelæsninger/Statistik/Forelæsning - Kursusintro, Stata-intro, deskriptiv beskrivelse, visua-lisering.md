@@ -6,6 +6,14 @@
 - [ ] 2 Stikprøver fra samme population viser ikke nødvedigvis det præcis samme
 - [ ] Informanter (dem der testes på og dermed giver data)
 - [ ] Man oversætter meget tekst til tal (eks mænd=1 kvinder=2)
-	- [ ] Nominale data = de vi normalt gerne vil beskrive med tekst, eks køn, rygerstatus)
-		- [ ] Dvs der er ingen "afstand" mellem punkterne
-	- [ ] 
+- [ ] Nominale data = de vi normalt gerne vil beskrive med tekst uden skala, eks køn, rygerstatus)
+	- [ ] Dvs der er ingen "afstand" mellem punkterne
+	- [ ] Binoriale eks er syg/rask (2 udfald)
+- [ ] Ordinal skala = tekstdata men med naturlig orden (skala)
+	- [ ] Vi ved ikke hvor langt der er mellem godt og meget godt eller godt og middel (der kan være forskellig afstand)
+	- [ ] Kan være tal (eks ved nyfødte hvor de får point, APGAR score) men her kan man stadig ikke ved hvor lang der er mellem de forskellige point
+	- [ ] VAS-skala (smerte) er en ordinal skala på trods af at der er en scala
+		- [ ] PÅ slide 14/15 er der sejt studie der viser hvordan en rapoteret VAS-score kan ændre sig og dermed hvorfor det er ordinal
+- [ ] Ratio-interval-skala-mål
+	- [ ] Alle de egentlige tal
+	- [ ] Her er 20 det doppelte af 10
