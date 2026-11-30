@@ -36,7 +36,8 @@
               "title": "Stata kommandoer"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       },
       {
         "id": "d6a845a27b882733",
@@ -142,8 +143,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 308.05348205566406,
-    "collapsed": true
+    "width": 308.05348205566406
   },
   "right": {
     "id": "7b58e3336d696721",
@@ -268,36 +268,37 @@
       "bases:Create new base": false,
       "obsidian-excalidraw-plugin:New drawing": false,
       "obsidian-git:Open Git source control": false,
-      "obsidian-spaced-repetition:Review flashcards": false
+      "obsidian-spaced-repetition:Review flashcards": false,
+      "table-editor-obsidian:Advanced Tables Toolbar": false
     }
   },
-  "active": "e6c0b8e9b359bd4c",
+  "active": "b56ab769f83b5d83",
   "lastOpenFiles": [
-    "Pasted image 20261130111402.png",
-    "Pasted image 20261130111243.png",
+    "Billeder/Statistik/Kursusgang 1/Pasted image 20261130111402.png",
+    "Stata kommandoer.md",
+    "Billeder/Statistik/Kursusgang 1",
+    "Billeder/Statistik",
+    "Statistik - Opgaver 1.md",
+    "Billeder/Statistik/Kursusgang 1/Pasted image 20261130111243.png",
     "Externe dokumenter/Statistik/Datasæt/datasaurusTwo.csv",
     "Externe dokumenter/Statistik/Datasæt",
     "Externe dokumenter/Statistik/New folder",
     "Externe dokumenter/Statistik/datasaurusTwo.csv",
-    "Pasted image 20261130110634.png",
-    "Pasted image 20261130110323.png",
+    "Billeder/Statistik/Kursusgang 1/Pasted image 20261130110634.png",
+    "Billeder/Statistik/Kursusgang 1/Pasted image 20261130110323.png",
     "Externe dokumenter/Statistik/Slides/Slides - statistik_intro E26.pdf",
     "Externe dokumenter/Statistik/Opgaver/Statistik - Opgaver kursusgang 1.pdf",
-    "Statistik - Opgaver 1.md",
-    "Pasted image 20261130105119.png",
-    "Pasted image 20261130104706.png",
-    "Pasted image 20261130104239.png",
+    "Billeder/Statistik/Kursusgang 1/Pasted image 20261130105119.png",
+    "Billeder/Statistik/Kursusgang 1/Pasted image 20261130104706.png",
+    "Billeder/Statistik/Kursusgang 1/Pasted image 20261130104239.png",
     "3. Forelæsninger/Statistik/Forelæsning - Kursusintro, Stata-intro, deskriptiv beskrivelse, visua-lisering.md",
     "1. Fag/Statistik.md",
-    "Stata kommandoer.md",
-    "Pasted image 20261130103509.png",
-    "Pasted image 20261130103352.png",
-    "Pasted image 20261130103338.png",
+    "Billeder/Statistik/Kursusgang 1/Pasted image 20261130103509.png",
+    "Billeder/Statistik/Kursusgang 1/Pasted image 20261130103352.png",
+    "Billeder/Statistik/Kursusgang 1/Pasted image 20261130103338.png",
     "Externe dokumenter/Statistik/Statistik - opgaver kursusgang 1.pdf",
     "Externe dokumenter/Statistik/Opgaver",
-    "Externe dokumenter/Statistik/Slides",
     "3. Forelæsninger/Statistik/Forelæsning - Valg af metode, styrkeberegning.md",
-    "Externe dokumenter/Slides - statistik_intro E26.pdf",
     "3. Forelæsninger/Statistik/Forelæsning - Krydstabulering.md",
     "3. Forelæsninger/Statistik/Forelæsning - Overlevelsesanalyse.md",
     "3. Forelæsninger/Statistik/Forelæsning - Regressionsanalyse.md",
@@ -318,7 +319,6 @@
     "4. Flashcards/Bevægeapparatet/Caseuge 5+6 - Collumna, thorax og hovedet/Hals/M. frontalis.md",
     "4. Flashcards/Nervesystemet og sanserne/Caseuge 1 - Bevægeapparatet - Knogler, muskler og led/Kraniet.md",
     "4. Flashcards/Nervesystemet og sanserne/Caseuge 1 - Bevægeapparatet - Knogler, muskler og led/Viscerokraniet.md",
-    "Billeder/Bevægeapparatet/Overekstremiteterne/Pasted image 20261123104845.png",
     "Untitled.canvas"
   ]
 }
