@@ -39,9 +39,19 @@ $$s=\sqrt{7.7}=2.77$$
 
 Til denne opgave skal du bruge datasættet MeanMedian.dta fra Moodle.
 
-a)       Brug Stata til at beregne middelværdi og median for stikprøven.
+#### a)       Brug Stata til at beregne middelværdi og median for stikprøven.
 ![[Pasted image 20261130104239.png]]
+![[Pasted image 20261130104706.png]]
+Gennemsnit = 58.7
+Median = 54
 
-b)      Det kan ses af svaret til spørgsmål a) at middelværdien og medianen ikke er ens for denne stikprøve. Brug nu Stata til at lave et boksplot af observationerne i stikprøven. Kan du herudfra forklare hvorfor mon median og middelværdi er forskellige?
+#### b)      Det kan ses af svaret til spørgsmål a) at middelværdien og medianen ikke er ens for denne stikprøve. Brug nu Stata til at lave et boksplot af observationerne i stikprøven. Kan du herudfra forklare hvorfor mon median og middelværdi er forskellige?
+Når median er lavere end gennemsnit vil prøven være højreforskudt (såfremt tallene stiger langs x-aksen)
+Man kan også se på boksplottet at der er høje outliers der vil trække i gennemsnittet
+![[Pasted image 20261130105119.png]]
 
-c)       Givet fordeling af målinger i stikprøven, udvælg og udfør nu en passende rapportering af central tendens og spredning for stikprøvens observationer.
+#### c)       Givet fordeling af målinger i stikprøven, udvælg og udfør nu en passende rapportering af central tendens og spredning for stikprøvens observationer.
+
+Højreforskudt
+
+## Opgave 5
