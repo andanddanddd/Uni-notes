@@ -11,7 +11,7 @@ Registerstudier kan laves 20 gange bedre end vi kan hvis man bruger machine lean
 	- Svær og machien leaning vil kunne gøre det meget bedre end os
 5. ==🟠Assessment Methods and Outcome Measures Following Patellar Fractures: A Scoping Review==
 6. ==🔴Hjemmefototerapi til nyfødte med gulsot – en spørgeskema undersøgelse.==
-	- SPørgeskema lyder værre end registerstudie
+	- Spørgeskema lyder værre end registerstudie
 7. **==🟢Oral sundhed hos patienter indlagt til gastro-kirurgiske indgreb==** 
 	- Klinisk studie lyder sej (+det med at se jounaler og noget som de siger)
 	- Meget håndgribeligt (mange referencer)
