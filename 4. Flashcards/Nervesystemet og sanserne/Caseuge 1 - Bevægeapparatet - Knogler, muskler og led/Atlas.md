@@ -4,6 +4,7 @@
 - Hvilken del af en normal ryghvivrvel mangler atlas og hvad er det erstatet med?:: Hvirvellegemet, i stdet er der en ekstra hvirvelbue
 <!--SR:!2026-12-09,16,290-->
 - Hvad hedder knuden foreste på atlas?:: Tuberculum ant.
+<!--SR:!2026-12-04,4,270-->
 - Hvad hedder knuden bagerst på atlas?:: Tuberculum post.
 <!--SR:!2026-11-28,4,270-->
 	- Hvilken "funktion" har tuberculum post?:: Agere torntap

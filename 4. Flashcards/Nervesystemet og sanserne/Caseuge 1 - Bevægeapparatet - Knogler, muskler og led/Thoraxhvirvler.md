@@ -9,3 +9,4 @@
 - Hvilken tap er speciel ved thoraxvirvlerne?:: Processus spinosus er extra lang [[Torntappe]] og vender nedad
 
 - Hvad kaldes de 2 ektsra ledflader thoraxhvirvlerne har?:: [[Fovea costalis (sup-inf)]]
+<!--SR:!2026-12-01,1,230-->

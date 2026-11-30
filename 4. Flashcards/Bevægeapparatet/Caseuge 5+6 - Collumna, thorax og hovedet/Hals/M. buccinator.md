@@ -11,6 +11,7 @@
 ### Forløb
 #### Udspring
 - Hvor udspringer m. buccinator?:: Laterale dele af [[Maxilla]] og [[Mandibula]]
+<!--SR:!2026-12-03,3,250-->
 #### Insertion
 - Hvor har m. buccinator insertion?
 

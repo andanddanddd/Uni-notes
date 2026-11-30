@@ -24,6 +24,7 @@
 
 ### Funktion
 - Hvilke bevægelser udfører mm. interossei plantaris?:: Adduction
+<!--SR:!2026-12-04,4,270-->
 - Hvilke bevægelser udfører mm. interossei dorsalis (fod)?:: Abduction
 <!--SR:!2026-12-03,10,270-->
 - Hvilken mm. interossei er kraftogst i foden?:: de dorsale

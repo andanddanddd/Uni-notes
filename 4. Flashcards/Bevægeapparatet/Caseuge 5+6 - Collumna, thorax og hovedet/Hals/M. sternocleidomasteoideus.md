@@ -3,6 +3,7 @@
 
 ### Lokation
 - Hvilken muskelgruppe tilhøre m. sternocleidomasteoideus?:: Overfladiske halsmuskler
+<!--SR:!2026-12-04,4,270-->
 - Hvor dybt ligger m. sternocleidomasteoideus?:: Superficielt
 
 ### Form

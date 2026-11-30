@@ -21,3 +21,4 @@
 - Paræstesi
 
 - Hvordan behandles compartment syndrom?:: Trykudligning ved at skære i fascien
+<!--SR:!2026-12-04,4,270-->

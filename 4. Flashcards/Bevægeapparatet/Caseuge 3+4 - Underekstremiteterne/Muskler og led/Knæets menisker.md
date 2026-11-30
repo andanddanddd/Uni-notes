@@ -8,4 +8,4 @@
 - Hvad er knæet meniscus lateralis fastbundet til?:: Kapslen, [[Tibia]] (emenentia intercondylares) og [[Lig. meniscofemorale posterius]]
 <!--SR:!2026-12-03,7,250-->
 - Hvilken funktion har knæets menisker?:: Trykpuder (støddæmpning)
-<!--SR:!2026-11-27,4,270-->
+<!--SR:!2026-12-15,15,290-->

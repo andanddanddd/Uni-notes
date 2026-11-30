@@ -11,7 +11,7 @@
 ### Forløb
 #### Udspring
 - Hvor udspringer m. flexor hallucis brevis?:: Ossa cuneiformia (og [[Lig. plantare longum]])
-<!--SR:!2026-11-28,2,230-->
+<!--SR:!2026-12-01,1,210-->
 #### Insertion
 - Hvor har m. flexor hallucis brevis insertion?:: Basis af phalanx proximale I via storetåens sesamknogler (en på hver side)
 <!--SR:!2026-12-08,11,270-->

@@ -8,10 +8,12 @@
 
 ### Form
 - Hvilken form har m. quadratus lumborium?:: Flad firkant
+<!--SR:!2026-12-04,4,270-->
 
 ### Forløb
 #### Udspring
 - Hvor udspringer m. quadratus lumborium?:: Crista iliaca
+<!--SR:!2026-12-01,1,230-->
 #### Insertion
 - Hvor har m. quadratus lumborium insertion?:: Ribben 12 og [[Tværtappe]] af L1-L5
 <!--SR:!2026-11-28,1,230-->

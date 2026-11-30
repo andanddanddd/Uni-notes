@@ -11,6 +11,7 @@
 ![[Pasted image 20261111100437.png]]4?:: Capitulum humeri
 <!--SR:!2026-12-08,11,270-->
 ![[Pasted image 20261111100437.png]]5?:: Trochlea humeri
+<!--SR:!2026-12-03,3,250-->
 ![[Pasted image 20261111100437.png]]6?:: Lig. collaterale radiale
 ![[Pasted image 20261111100437.png]]7?:: Lig. anulare radii
 ![[Pasted image 20261111100437.png]]8?:: Epicondylus medialis

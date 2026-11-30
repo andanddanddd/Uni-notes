@@ -12,4 +12,5 @@
 ![[Knæets muskler 2|600]]E?:: [[Lig. collaterale fibulare]]
 <!--SR:!2026-12-10,16,290-->
 ![[Knæets muskler 2|600]]F?:: Lig. popliteum arcuatum
+<!--SR:!2026-12-01,1,230-->
 ![[Knæets muskler 2|600]]G?:: [[M. popliteus]]

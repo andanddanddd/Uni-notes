@@ -5,6 +5,7 @@
 - Hvornår er symptomerne i karpaltunnelsyndrom værst?:: Natten
 <!--SR:!2026-12-14,16,290-->
 - Hvordan lindres symptomerne ved karpaltunnelsyndrom?:: Ryster hånden
+<!--SR:!2026-12-04,4,270-->
 - Hvem får oftest karpaltunnelsyndrom?:: Folk der laver gentagende bevægelser herunder madlavning og computerarbejde (kvinder oftere end mænd)
 <!--SR:!2026-12-01,4,270-->
 - Hvilken nerve påvirkes under karpaltunnelsyndrom?:: [[N. medianus]]

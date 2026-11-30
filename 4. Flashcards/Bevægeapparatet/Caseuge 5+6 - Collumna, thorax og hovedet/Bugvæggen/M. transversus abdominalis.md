@@ -5,6 +5,7 @@
 - Hvilken muskelgruppe tilhøre m. transversus abdominalis?:: Bugvæggens muskler
 <!--SR:!2026-12-14,16,290-->
 - Hvor dybt ligger m. transversus abdominalis?:: Dybest af de 3 laterale bugmuskler
+<!--SR:!2026-12-04,4,270-->
 
 ### Form
 - Hvilken form har m. transversus abdominalis?

@@ -40,7 +40,7 @@
 
 #### Tudbrusken
 - Hvad hedder tudbrusken på latin?:: Cartilagines arytenoideae
-<!--SR:!2026-11-29,1,210-->
+<!--SR:!2026-12-03,3,230-->
 - Hvilken funktion har tudbrusken?:: Hæfter stemmerlæberne
 <!--SR:!2026-12-01,3,250-->
 - Hvilken type brusk består tudbrusken af?:: Både hyalin og elastisk brusk

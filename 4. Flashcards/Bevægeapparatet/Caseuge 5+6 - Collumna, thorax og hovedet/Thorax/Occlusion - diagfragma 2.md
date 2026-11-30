@@ -10,4 +10,6 @@
 ![[Diagfragma 2|700]]D?:: Crus dextrum/sinistrum
 <!--SR:!2026-11-28,1,210-->
 ![[Diagfragma 2|700]]E?:: [[M. psoas major]]
+<!--SR:!2026-12-04,4,270-->
 ![[Diagfragma 2|700]]F?:: [[M. quadratus lumborium]]
+<!--SR:!2026-12-03,3,250-->

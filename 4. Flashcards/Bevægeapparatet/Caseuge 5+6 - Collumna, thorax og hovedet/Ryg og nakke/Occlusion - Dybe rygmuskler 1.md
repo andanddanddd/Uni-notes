@@ -9,7 +9,9 @@
 ![[Dybe rygmuskler 1|700]]C?:: [[M. quadratus lumborium]]
 <!--SR:!2026-12-04,11,270-->
 ![[Dybe rygmuskler 1|700]]D?:: [[M. obliquus internus abdominis]]
+<!--SR:!2026-12-03,3,250-->
 ![[Dybe rygmuskler 1|700]]F?:: [[M. psoas major]]
+<!--SR:!2026-12-03,3,250-->
 ![[Dybe rygmuskler 1|700]]G?:: [[N. obturatorius]]
 ![[Dybe rygmuskler 1|700]]H?:: [[N. genitofemoralis]]
 <!--SR:!2026-11-29,3,210-->

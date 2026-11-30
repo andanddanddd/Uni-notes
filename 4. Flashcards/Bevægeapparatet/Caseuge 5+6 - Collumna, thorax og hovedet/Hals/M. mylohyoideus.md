@@ -14,6 +14,7 @@
 - Hvor udspringer m. mylohyoideus?:: Linea mylohyoidea (undersiden af corpus mandibulare)
 #### Insertion
 - Hvor har m. mylohyoideus insertion?:: [[Os hyoideum]]
+<!--SR:!2026-12-04,4,270-->
 
 ### Funktion
 - Hvilke bevægelser udfører m. mylohyoideus?:: Løfter mundgulvet og tungen opad

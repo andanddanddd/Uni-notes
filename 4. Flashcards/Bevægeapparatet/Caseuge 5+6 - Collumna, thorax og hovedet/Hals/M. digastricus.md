@@ -23,6 +23,7 @@
 ### Innerversion og reflekser
 - Hvilken nerve innervere m. digastricus, venter post.?:: [[N. facialis]] 
 - Hvilken nerve innervere m. digastricus, venter ant.?:: [[N. mylohyoideus]]
+<!--SR:!2026-12-01,1,230-->
 Myotomer (hvilket niveu af rygmarven innervere musklen, ikke det præcise men mere den reneralle altså C,T,L,S)
 Reflekser
 ### Klinik

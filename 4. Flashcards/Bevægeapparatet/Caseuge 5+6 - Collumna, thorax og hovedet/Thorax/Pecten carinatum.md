@@ -2,3 +2,4 @@
 
 - Hvad kaldes pecten carinatum på dansk?:: Fuglebryst
 - Hvad er pecten carinatum?:: Udbuling af sternum
+<!--SR:!2026-12-01,1,230-->
