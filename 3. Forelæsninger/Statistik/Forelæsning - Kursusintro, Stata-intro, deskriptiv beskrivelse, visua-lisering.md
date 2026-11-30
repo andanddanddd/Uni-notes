@@ -19,7 +19,12 @@
 	- [ ] Alle de egentlige tal
 	- [ ] Her er 20 det doppelte af 10
 
-- [ ] Skævhed vender modsat end umidbart intuitivt er
+- [ ] Skævhed vender modsat end umidlbart intuitivt er
 	- [ ] **Højre**skæv = peak til **Venstre**
-	- [ ] Man kigger altså på halen når man skal bedømme slævhed
-	- [ ] Ved venstreskæv ved middelværdi ligge til vednstre 
+	- [ ] Man kigger altså på halen når man skal bedømme skævhed
+	- [ ] Ved venstreskæv ved middelværdi ligge til venstre for medianen da de ydre venstre værdier vil trække i middelværdien
+	- [ ] Parameterstatistik bruges primært ved normalfordeling (ingen skævhed)
+		- [ ] "Man skal tegne før man kan regne"
+	- [ ] Der er ikke nødvendigvis haler på begge sider (slide 28)
+
+- [ ] Normalfordelingen kan beskrives med en funktion
