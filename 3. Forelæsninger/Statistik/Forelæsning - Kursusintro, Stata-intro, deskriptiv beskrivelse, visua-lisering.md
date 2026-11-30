@@ -35,4 +35,13 @@
 - [ ] Modus = typetal
 	- [ ] Godt hvis der er flere topp
 - [ ] Sum of squares bruges som mål for varians
+	- [ ] SSQ forhøjes både ved større varians og flere sæt
+	- [ ] Man deler med n-1 da det har større påvirkning ved små datasæt end store (man skal dele med noget med antal punkter for ssq ikke bliver falsk stor)
+- [ ] Standartdeviastion har samme enhed som målesættet det har SSQ ikke derfor er SSQ til tider nemmere at forstå
+	- [ ] Standartdeviation bruges også som mål for varians
+- [ ] +- 1,96 af standartdeviation giver 95% af befolkningen
+
+- [ ] Interquatil range = afstand fra Q1-Q3
+	- [ ] Uafhængig af fordeling (behøves ikke være normalfordelt)
+- [ ] Spændvidde = afstand fra højeste til laveste værdi
 
