@@ -1,5 +1,7 @@
 #flashcards/5/Statistik
 
+[[Stata kommandoer]]
+
 [[Forelæsning - Kursusintro, Stata-intro, deskriptiv beskrivelse, visua-lisering]]
 [[Forelæsning - Studiedesigns]]
 [[Forelæsning - Normalfordeling og konfidensintervaller]]
