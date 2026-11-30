@@ -22,10 +22,17 @@
 - [ ] Skævhed vender modsat end umidlbart intuitivt er
 	- [ ] **Højre**skæv = peak til **Venstre**
 	- [ ] Man kigger altså på halen når man skal bedømme skævhed
-	- [ ] Ved venstreskæv ved middelværdi ligge til venstre for medianen da de ydre venstre værdier vil trække i middelværdien
+	- [ ] Ved venstreskæv ved middelværdi ligge til venstre for medianen da de ydre venstre værdier vil trække i middelværdien og modus vil ligge til højre for median
 	- [ ] Parameterstatistik bruges primært ved normalfordeling (ingen skævhed)
 		- [ ] "Man skal tegne før man kan regne"
 	- [ ] Der er ikke nødvendigvis haler på begge sider (slide 28)
+	- [ ] Median er bedre end middelværdi til ved skævhed (den kan også sagtens bruges ved en normalforeling)
+		- [ ] Median = den værdi hvor 50% ligger over og 50% ligger under
+		- [ ] Man tager gennemsnit af de 2 midterste tal ved et lige antal observationer
 
 - [ ] Normalfordelingen kan beskrives med en funktion
 - [ ] MIssing værdi = folk der ikke har svaret på et specifikt spørgsmål
+- [ ] Modus = typetal
+	- [ ] Godt hvis der er flere topp
+- [ ] Sum of squares bruges som mål for varians
+
