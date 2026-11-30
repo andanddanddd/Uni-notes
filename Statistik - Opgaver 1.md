@@ -56,9 +56,24 @@ Højreforskudt
 
 ## Opgave 5
 #### a)       Indfør data for opgave 6.5 i Stata.
+10.25, 10.37, 10.66, 10.47, 10.56, 10.22, 10.44, 10.38, 10.63, 10.40, 10.39, 10.26, 10.32, 10.35, 10.54, 10.33, 10.48, 10.68
 
 b)      Udregn vha Stata gennemsnit, standardafvigelse og spænd for data i opg 6.5. Rapporter resultatet i et rimeligt antal betydende cifre.
 ![[Pasted image 20261130110323.png]]
 
 c)       Beregn nu en ny variabel, hvor du lægger 2 til hver observation i datasættet. Beregn så gennemsnit, standardafvigelse og spænd for denne nye variabel. Er resultatet som forventet?
 
+![[Pasted image 20261130110634.png]]
+
+## Opgave 6
+Til denne opgave skal du bruge datasættet datasaurusTwo.csv fra Moodle. Datasættet indeholder to datasæt ’dino’ og ’away’.
+
+a)       Importer datasaurusTwo.csv til Stata og gem i Statas ’.dta’ format.
+
+b)      Beregn gennemsnit og standardafvigelse for x og y variable separat for de to datasæt ’dino’ og ’away’. Sammenlign de to sæt.
+![[Pasted image 20261130111243.png]]
+
+c)       For ’dino’ og ’away’ datasættene separat plot nu scatterplot for x mod y. Sammenlign de to sæt.
+![[Pasted image 20261130111402.png]]
+De er ikke overlappende overhovedet
+d)      Hvad mon pointen ved denne opgave er?
