@@ -8,6 +8,7 @@
 ![[Pasted image 20261116114125.png]]3?:: Margo superior
 <!--SR:!2026-12-04,4,270-->
 ![[Pasted image 20261116114125.png]]4?:: Angulus superior
+<!--SR:!2026-12-04,4,270-->
 ![[Pasted image 20261116114125.png]]5?:: Fossa subscapularis
 ![[Pasted image 20261116114125.png]]6?:: Margo medialis
 ![[Pasted image 20261116114125.png]]7?:: Angulus inf.

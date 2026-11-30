@@ -3,7 +3,7 @@
 - Hvad kaldes smerter der udgår fra muskler?:: Myalgier
 <!--SR:!2027-01-11,44,290-->
 - Hvad kaldes smerter der udgår fra led?:: Atralgier
-<!--SR:!2026-11-27,2,230-->
+<!--SR:!2026-12-07,7,250-->
 - Hvad kaldes smerter der udgår fra [[Periost]]?:: Frakture
 <!--SR:!2026-12-08,15,290-->
 

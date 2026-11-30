@@ -10,6 +10,7 @@
 - [[Os lacrimale]]
 - [[Os palatinum]]
 - [[Concha nasalis inferior]]
+<!--SR:!2026-12-03,3,250-->
 
 - Hvad hedder de 3 uparrede knogler i vicerokraniet?
 ?

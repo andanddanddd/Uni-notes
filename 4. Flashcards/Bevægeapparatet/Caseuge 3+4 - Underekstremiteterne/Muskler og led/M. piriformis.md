@@ -4,7 +4,7 @@
 ### Lokation
 - Hvor er m. piriformis overordnet?
 - Hvor dybt ligger m. piriformis?:: Dybt
-<!--SR:!2026-11-27,16,290-->
+<!--SR:!2027-01-17,48,290-->
 
 ### Form
 - Hvilken form har m. piriformis?:: Pæreformet

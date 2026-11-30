@@ -22,6 +22,7 @@
 - Hvad hedder ligamentet der forstærker knæets kapsel?:: [[Lig. coronaria]]
 <!--SR:!2026-12-06,8,250-->
 - Hvad hedder knæledets største bursa og hvor er dne?:: Recessus suprapatellaris, den ligger under quadricepssenen
+<!--SR:!2026-12-04,4,270-->
 
 ![[Knæets menisker]]
 
@@ -43,6 +44,7 @@
 - Hvorfor er mænd ofte mere "hjulbenet" (genu varum) en kvinder?:: Deres hofte er smaldere
 <!--SR:!2026-12-02,16,290-->
 - Hvem er typisk mest "hjulbenet" (genu varum) og hvorfor?:: Nyfødte grundet deres position i moderen
+<!--SR:!2026-12-01,1,230-->
 - Hvilken næringsmangel kan fære til "hjulben" (genu varum)?:: Mangel på [[D-vitamin]]
 - Hvorfor skal knæet være så kraftigt?:: Det lægger mellem de 2 længste knogler i kroppen (så store krafter fysik yesyes)
 <!--SR:!2026-12-09,15,290-->

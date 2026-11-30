@@ -22,6 +22,7 @@
 - Ringbrusken
 - Strubelågsbrusken
 - Tudbrusken
+<!--SR:!2026-12-03,3,250-->
 
 #### Skjoldbrusken
 - Hvad hedder skjoldbrusken på latin?:: Cartilago thyroidea

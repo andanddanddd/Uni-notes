@@ -1,6 +1,7 @@
 #flashcards/3/Nervesystemet #flashcards/5/Bevægeapparatet 
 
 - Hvad er forskellen på semispinalis, multifidus og rotares?:: Semispinalismusklerne er længere end multifidus som er længere end rotares
+<!--SR:!2026-12-04,4,270-->
 - Hvilke dele består transversospinalis af?
 ?
 - [[M. Semispinalis]]

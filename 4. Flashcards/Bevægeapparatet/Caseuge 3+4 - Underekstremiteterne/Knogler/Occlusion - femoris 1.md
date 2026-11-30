@@ -36,7 +36,7 @@
 ![[Femoris 1|600]]Q?:: Labium laterale
 <!--SR:!2026-12-30,43,290-->
 ![[Femoris 1|600]]R?:: Facies poplitea
-<!--SR:!2026-11-29,2,170-->
+<!--SR:!2026-12-01,1,150-->
 ![[Femoris 1|600]]S?:: Epicondylus lateralis
 <!--SR:!2026-12-14,16,290-->
 ![[Femoris 1|600]]T?:: Condylus lateralis

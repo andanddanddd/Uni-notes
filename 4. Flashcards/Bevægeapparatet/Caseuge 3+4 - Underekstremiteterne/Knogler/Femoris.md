@@ -17,6 +17,7 @@
 <!--SR:!2027-01-10,44,290-->
 	- Hvad hedder strukturen der "bærer" caput femoris?:: Collum femoris
 		- Hvor lang er collum femoris?:: 4-5 cm
+<!--SR:!2026-12-03,3,250-->
 - Hvad kaldes vinklen mellem collum femoris og skaftet?:: Inklinationsvinklen
 <!--SR:!2026-11-30,14,290-->
 	- Hvornår er inklinationsvinklen størst?:: Ved fødsel

@@ -7,7 +7,7 @@
 <!--SR:!2026-12-02,15,290-->
 ![[Pasted image 20261111094249.png]]3?:: [[Lig. collaterale fibulare]]
 ![[Pasted image 20261111094249.png]]4?:: Meniscus lateralis
-<!--SR:!2026-11-27,3,250-->
+<!--SR:!2026-12-12,12,270-->
 ![[Pasted image 20261111094249.png]]5?:: Condylus lateralis tibiae
 ![[Pasted image 20261111094249.png]]6?:: Caput fibulae
 <!--SR:!2026-12-12,16,290-->
@@ -15,7 +15,7 @@
 <!--SR:!2026-12-11,16,290-->
 ![[Pasted image 20261111094249.png]]8?:: Membrana interossea cruris
 ![[Pasted image 20261111094249.png]]9?:: Epicondylus medialis
-<!--SR:!2026-11-29,10,270-->
+<!--SR:!2026-12-28,28,270-->
 ![[Pasted image 20261111094249.png]]10?:: Condulys medialis femoris
 ![[Pasted image 20261111094249.png]]11?:: Lig. cruciatum ant.
 <!--SR:!2026-12-04,11,270-->
