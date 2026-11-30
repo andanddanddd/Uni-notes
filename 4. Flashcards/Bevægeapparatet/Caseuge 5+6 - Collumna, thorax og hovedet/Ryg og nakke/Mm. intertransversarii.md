@@ -3,6 +3,7 @@
 
 ### Lokation
 - Hvilken muskelgruppe tilhøre mm. intertransversarii?:: Dybe rygmuskler
+<!--SR:!2026-12-04,4,270-->
 - Hvor dybt ligger mm. intertransversarii?:: Dybt
 
 ### Form

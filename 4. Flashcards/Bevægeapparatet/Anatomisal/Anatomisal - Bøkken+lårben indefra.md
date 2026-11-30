@@ -15,6 +15,7 @@
 <!--SR:!2026-12-06,12,270-->
 ![[Pasted image 20261116101136.png]]7?:: Facies symphysialis![[Pasted image 20261116101136.png]]8?:: Os saccrum
 ![[Pasted image 20261116101136.png]]9?:: Os coccygis
+<!--SR:!2026-12-04,4,270-->
 ![[Pasted image 20261116101136.png]]10?:: Foramen ischiadicum majus
 ![[Pasted image 20261116101136.png]]11?:: Ligamentum sacrospinale
 <!--SR:!2026-12-11,16,290-->
