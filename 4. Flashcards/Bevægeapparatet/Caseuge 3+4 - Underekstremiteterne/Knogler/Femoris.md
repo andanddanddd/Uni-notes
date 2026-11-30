@@ -55,7 +55,7 @@
 	- Hvad hedder strukturen der adskiller de 2 condylus bagtil?:: Fossa intercondylaris
 <!--SR:!2026-11-30,3,250-->
 	- Hvad hedder de 2 fremspring på condylus medialis/lateralis?:: Epicondylus medialis/lateralis
-<!--SR:!2026-11-28,16,290-->
+<!--SR:!2027-02-03,67,310-->
 - Hvad kaldes ledfladen på den distale ekstremitet af femoris?:: [[Facies patellaris]]
 <!--SR:!2026-11-29,12,270-->
 
@@ -67,7 +67,7 @@
 ### Knogletype
 - Hvilken knogletype er femoris?
 - Er femoris parret eller uparret?:: Parret
-<!--SR:!2026-11-27,16,290-->
+<!--SR:!2027-02-03,67,310-->
 ### Ossifikation og heeling
 - Type af ossifikation
 - Ossifikationstidpunkt

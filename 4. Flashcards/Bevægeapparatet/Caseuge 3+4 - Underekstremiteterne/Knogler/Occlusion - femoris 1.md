@@ -31,13 +31,13 @@
 ![[Femoris 1|600]]O?::Crista intertrochanterica
 <!--SR:!2026-12-12,18,250-->
 ![[Femoris 1|600]]P?:: Tuberosiras glutea
-<!--SR:!2026-11-18,7,250-->
+<!--SR:!2026-12-24,26,270-->
 ![[Femoris 1|600]]Q?:: Labium laterale
 <!--SR:!2026-12-30,43,290-->
 ![[Femoris 1|600]]R?:: Facies poplitea
 <!--SR:!2026-11-29,2,170-->
 ![[Femoris 1|600]]S?:: Epicondylus lateralis
-<!--SR:!2026-11-27,4,270-->
+<!--SR:!2026-12-14,16,290-->
 ![[Femoris 1|600]]T?:: Condylus lateralis
 <!--SR:!2026-12-26,43,290-->
 ![[Femoris 1|600]]U?:: Fossa inercondylaris

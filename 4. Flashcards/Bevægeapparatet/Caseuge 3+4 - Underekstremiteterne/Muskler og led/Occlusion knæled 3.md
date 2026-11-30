@@ -8,7 +8,7 @@
 <!--SR:!2026-12-01,15,290-->
 ![[Knæled 3|600]]C?:: [[Lig. transversum genus]]
 ![[Knæled 3|600]]D?:: Lig. cruciatum post.
-<!--SR:!2026-11-24,8,250-->
+<!--SR:!2026-12-27,29,270-->
 ![[Knæled 3|600]]E?:: [[Lig. collaterlae tibiale]]
 ![[Knæled 3|600]]F?:: Lig. coronarium mediale
-<!--SR:!2026-11-28,1,230-->
+<!--SR:!2026-11-30,2,230-->

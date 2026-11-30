@@ -13,14 +13,14 @@
 ### Forløb
 #### Udspring
 - Hvor udspringer m. soleus?:: Linea m. solei (se [[Tibia]])
-<!--SR:!2026-11-28,2,230-->
+<!--SR:!2026-11-29,1,210-->
 #### Insertion
 - Hvor har m. soleus insertion?:: Tuber calcanei (se [[Calcaneus]])
 <!--SR:!2026-12-12,15,290-->
 
 ### Funktion
 - Hvilke bevægelser udfører m. soleus?:: Plantarflektion
-<!--SR:!2026-11-27,4,270-->
+<!--SR:!2026-12-14,16,290-->
 - Hvad kendetegner opbygningen af m. soleus muskelfibre?:: Primært type 1 fibre (røde fibre) så den er god til udholdenhed
 <!--SR:!2026-12-11,16,290-->
 - Hvad kendetegner styrke og sammentrækningslængde af m. soleus?:: Fiberene er meget vinklet så de er korte men der er mange af dem (dermed stærk men giver ikke meget mobilitet)

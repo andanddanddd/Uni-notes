@@ -1,6 +1,6 @@
 {
   "collapse-filter": false,
-  "search": "flashcards/5/b",
+  "search": "flashcards/5/s",
   "showTags": false,
   "showAttachments": true,
   "hideUnresolved": false,
@@ -56,10 +56,10 @@
   "nodeSizeMultiplier": 1.35918048780488,
   "lineSizeMultiplier": 1,
   "collapse-forces": false,
-  "centerStrength": 0.383397518185708,
+  "centerStrength": 0.369704749679076,
   "repelStrength": 20,
   "linkStrength": 0.848951647411211,
-  "linkDistance": 30,
-  "scale": 0.05522467227480558,
-  "close": true
+  "linkDistance": 500,
+  "scale": 0.27386897286100353,
+  "close": false
 }

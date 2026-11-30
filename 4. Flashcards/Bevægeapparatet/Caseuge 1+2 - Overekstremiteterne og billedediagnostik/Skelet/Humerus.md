@@ -8,7 +8,7 @@
 - Hvad er de 3 overordnede dele af humerus?:: Skaftet og 2 ekstremiteter
 <!--SR:!2027-01-13,62,310-->
 - Hvad kaldes skaftet af humerus?:: **Corpus humeri**
-<!--SR:!2026-11-27,16,290-->
+<!--SR:!2027-02-03,67,310-->
 	- Hvilken form har den proxiamle del af corpus humeri?:: Cylinderformet
 <!--SR:!2027-01-27,64,310-->
 	- Hvilken form har den distale del af corpus humeri?:: Trekantet (prisme)

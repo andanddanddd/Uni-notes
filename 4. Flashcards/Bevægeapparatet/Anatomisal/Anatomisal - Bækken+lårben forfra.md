@@ -5,7 +5,7 @@
 ![[Pasted image 20261112112219.png]]1?:: Crista iliaca
 <!--SR:!2026-11-28,4,270-->
 ![[Pasted image 20261112112219.png]]2?:: Spina iliaca anterior superior
-<!--SR:!2026-11-27,4,270-->
+<!--SR:!2026-12-14,16,290-->
 ![[Pasted image 20261112112219.png]]3?:: Ligamentum inguinale
 <!--SR:!2026-11-28,3,250-->
 ![[Pasted image 20261112112219.png]]4?:: Caput femoris
@@ -18,7 +18,7 @@
 ![[Pasted image 20261112112219.png]]8?:: Os saccrum
 ![[Pasted image 20261112112219.png]]9?:: Os coccygis
 ![[Pasted image 20261112112219.png]]10?:: Linea arcuata
-<!--SR:!2026-11-23,3,250-->
+<!--SR:!2026-12-10,12,270-->
 ![[Pasted image 20261112112219.png]]11?:: Tuberculum pubicum
 <!--SR:!2026-12-25,28,270-->
 ![[Pasted image 20261112112219.png]]12?:: Trochanter minor

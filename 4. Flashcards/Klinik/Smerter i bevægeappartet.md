@@ -1,7 +1,7 @@
 #flashcards/5/Bevægeapparatet #flashcards/6/klinik 
 
 - Hvad kaldes smerter der udgår fra muskler?:: Myalgier
-<!--SR:!2026-11-28,12,270-->
+<!--SR:!2027-01-11,44,290-->
 - Hvad kaldes smerter der udgår fra led?:: Atralgier
 <!--SR:!2026-11-27,2,230-->
 - Hvad kaldes smerter der udgår fra [[Periost]]?:: Frakture

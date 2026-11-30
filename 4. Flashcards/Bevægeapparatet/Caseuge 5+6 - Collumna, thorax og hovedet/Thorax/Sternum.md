@@ -32,7 +32,7 @@
 
 - Hvad hedder ledet mellem manubrium sterni og corpus sterni?:: Angulus sterni
 	- Hvilken ledtype er angulus sterni?:: Primær [[Synchondroser]]
-<!--SR:!2026-11-28,2,230-->
+<!--SR:!2026-12-05,7,250-->
 
 
 ### Relationer

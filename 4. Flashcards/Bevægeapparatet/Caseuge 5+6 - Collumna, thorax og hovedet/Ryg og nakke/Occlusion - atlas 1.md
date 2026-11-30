@@ -3,7 +3,7 @@
 ![[atlas 1.png]]
 
 ![[Atlas 1|700]]A?:: Processus transversus
-<!--SR:!2026-11-27,4,270-->
+<!--SR:!2026-12-14,16,290-->
 ![[Atlas 1|700]]B?:: Arcus ant.
 ![[Atlas 1|700]]C?:: Tuberculum ant.
 ![[Atlas 1|700]]D?:: Facies articularis sup.
@@ -15,5 +15,5 @@
 ![[Atlas 1|700]]H?:: Arcus post-
 <!--SR:!2026-12-11,16,290-->
 ![[Atlas 1|700]]I?:: Massa lateralis
-<!--SR:!2026-11-28,4,270-->
+<!--SR:!2026-12-14,16,290-->
 

@@ -11,7 +11,7 @@
 
 ### Forløb
 - Hvad kendetegner m. biceps femoris forløb ved knæet?:: Det løber lateralt om knæet
-<!--SR:!2026-11-28,12,270-->
+<!--SR:!2027-01-12,45,290-->
 #### Udspring
 - Hvor udspringer caput longum af m. biceps femoris?:: Tuber ischiadicum (se [[Os ischii]])
 <!--SR:!2026-12-22,26,270-->

@@ -12,10 +12,14 @@
             "id": "e6c0b8e9b359bd4c",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "3. Forelæsninger/Statistik/Forelæsning - Valg af metode, styrkeberegning.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Forelæsning - Valg af metode, styrkeberegning"
             }
           }
         ]
@@ -36,69 +40,8 @@
               "icon": "lucide-git-fork",
               "title": "Graph view"
             }
-          },
-          {
-            "id": "f68f0aa157be0d2a",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "Externe dokumenter/Bevægeapparatet/Columna, hoved, hals og thorax/Slides - Columna_Kliniske_problemstillinger_DCA.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "Slides - Columna_Kliniske_problemstillinger_DCA"
-            }
-          },
-          {
-            "id": "a51ea388201d98b1",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "Externe dokumenter/Bevægeapparatet/Pensumliste 5.3 Bevægeapparatet 2026-27 DCA.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "Pensumliste 5.3 Bevægeapparatet 2026-27 DCA"
-            }
-          },
-          {
-            "id": "832e8c0eada63162",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "Externe dokumenter/Bevægeapparatet/Columna, hoved, hals og thorax/Slides - Hovedet og halsen anatomi.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "Slides - Hovedet og halsen anatomi"
-            }
-          },
-          {
-            "id": "3dd8f00307ec27aa",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "Externe dokumenter/Studieordning for bacheloruddannelsen i medicin 2024.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "Studieordning for bacheloruddannelsen i medicin 2024"
-            }
-          },
-          {
-            "id": "bd2549e6bdc0f668",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "Externe dokumenter/Bevægeapparatet/Columna, hoved, hals og thorax/Slides - Hovedet og halsen anatomi.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "Slides - Hovedet og halsen anatomi"
-            }
           }
-        ],
-        "currentTab": 5
+        ]
       }
     ],
     "direction": "vertical"
@@ -284,47 +227,48 @@
       "command-palette:Open command palette": false,
       "bases:Create new base": false,
       "obsidian-excalidraw-plugin:New drawing": false,
-      "obsidian-git:Open Git source control": false
+      "obsidian-git:Open Git source control": false,
+      "obsidian-spaced-repetition:Review flashcards": false
     }
   },
-  "active": "0620d66ef0f3a4b2",
+  "active": "714fcb5e056f2a6d",
   "lastOpenFiles": [
+    "3. Forelæsninger/Statistik/Forelæsning - Valg af metode, styrkeberegning.md",
+    "1. Fag/Statistik.md",
+    "3. Forelæsninger/Statistik/Forelæsning - Krydstabulering.md",
+    "3. Forelæsninger/Statistik/Forelæsning - Overlevelsesanalyse.md",
+    "3. Forelæsninger/Statistik/Forelæsning - Regressionsanalyse.md",
+    "3. Forelæsninger/Statistik/Forelæsning - Non-parametriske tests.md",
+    "3. Forelæsninger/Statistik/Forelæsning - Signifikanstest, små grupper, ANOVA.md",
+    "3. Forelæsninger/Statistik/Forelæsning - Signifikanstests, store grupper.md",
+    "3. Forelæsninger/Statistik/Forelæsning - Normalfordeling og konfidensintervaller.md",
+    "3. Forelæsninger/Statistik/Forelæsning - Studiedesigns.md",
+    "3. Forelæsninger/Statistik/Forelæsning - Kursusintro, Stata-intro, deskriptiv beskrivelse, visua-lisering.md",
+    "3. Forelæsninger/Statistik",
+    "4. Flashcards/Batcherprojet/Projektkatalog.md",
+    "3. Forelæsninger/Bevægeapparatet/Caseuge 3+4 - Underekstremiteterne/Forelæsning - Underekstremitetens anatomi.md",
+    "4. Flashcards/Bevægeapparatet/Caseuge 5+6 - Collumna, thorax og hovedet/Hals/Vomer.md",
+    "4. Flashcards/Bevægeapparatet/Caseuge 5+6 - Collumna, thorax og hovedet/Hovedet",
+    "Externe dokumenter/Bevægeapparatet/Columna, hoved, hals og thorax/Slides - Hovedet og halsen anatomi.pdf",
+    "Externe dokumenter/Studieordning for bacheloruddannelsen i medicin 2024.pdf",
     "3. Forelæsninger/Bevægeapparatet/Caseuge 5+6 - Collumna, thorax og hovedet/Forelæsning - Hovedet og halsens anatomi.md",
-    "Ansigtsmusklerne.md",
-    "M. buccinator.md",
-    "M. orbicularis oculi.md",
-    "M. zygomaticus (major-minor).md",
-    "M. orbicularis oris.md",
-    "M. frontalis.md",
+    "4. Flashcards/Bevægeapparatet/Caseuge 5+6 - Collumna, thorax og hovedet/Hals/Ansigtsmusklerne.md",
+    "4. Flashcards/Bevægeapparatet/Caseuge 5+6 - Collumna, thorax og hovedet/Hals/M. buccinator.md",
+    "4. Flashcards/Bevægeapparatet/Caseuge 5+6 - Collumna, thorax og hovedet/Hals/M. orbicularis oculi.md",
+    "4. Flashcards/Bevægeapparatet/Caseuge 5+6 - Collumna, thorax og hovedet/Hals/M. zygomaticus (major-minor).md",
+    "4. Flashcards/Bevægeapparatet/Caseuge 5+6 - Collumna, thorax og hovedet/Hals/M. orbicularis oris.md",
+    "4. Flashcards/Bevægeapparatet/Caseuge 5+6 - Collumna, thorax og hovedet/Hals/M. frontalis.md",
     "4. Flashcards/Nervesystemet og sanserne/Caseuge 1 - Bevægeapparatet - Knogler, muskler og led/Kraniet.md",
     "4. Flashcards/Nervesystemet og sanserne/Caseuge 1 - Bevægeapparatet - Knogler, muskler og led/Viscerokraniet.md",
-    "Os hyoideum.md",
-    "Mandibula.md",
-    "Vomer.md",
-    "Concha nasalis inferior.md",
-    "Os palatinum.md",
-    "Os lacrimale.md",
-    "Os nasale.md",
-    "Os zygomaticum.md",
-    "Maxilla.md",
-    "Externe dokumenter/Bevægeapparatet/Columna, hoved, hals og thorax/Slides - Hovedet og halsen anatomi.pdf",
-    "4. Flashcards/Bevægeapparatet/Caseuge 3+4 - Underekstremiteterne/Muskler og led/M. tibialis anterior.md",
-    "0. De allervigtigste/Eksamensplan 5 sem.md",
+    "4. Flashcards/Bevægeapparatet/Caseuge 5+6 - Collumna, thorax og hovedet/Hals/Os hyoideum.md",
+    "4. Flashcards/Bevægeapparatet/Caseuge 5+6 - Collumna, thorax og hovedet/Hals/Mandibula.md",
+    "4. Flashcards/Bevægeapparatet/Caseuge 5+6 - Collumna, thorax og hovedet/Hals/Concha nasalis inferior.md",
     "Externe dokumenter/Bevægeapparatet/Pensumliste 5.3 Bevægeapparatet 2026-27 DCA.pdf",
-    "Externe dokumenter/Studieordning for bacheloruddannelsen i medicin 2024.pdf",
-    "4. Flashcards/Batcherprojet/Projektkatalog.md",
     "Externe dokumenter/Batchlorprojekt",
-    "4. Flashcards/Bevægeapparatet/Caseuge 3+4 - Underekstremiteterne/Klinik/Bugvæggens muskler.md",
     "4. Flashcards/Batcherprojet",
-    "4. Flashcards/Bevægeapparatet/Caseuge 5+6 - Collumna, thorax og hovedet/Ryg og nakke/Ryggens og nakkens muskler.md",
-    "4. Flashcards/Bevægeapparatet/Caseuge 5+6 - Collumna, thorax og hovedet/Ryg og nakke/M. splenius.md",
-    "4. Flashcards/Nervesystemet og sanserne/Caseuge 1 - Bevægeapparatet - Knogler, muskler og led/Mm. Transversospinalis.md",
-    "4. Flashcards/Nervesystemet og sanserne/Caseuge 1 - Bevægeapparatet - Knogler, muskler og led/M. Erektor spinae.md",
     "Externe dokumenter/Bevægeapparatet/Gamle eksamensæt BA.pdf",
     "Externe dokumenter/Bevægeapparatet/msoB9EA.tmp",
     "Externe dokumenter/Bevægeapparatet/mso8C61.tmp",
-    "Externe dokumenter/Bevægeapparatet/~$mle eksamensæt BA.docx",
-    "Externe dokumenter/Bevægeapparatet/Gamle eksamensæt BA.docx",
     "Billeder/Bevægeapparatet/Overekstremiteterne/Pasted image 20261123104845.png",
     "Billeder/Bevægeapparatet/Overekstremiteterne/Pasted image 20261123100131.png",
     "Billeder/Bevægeapparatet/Thorax/sternum 1.png",

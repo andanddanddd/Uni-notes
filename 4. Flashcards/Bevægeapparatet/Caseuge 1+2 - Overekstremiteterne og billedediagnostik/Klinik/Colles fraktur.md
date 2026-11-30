@@ -2,7 +2,7 @@
 
 - Hvor sker brudes ved et colles fraktur?:: Distale del af [[Radius]]
 - Hvad er den typiske faldsmekanisme til colles fraktur?:: Fald på strakt bagudbøjet hånd
-<!--SR:!2026-11-28,4,270-->
+<!--SR:!2026-12-14,16,290-->
 - Hvor hyppig er colles fraktur?:: Hyppigste fraktur hos mennesker
 - Hvad sker typsik med radius under et colles fraktur?:: Den distale del forskydes typisk dorsalt
 <!--SR:!2026-12-13,16,290-->

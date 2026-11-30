@@ -8,7 +8,7 @@
 - Hvor mange knogler er i den proximale række af fodroden?:: 2
 <!--SR:!2027-01-19,55,310-->
 - Hvor mange knogler er i den distale række af fodroden?:: 5
-<!--SR:!2026-11-27,16,290-->
+<!--SR:!2027-02-03,67,310-->
 - Hvad hedder den tibiale knogle i den proximale række af fodroden?:: [[Talus]]
 <!--SR:!2026-12-13,16,290-->
 - Hvad hedder den fibulare knogle i den proximale række af fodroden?:: [[Calcaneus]]

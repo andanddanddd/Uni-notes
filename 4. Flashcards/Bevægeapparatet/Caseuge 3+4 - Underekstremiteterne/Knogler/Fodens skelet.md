@@ -7,6 +7,6 @@
 - [[Ossa tarsi]]
 - [[Ossa metatarsalis]]
 - [[Ossa digitorum pedis]]
-<!--SR:!2026-11-28,12,270-->
+<!--SR:!2027-01-13,46,290-->
 
 [[Occlusion - fodens knogler]]

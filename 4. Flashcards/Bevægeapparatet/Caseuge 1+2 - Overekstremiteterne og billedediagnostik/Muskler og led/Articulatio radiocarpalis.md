@@ -11,7 +11,7 @@
 - Hvilken struktur danner ledskål i art. radiocarpalis?:: Radius distale ledflade + discus articularis
 <!--SR:!2027-01-05,39,290-->
 - Hvilken struktur danner ledhoved i art. radiocarpalis?:: [[Os scaphodeum]], [[Os lunatum]] og [[Os triquetrum]] (+ligamenter)
-<!--SR:!2026-11-28,17,250-->
+<!--SR:!2027-01-09,42,250-->
 - Hvorfor er [[Ulna]] ikke en del af ledet?:: Ledskiven blokere for Ulna
 <!--SR:!2027-01-23,61,310-->
 

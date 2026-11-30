@@ -22,7 +22,7 @@
 #### Kar- og nerveforsyning
 ### Knogletype
 - Hvilken knogletype er fibula?:: Rørknogle
-<!--SR:!2026-11-28,4,270-->
+<!--SR:!2026-12-14,16,290-->
 - Er fibula parret eller uparret?:: Parret
 <!--SR:!2026-12-12,16,290-->
 ### Ossifikation og heeling

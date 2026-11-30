@@ -1,7 +1,7 @@
 #flashcards/5/Bevægeapparatet 
 
 - Hvilken knogler sidder fovea costalis på?:: [[Thoraxhvirvler]]
-<!--SR:!2026-11-28,5,230-->
+<!--SR:!2026-12-15,17,250-->
 - Hvilken fovea costalis er størst?:: Den øvre
 <!--SR:!2026-12-02,7,270-->
 

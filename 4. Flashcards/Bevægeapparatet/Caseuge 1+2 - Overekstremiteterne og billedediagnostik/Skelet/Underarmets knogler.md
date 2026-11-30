@@ -16,7 +16,7 @@
 ### Occlusion
 ##### 1
 ![[Underarmsknogler anatomi 1]]A?:: Margo anterior
-<!--SR:!2026-11-27,4,270-->
+<!--SR:!2026-12-14,16,290-->
 ![[Underarmsknogler anatomi 1]]B?:: Margo interosseus
 <!--SR:!2027-01-21,63,310-->
 ![[Underarmsknogler anatomi 1]]C?:: Membrana interossea
@@ -35,7 +35,7 @@
 ![[Underarmsknogler anatomi 2|600]]D?:: Crista musculi supinatoris
 <!--SR:!2026-12-12,16,190-->
 ![[Underarmsknogler anatomi 2|600]]F?:: Tuberculum dorsale radii
-<!--SR:!2026-11-26,2,170-->
+<!--SR:!2026-12-01,3,170-->
 ![[Underarmsknogler anatomi 2|600]]G?:: Incisura thochlearis
 <!--SR:!2027-01-12,61,310-->
 ![[Underarmsknogler anatomi 2|600]]H?:: Caput radii

@@ -10,7 +10,7 @@
 
 ### Forløb
 - Hvordan er det overordnede forløb af mm. interspinales?:: Spænde mellem 2 på hinanden følgende torntappe
-<!--SR:!2026-11-27,4,270-->
+<!--SR:!2026-12-14,16,290-->
 #### Udspring
 - Hvor udspringer mm. interspinales?:: [[Torntappe]]
 #### Insertion

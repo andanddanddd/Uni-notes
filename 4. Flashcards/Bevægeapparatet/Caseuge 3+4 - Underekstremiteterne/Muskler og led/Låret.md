@@ -20,7 +20,7 @@
 <!--SR:!2026-12-21,25,270-->
 
 - Hvilken form har lårets mediale muskelgruppe sammen?:: Trekant der udfylder hullet mellem femoris og hoften
-<!--SR:!2026-11-28,4,270-->
+<!--SR:!2026-12-14,16,290-->
 - Hvad hedder musklerne i lårests mediale muskelgruppe?
 ?
 - [[M. pectineus]]
