@@ -6,7 +6,7 @@
       {
         "id": "15c23a5854216dd3",
         "type": "tabs",
-        "dimension": 47.868852459016395,
+        "dimension": 42.26353198469109,
         "children": [
           {
             "id": "e6c0b8e9b359bd4c",
@@ -28,12 +28,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "0. De allervigtigste/Statistik/Stata kommandoer.md",
+                "file": "4. Flashcards/Batcherprojet/Projektkatalog.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Stata kommandoer"
+              "title": "Projektkatalog"
             }
           }
         ],
@@ -42,7 +42,7 @@
       {
         "id": "d6a845a27b882733",
         "type": "tabs",
-        "dimension": 52.131147540983605,
+        "dimension": 57.736468015308915,
         "children": [
           {
             "id": "714fcb5e056f2a6d",
@@ -79,8 +79,21 @@
               "icon": "lucide-file-text",
               "title": "Statistik - Opgaver kursusgang 1"
             }
+          },
+          {
+            "id": "da589c9695fd756b",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "Externe dokumenter/Batchlorprojekt/Bachelor Project Catalogue 2027 - V1-1.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "Bachelor Project Catalogue 2027 - V1-1"
+            }
           }
-        ]
+        ],
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -114,7 +127,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "bugvæg",
+                "query": "proje",
                 "matchingCase": true,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -142,7 +155,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 308.05348205566406
+    "width": 308.05348205566406,
+    "collapsed": true
   },
   "right": {
     "id": "7b58e3336d696721",
@@ -263,7 +277,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 230.193359375
+    "width": 200,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -280,8 +295,11 @@
       "table-editor-obsidian:Advanced Tables Toolbar": false
     }
   },
-  "active": "714fcb5e056f2a6d",
+  "active": "da589c9695fd756b",
   "lastOpenFiles": [
+    "4. Flashcards/Batcherprojet/Projektkatalog.md",
+    "Externe dokumenter/Batchlorprojekt/Bachelor Project Catalogue 2027 - V1-1.pdf",
+    "Externe dokumenter/Bachelor Project Catalogue 2027 - V1-1.pdf",
     "0. De allervigtigste/Statistik/Stata kommandoer.md",
     "3. Forelæsninger/Statistik/Opgaver/Statistik - Opgaver 1.md",
     "Externe dokumenter/Statistik/Stata filer/Stata deskriptiv statistik 1.dta",
@@ -292,9 +310,7 @@
     "Externe dokumenter/Statistik/New folder",
     "0. De allervigtigste/Statistik",
     "Externe dokumenter/Statistik/Opgaver/Statistik - Opgaver kursusgang 1.pdf",
-    "3. Forelæsninger/Statistik/Opgaver",
     "Billeder/Statistik/Kursusgang 1/Pasted image 20261130111402.png",
-    "Billeder/Statistik/Kursusgang 1",
     "Billeder/Statistik/Kursusgang 1/Pasted image 20261130111243.png",
     "Billeder/Statistik/Kursusgang 1/Pasted image 20261130110634.png",
     "Billeder/Statistik/Kursusgang 1/Pasted image 20261130110323.png",
@@ -315,7 +331,6 @@
     "3. Forelæsninger/Statistik/Forelæsning - Signifikanstests, store grupper.md",
     "3. Forelæsninger/Statistik/Forelæsning - Normalfordeling og konfidensintervaller.md",
     "3. Forelæsninger/Statistik/Forelæsning - Studiedesigns.md",
-    "4. Flashcards/Batcherprojet/Projektkatalog.md",
     "3. Forelæsninger/Bevægeapparatet/Caseuge 3+4 - Underekstremiteterne/Forelæsning - Underekstremitetens anatomi.md",
     "4. Flashcards/Bevægeapparatet/Caseuge 5+6 - Collumna, thorax og hovedet/Hals/Vomer.md",
     "3. Forelæsninger/Bevægeapparatet/Caseuge 5+6 - Collumna, thorax og hovedet/Forelæsning - Hovedet og halsens anatomi.md",
