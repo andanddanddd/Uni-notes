@@ -4,6 +4,7 @@
 
 
 ![[Dybe rygmuskler 1|700]]A?:: [[Fascia thoracolumbalis]] (a = ventral blad, b= dorsal blad)
+<!--SR:!2026-12-04,4,270-->
 ![[Dybe rygmuskler 1|700]]B?:: [[M. transversus abdominalis]]
 <!--SR:!2026-12-05,12,270-->
 ![[Dybe rygmuskler 1|700]]C?:: [[M. quadratus lumborium]]
