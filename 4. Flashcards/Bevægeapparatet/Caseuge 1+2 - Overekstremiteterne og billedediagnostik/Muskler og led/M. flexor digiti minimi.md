@@ -3,6 +3,7 @@
 
 ### Lokation
 - Hvor er m. flexor digiti minimi overordnet?:: Hypothenar (lillefingerbaldens muskler)
+<!--SR:!2026-12-04,4,270-->
 - Hvor dybt ligger m. flexor digiti minimi?:: Superficielt
 <!--SR:!2027-01-23,60,310-->
 

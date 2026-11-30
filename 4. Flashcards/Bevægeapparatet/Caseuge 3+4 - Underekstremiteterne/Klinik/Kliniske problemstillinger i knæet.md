@@ -3,7 +3,8 @@
 ![[Knæluksation]]
 
 - Hvad kaldes tilstanden hvor patella ikke er fuldt forbenet?:: [[Patella bipartita]]
-- Hvad kaldes til der skyldes gentagen træk fra quadricepssenen?:: [[Osgood schlatter disease]]
+- Hvad kaldes tilstanden der skyldes gentagen træk fra quadricepssenen?:: [[Osgood schlatter disease]]
+<!--SR:!2026-12-03,3,250-->
 - Hvad kaldes tilstanden hvor knæet har et ekstra sesamknogle der giver smerter?:: [[Fabella-syndrom]]
 - Hvornår vokser epifyseskiverne i benet sammen?:: 17-års-alderen
 <!--SR:!2026-12-14,16,290-->

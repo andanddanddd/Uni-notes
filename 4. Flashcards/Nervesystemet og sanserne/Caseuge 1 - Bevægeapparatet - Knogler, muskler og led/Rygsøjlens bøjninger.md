@@ -5,6 +5,7 @@
 - Hor ses kyfoser?:: Thoraxområdet
 <!--SR:!2026-12-09,16,290-->
 - Hvad er en lordose?:: Bagudbøjning af ryggen
+<!--SR:!2026-12-04,4,270-->
 - Hvor ses lordoser?:: I lænden og nakken
 
 - Hvilke type af ryggens bøjninger er mest mobil? (lordose eller kyfose):: Lordose

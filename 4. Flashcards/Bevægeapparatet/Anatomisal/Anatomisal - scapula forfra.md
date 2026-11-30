@@ -4,6 +4,7 @@
 
 ![[Pasted image 20261116114125.png]]1?:: Incisura scapulae
 ![[Pasted image 20261116114125.png]]2?:: Lig. Transversum scapulae superius
+<!--SR:!2026-12-03,3,250-->
 ![[Pasted image 20261116114125.png]]3?:: Margo superior
 ![[Pasted image 20261116114125.png]]4?:: Angulus superior
 ![[Pasted image 20261116114125.png]]5?:: Fossa subscapularis

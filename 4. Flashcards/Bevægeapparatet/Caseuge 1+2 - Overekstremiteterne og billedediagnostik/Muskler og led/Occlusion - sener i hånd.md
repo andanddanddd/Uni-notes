@@ -20,7 +20,7 @@
 ![[Sener i hånd|650]]I?:: [[Retinaculum extensorum]]
 <!--SR:!2027-01-23,58,310-->
 ![[Sener i hånd|650]]J?:: [[M. extensor pollici longus]]
-<!--SR:!2026-11-28,16,250-->
+<!--SR:!2027-01-25,56,270-->
 ![[Sener i hånd|650]]K?:: [[M. extensor indicis]]
 <!--SR:!2026-12-30,43,290-->
 ![[Sener i hånd|650]]L?:: [[Mm. interossei (palmaries-dorsalis)]] I

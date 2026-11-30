@@ -14,6 +14,7 @@
 ![[Femoris 1|600]]E?:: Linea intertrochanterica
 <!--SR:!2026-12-08,15,290-->
 ![[Femoris 1|600]]F?:: Facies patellaris
+<!--SR:!2026-12-03,3,250-->
 ![[Femoris 1|600]]G?:: Fovea capitis femoris
 ![[Femoris 1|600]]H?:: Trochanter minor
 <!--SR:!2027-01-27,64,310-->

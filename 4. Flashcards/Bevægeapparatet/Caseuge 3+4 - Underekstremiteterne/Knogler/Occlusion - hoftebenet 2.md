@@ -17,6 +17,7 @@
 ![[Hoftebenet 2|700]]G?:: Incisura ischiadica minor
 <!--SR:!2027-01-30,64,310-->
 ![[Hoftebenet 2|700]]H?:: Tuber ischiadicum
+<!--SR:!2026-12-04,4,270-->
 ![[Hoftebenet 2|700]]I?:: [[Foramen obturatum]]
 <!--SR:!2027-01-05,40,290-->
 ![[Hoftebenet 2|700]]J?:: Incisura acerabuli

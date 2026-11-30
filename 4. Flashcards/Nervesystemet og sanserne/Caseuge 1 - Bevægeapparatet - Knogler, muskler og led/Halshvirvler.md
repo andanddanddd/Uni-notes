@@ -14,6 +14,7 @@
 - Hvad er specielt ved [[Hvirvellegemet]] på halshvirvlerne?:: Det er rektangulært
 <!--SR:!2026-12-01,4,270-->
 - Hvad er specielt ved kanterne af hvirvelleget på halshvirvelerne?:: Siderne (lateralt) på toppen af halshvirvlerne er "trukket op"
+<!--SR:!2026-12-04,4,270-->
 	- Hvad kaldes de laterale kanter på toppen af halsvirvlerne?:: Uncus corporis
 
 - Hvilket ekstra hul har halsvirvlerne?:: Foramen transversarium

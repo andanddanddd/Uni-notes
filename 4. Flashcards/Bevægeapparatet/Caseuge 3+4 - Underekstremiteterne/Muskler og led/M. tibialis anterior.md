@@ -21,8 +21,9 @@
 #### Insertion
 - Hvor har m. tibialis ant. insertion?
 ?
-- Medialfladen af [[Os cuneiforme mediale]] 
+- Medialfladen af [[Os cuneiforme mediale]]
 - Basis af ossis metatarsalis I
+<!--SR:!2026-12-03,3,250-->
 
 ### Funktion
 - Hvilke bevægelser udfører m. tibialis ant.?:: Dorsalflektion og inversion af foden

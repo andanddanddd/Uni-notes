@@ -11,8 +11,9 @@
 - Hvad er funktionen af aponeurosis plantaris?
 ?
 - Beskytte den cenrtale loge (blødstrukture i foden)
-- Forankre huden 
+- Forankre huden
 - Holde foden den rigtige form
+<!--SR:!2026-12-03,3,250-->
 
 - Hvor mange snipper deler aponeurosis plantaris sig i?:: 5
 - Hvad hedder ligamentet der afgrænser "ruderne" mellem snipperne af aponeurosis plantaris?:: [[Lig. metatarsale transversum superficiele]]

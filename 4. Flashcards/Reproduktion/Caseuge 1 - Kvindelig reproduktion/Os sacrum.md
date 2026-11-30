@@ -34,6 +34,7 @@
 #### Kar- og nerveforsyning
 ### Knogletype
 - Hvilken knogletype er os sacrum?:: Ureggelmæssig knogle
+<!--SR:!2026-12-04,4,270-->
 - Er os sacrum parret eller uparret?:: Uparret
 <!--SR:!2026-12-05,10,270-->
 ### Ossifikation og heeling

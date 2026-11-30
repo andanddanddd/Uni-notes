@@ -7,6 +7,7 @@
 ![[Pasted image 20261112112938.png]]3?:: Lig. Sacrotuberale
 <!--SR:!2026-12-12,16,290-->
 ![[Pasted image 20261112112938.png]]4?:: Tuber ischiadicum
+<!--SR:!2026-12-04,4,270-->
 ![[Pasted image 20261112112938.png]]5?:: Trochanter minor
 ![[Pasted image 20261112112938.png]]6?:: Linea pectinea
 <!--SR:!2026-12-11,16,290-->

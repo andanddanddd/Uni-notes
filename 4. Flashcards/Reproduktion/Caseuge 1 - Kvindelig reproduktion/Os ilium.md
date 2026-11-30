@@ -11,6 +11,7 @@
 ?
 - Corpus ossis ilii
 - [[Ala ossis ilii]]
+<!--SR:!2026-12-04,4,270-->
 
 - Hvad er corpus ossis ilii?:: Delen der binder til de nedre dele af [[Os coxae]] (acetabulum)
 - Hvad kaldes strukturen der adskiller corpus ossis ilii og ala ossis ili?:: [[Linea arcuata]]

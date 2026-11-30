@@ -11,6 +11,7 @@
 ## Placering
 - Hvor lang er larynx?:: 4-5 cm
 - Hvor ligger larynx?:: medianplanen foran 4,5,6 halshvirvel
+<!--SR:!2026-12-03,3,250-->
 - Hvor i halsen ligger larynx?:: Forest
 
 ## Brusk [[Brusk]]
@@ -26,6 +27,7 @@
 - Hvad hedder skjoldbrusken på latin?:: Cartilago thyroidea
 - Hvad kaldes skjoldbrusken i daglig tale?:: Adamsæblet
 - Hvilken funktion her skjoldbrusken?:: Beskytter strubehovedet og stemmebåndene.
+<!--SR:!2026-12-03,3,250-->
 - Hvilken type brusk består skjoldbrusken af?:: Hyalin brusk 
 #### Ringbrusken
 - Hvad hedder ringbrusken på latin?:: Cartilago cricoidea

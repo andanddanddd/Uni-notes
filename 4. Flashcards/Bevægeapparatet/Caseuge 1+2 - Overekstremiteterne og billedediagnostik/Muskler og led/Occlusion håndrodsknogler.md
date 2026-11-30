@@ -33,7 +33,7 @@
 ![[Hånd(knogle) anatomi 1]]4?:: Os pisiforme
 <!--SR:!2027-01-25,67,310-->
 ![[Hånd(knogle) anatomi 1]]5?:: Os trapezium
-<!--SR:!2026-11-29,24,270-->
+<!--SR:!2027-02-04,66,270-->
 ![[Hånd(knogle) anatomi 1]]6?:: Os trapezoideum
 <!--SR:!2027-01-05,55,310-->
 ![[Hånd(knogle) anatomi 1]]7?:: Os capitatum

@@ -16,7 +16,7 @@
 
 ### Insertion
 - Hvor har m. abductor digiti minimi insertion?:: Basis af phalanx proximale V
-<!--SR:!2026-11-30,14,290-->
+<!--SR:!2027-01-24,55,310-->
 
 ### Funktion
 - Hvilke bevægelser udfører m. abductor digiti minimi?:: Abduction af lillefingeren

@@ -5,6 +5,7 @@
 - Hvor er m. sartorius overordnet?:: Lårets foreste muskelgruppe
 <!--SR:!2026-12-03,16,290-->
 - Hvor dybt ligger m. sartorius?:: Superficielt
+<!--SR:!2026-12-04,4,270-->
 
 ### Form
 - Hvilken form har m. sartorius?:: Lang, remformet

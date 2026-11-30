@@ -11,6 +11,7 @@
 ![[Pasted image 20261111095655.png]]6?:: Membrana interossea antebrachii
 <!--SR:!2026-12-10,16,290-->
 ![[Pasted image 20261111095655.png]]7?:: Ulna
+<!--SR:!2026-12-04,4,270-->
 ![[Pasted image 20261111095655.png]]8?:: Caput ulna
 <!--SR:!2026-12-07,14,290-->
 ![[Pasted image 20261111095655.png]]9?:: Art. metacarpophalangealis (MCP)

@@ -33,7 +33,7 @@
 - Hvad kaldes lårets bagerste muskelgruppe også?:: Hasemuskler/hamstrings
 <!--SR:!2026-12-01,4,270-->
 - Hvilken funktion har hasemusklerne ved gang/løb?:: Stoppe det framadgående ben og accelerere det bagud
-<!--SR:!2026-11-30,11,270-->
+<!--SR:!2027-01-08,39,290-->
 - Hvad hedder musklerne i lårets bagertse muskelgruppe?
 ?
 - [[M. biceps femoris]]

@@ -12,6 +12,7 @@
 
 ### Udspring
 - Hvor udspringer m. extensor carpi radialis longus?:: [[Humerus]] distalt for [[M. brachioradialis]]
+<!--SR:!2026-12-03,3,250-->
 
 ### Insertion
 - Hvor har m. extensor carpi radialis longus insertion?:: Basis af os metacarpael II (pegefinger)

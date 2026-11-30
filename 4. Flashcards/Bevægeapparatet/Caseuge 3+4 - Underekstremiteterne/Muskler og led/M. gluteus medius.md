@@ -19,6 +19,7 @@
 ### Funktion
 - Hvad er m. gluteus medius primære funktion?:: Bækkenkipning (holde bækkenet vandret ved stand)
 - Hvilke bevægelser udfører m. gluteus medius?:: Indadrotation, udadrotation og abduction
+<!--SR:!2026-12-03,3,250-->
 
 ### Innerversion og reflekser
 - Hvilken nerve innervere m. gluteus medius?
