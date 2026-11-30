@@ -55,3 +55,10 @@ Man kan også se på boksplottet at der er høje outliers der vil trække i genn
 Højreforskudt
 
 ## Opgave 5
+#### a)       Indfør data for opgave 6.5 i Stata.
+
+b)      Udregn vha Stata gennemsnit, standardafvigelse og spænd for data i opg 6.5. Rapporter resultatet i et rimeligt antal betydende cifre.
+![[Pasted image 20261130110323.png]]
+
+c)       Beregn nu en ny variabel, hvor du lægger 2 til hver observation i datasættet. Beregn så gennemsnit, standardafvigelse og spænd for denne nye variabel. Er resultatet som forventet?
+
