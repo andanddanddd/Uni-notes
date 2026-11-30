@@ -18,3 +18,8 @@
 - [ ] Ratio-interval-skala-mål
 	- [ ] Alle de egentlige tal
 	- [ ] Her er 20 det doppelte af 10
+
+- [ ] Skævhed vender modsat end umidbart intuitivt er
+	- [ ] **Højre**skæv = peak til **Venstre**
+	- [ ] Man kigger altså på halen når man skal bedømme slævhed
+	- [ ] Ved venstreskæv ved middelværdi ligge til vednstre 
