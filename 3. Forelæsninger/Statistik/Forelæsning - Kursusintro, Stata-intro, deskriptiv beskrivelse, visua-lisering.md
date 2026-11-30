@@ -28,3 +28,4 @@
 	- [ ] Der er ikke nødvendigvis haler på begge sider (slide 28)
 
 - [ ] Normalfordelingen kan beskrives med en funktion
+- [ ] MIssing værdi = folk der ikke har svaret på et specifikt spørgsmål
