@@ -6,7 +6,7 @@
       {
         "id": "15c23a5854216dd3",
         "type": "tabs",
-        "dimension": 40.21369596891695,
+        "dimension": 47.868852459016395,
         "children": [
           {
             "id": "e6c0b8e9b359bd4c",
@@ -14,7 +14,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Statistik - Opgaver 1.md",
+                "file": "3. Forelæsninger/Statistik/Opgaver/Statistik - Opgaver 1.md",
                 "mode": "source",
                 "source": false
               },
@@ -28,7 +28,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Stata kommandoer.md",
+                "file": "0. De allervigtigste/Statistik/Stata kommandoer.md",
                 "mode": "source",
                 "source": false
               },
@@ -36,13 +36,12 @@
               "title": "Stata kommandoer"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       },
       {
         "id": "d6a845a27b882733",
         "type": "tabs",
-        "dimension": 59.78630403108305,
+        "dimension": 52.131147540983605,
         "children": [
           {
             "id": "714fcb5e056f2a6d",
@@ -80,8 +79,7 @@
               "title": "Statistik - Opgaver kursusgang 1"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -248,14 +246,23 @@
               "icon": "git-pull-request",
               "title": "Source Control"
             }
+          },
+          {
+            "id": "03c0ecdd08dd05a6",
+            "type": "leaf",
+            "state": {
+              "type": "advanced-tables-toolbar",
+              "state": {},
+              "icon": "spreadsheet",
+              "title": "Advanced Tables"
+            }
           }
         ],
-        "currentTab": 5
+        "currentTab": 7
       }
     ],
     "direction": "horizontal",
-    "width": 230.193359375,
-    "collapsed": true
+    "width": 230.193359375
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -272,13 +279,16 @@
       "table-editor-obsidian:Advanced Tables Toolbar": false
     }
   },
-  "active": "b56ab769f83b5d83",
+  "active": "e6c0b8e9b359bd4c",
   "lastOpenFiles": [
+    "0. De allervigtigste/Statistik/Stata kommandoer.md",
+    "0. De allervigtigste/Statistik",
+    "Externe dokumenter/Statistik/Opgaver/Statistik - Opgaver kursusgang 1.pdf",
+    "3. Forelæsninger/Statistik/Opgaver",
     "Billeder/Statistik/Kursusgang 1/Pasted image 20261130111402.png",
-    "Stata kommandoer.md",
     "Billeder/Statistik/Kursusgang 1",
     "Billeder/Statistik",
-    "Statistik - Opgaver 1.md",
+    "3. Forelæsninger/Statistik/Opgaver/Statistik - Opgaver 1.md",
     "Billeder/Statistik/Kursusgang 1/Pasted image 20261130111243.png",
     "Externe dokumenter/Statistik/Datasæt/datasaurusTwo.csv",
     "Externe dokumenter/Statistik/Datasæt",
@@ -287,7 +297,6 @@
     "Billeder/Statistik/Kursusgang 1/Pasted image 20261130110634.png",
     "Billeder/Statistik/Kursusgang 1/Pasted image 20261130110323.png",
     "Externe dokumenter/Statistik/Slides/Slides - statistik_intro E26.pdf",
-    "Externe dokumenter/Statistik/Opgaver/Statistik - Opgaver kursusgang 1.pdf",
     "Billeder/Statistik/Kursusgang 1/Pasted image 20261130105119.png",
     "Billeder/Statistik/Kursusgang 1/Pasted image 20261130104706.png",
     "Billeder/Statistik/Kursusgang 1/Pasted image 20261130104239.png",
@@ -296,8 +305,6 @@
     "Billeder/Statistik/Kursusgang 1/Pasted image 20261130103509.png",
     "Billeder/Statistik/Kursusgang 1/Pasted image 20261130103352.png",
     "Billeder/Statistik/Kursusgang 1/Pasted image 20261130103338.png",
-    "Externe dokumenter/Statistik/Statistik - opgaver kursusgang 1.pdf",
-    "Externe dokumenter/Statistik/Opgaver",
     "3. Forelæsninger/Statistik/Forelæsning - Valg af metode, styrkeberegning.md",
     "3. Forelæsninger/Statistik/Forelæsning - Krydstabulering.md",
     "3. Forelæsninger/Statistik/Forelæsning - Overlevelsesanalyse.md",
