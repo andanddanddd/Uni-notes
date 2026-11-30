@@ -45,3 +45,4 @@
 	- [ ] Uafhængig af fordeling (behøves ikke være normalfordelt)
 - [ ] Spændvidde = afstand fra højeste til laveste værdi
 
+![[Statistik - Opgaver 1]]

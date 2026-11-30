@@ -14,12 +14,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "3. Forelæsninger/Statistik/Forelæsning - Kursusintro, Stata-intro, deskriptiv beskrivelse, visua-lisering.md",
+                "file": "Statistik - Opgaver 1.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Forelæsning - Kursusintro, Stata-intro, deskriptiv beskrivelse, visua-lisering"
+              "title": "Statistik - Opgaver 1"
             }
           }
         ]
@@ -66,7 +66,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -257,9 +257,10 @@
       "obsidian-spaced-repetition:Review flashcards": false
     }
   },
-  "active": "5dd4bb2a4dba0c69",
+  "active": "e6c0b8e9b359bd4c",
   "lastOpenFiles": [
     "Externe dokumenter/Statistik/Opgaver/Statistik - Opgaver kursusgang 1.pdf",
+    "Statistik - Opgaver 1.md",
     "3. Forelæsninger/Statistik/Forelæsning - Kursusintro, Stata-intro, deskriptiv beskrivelse, visua-lisering.md",
     "Externe dokumenter/Statistik/Slides/Slides - statistik_intro E26.pdf",
     "1. Fag/Statistik.md",
@@ -293,7 +294,6 @@
     "4. Flashcards/Nervesystemet og sanserne/Caseuge 1 - Bevægeapparatet - Knogler, muskler og led/Kraniet.md",
     "4. Flashcards/Nervesystemet og sanserne/Caseuge 1 - Bevægeapparatet - Knogler, muskler og led/Viscerokraniet.md",
     "4. Flashcards/Bevægeapparatet/Caseuge 5+6 - Collumna, thorax og hovedet/Hals/Os hyoideum.md",
-    "4. Flashcards/Bevægeapparatet/Caseuge 5+6 - Collumna, thorax og hovedet/Hals/Mandibula.md",
     "Billeder/Bevægeapparatet/Overekstremiteterne/Pasted image 20261123104845.png",
     "Billeder/Bevægeapparatet/Overekstremiteterne/Pasted image 20261123100131.png",
     "Billeder/Bevægeapparatet/Thorax/sternum 1.png",
