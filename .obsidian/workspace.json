@@ -14,58 +14,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "3. Forelæsninger/Statistik/Opgaver/Statistik - Opgaver 1.md",
+                "file": "1. Fag/Statistik.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Statistik - Opgaver 1"
-            }
-          },
-          {
-            "id": "b56ab769f83b5d83",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "4. Flashcards/Batcherprojet/Projektkatalog.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Projektkatalog"
-            }
-          },
-          {
-            "id": "67b50554d7033569",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "4. Flashcards/Nervesystemet og sanserne/Caseuge 1 - Bevægeapparatet - Knogler, muskler og led/Atlas.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Atlas"
-            }
-          },
-          {
-            "id": "7b6c8b1ad8a48107",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "4. Flashcards/Bevægeapparatet/Caseuge 3+4 - Underekstremiteterne/Knogler/Occlusion - femoris 1.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Occlusion - femoris 1"
+              "title": "Statistik"
             }
           }
-        ],
-        "currentTab": 3
+        ]
       },
       {
         "id": "d6a845a27b882733",
@@ -85,43 +42,19 @@
             }
           },
           {
-            "id": "5dd4bb2a4dba0c69",
+            "id": "54b46d8794a66f68",
             "type": "leaf",
             "state": {
               "type": "pdf",
               "state": {
-                "file": "Externe dokumenter/Statistik/Slides/Slides - statistik_intro E26.pdf"
+                "file": "Externe dokumenter/Statistik/Slides/Slides - studiedesign.pdf"
               },
               "icon": "lucide-file-text",
-              "title": "Slides - statistik_intro E26"
-            }
-          },
-          {
-            "id": "f91533932852e706",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "Externe dokumenter/Statistik/Opgaver/Statistik - Opgaver kursusgang 1.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "Statistik - Opgaver kursusgang 1"
-            }
-          },
-          {
-            "id": "da589c9695fd756b",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "Externe dokumenter/Batchlorprojekt/Bachelor Project Catalogue 2027 - V1-1.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "Bachelor Project Catalogue 2027 - V1-1"
+              "title": "Slides - studiedesign"
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -319,11 +252,18 @@
       "bases:Create new base": false,
       "obsidian-excalidraw-plugin:New drawing": false,
       "obsidian-git:Open Git source control": false,
-      "table-editor-obsidian:Advanced Tables Toolbar": false
+      "table-editor-obsidian:Advanced Tables Toolbar": false,
+      "obsidian-spaced-repetition:Review flashcards": false
     }
   },
-  "active": "0620d66ef0f3a4b2",
+  "active": "e6c0b8e9b359bd4c",
   "lastOpenFiles": [
+    "3. Forelæsninger/Statistik/Forelæsning - Studiedesigns.md",
+    "Externe dokumenter/Statistik/Slides/Slides - studiedesign.pdf",
+    "Statistik - Opgaver 2.md",
+    "Externe dokumenter/Statistik/Slides/slides.pdf",
+    "Externe dokumenter/Statistik/slides.pdf",
+    "1. Fag/Statistik.md",
     "4. Flashcards/Bevægeapparatet/Caseuge 3+4 - Underekstremiteterne/Knogler/Occlusion - femoris 1.md",
     "4. Flashcards/Nervesystemet og sanserne/Caseuge 1 - Bevægeapparatet - Knogler, muskler og led/Atlas.md",
     "4. Flashcards/Batcherprojet/Projektkatalog.md",
@@ -336,9 +276,6 @@
     "Externe dokumenter/Statistik/Stata filer/Stata deskriptiv statitsik 3.dta",
     "Externe dokumenter/Statistik/Stata filer/Stata deskriptiv statitsik 2.dta",
     "Externe dokumenter/Statistik/Stata filer",
-    "Externe dokumenter/Statistik/New folder",
-    "0. De allervigtigste/Statistik",
-    "Externe dokumenter/Statistik/Opgaver/Statistik - Opgaver kursusgang 1.pdf",
     "Billeder/Statistik/Kursusgang 1/Pasted image 20261130111402.png",
     "Billeder/Statistik/Kursusgang 1/Pasted image 20261130111243.png",
     "Billeder/Statistik/Kursusgang 1/Pasted image 20261130110634.png",
@@ -347,7 +284,6 @@
     "Billeder/Statistik/Kursusgang 1/Pasted image 20261130104706.png",
     "Billeder/Statistik/Kursusgang 1/Pasted image 20261130104239.png",
     "3. Forelæsninger/Statistik/Forelæsning - Kursusintro, Stata-intro, deskriptiv beskrivelse, visua-lisering.md",
-    "1. Fag/Statistik.md",
     "Billeder/Statistik/Kursusgang 1/Pasted image 20261130103509.png",
     "Billeder/Statistik/Kursusgang 1/Pasted image 20261130103352.png",
     "Billeder/Statistik/Kursusgang 1/Pasted image 20261130103338.png",
@@ -359,7 +295,6 @@
     "3. Forelæsninger/Statistik/Forelæsning - Signifikanstest, små grupper, ANOVA.md",
     "3. Forelæsninger/Statistik/Forelæsning - Signifikanstests, store grupper.md",
     "3. Forelæsninger/Statistik/Forelæsning - Normalfordeling og konfidensintervaller.md",
-    "3. Forelæsninger/Statistik/Forelæsning - Studiedesigns.md",
     "3. Forelæsninger/Bevægeapparatet/Caseuge 3+4 - Underekstremiteterne/Forelæsning - Underekstremitetens anatomi.md",
     "4. Flashcards/Bevægeapparatet/Caseuge 5+6 - Collumna, thorax og hovedet/Hals/Vomer.md",
     "3. Forelæsninger/Bevægeapparatet/Caseuge 5+6 - Collumna, thorax og hovedet/Forelæsning - Hovedet og halsens anatomi.md",
@@ -368,8 +303,6 @@
     "4. Flashcards/Bevægeapparatet/Caseuge 5+6 - Collumna, thorax og hovedet/Hals/M. orbicularis oculi.md",
     "4. Flashcards/Bevægeapparatet/Caseuge 5+6 - Collumna, thorax og hovedet/Hals/M. zygomaticus (major-minor).md",
     "4. Flashcards/Bevægeapparatet/Caseuge 5+6 - Collumna, thorax og hovedet/Hals/M. orbicularis oris.md",
-    "4. Flashcards/Bevægeapparatet/Caseuge 5+6 - Collumna, thorax og hovedet/Hals/M. frontalis.md",
-    "4. Flashcards/Nervesystemet og sanserne/Caseuge 1 - Bevægeapparatet - Knogler, muskler og led/Kraniet.md",
     "Untitled.canvas"
   ]
 }
