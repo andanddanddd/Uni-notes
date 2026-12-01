@@ -4,4 +4,4 @@
 ?
 - [[Randomiseret kontrolleret forsøg (RTC)]]
 - [[Kvasi-eksperimentielle studier]]
-- Laboratorieforsøg
+- [[Laboratorieforsøg]]

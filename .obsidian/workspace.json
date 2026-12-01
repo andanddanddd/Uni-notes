@@ -14,12 +14,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Randomiseret kontrolleret forsøg (RTC).md",
+                "file": "Laboratorieforsøg.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Randomiseret kontrolleret forsøg (RTC)"
+              "title": "Laboratorieforsøg"
             }
           }
         ]
@@ -258,12 +258,16 @@
   },
   "active": "e6c0b8e9b359bd4c",
   "lastOpenFiles": [
-    "Externe dokumenter/Statistik/Slides/Slides - studiedesign.pdf",
+    "Pasted image 20261201144149.png",
+    "Eksperimentelle studier.md",
+    "3. Forelæsninger/Statistik/Forelæsning - Studiedesigns.md",
     "Randomiseret kontrolleret forsøg (RTC).md",
+    "Laboratorieforsøg.md",
     "Bias.md",
+    "Pasted image 20261201143907.png",
+    "Externe dokumenter/Statistik/Slides/Slides - studiedesign.pdf",
     "Vurderingbias.md",
     "Responsbias.md",
-    "3. Forelæsninger/Statistik/Forelæsning - Studiedesigns.md",
     "Pasted image 20261201141931.png",
     "Selektionsbias.md",
     "Pasted image 20261201141904.png",
@@ -271,7 +275,6 @@
     "Pasted image 20261201141838.png",
     "1. Fag/Statistik.md",
     "Opgaver statistik.md",
-    "Eksperimentelle studier.md",
     "Kvasi-eksperimentielle studier.md",
     "Observationelle studier.md",
     "Statistik - Opgaver 2.md",
@@ -296,13 +299,11 @@
     "Billeder/Statistik/Kursusgang 1/Pasted image 20261130110323.png",
     "Billeder/Statistik/Kursusgang 1/Pasted image 20261130105119.png",
     "Billeder/Statistik/Kursusgang 1/Pasted image 20261130104706.png",
-    "Billeder/Statistik/Kursusgang 1/Pasted image 20261130104239.png",
     "3. Forelæsninger/Statistik/Forelæsning - Kursusintro, Stata-intro, deskriptiv beskrivelse, visua-lisering.md",
     "3. Forelæsninger/Statistik/Forelæsning - Valg af metode, styrkeberegning.md",
     "3. Forelæsninger/Statistik/Forelæsning - Krydstabulering.md",
     "3. Forelæsninger/Statistik/Forelæsning - Overlevelsesanalyse.md",
     "3. Forelæsninger/Statistik/Forelæsning - Regressionsanalyse.md",
-    "3. Forelæsninger/Statistik/Forelæsning - Non-parametriske tests.md",
     "Untitled.canvas"
   ]
 }

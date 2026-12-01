@@ -10,7 +10,8 @@
 - Hvad er historiske kontroller og hvorfor kan det være et problem?:: Man bruger et tidligere studie som kontrol, men der kan være sket en systematsik samfundsmæssig ændring siden da derfor kan det typisk ikke bruges
 - Hvordan kan man få flere data udfra samme mænde deltagere i et RTC-studie?:: Lave **cross-over-design**, dvs at alle delatgere for begge typer behandling
 	- Hvorfor kan man ikke altid lave et cross-over design?:: Det virker ikke hvis en behandling er kurativ
-	- Hvilken type randomisering sker ved cross-over design?:: Hvilken
+	- Hvilken type randomisering sker ved cross-over design?:: Hvilken rækkefølge deltagerne for behandling i
+![[Pasted image 20261201143907.png]]
 ## Databehandling
 - Hvordan skal man ideelt håntere frafald i et RTC studie?:: Intension to treat, dvs at dataen fra en person skal behandles på samme hvis som dom i gruppen der ikke droppede ud
 - Hvad er per-protocol pp analysis?:: Man indsamler (eller regner) kun data fra dem der gennemførte studiet
