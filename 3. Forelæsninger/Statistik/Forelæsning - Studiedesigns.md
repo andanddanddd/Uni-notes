@@ -18,5 +18,9 @@
 - [ ] Man skal passe på med historiske kontroller, dad er kan være sket systematiske ændringer i samfundet
 - [ ] Voluntier bias er en form for selektionsbias
 	- [ ] Selektionsbias invalidere ikke et studie man skal bare være opmærksom på man ikke overgeneralisere
+- [ ] Stratificeret udvælgelse = først at indele folk i grupper og dereefter trække tilfældigt i hver gruppe
+- [ ] Klyngeudvælgelse = man vil gerne teste på ALLE med en bestemt karakteristika
+
+
 
 ![[Statistik - Opgaver 2]]
