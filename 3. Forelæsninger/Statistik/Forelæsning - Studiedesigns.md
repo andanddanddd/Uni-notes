@@ -20,6 +20,7 @@
 	- [ ] Selektionsbias invalidere ikke et studie man skal bare være opmærksom på man ikke overgeneralisere
 - [ ] Stratificeret udvælgelse = først at indele folk i grupper og dereefter trække tilfældigt i hver gruppe
 - [ ] Klyngeudvælgelse = man vil gerne teste på ALLE med en bestemt karakteristika
+- [ ] Tværsnitsstudier er gode til at finde nye spørgsmål der ksal undersøges
 
 
 
