@@ -10,9 +10,9 @@
 <!--SR:!2026-12-11,17,250-->
 ![[Lårmuskler 1|600]]E?:: [[Tractus iliotibialis]]
 ![[Lårmuskler 1|600]]F?:: [[M. rectus femoris]]
-<!--SR:!2026-11-29,12,230-->
+<!--SR:!2027-01-08,38,250-->
 ![[Lårmuskler 1|600]]G?:: [[M. vastus lateralis]]
-<!--SR:!2026-11-29,3,250-->
+<!--SR:!2026-12-10,9,250-->
 ![[Lårmuskler 1|600]]H?:: [[Lig. patellae]]
 <!--SR:!2026-12-04,4,270-->
 ![[Lårmuskler 1|600]]I?:: Tuberositas tibiae

@@ -16,10 +16,11 @@
 <!--SR:!2026-12-06,12,270-->
 #### Insertion
 - Hvor har m. omohyoideus insertion?:: Margo sup. af [[Scapula]]
+<!--SR:!2026-12-02,1,230-->
 
 ### Funktion
 - Hvilke bevægelser udfører m. omohyoideus?:: Trække [[Os hyoideum]] nedad
-<!--SR:!2026-11-29,3,250-->
+<!--SR:!2026-12-10,9,250-->
 
 ### Innerversion og reflekser
 - Hvilken nerve innervere m. omohyoideus?

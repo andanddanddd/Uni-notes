@@ -14,6 +14,7 @@
 ### Forløb
 #### Udspring
 - Hvor udspringer m.  abductor digiti minimi (fod)?:: Lateralt på tuber calcanei (se [[Calcaneus]]) og [[Aponeurosis plantaris]]
+<!--SR:!2026-12-04,3,250-->
 #### Insertion
 - Hvor har m.  abductor digiti minimi (fod) insertion?:: Basis af phalanx proximale V
 <!--SR:!2026-12-04,11,270-->

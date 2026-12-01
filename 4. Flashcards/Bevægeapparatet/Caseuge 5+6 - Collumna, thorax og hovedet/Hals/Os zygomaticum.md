@@ -6,6 +6,7 @@
 #### Form og størrelse
 - Hvad kaldes delen af os zygomaticum der danner en del af [[Øjenhulen]]?:: Processus fromtalis
 - Hvad kaldes delen af os zygomaticum der danner kindbuen?:: Processys temporalis
+<!--SR:!2026-12-02,1,230-->
 
 ### Relationer
 #### Led

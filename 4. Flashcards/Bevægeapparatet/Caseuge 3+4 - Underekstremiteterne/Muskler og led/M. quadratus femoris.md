@@ -7,7 +7,7 @@
 
 ### Form
 - Hvilken form har m. quadratus femoris?:: Tyk firkantet
-<!--SR:!2026-11-29,12,270-->
+<!--SR:!2027-01-15,45,290-->
 
 ### Udspring
 - Hvor udspringer m. quadratus femoris?:: Lateralkanten af tuber ischiadicum (se [[Os ischii]])

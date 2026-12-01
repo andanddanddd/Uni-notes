@@ -4,7 +4,7 @@
 - Hvilke strukture er forbundet via spælget?:: Pharynx med trachea
 - Hvilke funktioner har larynx?:: Luftvej og tonegenerator
 - Hvilke lukkemekanismer har larynx?:: Strubelåget og stemmelæberne
-<!--SR:!2026-12-01,4,270-->
+<!--SR:!2026-12-17,16,290-->
 - Hvad hedder strubelåget på latin?:: Epiglotis
 <!--SR:!2026-12-01,4,270-->
 - Hvad er larynx skelet bygget af?:: Brusk

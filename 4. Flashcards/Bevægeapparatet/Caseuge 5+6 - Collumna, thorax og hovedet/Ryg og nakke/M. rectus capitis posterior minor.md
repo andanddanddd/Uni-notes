@@ -15,6 +15,7 @@
 #### Insertion
 - Hvor har mm. rectus capitis posterior minor insertion?:: Under linea nuchalis inf (se [[Os occipitale]])
 - Hvor har m. rectus capitis posterior minor insersion i forhold til [[M. rectus capitis posterior major]]?:: Medialt derfor
+<!--SR:!2026-12-04,3,250-->
 
 ### Funktion
 - Hvilke bevægelser udfører mm. rectus capitis posterior minor?

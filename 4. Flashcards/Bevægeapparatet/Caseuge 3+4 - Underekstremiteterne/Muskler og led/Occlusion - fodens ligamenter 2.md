@@ -8,7 +8,7 @@
 ![[Fodens ligamenter 2|600]]B?:: [[Pars tibiotalaris posterior]]
 <!--SR:!2026-12-01,5,230-->
 ![[Fodens ligamenter 2|600]]C?:: [[Tendo calcaneus]]
-<!--SR:!2026-12-01,12,270-->
+<!--SR:!2027-01-14,44,290-->
 ![[Fodens ligamenter 2|600]]D?:: [[Lig. tibiofibulare posterius]]
 <!--SR:!2026-12-05,16,290-->
 ![[Fodens ligamenter 2|600]]E?:: [[Lig. talofibulare posterius]]

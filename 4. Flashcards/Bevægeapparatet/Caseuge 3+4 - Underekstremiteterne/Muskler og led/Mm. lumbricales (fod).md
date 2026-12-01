@@ -14,7 +14,7 @@
 <!--SR:!2026-12-03,7,250-->
 #### Insertion
 - Hvor har Mm. lumbricales (fod) insertion?:: Proximalt på phalanx media af de 4 laterale tær
-<!--SR:!2026-11-29,3,230-->
+<!--SR:!2026-12-12,11,250-->
 
 ### Funktion
 - Hvilken funktion har mm. lumbricales i foden?:: Proprioception
