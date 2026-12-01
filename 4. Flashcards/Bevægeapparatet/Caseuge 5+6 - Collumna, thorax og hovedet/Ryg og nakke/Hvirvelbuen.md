@@ -1,7 +1,7 @@
 #flashcards/3/Nervesystemet #flashcards/5/Bevægeapparatet 
 
 - Hvad hedder hvirvelbuen på latin?:: Arcus vertebrae
-<!--SR:!2026-11-28,4,270-->
+<!--SR:!2026-12-17,16,290-->
 - Hvad hedder delen af hvirvelbuen der sidder sammen med [[Hvirvellegemet]]?:: Pedunculus arcus vertebrales
 - Hvad hedder den bagertse del ag hvirvelbuen der forbinder de 2 pedunckler?:: Lamina arcus vertebralis
 - Hvad hedder de 3 tappe der afgår fra hvirvelbuen?

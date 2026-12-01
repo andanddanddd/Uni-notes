@@ -8,6 +8,7 @@
 ![[Lårmuskler 3|600]]B?:: [[M. adductor longus]]
 <!--SR:!2026-12-05,4,270-->
 ![[Lårmuskler 3|600]]C?:: [[M. adductor brevis]]
+<!--SR:!2026-12-05,4,270-->
 ![[Lårmuskler 3|600]]D?:: [[M. gracilis]]
 <!--SR:!2026-12-27,29,250-->
 ![[Lårmuskler 3|600]]E?:: [[M. adductor magnus]]

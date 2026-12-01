@@ -12,6 +12,7 @@
 ![[Hofteligamenter 1|700]]D?:: [[Lig. pubofemorale]]
 <!--SR:!2026-12-06,12,270-->
 ![[Hofteligamenter 1|700]]E?:: [[Lig. iliofemorale]]
+<!--SR:!2026-12-04,3,250-->
 ![[Hofteligamenter 1|700]]G?:: Membrana obturatoria
 <!--SR:!2026-12-09,15,290-->
 ![[Hofteligamenter 1|700]]H?:: [[Lig. pubofemorale]]

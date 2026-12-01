@@ -14,7 +14,7 @@
 - Hvilken form har mm. interossei planatris?:: Semipennant
 <!--SR:!2026-12-14,16,290-->
 - Hvilken form har mm. interossei dorsalis (fod)?:: Pennant
-<!--SR:!2026-12-01,4,270-->
+<!--SR:!2026-12-16,15,290-->
 
 ### Forløb
 #### Udspring

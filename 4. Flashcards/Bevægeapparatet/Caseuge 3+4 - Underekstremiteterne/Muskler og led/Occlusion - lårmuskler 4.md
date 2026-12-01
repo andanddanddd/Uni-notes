@@ -11,6 +11,7 @@
 ![[Lårmuskler 4|600]]D?:: [[M. semimembranosus]]
 <!--SR:!2026-12-03,3,250-->
 ![[Lårmuskler 4|600]]E? (hvilket hoved?):: [[M. gastrocnemius]] caput mediale
+<!--SR:!2026-12-05,4,270-->
 ![[Lårmuskler 4|600]]F?:: [[M. tensor fasciae latae]]
 <!--SR:!2026-11-29,3,250-->
 ![[Lårmuskler 4|600]]G?:: [[Tractus iliotibialis]]

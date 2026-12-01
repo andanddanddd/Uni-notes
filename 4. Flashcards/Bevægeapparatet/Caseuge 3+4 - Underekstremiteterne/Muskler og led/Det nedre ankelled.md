@@ -9,6 +9,7 @@
 
 ### Ledflader
 - Hvilke knogler består den bagerste del af den nedre ankelled af?:: [[Talus]] og [[Calcaneus]]
+<!--SR:!2026-12-05,4,270-->
 - Hvilke knogler består den forste del af den nedre ankelled af?:: [[Talus]] og [[Calcaneus]]
 <!--SR:!2026-11-29,12,270-->
 

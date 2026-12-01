@@ -3,3 +3,4 @@
 - Hvor kommer v. axillaris fra?:: Direkte fortsættelse af [[V. brachialis]]
 - Hvor ender v. axillaris?:: Fortsætter direkte som [[V. subclavicus]]
 - Hvilke 2 større vener dræner deres blod i v. axilaris?:: [[V. cephalica]] og [[V. thoracoepigastrica]]
+<!--SR:!2026-12-04,3,250-->

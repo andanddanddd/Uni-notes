@@ -3,6 +3,7 @@
 
 ### Lokation
 - Hvilken muskelgruppe tilhøre m. intercostales int.?:: Ribbenenes muskler
+<!--SR:!2026-12-05,4,270-->
 - Hvor dybt ligger m. intercostales int.?:: I midten af de 3 ribbensmuskler
 
 ### Form

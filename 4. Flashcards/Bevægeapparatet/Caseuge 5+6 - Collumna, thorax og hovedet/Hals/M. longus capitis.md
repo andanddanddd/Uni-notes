@@ -11,6 +11,7 @@
 ### Forløb
 #### Udspring
 - Hvor udspringer m. longus capitis?:: [[Tværtappe]] på 3-6 halshvirvel (tuberculi ant. derpå)
+<!--SR:!2026-12-02,1,230-->
 #### Insertion
 - Hvor har m. longus capitis insertion?:: Pars basilaris af [[Os occipitale]]
 
