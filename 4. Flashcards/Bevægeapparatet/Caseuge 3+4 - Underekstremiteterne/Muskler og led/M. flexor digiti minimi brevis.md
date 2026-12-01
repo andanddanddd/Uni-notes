@@ -15,6 +15,7 @@
 <!--SR:!2026-11-28,5,230-->
 #### Insertion
 - Hvor har m.  flexor digiti minimi brevis insertion?:: Basis af phalanx proxiamle V
+<!--SR:!2026-12-05,4,270-->
 
 ### Funktion
 - Hvilke bevægelser udfører m.  flexor digiti minimi brevis?

@@ -15,6 +15,7 @@
 <!--SR:!2026-11-28,1,210-->
 #### Insertion
 - Hvor har m. quaratus plantae insertion?:: Senen fra [[M. flexor digitorum longus]]
+<!--SR:!2026-12-04,3,250-->
 
 ### Funktion
 - Hvilken funktion af m. quadratus plantae?:: "Udrette" froløbet af senerne fra  [[M. flexor digitorum longus]]

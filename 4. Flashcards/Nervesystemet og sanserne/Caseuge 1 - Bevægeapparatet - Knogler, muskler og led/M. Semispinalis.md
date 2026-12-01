@@ -7,6 +7,7 @@
 
 ### Lokation
 - Hvilken muskelgruppe tilhøre m. semispinalis?:: [[Mm. Transversospinalis]] (de dybe rygmuskler)
+<!--SR:!2026-12-04,3,250-->
 - Hvor dybt ligger m. semispinalis?:: Dybt (men den mest overfladiske af mm. transversospinalis)
 <!--SR:!2026-12-01,4,270-->
 

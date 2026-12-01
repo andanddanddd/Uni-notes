@@ -7,7 +7,7 @@
 - Hvad hedder membranen der forbidner de 2 underarmsknogler?:: Membrana interossea
 <!--SR:!2027-01-15,60,310-->
 - Hvad hedder kanterne på de 2 underarmsknogler der forbindes af en membran?:: Margo interosseus
-<!--SR:!2026-11-29,24,270-->
+<!--SR:!2027-02-27,88,290-->
 
 ![[underarmsknogler anatomi 1.png]]
 ![[underarmsknogler anatomi 2.png]]

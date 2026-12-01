@@ -34,6 +34,7 @@
 
 ### Innerversion og reflekser
 - Hvilken nerve innervere m. sternocleidomasteoideus?:: [[N. accesorius]] (og lidt fra [[Plexus cervicalis]])
+<!--SR:!2026-12-04,3,250-->
 Myotomer (hvilket niveu af rygmarven innervere musklen, ikke det præcise men mere den reneralle altså C,T,L,S)
 Reflekser
 ### Klinik

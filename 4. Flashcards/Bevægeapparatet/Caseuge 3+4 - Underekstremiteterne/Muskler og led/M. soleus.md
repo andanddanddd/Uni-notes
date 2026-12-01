@@ -25,7 +25,7 @@
 - Hvad kendetegner opbygningen af m. soleus muskelfibre?:: Primært type 1 fibre (røde fibre) så den er god til udholdenhed
 <!--SR:!2026-12-11,16,290-->
 - Hvad kendetegner styrke og sammentrækningslængde af m. soleus?:: Fiberene er meget vinklet så de er korte men der er mange af dem (dermed stærk men giver ikke meget mobilitet)
-<!--SR:!2026-11-20,4,270-->
+<!--SR:!2026-12-15,14,290-->
 
 ### Innerversion og reflekser
 - Hvilken nerve innervere m. soleus?

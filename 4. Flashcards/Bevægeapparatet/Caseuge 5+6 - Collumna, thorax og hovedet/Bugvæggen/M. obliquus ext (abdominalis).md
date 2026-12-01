@@ -16,6 +16,7 @@
 - Hvilken retning går fibrenen i m. obliquus ext abdominalis?:: Nedad fremad (skråt)
 #### Udspring
 - Hvor udspringer m. obliquus ext. abdominalis?:: 8 nederste ribben
+<!--SR:!2026-12-04,3,250-->
 #### Insertion
 - Hvor har m. obliquus ext. abdominalis insertion?:: Aponeurosis m. obliquus externi
 	- Hvilken del af aponeurosis m. obliquua externi er forstærket og hvad hedder det?:: [[Lig. inguinale]]

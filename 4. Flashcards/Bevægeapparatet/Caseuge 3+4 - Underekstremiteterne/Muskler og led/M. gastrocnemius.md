@@ -13,10 +13,11 @@
 ### Forløb
 #### Udspring
 - Hvor udspringer m. gastrocnemius caput mediale?:: [[Femoris]] bag tuberculum adductorium
-<!--SR:!2026-11-30,3,250-->
+<!--SR:!2026-12-10,9,250-->
 - Hvor udspringer m. gastrocnemius caput laterale?:: Condulys laterale af [[Femoris]]
 #### Insertion
 - Hvor har m. gastrocnemius insertion?:: Tuber calcanei (se [[Calcaneus]])
+<!--SR:!2026-12-05,4,270-->
 
 ### Funktion
 - Hvilke bevægelser udfører m. gastrocnemius?:: Plantarflektion

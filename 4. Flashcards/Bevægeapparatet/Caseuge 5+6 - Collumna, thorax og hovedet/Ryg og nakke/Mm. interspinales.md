@@ -14,6 +14,7 @@
 <!--SR:!2026-12-14,16,290-->
 #### Udspring
 - Hvor udspringer mm. interspinales?:: [[Torntappe]]
+<!--SR:!2026-12-05,4,270-->
 #### Insertion
 - Hvor har mm. interspinales insertion?:: [[Torntappe]]
 <!--SR:!2026-12-12,16,290-->

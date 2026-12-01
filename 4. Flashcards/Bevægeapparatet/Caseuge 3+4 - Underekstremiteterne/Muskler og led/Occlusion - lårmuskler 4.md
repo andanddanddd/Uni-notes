@@ -15,6 +15,7 @@
 <!--SR:!2026-11-29,3,250-->
 ![[Lårmuskler 4|600]]G?:: [[Tractus iliotibialis]]
 ![[Lårmuskler 4|600]]H?:: [[M. vastus lateralis]]
+<!--SR:!2026-12-02,1,230-->
 ![[Lårmuskler 4|600]]I? (hvilket hoved?):: [[M. biciptis]] caput longum
 <!--SR:!2026-12-05,11,270-->
 ![[Lårmuskler 4|600]]J? (hvilket hoved?):: [[M. biciptis]] caput breve

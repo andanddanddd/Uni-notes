@@ -3,14 +3,14 @@
 ![[Pasted image 20261112112533.png]]
 
 ![[Pasted image 20261116101136.png]]1?:: Promontorium
-<!--SR:!2026-11-27,3,250-->
+<!--SR:!2026-12-09,8,250-->
 ![[Pasted image 20261116101136.png]]2?:: Crista iliaca
 ![[Pasted image 20261116101136.png]]3?:: Linea arcuata
 <!--SR:!2026-12-03,9,250-->
 ![[Pasted image 20261116101136.png]]4?:: Spina iliaca anterior superior
 <!--SR:!2026-12-03,3,250-->
 ![[Pasted image 20261116101136.png]]5?:: Ligamentum inguinale
-<!--SR:!2026-11-30,11,270-->
+<!--SR:!2027-01-01,31,270-->
 ![[Pasted image 20261116101136.png]]6?:: Membrana obturatoria
 <!--SR:!2026-12-06,12,270-->
 ![[Pasted image 20261116101136.png]]7?:: Facies symphysialis![[Pasted image 20261116101136.png]]8?:: Os saccrum

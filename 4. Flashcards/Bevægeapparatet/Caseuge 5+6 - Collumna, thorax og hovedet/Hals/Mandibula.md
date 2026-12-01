@@ -37,6 +37,7 @@
 #### Kar- og nerveforsyning
 ### Knogletype
 - Hvad kendetegner strukturen af mandibula?:: Den er en af de mest kompakte knogler i kroppen (derfor overlever den længst i naturen)
+<!--SR:!2026-12-05,4,270-->
 - Hvilken knogletype er mandibula?
 - Er mandibula parret eller uparret?:: Uparret
 ### Ossifikation og heeling
