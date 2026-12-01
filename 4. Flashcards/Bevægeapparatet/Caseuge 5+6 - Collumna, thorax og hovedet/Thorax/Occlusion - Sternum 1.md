@@ -11,4 +11,5 @@
 ![[Sternum 1|600]]E?:: Incisura clavicularis
 ![[Sternum 1|600]]F?:: Angulus sterni
 ![[Sternum 1|600]]G?:: Inscisurae costales
+<!--SR:!2026-12-05,4,270-->
 

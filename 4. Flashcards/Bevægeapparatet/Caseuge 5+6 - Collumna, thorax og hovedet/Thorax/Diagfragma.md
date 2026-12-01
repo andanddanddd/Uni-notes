@@ -38,6 +38,7 @@ Reflekser
 ### Klinik
 - Hvad hedder de 2 "svage" områder på diagfragma hvor brok kan opstp?:: Bockdals trekant og larreys spalte
 - Hvor er brochdals trekant?:: Mellem pars costalis og pars lumbalis
+<!--SR:!2026-12-02,1,230-->
 - Hvor er larreys spalte?:: Mellem pars sternalis og pars costalis
 <!--SR:!2026-11-27,1,190-->
 

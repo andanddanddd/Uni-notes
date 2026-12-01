@@ -3,6 +3,7 @@
 
 ### Lokation
 - Hvilken muskelgruppe tilhøre m. rectus?:: Bugvægen muskler
+<!--SR:!2026-12-05,4,270-->
 - Hvor findes m. rectus abdominalis?:: Medialt på maven (6-pack-musklerne)
 - Hvor dybt ligger m. rectus?:: Superficeilt
 

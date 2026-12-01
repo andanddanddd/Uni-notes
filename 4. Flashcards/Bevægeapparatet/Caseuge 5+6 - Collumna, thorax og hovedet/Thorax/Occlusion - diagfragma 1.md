@@ -5,6 +5,7 @@
 
 ![[Diagfragma 1|700]]A?:: Hiatus eosophagus
 ![[Diagfragma 1|700]]B?:: Pars lumbalis
+<!--SR:!2026-12-02,1,230-->
 ![[Diagfragma 1|700]]C?:: Pars sternalis
 ![[Diagfragma 1|700]]D?:: Foramen venae cavae inf.
 ![[Diagfragma 1|700]]E?:: Pars costalis

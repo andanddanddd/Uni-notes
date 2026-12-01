@@ -5,7 +5,7 @@
 ![[Pasted image 20261111095300.png]]2?:: Condylus medialis femoris
 <!--SR:!2026-12-11,16,290-->
 ![[Pasted image 20261111095300.png]]3?:: Lig. cruciatum posterius
-<!--SR:!2026-11-30,11,270-->
+<!--SR:!2026-12-31,30,270-->
 ![[Pasted image 20261111095300.png]]4?:: Meniscus medialis
 <!--SR:!2026-11-30,3,250-->
 ![[Pasted image 20261111095300.png]]5?:: Condylus medialis tibiae

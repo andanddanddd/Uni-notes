@@ -24,7 +24,8 @@
 ?
 - [[Tværtappe]]ne i cervikalregionen
 - Ribbenene
-- 
+-
+<!--SR:!2026-12-02,1,230--> 
 
 ### Funktion
 - Hvilke bevægelser udfører m. iliocostalis?

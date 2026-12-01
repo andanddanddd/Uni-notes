@@ -7,6 +7,7 @@
 ![[Plexus brachialis 1|700]]A?:: Rami ant.
 <!--SR:!2026-11-29,10,270-->
 ![[Plexus brachialis 1|700]]B?:: Trunci
+<!--SR:!2026-12-02,1,230-->
 ![[Plexus brachialis 1|700]]C?:: Grene
 ![[Plexus brachialis 1|700]]D?:: Fasciculus lat.
 ![[Plexus brachialis 1|700]]E?:: [[N. axilaris]]
@@ -18,5 +19,6 @@
 ![[Plexus brachialis 1|700]]I?:: Fasciculus med.
 <!--SR:!2026-12-09,16,290-->
 ![[Plexus brachialis 1|700]]J?:: [[N. ulnaris]]
+<!--SR:!2026-12-05,4,270-->
 ![[Plexus brachialis 1|700]]K?:: [[N. medianus]]
 <!--SR:!2026-12-11,14,290-->

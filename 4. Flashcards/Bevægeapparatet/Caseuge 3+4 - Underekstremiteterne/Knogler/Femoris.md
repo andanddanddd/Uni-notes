@@ -9,7 +9,7 @@
 
 #### Placering og orientering
 - Hvor er femoris overordnet?:: Låret
-<!--SR:!2026-11-28,16,290-->
+<!--SR:!2027-02-06,67,310-->
 - Hvor i benene er femoris tættest på hinanden?:: De konvergere mod knæene
 <!--SR:!2026-12-13,16,290-->
 #### Form og størrelse

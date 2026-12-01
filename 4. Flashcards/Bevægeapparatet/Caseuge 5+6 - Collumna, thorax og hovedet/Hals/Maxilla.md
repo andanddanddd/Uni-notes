@@ -32,6 +32,7 @@
 ### Knogletype
 - Hvilken knogletype er maxilla?
 - Er maxilla parret eller uparret?:: Parret
+<!--SR:!2026-12-05,4,270-->
 ### Ossifikation og heeling
 - Type af ossifikation
 - Ossifikationstidpunkt

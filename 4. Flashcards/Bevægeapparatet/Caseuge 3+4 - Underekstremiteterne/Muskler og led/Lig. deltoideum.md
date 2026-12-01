@@ -4,6 +4,7 @@
 - Hvor udspringer lig. deltoideum?:: Den mediale malleol (se [[Tibia]])
 <!--SR:!2026-11-30,3,250-->
 - Hvor stærkt er lig. deltoideum?:: Meget stærkt
+<!--SR:!2026-12-05,4,270-->
 - Hvad hedder de 4 dele lig. deltoideum deler sig i?
 ?
 - Pars tibionavicularis

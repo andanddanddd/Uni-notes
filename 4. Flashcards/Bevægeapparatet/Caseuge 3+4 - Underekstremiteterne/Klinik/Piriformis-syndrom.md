@@ -2,3 +2,4 @@
 
 - Hvilke symptomre har piriformis syndrom?:: Smerter i balden (med udstråling langs [[N. ischiadicus]])
 - Hvorfor sker piriformis syndrom?:: [[M. piriformis]] komprimere n. ischiadicus
+<!--SR:!2026-12-02,1,230-->

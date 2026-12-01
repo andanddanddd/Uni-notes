@@ -3,6 +3,7 @@
 
 ### Lokation
 - Hvilken muskelgruppe tilhøre m. quadratus lumborium?:: Bugvæggens muskler
+<!--SR:!2026-12-05,4,270-->
 - Hvor findes m. quadratus lumborium?:: Bugvæggens bagvæg, lateralt for collumna lumbalis
 - Hvor dybt ligger m. quadratus lumborium?
 
@@ -16,7 +17,7 @@
 <!--SR:!2026-12-01,1,230-->
 #### Insertion
 - Hvor har m. quadratus lumborium insertion?:: Ribben 12 og [[Tværtappe]] af L1-L5
-<!--SR:!2026-11-28,1,230-->
+<!--SR:!2026-12-02,1,210-->
 
 ### Funktion
 - Hvilke bevægelser udfører m. quadratus lumborium?

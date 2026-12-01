@@ -34,6 +34,7 @@
 - Hvad hedder ringbrusken på latin?:: Cartilago cricoidea
 <!--SR:!2026-12-01,4,270-->
 - Hvor sidder ringbrusken?:: Den forbinder larynx med trachea
+<!--SR:!2026-12-05,4,270-->
 - Hvilken type brusk består ringbrusken af?:: Hyalin brusk
 #### Strubelågsbrusken
 - Hvad hedder strubelågsbrusken på latin?:: Cartilagines epiglottica

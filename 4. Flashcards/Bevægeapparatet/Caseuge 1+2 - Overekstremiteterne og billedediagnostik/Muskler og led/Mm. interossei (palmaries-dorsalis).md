@@ -3,7 +3,7 @@
 - Hvor mange mm. interossei palmaries har vi?:: 3
 <!--SR:!2027-01-11,45,290-->
 - Hvor mange mm. interossei dorsalis har vi?:: 4
-<!--SR:!2026-11-30,14,290-->
+<!--SR:!2027-01-28,58,310-->
 ### Lokation
 - Hvor er mm. interossei palmaries/dorsalis overordnet?
 - Hvor dybt ligger mm. interossei palmaries/dorsalis?

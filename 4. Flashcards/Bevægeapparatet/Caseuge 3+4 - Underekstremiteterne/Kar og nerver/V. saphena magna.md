@@ -3,4 +3,5 @@
 - Hvor starter v. saphena magna?:: Medialt på fodryggen
 <!--SR:!2026-12-14,16,290-->
 - Hvor løber v. saphena magna?:: Medialsiden af tibia (superficielt)
+<!--SR:!2026-12-05,4,270-->
 - Hvor tømmer v. saphena magna sig ud i?:: [[V. femoralis]]

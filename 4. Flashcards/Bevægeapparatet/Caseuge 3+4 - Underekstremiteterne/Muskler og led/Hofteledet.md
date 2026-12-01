@@ -22,6 +22,7 @@
 - Hvad kaldes fedtlegemet der agere støddæmper i hofteledet?:: Pulvinar acetabuli
 <!--SR:!2026-11-29,2,230-->
 - Hvad hedder ligamentet der får mellem fovea capitis og [[Lig. sacroiliaca ventralia]]?:: [[Ligamentum capitis femoris]]
+<!--SR:!2026-12-04,3,250-->
 - Hvad hedder de 3 store ligamenter der forstærker hofteledet?
 ?
 - [[Lig. iliofemorale]]

@@ -1,6 +1,7 @@
 #flashcards/5/Bevægeapparatet 
 
 - Hvor mange mm. lumbricales har vi i foden?:: 4
+<!--SR:!2026-12-05,4,270-->
 ### Lokation
 - Hvor er Mm. lumbricales (fod) overordnet?:: Fodens centrale loge
 - Hvor dybt ligger Mm. lumbricales (fod)?

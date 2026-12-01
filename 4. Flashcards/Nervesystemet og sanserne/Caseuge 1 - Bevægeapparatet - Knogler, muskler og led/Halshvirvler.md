@@ -3,6 +3,7 @@
 - Hvor mange halshvirvler har vi?:: 7
 <!--SR:!2026-12-09,16,290-->
 - Hvad hedder halshvirvler på latin?:: Vertebrae cervicales
+<!--SR:!2026-12-05,4,270-->
 
 - Hvor sker den cerviakel rotation?:: mellem [[Atlas]] og [[Axis]]
 <!--SR:!2026-12-05,12,270-->

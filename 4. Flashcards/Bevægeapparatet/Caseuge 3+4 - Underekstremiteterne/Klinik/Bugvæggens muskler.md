@@ -3,6 +3,7 @@
 - Hvor i bugvæggen findes et trelaget muskellag?:: Lateralt
 - Hvor i det trelagede muskellag findes kar og nerver?:: Mellem lag 2 og 3
 - Hvordan innerveres bugvægens muskler?:: Rami ant. fra T6-L2
+<!--SR:!2026-12-05,4,270-->
 
 - Hvad hedder de 6 bugmuskler?
 ?

@@ -14,6 +14,7 @@
 - Hvor udspringer m. longus coli?:: [[Hvirvellegemet]] af T3 og opefter
 #### Insertion
 - Hvor har m. longus coli insertion?:: Tuberculum ant. atlantis (se [[Atlas]]) og [[Tværtappe]]
+<!--SR:!2026-12-02,1,230-->
 
 ### Funktion
 - Hvilke bevægelser udfører m. longus coli?

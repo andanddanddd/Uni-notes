@@ -27,3 +27,4 @@
 ![[Pasted image 20261111093203.png]]5?:: Condylus lateralis tibiae
 <!--SR:!2026-12-01,4,270-->
 ![[Pasted image 20261111093203.png]]10?:: Condylus medialis femoris
+<!--SR:!2026-12-05,4,270-->

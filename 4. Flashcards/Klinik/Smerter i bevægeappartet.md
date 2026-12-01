@@ -10,4 +10,5 @@
 - Hvordan beskriver patienter typisk smerter der kommer fra knogler?:: Borende
 <!--SR:!2027-01-23,60,310-->
 - Hvordan beskriver patienter typisk smerter fra frakture?:: Skarpe og jagende
+<!--SR:!2026-12-05,4,270-->
 - Hvordan beskriver patienter typisk smerter fra muskler?:: Dybe og diffuse

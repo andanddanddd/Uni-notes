@@ -10,6 +10,7 @@
 <!--SR:!2026-12-13,16,290-->
 ![[Atlas 1|700]]E?:: Foramen transversarium
 ![[Atlas 1|700]]F?:: Sulcus arterie vertebralis
+<!--SR:!2026-12-02,1,230-->
 ![[Atlas 1|700]]G?:: Tuberculum post
 <!--SR:!2026-12-01,4,270-->
 ![[Atlas 1|700]]H?:: Arcus post-

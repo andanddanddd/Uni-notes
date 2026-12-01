@@ -3,6 +3,7 @@
 
 ### Lokation
 - Hvor er m. extensor hallucis longus overordnet?:: Underbenets foreste loge
+<!--SR:!2026-12-05,4,270-->
 - Hvor dybt ligger m. extensor hallucis longus?:: Ligt i midten (der er både muskler der dækker for den og bliver dækket af den)
 
 ### Form

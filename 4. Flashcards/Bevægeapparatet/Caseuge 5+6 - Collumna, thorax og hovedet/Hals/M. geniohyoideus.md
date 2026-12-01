@@ -18,7 +18,7 @@
 
 ### Funktion
 - Hvilke bevægelser udfører m. geniohyoideus?:: Løfter os hyoideum opad-fremad
-<!--SR:!2026-11-30,7,250-->
+<!--SR:!2026-12-27,26,270-->
 
 ### Innerversion og reflekser
 - Hvilken nerve innervere m. geniohyoideus?

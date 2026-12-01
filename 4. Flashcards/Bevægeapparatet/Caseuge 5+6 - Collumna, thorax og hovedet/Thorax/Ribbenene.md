@@ -5,6 +5,7 @@
 - Hvad hedder ribbenene på latin?:: Costae
 <!--SR:!2026-12-10,16,290-->
 - Hvad kaldes et ribben på latin?:: Os costales
+<!--SR:!2026-12-05,4,270-->
 - Hvor mange ribben har vi?:: 12 par
 - Hvad er ribbenenes funktion?
 ?
@@ -19,6 +20,7 @@
 #### Form og størrelse
 - Hvilket ribben er mest krumt?:: Costa I (aftager nedad)
 - Hvilke ribben ligner hinadne og hvilke gør ikke?:: Costa II-X er de "normale", Costa I,XI og XII er "unormale"
+<!--SR:!2026-12-05,4,270-->
 - Hvilke 3 dele består et ribben overodnet af?:: Hoved, hals og skaft
 - Hvor findes ribbenhovedet?:: Ved ledet med [[Ryghvirvler]]ne
 - Hvor er halsen på ribbenen?:: Efter hovedet, dvs tæt ved ryghvirveler

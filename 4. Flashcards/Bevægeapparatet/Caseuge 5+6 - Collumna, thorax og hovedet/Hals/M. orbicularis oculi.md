@@ -5,6 +5,7 @@
 - Hvilken muskelgruppe tilhøre m. orbicularis oculi?:: Ansigtsmusklerne
 <!--SR:!2026-12-04,4,270-->
 - Hvor dybt ligger m. orbicularis oculi?:: Superficielt (hud)
+<!--SR:!2026-12-05,4,270-->
 
 ### Form
 - Hvilken form har m. orbicularis oculi?:: Rungmuskel

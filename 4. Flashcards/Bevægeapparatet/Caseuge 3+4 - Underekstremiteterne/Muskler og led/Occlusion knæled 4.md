@@ -12,5 +12,6 @@
 ![[Knæled 4|600]]E?:: [[Lig. meniscofemorale posterius]]
 <!--SR:!2026-12-23,26,270-->
 ![[Knæled 4|600]]F?:: [[Lig. collaterale fibulare]]
+<!--SR:!2026-12-05,4,270-->
 ![[Knæled 4|600]]B?:: [[M. popliteus]]
-<!--SR:!2026-11-28,4,270-->
+<!--SR:!2026-12-16,15,290-->
