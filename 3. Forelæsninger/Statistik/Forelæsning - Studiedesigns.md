@@ -13,7 +13,8 @@
 		- [ ] Man skal sørge for at måle en form for baseline i sine grupper og gruppernes baseline skal helst være nogenlunde ens
 		- [ ] Man laver tilfældige grupper med samme baseline ved at kategorisere folk på de ting man gerne vil have er ens mellem grupperne, herefter trækker man "personerne" en efter 1 og ser hvilken gruppe deres karakteristika passer bedst i (hvilken grupp de skal i for at gøre grupperne mest ens), slide 15
 	- [ ] Crossover = begge grupper for begge behandlinger bare ikke samtidig  (slide 16)
-		- [ ] Wash out period = perioden mellem de 2 behandlinger, meget vigtigt 
+		- [ ] Wash out period = perioden mellem de 2 behandlinger, meget vigtigt at den er lang nok
+	- [ ] Husk ar blande dyr med og uden behandling i samme bure
 - [ ] Man skal passe på med historiske kontroller, dad er kan være sket systematiske ændringer i samfundet
 - [ ] Voluntier bias er en form for selektionsbias
 	- [ ] Selektionsbias invalidere ikke et studie man skal bare være opmærksom på man ikke overgeneralisere
