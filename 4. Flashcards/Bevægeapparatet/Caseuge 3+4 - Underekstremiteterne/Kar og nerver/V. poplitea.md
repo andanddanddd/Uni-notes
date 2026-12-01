@@ -1,6 +1,7 @@
 #flashcards/5/Bevægeapparatet 
 
 - Hvordan starter v. poplitea?:: Ved sammenløb af [[Vv. comitantes]] fra crus
+<!--SR:!2026-12-05,4,270-->
 - Hvilken stor vene tømmes ud i v. poplites?:: [[V. saphena parva]]
 <!--SR:!2026-12-03,9,250-->
 - Hvilken struktur afgrænser v. poplitea opadtil?:: Hiatus adductorius

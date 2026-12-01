@@ -22,6 +22,6 @@
 - [ ] Klyngeudvælgelse = man vil gerne teste på ALLE med en bestemt karakteristika
 - [ ] Tværsnitsstudier er gode til at finde nye spørgsmål der ksal undersøges
 
-
+![[Studietyper]]
 
 ![[Statistik - Opgaver 2]]
