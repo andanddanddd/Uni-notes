@@ -9,7 +9,10 @@
 
 - Hvad er de 7 lag i evidenspyramiden? (oppefra og ned)
 ?
-- Systemiske oversigtartikler og metaanalyser
-- [[Randomiseret kontrolleret forsøg]]
-- [[Kohortestudier]]
-- 
+1. Systemiske oversigtartikler og metaanalyser
+2. [[Randomiseret kontrolleret forsøg (RTC)]]
+3. [[Kohortestudier]]'
+4. [[Case-kontrol studier]]
+5. [[Tværsnitsstudier]]
+6. [[Case-serier]] og case-rapporter
+7. Ekspertvurderinger, konsensus og klinikeres egne erfahringer

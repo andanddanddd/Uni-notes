@@ -1,6 +1,7 @@
 #flashcards/5/Statistik
 
 [[Stata kommandoer]]
+[[Opgaver statistik]]
 
 [[Forelæsning - Kursusintro, Stata-intro, deskriptiv beskrivelse, visua-lisering]]
 [[Forelæsning - Studiedesigns]]

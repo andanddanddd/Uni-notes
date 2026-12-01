@@ -24,4 +24,6 @@
 
 ![[Studietyper]]
 
+![[Bias]]
+
 ![[Statistik - Opgaver 2]]
