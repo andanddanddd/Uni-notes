@@ -16,6 +16,7 @@
 - Hvad hedder ledfladen i den proximale ende af femoris?:: [[Caput femoris]]
 <!--SR:!2027-01-10,44,290-->
 	- Hvad hedder strukturen der "bærer" caput femoris?:: Collum femoris
+<!--SR:!2026-12-05,4,270-->
 		- Hvor lang er collum femoris?:: 4-5 cm
 <!--SR:!2026-12-03,3,250-->
 - Hvad kaldes vinklen mellem collum femoris og skaftet?:: Inklinationsvinklen
@@ -27,7 +28,7 @@
 	- Hvad kaldes tilstanden med for lille inklinationsvinkel?:: Coxa vara
 <!--SR:!2026-11-28,1,230-->
 	- Hvad kaldes tilstanden med en for stor inklinationsvinkel?:: Coxa valga
-<!--SR:!2026-12-01,5,170-->
+<!--SR:!2026-12-14,13,190-->
 - Hvad hedder de 2 knuder på den proximale ekstremitet af femoris?:: Trochanter major/minor
 <!--SR:!2026-12-30,37,290-->
 	- Hvad hedder fordybningen i trochanter major?:: Fossa trochanterica

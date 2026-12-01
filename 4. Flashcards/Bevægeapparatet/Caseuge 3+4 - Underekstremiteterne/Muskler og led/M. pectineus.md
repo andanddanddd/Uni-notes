@@ -21,6 +21,7 @@
 
 ### Funktion
 - Hvilke bevægelser udfører m. pectinus?:: Adduction af hoften
+<!--SR:!2026-12-04,3,250-->
 
 ### Innerversion og reflekser
 - Hvilken nerve innervere m. pectinus?

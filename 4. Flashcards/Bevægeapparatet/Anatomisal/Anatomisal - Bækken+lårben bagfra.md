@@ -12,6 +12,7 @@
 ![[Pasted image 20261112112938.png]]6?:: Linea pectinea
 <!--SR:!2026-12-11,16,290-->
 ![[Pasted image 20261112112938.png]]7?:: Crista iliaca
+<!--SR:!2026-12-05,4,270-->
 ![[Pasted image 20261112112938.png]]8?:: Ileum
 <!--SR:!2026-12-04,11,270-->
 ![[Pasted image 20261112112938.png]]9?:: Spina iliaca posterior superior

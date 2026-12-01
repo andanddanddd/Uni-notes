@@ -18,7 +18,7 @@
 ![[Nakkemuskler 1|700]]I?:: [[N. occipitalis major]]
 <!--SR:!2026-12-12,15,290-->
 ![[Nakkemuskler 1|700]]J?:: [[M. Semispinalis]] (cervicis)
-<!--SR:!2026-11-29,1,210-->
+<!--SR:!2026-12-02,1,190-->
 ![[Nakkemuskler 1|700]]K?:: [[A. vertabralis]]
 ![[Nakkemuskler 1|700]]L?:: Processus spinosus axis
 <!--SR:!2026-12-10,12,270-->

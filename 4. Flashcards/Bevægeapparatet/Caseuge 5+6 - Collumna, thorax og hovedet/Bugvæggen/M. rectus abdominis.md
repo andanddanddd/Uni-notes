@@ -12,6 +12,7 @@
 
 ### Forløb
 - Hvad kaldes senerne der opdeler m. rectus abdominalis?:: INtersectio tendinea
+<!--SR:!2026-12-02,1,230-->
 #### Udspring
 - Hvor udspringer m. rectus?:: KOrt krftig sene omkring [[Symphysis pubica]]
 <!--SR:!2026-12-09,12,270-->

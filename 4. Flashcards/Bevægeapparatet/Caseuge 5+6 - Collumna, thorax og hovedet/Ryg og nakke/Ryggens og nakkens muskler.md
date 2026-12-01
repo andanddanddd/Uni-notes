@@ -14,6 +14,7 @@
 - [[Mm. intertransversarii]]
 - [[Mm. suboccipitales]]
 - [[M. splenius]]
+<!--SR:!2026-12-04,3,250-->
 
 [[Occlusion - Dybe rygmuskler 1]]
 [[Occlusion - Dybe rygmuskler 2]]

@@ -17,6 +17,7 @@
 - [[Tibia]]s lateralflade
 - Membrana interossea
 - Fascia cruris
+<!--SR:!2026-12-04,3,250-->
 
 #### Insertion
 - Hvor har m. tibialis ant. insertion?

@@ -19,6 +19,7 @@
 
 #### Form og størrelse
 - Hvilket ribben er mest krumt?:: Costa I (aftager nedad)
+<!--SR:!2026-12-05,4,270-->
 - Hvilke ribben ligner hinadne og hvilke gør ikke?:: Costa II-X er de "normale", Costa I,XI og XII er "unormale"
 <!--SR:!2026-12-05,4,270-->
 - Hvilke 3 dele består et ribben overodnet af?:: Hoved, hals og skaft
