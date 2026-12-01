@@ -8,7 +8,7 @@
 ![[Pasted image 20261111093203.png]]11?:: Lig. cruciatum anterius
 <!--SR:!2026-12-05,12,270-->
 ![[Pasted image 20261111093203.png]]2?:: Epicondylus lateralis
-<!--SR:!2026-11-30,3,250-->
+<!--SR:!2026-12-12,11,270-->
 ![[Pasted image 20261111093203.png]]7?:: [[Fibula]]
 <!--SR:!2026-12-01,4,270-->
 ![[Pasted image 20261111093203.png]]12?:: [[Lig. transversum genus]]
