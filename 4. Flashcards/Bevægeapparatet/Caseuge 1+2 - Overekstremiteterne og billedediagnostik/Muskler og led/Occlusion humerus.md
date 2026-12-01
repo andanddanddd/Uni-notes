@@ -40,7 +40,7 @@
 ![[Humerus anatomi 1]]R?:: Fossa olecrani
 <!--SR:!2027-01-11,61,310-->
 ![[Humerus anatomi 1]]S?:: Epicondylus medialis
-<!--SR:!2026-11-30,26,270-->
+<!--SR:!2027-03-09,98,290-->
 ![[Humerus anatomi 1]]T?:: Trochlea humeri
 <!--SR:!2027-03-02,95,290-->
 ![[Humerus anatomi 1]]U?:: Sulcus nervi ulnaris

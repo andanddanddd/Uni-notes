@@ -18,7 +18,7 @@
 - [[M. subscapularis]]
 - [[M. supraspinatus]]
 - [[M. infraspinatus]]
-<!--SR:!2026-11-30,25,270-->
+<!--SR:!2027-03-05,94,290-->
 
 ![[skuldermsukler 1.png|582]]
 ![[skuldermuskler 2.png]]

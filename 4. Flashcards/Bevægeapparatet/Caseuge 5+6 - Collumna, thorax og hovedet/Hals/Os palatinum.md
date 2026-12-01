@@ -8,6 +8,7 @@
 - Hvilken struktur danner os palatinum?:: Bagerte del af den hårde gane (se [[Ganen]]), (og næsehulens laterale væg)
 #### Form og størrelse
 - Hvad hedder delen af os palatinum der danner den hårde gane?:: Lamina horizontalis
+<!--SR:!2026-12-05,4,270-->
 - Hvad hedder delen af os palatinum der danner bagsiden af næsehulen?:: Lamina perpendicularis
 <!--SR:!2026-12-01,3,250-->
 

@@ -7,6 +7,7 @@
 - Hvad kaldes tilstanden der medfører "sovende" fingre særligt om natten?:: [[Karpaltunnelsyndrom]]
 <!--SR:!2026-12-13,16,290-->
 - Hvorfor kan en infektion fra lillefingeren sprede tig til håndroden og tommelfingere?:: Deres seneskeder ligger meget tæt (og infektionen kan sprede sig til seneskeder, se [[Bursa manus]] og [[Vaginae synovialis]])
+<!--SR:!2026-12-05,4,270-->
 
 ![[Dupuytrens kontraktur]]
 

@@ -4,6 +4,7 @@
 
 
 ![[Os sacrum 1|800]]A?:: Ala ossis sacri
+<!--SR:!2026-12-05,4,270-->
 ![[Os sacrum 1|800]]B?:: Promontorium
 <!--SR:!2026-12-06,12,270-->
 ![[Os sacrum 1|800]]C?:: [[Os coccygix]]

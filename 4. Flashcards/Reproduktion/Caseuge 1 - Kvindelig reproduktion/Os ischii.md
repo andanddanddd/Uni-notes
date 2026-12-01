@@ -13,7 +13,7 @@
 <!--SR:!2027-02-02,67,310-->
 
 - Hvad er corpus ossis ischii?:: Delen der binder til de andre "knogler" af [[Os coxae]] (acetabulum)
-<!--SR:!2026-11-28,16,290-->
+<!--SR:!2027-02-05,66,310-->
 - Hvad er ramus ossis oschii overordnet?:: Den tyndere del af af [[Os ischii]] der binder til [[Os pubis]]
 <!--SR:!2027-01-27,62,310-->
 

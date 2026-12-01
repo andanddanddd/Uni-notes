@@ -4,6 +4,7 @@
 ### Lokation
 - Hvor er m. tensor fasciae latea overordnet?:: Fortil i hofteregionen
 - Hvor dybt ligger m. tensor fasciae latea?:: Superficielt
+<!--SR:!2026-12-05,4,270-->
 
 ### Form
 - Hvilken form har m. tensor fasciae latea?

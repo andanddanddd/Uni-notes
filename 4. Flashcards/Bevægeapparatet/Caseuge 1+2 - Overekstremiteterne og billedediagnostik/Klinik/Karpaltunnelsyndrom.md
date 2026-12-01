@@ -14,7 +14,7 @@
 <!--SR:!2026-12-11,14,290-->
 - Hvordan behandles karpaltunnelsyndrom?:: Natlig skinne og evt opperation
 	- Hvordan opperes for karpaltunnelsyndrom?:: [[Retinaculum flexorum]] deles op
-<!--SR:!2026-11-28,4,270-->
+<!--SR:!2026-12-17,16,290-->
 - Hvilke 3 specialtest kan laves for at diagnosticere karpaltunnelsyndrom?
 ?
 - [[Phalens test]]

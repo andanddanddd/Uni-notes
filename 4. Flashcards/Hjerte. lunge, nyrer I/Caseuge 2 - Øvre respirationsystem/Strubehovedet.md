@@ -78,6 +78,6 @@
 <!--SR:!2026-11-29,1,210-->
 ![[Strubehovedet 2]]F:: Membrana quadrangularis
 ![[Strubehovedet 2]]G:: Lig. vestibulare
-<!--SR:!2026-11-28,1,230-->
+<!--SR:!2026-12-03,2,230-->
 
 

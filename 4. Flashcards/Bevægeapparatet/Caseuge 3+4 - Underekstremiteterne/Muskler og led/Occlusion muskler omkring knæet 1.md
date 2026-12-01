@@ -12,6 +12,7 @@
 <!--SR:!2026-12-05,12,270-->
 ![[Knæets muskler 1|600]]E?:: [[M. vastus lateralis]]
 ![[Knæets muskler 1|600]]F?:: [[Tractus iliotibialis]]
+<!--SR:!2026-12-04,3,250-->
 ![[Knæets muskler 1|600]]G?:: [[M. biceps femoris]] (caput longum/breve)
 ![[Knæets muskler 1|600]]H?:: [[M. soleus]]
 

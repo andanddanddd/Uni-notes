@@ -3,7 +3,7 @@
 
 ### Lokation
 - Hvor er m. gastrocnemius overordnet?:: Undebenets bagertse loge
-<!--SR:!2026-12-01,15,290-->
+<!--SR:!2027-02-01,62,310-->
 - Hvor dybt ligger m. gastrocnemius?:: Superficielt
 <!--SR:!2026-12-07,14,290-->
 

@@ -6,6 +6,7 @@
 ![[Lårmuskler 3|600]]A?:: [[M. pectineus]]
 <!--SR:!2026-11-26,2,210-->
 ![[Lårmuskler 3|600]]B?:: [[M. adductor longus]]
+<!--SR:!2026-12-05,4,270-->
 ![[Lårmuskler 3|600]]C?:: [[M. adductor brevis]]
 ![[Lårmuskler 3|600]]D?:: [[M. gracilis]]
 <!--SR:!2026-12-27,29,250-->

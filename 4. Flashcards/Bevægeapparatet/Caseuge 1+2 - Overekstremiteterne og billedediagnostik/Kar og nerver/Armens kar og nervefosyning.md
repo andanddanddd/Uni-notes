@@ -4,6 +4,7 @@
 - Hvad hedder den øverste "hovedaretrie" i armen?:: [[A. axillaris]]
 <!--SR:!2026-12-13,16,290-->
 - Hvordan er armens vener overordnet arrangeret?:: Et superficielt og et profund sæt
+<!--SR:!2026-12-05,4,270-->
 - Hvad hedder de 2 store superficiele vener på armen?:: [[V. cephalica]] og [[V. basilica]]
 - Hvad hedder den superficielle vener der løber imellem [[V. cephalica]] og [[V. basilica]]?:: [[V. mediane cubiti]]
 <!--SR:!2026-12-07,10,270-->
@@ -15,7 +16,7 @@
 <!--SR:!2026-11-30,4,270-->
 
 - Hvor kommer nerverne til armen fra?:: [[Plexus brachialis]]
-<!--SR:!2026-11-28,4,270-->
+<!--SR:!2026-12-16,15,290-->
 
 [[Occlusion - armens arterier 1]]
 [[Occlusion - armens arterier 2]]

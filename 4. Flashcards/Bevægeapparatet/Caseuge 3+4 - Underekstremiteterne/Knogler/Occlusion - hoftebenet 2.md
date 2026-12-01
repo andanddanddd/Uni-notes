@@ -32,7 +32,7 @@
 ![[Hoftebenet 2|700]]O?:: Ramus sup. ossis pubis
 <!--SR:!2026-12-21,26,270-->
 ![[Hoftebenet 2|700]]P?:: Tuberculum pubicum
-<!--SR:!2026-11-30,20,250-->
+<!--SR:!2027-02-09,70,270-->
 ![[Hoftebenet 2|700]]Q?:: a= ramus ossis ischii, b= ramus inf. ossis pubis
 <!--SR:!2027-01-09,43,290-->
 

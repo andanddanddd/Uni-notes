@@ -14,7 +14,7 @@
 ### Forløb
 #### Udspring
 - Hvor udspringer m. soleus?:: Linea m. solei (se [[Tibia]])
-<!--SR:!2026-11-29,1,210-->
+<!--SR:!2026-12-03,2,210-->
 #### Insertion
 - Hvor har m. soleus insertion?:: Tuber calcanei (se [[Calcaneus]])
 <!--SR:!2026-12-12,15,290-->

@@ -10,7 +10,7 @@
 ![[Pasted image 20261111103321.png]]4?:: Radius
 <!--SR:!2026-12-09,16,290-->
 ![[Pasted image 20261111103321.png]]5?:: Humerus
-<!--SR:!2026-11-28,12,270-->
+<!--SR:!2027-01-16,46,290-->
 ![[Pasted image 20261111103321.png]]6?:: Fossa olecrani
 <!--SR:!2026-12-05,8,250-->
 ![[Pasted image 20261111103321.png]]7?:: Epicondylus medialis

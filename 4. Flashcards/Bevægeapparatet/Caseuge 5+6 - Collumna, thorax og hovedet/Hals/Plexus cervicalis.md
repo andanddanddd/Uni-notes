@@ -1,6 +1,7 @@
 #flashcards/5/Bevægeapparatet 
 
 - Hvilken del af spinalnerverne giver fibre til plexus cervicalis?:: Rami ventralis
+<!--SR:!2026-12-05,4,270-->
 - Hvilke niveuer af rygmarven giver fibre til plexus cervicalis?:: C1-C4
 <!--SR:!2026-11-30,3,250-->
 - Hvilke muskelgrupper innerveres af plexus cervicalis?:: Dybe halsmuskler og de infrahyoide tungebensmuskler

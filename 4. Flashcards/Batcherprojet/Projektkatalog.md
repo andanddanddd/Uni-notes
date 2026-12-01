@@ -12,7 +12,7 @@ Registerstudier kan laves 20 gange bedre end vi kan hvis man bruger machine lean
 5. ==🟠Assessment Methods and Outcome Measures Following Patellar Fractures: A Scoping Review==
 6. ==🔴Hjemmefototerapi til nyfødte med gulsot – en spørgeskema undersøgelse.==
 	- Spørgeskema lyder værre end registerstudie
-7. **==🟢Oral sundhed hos patienter indlagt til gastro-kirurgiske indgreb==** 
+7. **==🟢Oral sundhed hos patienter indlagt til gastro-kirurgiske indgreb==**
 	- Klinisk studie lyder sej (+det med at se jounaler og noget som de siger)
 	- Meget håndgribeligt (mange referencer)
 	- Jeg kan ikke gennemskue hvad forskellen på det og det der blev lavet sidste år er
@@ -68,6 +68,7 @@ Registerstudier kan laves 20 gange bedre end vi kan hvis man bruger machine lean
 	- Lyder svær men det nok ok
 30. ==🟠Documentation of modifiable lifestyle and cardiometabolic factors of peripheral arterial disease in Danish general practice==
 31. ==🟠Blodtapninger i Region Nord med specielt fokus på hereditær hæmokromatose==
+<!--SR:!2000-01-01,1,250!2000-01-01,1,250!2000-01-01,1,250!2000-01-01,1,250!2000-01-01,1,250!2000-01-01,1,250!2000-01-01,1,250!2000-01-01,1,250!2000-01-01,1,250!2000-01-01,1,250!2000-01-01,1,250!2000-01-01,1,250!2000-01-01,1,250!2000-01-01,1,250!2000-01-01,1,250!2000-01-01,1,250!2026-12-05,4,270!2000-01-01,1,250!2000-01-01,1,250!2000-01-01,1,250!2000-01-01,1,250!2000-01-01,1,250!2000-01-01,1,250!2000-01-01,1,250!2000-01-01,1,250!2000-01-01,1,250!2000-01-01,1,250!2000-01-01,1,250!2000-01-01,1,250!2000-01-01,1,250!2000-01-01,1,250-->
 
 
 

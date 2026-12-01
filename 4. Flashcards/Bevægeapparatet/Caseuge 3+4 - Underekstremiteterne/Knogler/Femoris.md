@@ -44,6 +44,7 @@
 	- Hvad kaldes overgangen fra trochanter minor til linea aspera?:: Linea pectinea
 <!--SR:!2026-12-08,15,290-->
 	- Hvad hedder de 2 dele af skaftet adskilt af linea aspera?:: Labium mediale/laterale
+<!--SR:!2026-12-05,4,270-->
 		- Hvad hedder de ru felt i den proximale labium laterale?:: Tuberositas gluteus (oss9s femoris)
 <!--SR:!2026-12-07,11,270-->
 			- Hvad er formålet med tuberositas gluteus?:: Muskelhæftning
