@@ -7,3 +7,4 @@
 - Hvor er [[Patella]] når knæledet er strakt og hvordan kan de mærket?:: Proximalt for føringsfuren, dermed kan det bevæges fra side til side (medmindre [[M. quadriceps femoris]] er spændt)
 <!--SR:!2026-12-06,4,270-->
 - Hvor er [[Patella]] når knæledet er bøjet og hvordan kan det mærket?:: I føringsfuren dermed kan det **Ikke** bevæges fra side til side
+<!--SR:!2026-12-06,4,270-->

@@ -7,6 +7,7 @@
 - Hvad er en lordose?:: Bagudbøjning af ryggen
 <!--SR:!2026-12-04,4,270-->
 - Hvor ses lordoser?:: I lænden og nakken
+<!--SR:!2026-12-06,4,270-->
 
 - Hvilke type af ryggens bøjninger er mest mobil? (lordose eller kyfose):: Lordose
 <!--SR:!2026-12-17,15,290-->

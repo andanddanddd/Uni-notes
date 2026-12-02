@@ -3,7 +3,7 @@
 - Hvilken faldsmekanisme fører ofte til os scapoideum-fraktur?:: Fald på strækt hånd
 <!--SR:!2026-12-04,4,270-->
 - Hvordan ses os scaphoideum-fraktur på røntgen?:: Det gør det typisk ik (ikke på det første i hvert fald)
-<!--SR:!2026-11-28,4,270-->
+<!--SR:!2026-12-18,16,290-->
 - Hvor findes ofte ømhed ved fraktur på os scaphoideum?:: Snusdåsen
 - Hvad findes ofte ved inspektion af en hånd med os scaphoideum-fraktur?:: Ingen tydelig deformitet (fejlstilling)
 <!--SR:!2026-12-06,4,270-->

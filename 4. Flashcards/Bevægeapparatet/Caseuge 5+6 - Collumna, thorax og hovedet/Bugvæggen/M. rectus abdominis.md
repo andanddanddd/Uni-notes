@@ -19,6 +19,7 @@
 <!--SR:!2026-12-09,12,270-->
 #### Insertion
 - Hvor har m. rectus insertion?:: RIbbensbrusk af ribben V-VII
+<!--SR:!2026-12-05,3,250-->
 
 ### Funktion
 - Hvilke bevægelser udfører m. rectus?:: Enten løfter symfysen eller flektere rygsøjlen (afhængig af hvad der er fikseret)

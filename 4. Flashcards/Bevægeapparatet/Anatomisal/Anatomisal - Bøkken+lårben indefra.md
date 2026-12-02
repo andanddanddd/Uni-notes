@@ -5,6 +5,7 @@
 ![[Pasted image 20261116101136.png]]1?:: Promontorium
 <!--SR:!2026-12-09,8,250-->
 ![[Pasted image 20261116101136.png]]2?:: Crista iliaca
+<!--SR:!2026-12-06,4,270-->
 ![[Pasted image 20261116101136.png]]3?:: Linea arcuata
 <!--SR:!2026-12-03,9,250-->
 ![[Pasted image 20261116101136.png]]4?:: Spina iliaca anterior superior

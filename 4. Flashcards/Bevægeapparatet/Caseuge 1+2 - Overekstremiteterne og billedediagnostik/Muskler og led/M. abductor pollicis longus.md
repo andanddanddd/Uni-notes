@@ -12,7 +12,7 @@
 
 ### Udspring
 - Hvor udspringer m. abductor pollicis longus?:: Bagflade af [[Ulna]], [[Radius]] samt membrana interossa
-<!--SR:!2026-11-29,12,230-->
+<!--SR:!2027-01-10,39,250-->
 
 ### Insertion
 - Hvor har m. abductor pollicis longus insertion?:: Basis af os metacarpale I (tommelfinger)

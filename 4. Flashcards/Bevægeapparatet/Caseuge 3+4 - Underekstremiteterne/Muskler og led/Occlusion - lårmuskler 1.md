@@ -4,6 +4,7 @@
 
 ![[Lårmuskler 1|600]]A?:: M. psoas major
 ![[Lårmuskler 1|600]]B?:: M. iliacus
+<!--SR:!2026-12-05,3,250-->
 ![[Lårmuskler 1|600]]C?:: Spina iliaca ant. sup.
 <!--SR:!2026-12-11,16,290-->
 ![[Lårmuskler 1|600]]D?:: [[M. tensor fasciae latae]]

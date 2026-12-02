@@ -11,7 +11,8 @@
 - Corpus mandibulare (den nederste store horizontale del)
 - 2 Ramus mandibulare (de horizontale dele i siderne)
 
-- Hvad hedder den nederste mediale knogle på mandibula?:: Protuberna mentalis
+- Hvad hedder den nederste mediale knude på mandibula?:: Protuberna mentalis
+<!--SR:!2026-12-03,1,230-->
 	- Hvad hedder de laterale flader af protuberna mentalis?:: Tuberculum mentale
 <!--SR:!2026-12-05,3,250-->
 - Hvad hedder hullerne i corpus mandibulare?:: [[Foramen mentale]]
@@ -21,6 +22,7 @@
 - Hvad hedder listen der strækker sig fra spina mentalis?:: Linea mylohyoidea
 <!--SR:!2026-12-03,1,190-->
 - Hvad hedder de 2 strukture der skilles af linea mylohyoidea?:: Fovea sublingualis/submandibularis
+<!--SR:!2026-12-03,1,230-->
 - Hvad hedder delen af corpus mandibulare som tænderne sidder i?:: Pars alveolaris
 <!--SR:!2026-12-03,1,230-->
 
@@ -31,8 +33,9 @@
 <!--SR:!2026-12-03,1,230-->
 	- Hvor er processus condylaris?:: Bagerst øverst på ramus mandibulare
 	- Hvor er processus coronoidus?:: Forste øverst på ramus mandibulare
+<!--SR:!2026-12-06,4,270-->
 	- Hvilken funktion har processus condylaris?:: Danne kæbens primære led
-<!--SR:!2026-12-01,4,270-->
+<!--SR:!2026-12-17,15,290-->
 	- Hvilken funktion har processus coronoidus?:: Muskeltilhæftning for [[M. temporalis]]
 
 ### Relationer

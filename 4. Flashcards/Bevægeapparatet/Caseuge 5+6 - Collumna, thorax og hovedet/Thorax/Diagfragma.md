@@ -9,6 +9,7 @@
 - Hvilken form har diagfragma?:: Kuppelformet
 <!--SR:!2026-12-05,4,270-->
 - Hvad sker med formen på diagfragma når ned trækkes sammen?:: Den bliver flad
+<!--SR:!2026-12-06,4,270-->
 - Hvad hedder de 3 huller i diagfragma?
 ?
 - Foramen venae cavae

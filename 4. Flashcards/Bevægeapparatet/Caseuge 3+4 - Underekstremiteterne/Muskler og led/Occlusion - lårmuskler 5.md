@@ -15,7 +15,7 @@
 ![[Lårmuskler 5|600]]E?:: [[M. gluteus medius]]
 <!--SR:!2027-02-02,67,310-->
 ![[Lårmuskler 5|600]]F?:: [[M. piriformis]]
-<!--SR:!2026-11-29,12,270-->
+<!--SR:!2027-01-17,46,290-->
 ![[Lårmuskler 5|600]]G?:: [[M. quadratus femoris]]
 <!--SR:!2026-12-05,3,250-->
 ![[Lårmuskler 5|600]]H? (hvilket hoved?):: [[M. biciptis]] caput longum

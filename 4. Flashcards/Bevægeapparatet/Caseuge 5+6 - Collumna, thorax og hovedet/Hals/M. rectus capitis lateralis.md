@@ -11,6 +11,7 @@
 ### Forløb
 #### Udspring
 - Hvor udspringer m. rectus capitis lat.?:: [[Tværtappe]]ne på [[Atlas]]
+<!--SR:!2026-12-05,3,250-->
 #### Insertion
 - Hvor har m. rectus capitis lat. insertion?:: Proccesus jugulare [[Os occipitale]]
 <!--SR:!2026-12-03,1,230-->

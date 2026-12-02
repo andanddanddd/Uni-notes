@@ -15,11 +15,13 @@
 ?
 - Nederste halvdel af lig. nuchae
 - [[Torntappe]] af T1-T6
+
 #### Insertion
 - Hvor har m. splenius capitis insertion?
 ?
 - Processus masteodeus
 - Linea nuchealis sup. (se [[Os occipitale]])
+<!--SR:!2026-12-05,3,250-->
 
 - Hvor har m. splenius capitis cervicis insersion?:: [[Tværtappe]] af de 2-3 øvertse halvshvirvler
 
