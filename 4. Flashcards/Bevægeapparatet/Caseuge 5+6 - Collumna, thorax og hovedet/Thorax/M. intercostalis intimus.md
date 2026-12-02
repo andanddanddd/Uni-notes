@@ -5,7 +5,7 @@
 - Hvilken muskelgruppe tilhøre m. intercostales intimus?:: Ribbenenes muskler
 <!--SR:!2026-12-05,4,270-->
 - Hvor dybt ligger m. intercostales intimus?:: Dybt
-<!--SR:!2026-12-01,4,270-->
+<!--SR:!2026-12-18,16,290-->
 
 ### Form
 - Hvilken form har m. intercostales intimus?

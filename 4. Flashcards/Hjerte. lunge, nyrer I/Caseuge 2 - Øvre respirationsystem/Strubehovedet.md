@@ -76,7 +76,7 @@
 ![[Strubehovedet 2]]A:: Lig. Hyoepiglotticum
 ![[Strubehovedet 2]]B:: Membrana thyrohyoidea
 ![[Strubehovedet 2]]C:: Lig. vocale
-<!--SR:!2026-11-30,2,230-->
+<!--SR:!2026-12-07,5,230-->
 ![[Strubehovedet 2]]D:: Conus elasticus
 ![[Strubehovedet 2]]E:: Membrana thyrohyoidea
 <!--SR:!2026-12-05,3,230-->

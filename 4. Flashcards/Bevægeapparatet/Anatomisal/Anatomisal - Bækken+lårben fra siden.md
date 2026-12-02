@@ -18,5 +18,6 @@
 ![[Pasted image 20261112112413.png]]8?:: Spina iliaca anterior inferior
 <!--SR:!2026-12-11,16,290-->
 ![[Pasted image 20261112112413.png]]9?:: Lig. inguinale
+<!--SR:!2026-12-06,4,270-->
 ![[Pasted image 20261112112413.png]]10?:: Os pubis
 <!--SR:!2026-12-03,3,250-->

@@ -52,6 +52,7 @@
 - Hvilken struktur har sternum?:: [[Spongiøst knoglevæv]]
 <!--SR:!2026-12-13,16,290-->
 - Hvilken type knoglemarv findes i sternum?:: [[Rød knoglemarv]] gennem hele livet
+<!--SR:!2026-12-06,4,270-->
 ### Ossifikation og heeling
 - Type af ossifikation
 - Ossifikationstidpunkt

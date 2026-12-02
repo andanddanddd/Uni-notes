@@ -15,7 +15,8 @@
 #### Placering og orientering
 - Hvilken del af ribbenen har et ledhoved?:: Den dorsale del
 <!--SR:!2026-12-11,14,290-->
-- Hvilken højt ligger det forste af ribbenen i forhold til det bagerste?:: Ribenenes bagflade er superior for deres forflade
+- Hvilken højde ligger det forste del af ribbenen i forhold til det bagerste?:: Ribenenes bagflade er superior for deres forflade
+<!--SR:!2026-12-05,3,250-->
 
 #### Form og størrelse
 - Hvilket ribben er mest krumt?:: Costa I (aftager nedad)

@@ -4,6 +4,7 @@
 
 ![[Pasted image 20261111102941.png]]1?:: Epicondylus medialis
 ![[Pasted image 20261111102941.png]]2?:: Olecranon
+<!--SR:!2026-12-06,4,270-->
 ![[Pasted image 20261111102941.png]]3?:: Trochlea humeri
 <!--SR:!2026-12-07,10,270-->
 ![[Pasted image 20261111102941.png]]4?:: Processus coronoideus
@@ -13,7 +14,7 @@
 ![[Pasted image 20261111102941.png]]6?:: Membrana interossea
 <!--SR:!2026-12-01,4,270-->
 ![[Pasted image 20261111102941.png]]7?:: Humerus
-<!--SR:!2026-11-30,14,290-->
+<!--SR:!2027-01-28,57,310-->
 ![[Pasted image 20261111102941.png]]8?:: Capsula articularis
 <!--SR:!2026-12-07,10,270-->
 ![[Pasted image 20261111102941.png]]9?:: Capitulum humeri

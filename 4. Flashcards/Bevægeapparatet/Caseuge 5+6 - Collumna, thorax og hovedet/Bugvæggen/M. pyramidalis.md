@@ -15,6 +15,7 @@
 <!--SR:!2026-11-29,1,210-->
 #### Insertion
 - Hvor har m. pyramidalis insertion?:: Linea alba
+<!--SR:!2026-12-03,1,230-->
 
 ### Funktion
 - Hvilke bevægelser udfører m. pyramidalis?

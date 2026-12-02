@@ -24,5 +24,6 @@
 <!--SR:!2027-01-09,43,290-->
 ![[Lårmuskler 1|600]]M?:: [[M. sartorius]]
 <!--SR:!2026-12-01,4,270-->
-![[Lårmuskler 1|600]]N?:: [[M. vastus medialis]]  
+![[Lårmuskler 1|600]]N?:: [[M. vastus medialis]]
+<!--SR:!2026-12-06,4,270-->
 ![[Lårmuskler 1|600]]O?:: Pes anseinus
