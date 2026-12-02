@@ -8,3 +8,4 @@
 <!--SR:!2026-12-14,16,290-->
 - Hvilke 3 muskler innerveres delvist af plexus cervicalis?:: [[M. levator scapulae]], [[M. trapezius]] og [[M. sternocleidomasteoideus]]
 - Hvad hedder de 2 vigtisgte muskulære nervegrane der afgår fra plexus cervcalis?:: [[Ansa cervicalis]] og [[N. phrenicus]]
+<!--SR:!2026-12-06,4,270-->

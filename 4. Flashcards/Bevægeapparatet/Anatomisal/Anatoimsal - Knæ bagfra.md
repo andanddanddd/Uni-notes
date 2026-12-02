@@ -12,6 +12,7 @@
 <!--SR:!2026-12-10,16,290-->
 ![[Pasted image 20261111095300.png]]6?:: [[Tibia]]
 ![[Pasted image 20261111095300.png]]7?:: Facies poplitea femoris
+<!--SR:!2026-12-05,3,250-->
 ![[Pasted image 20261111095300.png]]8?:: Condylus lateralis femoris
 <!--SR:!2026-12-04,15,290-->
 ![[Pasted image 20261111095300.png]]9?:: [[Lig. collaterale fibulare]]

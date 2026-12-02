@@ -13,7 +13,7 @@
 ### Forløb
 #### Udspring
 - Hvor udspringer m. peroneus brevis?:: Distale del af [[Fibula]]s lateralflade
-<!--SR:!2026-11-28,5,210-->
+<!--SR:!2026-12-18,16,230-->
 #### Insertion
 - Hvor har m. peroneus brevis insertion?:: Bagerst på malleus lateralis (se [[Fibula]])
 <!--SR:!2026-12-04,2,190-->

@@ -1,7 +1,7 @@
 #flashcards/5/Bevægeapparatet 
 
 - Hvad hedder mellemhåndsknoglerne på latin?:: Ossa metacarpalia (I-V)
-<!--SR:!2026-11-28,26,270-->
+<!--SR:!2027-03-08,96,290-->
 - Hvilken type knogler er mellemhåndsknoglerne?:: Små rørknogler
 <!--SR:!2027-01-22,67,310-->
 - Hvad kaldes de 2 ekstremiteter i mellemhåndsknoglerne?:: Basis (proximal) caput (distal)

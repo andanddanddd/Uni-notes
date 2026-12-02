@@ -21,7 +21,9 @@
 <!--SR:!2026-12-05,8,250-->
 ![[Pasted image 20261112112938.png]]10?:: Foramen ischiadicum majus
 <!--SR:!2026-12-14,16,290-->
-![[Pasted image 20261112112938.png]]11?:: Trochanter major![[Pasted image 20261112112938.png]]12?:: Crista trochanterica
+![[Pasted image 20261112112938.png]]11?:: Trochanter major
+![[Pasted image 20261112112938.png]]12?:: Crista trochanterica
+<!--SR:!2026-12-06,4,270-->
 ![[Pasted image 20261112112938.png]]13?:: Tuberositas glutea
 ![[Pasted image 20261112112938.png]]14?:: Corpus femoris
 <!--SR:!2026-12-13,16,290-->

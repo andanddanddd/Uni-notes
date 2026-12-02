@@ -2,6 +2,7 @@
 
 
 - Hvad hedder ligamenta cruciata på dansk?:: Korsbånd
+<!--SR:!2026-12-06,4,270-->
 - Hvor har korsbånd sit navn fra?:: De 2 ligamenter krydser hinanden
 - Hvilket korsbånd er stærkest?:: Det bagerste
 - Hvor binder lig. cruciata ant.?:: Medialsiden af den laterale femorkondyl til et område anteriort på area intercondylaris (se [[Femoris]] og [[Tibia]])

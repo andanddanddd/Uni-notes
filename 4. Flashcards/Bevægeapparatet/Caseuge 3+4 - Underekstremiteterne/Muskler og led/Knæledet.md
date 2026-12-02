@@ -37,6 +37,7 @@
 <!--SR:!2026-12-12,15,290-->
 
 - Hvorfor kan knæledet kun rotere når det er flekteret?:: Der er ligamenterne og andre bløddele løsere
+<!--SR:!2026-12-06,4,270-->
 - Hvordan foregår rotation af knæledet overordnet?:: Tibia rotere om den mediale kondyl mens dvs at den laterale kondyl kan bevæge sig lidt frem og tilbage ved ekstension
 <!--SR:!2026-12-05,12,270-->
 
@@ -46,6 +47,7 @@
 - Hvem er typisk mest "hjulbenet" (genu varum) og hvorfor?:: Nyfødte grundet deres position i moderen
 <!--SR:!2026-12-01,1,230-->
 - Hvilken næringsmangel kan fære til "hjulben" (genu varum)?:: Mangel på [[D-vitamin]]
+<!--SR:!2026-12-05,3,250-->
 - Hvorfor skal knæet være så kraftigt?:: Det lægger mellem de 2 længste knogler i kroppen (så store krafter fysik yesyes)
 <!--SR:!2026-12-09,15,290-->
 - Hvad er knæledets normale temperatur?:: 32 grader C

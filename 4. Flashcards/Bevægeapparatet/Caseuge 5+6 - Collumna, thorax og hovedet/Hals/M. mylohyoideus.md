@@ -12,6 +12,7 @@
 ### Forløb
 #### Udspring
 - Hvor udspringer m. mylohyoideus?:: Linea mylohyoidea (undersiden af corpus mandibulare)
+<!--SR:!2026-12-03,1,230-->
 #### Insertion
 - Hvor har m. mylohyoideus insertion?:: [[Os hyoideum]]
 <!--SR:!2026-12-04,4,270-->

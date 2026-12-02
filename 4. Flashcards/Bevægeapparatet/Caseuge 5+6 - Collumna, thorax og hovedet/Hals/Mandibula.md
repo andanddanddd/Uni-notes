@@ -16,6 +16,7 @@
 <!--SR:!2026-12-05,3,250-->
 - Hvad hedder hullerne i corpus mandibulare?:: [[Foramen mentale]]
 - Hvad hedder den indvendige linje i midtlinje på corpus mandibula?:: Spina mentalis
+<!--SR:!2026-12-05,3,250-->
 - Hvad hedder listen der strækker sig fra spina mentalis?:: Linea mylohyoidea
 <!--SR:!2026-12-03,1,190-->
 - Hvad hedder de 2 strukture der skilles af linea mylohyoidea?:: Fovea sublingualis/submandibularis

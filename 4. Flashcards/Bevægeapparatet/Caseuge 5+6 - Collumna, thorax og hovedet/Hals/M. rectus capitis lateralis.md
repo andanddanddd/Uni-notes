@@ -13,6 +13,7 @@
 - Hvor udspringer m. rectus capitis lat.?:: [[Tværtappe]]ne på [[Atlas]]
 #### Insertion
 - Hvor har m. rectus capitis lat. insertion?:: Proccesus jugulare [[Os occipitale]]
+<!--SR:!2026-12-03,1,230-->
 
 ### Funktion
 - Hvilke bevægelser udfører m. rectus capitis lat.?:: Fleksion af halsen (halsrygsøjlen)

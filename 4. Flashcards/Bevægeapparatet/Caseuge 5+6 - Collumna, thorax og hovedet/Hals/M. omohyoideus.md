@@ -16,7 +16,7 @@
 <!--SR:!2026-12-06,12,270-->
 #### Insertion
 - Hvor har m. omohyoideus insertion?:: Margo sup. af [[Scapula]]
-<!--SR:!2026-12-02,1,230-->
+<!--SR:!2026-12-03,1,210-->
 
 ### Funktion
 - Hvilke bevægelser udfører m. omohyoideus?:: Trække [[Os hyoideum]] nedad

@@ -4,6 +4,7 @@
 ### Lokation
 - Hvilken muskelgruppe tilhøre m. orbicularis oris?:: Ansigtsmusklerne
 - Hvor dybt ligger m. orbicularis oris?:: Superficielt (hus)
+<!--SR:!2026-12-06,4,270-->
 
 ### Form
 - Hvilken form har m. orbicularis oris?:: Ringmuskel

@@ -20,6 +20,7 @@
 
 ### Funktion
 - Hvilke bevægelser udfører m. adductor brevis?:: Adduction af hoften
+<!--SR:!2026-12-06,4,270-->
 
 ### Innerversion og reflekser
 - Hvilken nerve innervere m. adductor brevis?

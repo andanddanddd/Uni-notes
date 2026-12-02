@@ -52,6 +52,7 @@
 - Hvorfor har nogle områder i larynx flerlaget pladeepitel?:: Fordi de er mekanisk udsatte
 <!--SR:!2026-11-30,3,250-->
 - Hvilke strukture består af flerlaget pladeepitel?:: De falske stemmelæber og epiglottis
+<!--SR:!2026-12-06,4,270-->
 
 ## Stemmelæberne
 - Hvad hæfter stemmelæberne i?:: Tudbrusken

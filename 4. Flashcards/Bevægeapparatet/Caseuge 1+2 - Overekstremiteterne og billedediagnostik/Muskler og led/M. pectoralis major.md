@@ -1,7 +1,7 @@
 #flashcards/5/Bevægeapparatet 
 
 - Hvad hedder de 3 dele af m. pectoralis major?:: Pars clavicularis, pars sternocistalis, pars abdominalis
-<!--SR:!2026-11-30,18,250-->
+<!--SR:!2027-01-14,43,250-->
 ### Lokation
 - Hvor dybt ligger m. pectoralis major?:: Superficielt (mest superficielt af de overfladisek brystmuskler)
 <!--SR:!2027-01-22,67,310-->

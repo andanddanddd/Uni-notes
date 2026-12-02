@@ -6,7 +6,7 @@
 ![[Diagfragma 2|700]]A?:: Bochdaleks trekant
 <!--SR:!2026-12-04,7,250-->
 ![[Diagfragma 2|700]]B?:: [[Lig. arcuatum laterale]]
-<!--SR:!2026-12-02,1,230-->
+<!--SR:!2026-12-04,2,230-->
 ![[Diagfragma 2|700]]C?:: [[Lig. arcuatum mediale]]
 <!--SR:!2026-12-03,1,230-->
 ![[Diagfragma 2|700]]D?:: Crus dextrum/sinistrum

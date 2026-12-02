@@ -6,7 +6,7 @@
 ![[Pasted image 20261112113841.png]]2?:: M. teres minor
 <!--SR:!2026-12-17,15,290-->
 ![[Pasted image 20261112113841.png]]3?:: M. teres major
-<!--SR:!2026-11-30,4,270-->
+<!--SR:!2026-12-17,15,290-->
 ![[Pasted image 20261112113841.png]]4?:: M. latissimus dorsi![[Pasted image 20261112113841.png]]5?:: M. deltoideus, pars acromialis![[Pasted image 20261112113841.png]]6?:: M. deltoideus, pars spinalis
 ![[Pasted image 20261112113841.png]]7?:: M. triceps brachii
 <!--SR:!2026-12-12,16,290-->
