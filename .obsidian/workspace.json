@@ -14,12 +14,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "3. Forelæsninger/Statistik/Forelæsning - Studiedesigns.md",
+                "file": "Spørgeskemabias.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Forelæsning - Studiedesigns"
+              "title": "Spørgeskemabias"
             }
           },
           {
@@ -50,8 +50,7 @@
               "title": "Anatomisal - Bøkken+lårben indefra"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       },
       {
         "id": "d6a845a27b882733",
@@ -285,28 +284,35 @@
       "obsidian-spaced-repetition:Review flashcards": false
     }
   },
-  "active": "f772d6d3a9393265",
+  "active": "e6c0b8e9b359bd4c",
   "lastOpenFiles": [
-    "4. Flashcards/Bevægeapparatet/Anatomisal/Anatomisal - Bækken+lårben bagfra.md",
+    "Bias.md",
+    "Spørgeskemabias.md",
+    "Konstateringsbias.md",
     "3. Forelæsninger/Statistik/Forelæsning - Studiedesigns.md",
+    "Observationelle studier.md",
+    "Case-kontrol studier.md",
+    "Kohortestudier.md",
+    "Pasted image 20261202135923.png",
+    "Tværsnitsstudier.md",
+    "Selektionsbias.md",
+    "Responsbias.md",
+    "Randomiseret kontrolleret forsøg (RTC).md",
+    "4. Flashcards/Bevægeapparatet/Anatomisal/Anatomisal - Bøkken+lårben indefra.md",
+    "4. Flashcards/Bevægeapparatet/Anatomisal/Anatomisal - Bækken+lårben bagfra.md",
     "Eksperimentelle studier.md",
     "Laboratorieforsøg.md",
     "Pasted image 20261201144149.png",
-    "Randomiseret kontrolleret forsøg (RTC).md",
-    "Bias.md",
     "Pasted image 20261201143907.png",
     "Externe dokumenter/Statistik/Slides/Slides - studiedesign.pdf",
     "Vurderingbias.md",
-    "Responsbias.md",
     "Pasted image 20261201141931.png",
-    "Selektionsbias.md",
     "Pasted image 20261201141904.png",
     "Studietyper.md",
     "Pasted image 20261201141838.png",
     "1. Fag/Statistik.md",
     "Opgaver statistik.md",
     "Kvasi-eksperimentielle studier.md",
-    "Observationelle studier.md",
     "Statistik - Opgaver 2.md",
     "4. Flashcards/Bevægeapparatet/Caseuge 5+6 - Collumna, thorax og hovedet/Hals/Vomer.md",
     "3. Forelæsninger/Statistik/Opgaver/Statistik - Opgaver 1.md",
@@ -317,7 +323,6 @@
     "4. Flashcards/Batcherprojet/Projektkatalog.md",
     "Externe dokumenter/Batchlorprojekt/Bachelor Project Catalogue 2027 - V1-1.pdf",
     "Externe dokumenter/Bachelor Project Catalogue 2027 - V1-1.pdf",
-    "0. De allervigtigste/Statistik/Stata kommandoer.md",
     "Externe dokumenter/Statistik/Stata filer/Stata deskriptiv statistik 1.dta",
     "Externe dokumenter/Statistik/Stata deskriptiv statistik 1.dta",
     "Externe dokumenter/Statistik/Stata filer/Stata deskriptiv statitsik 3.dta",
@@ -327,12 +332,6 @@
     "Billeder/Statistik/Kursusgang 1/Pasted image 20261130111243.png",
     "Billeder/Statistik/Kursusgang 1/Pasted image 20261130110634.png",
     "Billeder/Statistik/Kursusgang 1/Pasted image 20261130110323.png",
-    "Billeder/Statistik/Kursusgang 1/Pasted image 20261130105119.png",
-    "3. Forelæsninger/Statistik/Forelæsning - Kursusintro, Stata-intro, deskriptiv beskrivelse, visua-lisering.md",
-    "3. Forelæsninger/Statistik/Forelæsning - Valg af metode, styrkeberegning.md",
-    "3. Forelæsninger/Statistik/Forelæsning - Krydstabulering.md",
-    "3. Forelæsninger/Statistik/Forelæsning - Overlevelsesanalyse.md",
-    "3. Forelæsninger/Statistik/Forelæsning - Regressionsanalyse.md",
     "Untitled.canvas"
   ]
 }

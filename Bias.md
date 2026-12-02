@@ -6,3 +6,7 @@
 ![[Responsbias]]
 
 ![[Vurderingbias]]
+
+![[Konstateringsbias]]
+
+![[Spørgeskemabias]]
