@@ -6,4 +6,5 @@
 <!--SR:!2026-11-28,4,270-->
 - Hvor findes ofte ømhed ved fraktur på os scaphoideum?:: Snusdåsen
 - Hvad findes ofte ved inspektion af en hånd med os scaphoideum-fraktur?:: Ingen tydelig deformitet (fejlstilling)
+<!--SR:!2026-12-06,4,270-->
 - Hvilken arterie kan gå i stykker ved os scaphoideum-fraktur?:: [[A. radialis]]

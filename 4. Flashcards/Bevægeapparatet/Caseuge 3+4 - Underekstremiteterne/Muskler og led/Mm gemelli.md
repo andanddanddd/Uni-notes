@@ -4,6 +4,7 @@
 ### Lokation
 - Hvor er m. obturatus externus overordnet?
 - Hvor dybt ligger m. obturatus externus?:: Dybt
+<!--SR:!2026-12-06,4,270-->
 
 ### Form
 - Hvilken form har m. obturatus externus?

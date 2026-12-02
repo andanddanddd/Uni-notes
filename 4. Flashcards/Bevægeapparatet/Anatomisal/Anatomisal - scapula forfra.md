@@ -13,6 +13,7 @@
 ![[Pasted image 20261116114125.png]]5?:: Fossa subscapularis
 ![[Pasted image 20261116114125.png]]6?:: Margo medialis
 ![[Pasted image 20261116114125.png]]7?:: Angulus inf.
+<!--SR:!2026-12-06,4,270-->
 ![[Pasted image 20261116114125.png]]8?:: Margo inf.
 <!--SR:!2026-12-05,10,270-->
 ![[Pasted image 20261116114125.png]]9?:: Processus coracoideus

@@ -9,7 +9,7 @@
 - Hvor ses lordoser?:: I lænden og nakken
 
 - Hvilke type af ryggens bøjninger er mest mobil? (lordose eller kyfose):: Lordose
-<!--SR:!2026-12-01,4,270-->
+<!--SR:!2026-12-17,15,290-->
 
 - Hvilken form har rygsøjlen set forfra?:: Lige
 <!--SR:!2026-12-14,16,290-->

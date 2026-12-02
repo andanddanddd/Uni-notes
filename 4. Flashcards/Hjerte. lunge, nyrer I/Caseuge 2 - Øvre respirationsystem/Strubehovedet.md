@@ -16,6 +16,7 @@
 
 ## Brusk [[Brusk]]
 - Hvad er cartilago arytenoidea?:: 2 trekantsformede stykker brusk som er vigtige for stemmebåndets funtion
+<!--SR:!2026-12-05,3,250-->
 - Hvilke typer brusk består larynx af?
 ?
 - Skjoldbrusken

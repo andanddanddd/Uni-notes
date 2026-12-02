@@ -3,7 +3,7 @@
 
 ### Generalt
 - Hvad hedder os naviculare på dansk?:: Bådbenet
-<!--SR:!2026-11-27,1,190-->
+<!--SR:!2026-12-05,3,210-->
 
 #### Placering og orientering
 - Hvor er os naviculare overordnet?:: Fodroden

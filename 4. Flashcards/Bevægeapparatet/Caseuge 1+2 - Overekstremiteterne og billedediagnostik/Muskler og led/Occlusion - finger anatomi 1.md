@@ -10,5 +10,6 @@
 ![[Finger - anatomi 1]]C?:: [[Mm lumbricales]]
 <!--SR:!2027-01-04,41,290-->
 ![[Finger - anatomi 1]]D?:: [[M. flexor digitorum profundus]]
+<!--SR:!2026-12-06,4,270-->
 ![[Finger - anatomi 1]]E?:: [[M. flexor digitorum superficialis]]
 <!--SR:!2027-01-16,58,310-->

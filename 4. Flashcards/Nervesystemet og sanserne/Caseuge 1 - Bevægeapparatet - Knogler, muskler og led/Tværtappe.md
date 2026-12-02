@@ -3,6 +3,7 @@
 - Hvad hedder tværtappene på altin?:: Processus transversus
 <!--SR:!2026-12-07,14,290-->
 - Hvad er formålet med tværtappene?:: Hæfte muskler (og agere vægtstang for dem)
+<!--SR:!2026-12-06,4,270-->
 - Hvor mange tværtappe har hver ryghvivel?:: 2
 <!--SR:!2026-12-13,16,290-->
 - Hvilken retnng vender tværtappene?:: Lateralt (enten fremad eller bagud)

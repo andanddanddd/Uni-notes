@@ -2,3 +2,4 @@
 
 - Hvilke blodkar danner arcus plantaris?:: Primært [[A. plantaris lateralis]] og lidt den profunde gren af [[A. plantaris medialis]]
 - Hvilke kar afgover arcus plantaris?:: [[Aa. metatarsales plantares]]
+<!--SR:!2026-12-03,1,230-->
