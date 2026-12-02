@@ -5,7 +5,7 @@
 - Hvad betyder erector?:: Oprejser
 <!--SR:!2026-12-17,16,290-->
 - Hvilken af de 3 dele af erektor spinae er størst?:: Logissimus
-<!--SR:!2026-12-01,4,270-->
+<!--SR:!2026-12-17,15,290-->
 - Hvilke 3 dele består erektor spinae af?
 ?
 - [[M. Iliocostalis]]

@@ -8,6 +8,7 @@
 
 ### Form
 - Hvilken form har m. adductor magnus?:: Tyk trekant
+<!--SR:!2026-12-06,4,270-->
 
 ### Forløb
 #### Udspring

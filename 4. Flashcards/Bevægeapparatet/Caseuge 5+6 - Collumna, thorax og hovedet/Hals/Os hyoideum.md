@@ -3,6 +3,7 @@
 
 ### Generalt
 - Hvad hedder os hyoideum på dansk?:: Tungebenet
+<!--SR:!2026-12-06,4,270-->
 
 #### Placering og orientering
 #### Form og størrelse
@@ -17,6 +18,7 @@
 ### Knogletype
 - Hvilken knogletype er os hypodeum?
 - Er os hypodeum parret eller uparret?:: Uparret
+<!--SR:!2026-12-06,4,270-->
 ### Ossifikation og heeling
 - Type af ossifikation
 - Ossifikationstidpunkt

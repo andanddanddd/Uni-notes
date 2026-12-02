@@ -21,7 +21,7 @@
 <!--SR:!2026-12-10,12,270-->
 - Hvor udspringer pars sternalis af diagfragma?:: Proccesus xipoideum (se [[Sternum]])
 - Hvor udspringer pars costalis af diagfragma?:: Nederste 6 ribben+ribbensbrusk
-<!--SR:!2026-11-29,2,230-->
+<!--SR:!2026-12-09,7,250-->
 - Hvor udspringer pars lumbalis af diagfragma?:: [[Lig. arcuatum mediale]] og [[Lig. arcuatum laterale]]
 <!--SR:!2026-12-03,1,190-->
 #### Insertion

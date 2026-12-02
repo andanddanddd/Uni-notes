@@ -13,6 +13,7 @@
 ![[Plexus brachialis 1|700]]E?:: [[N. axilaris]]
 <!--SR:!2026-12-02,12,270-->
 ![[Plexus brachialis 1|700]]F?:: [[N. musculocutaneus]]
+<!--SR:!2026-12-06,4,270-->
 ![[Plexus brachialis 1|700]]G?:: [[N. radialis]]
 <!--SR:!2026-12-11,16,290-->
 ![[Plexus brachialis 1|700]]H?:: fasciulus post.

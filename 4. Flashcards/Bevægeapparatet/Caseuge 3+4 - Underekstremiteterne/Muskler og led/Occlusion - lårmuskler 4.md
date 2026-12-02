@@ -6,6 +6,7 @@
 ![[Lårmuskler 4|600]]A?:: [[M. gluteus maximus]]
 <!--SR:!2026-12-12,16,290-->
 ![[Lårmuskler 4|600]]B?:: [[M. gracilis]]
+<!--SR:!2026-12-05,3,250-->
 ![[Lårmuskler 4|600]]C?:: [[M. semitendinosus]]
 <!--SR:!2026-12-15,21,250-->
 ![[Lårmuskler 4|600]]D?:: [[M. semimembranosus]]

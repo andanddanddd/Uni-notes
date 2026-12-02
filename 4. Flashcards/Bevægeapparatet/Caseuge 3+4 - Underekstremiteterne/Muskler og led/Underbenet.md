@@ -5,7 +5,7 @@
 - Hvad hedder fascien på underbenet?:: Fascia cruris
 <!--SR:!2027-02-04,64,310-->
 - Hvad hedder membranen/ligamentet der strækker sig mellem de 2 knogler i underbenet?:: Membrana interossea
-<!--SR:!2026-12-01,4,270-->
+<!--SR:!2026-12-18,16,290-->
 - Hvilke 4 muskelloger inddeles udnerbenet i?:: Extensorloge, peroneerlogen, superficiel og profund extensorloge
 <!--SR:!2026-12-08,15,290-->
 
@@ -22,7 +22,7 @@
 <!--SR:!2026-12-19,21,250-->
 
 - Hvad hedder de 2 retinakler der nedbinder musklerne i underbenets fibulare muskelgruppe?::  [[Peroneerretinaklerne (øvre og nedre)]]
-<!--SR:!2026-11-28,12,270-->
+<!--SR:!2027-01-18,47,290-->
 - Hvilke muskler er i underbenets fibulare/peroneere muskelgruppe?
 ?
 - [[M. peroneus longus]]

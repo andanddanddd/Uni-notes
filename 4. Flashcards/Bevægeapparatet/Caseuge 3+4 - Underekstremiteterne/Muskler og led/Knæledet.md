@@ -49,6 +49,7 @@
 - Hvorfor skal knæet være så kraftigt?:: Det lægger mellem de 2 længste knogler i kroppen (så store krafter fysik yesyes)
 <!--SR:!2026-12-09,15,290-->
 - Hvad er knæledets normale temperatur?:: 32 grader C
+<!--SR:!2026-12-05,3,250-->
 
 
 

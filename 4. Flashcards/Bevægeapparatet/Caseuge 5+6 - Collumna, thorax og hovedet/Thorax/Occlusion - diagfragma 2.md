@@ -8,6 +8,7 @@
 ![[Diagfragma 2|700]]B?:: [[Lig. arcuatum laterale]]
 <!--SR:!2026-12-02,1,230-->
 ![[Diagfragma 2|700]]C?:: [[Lig. arcuatum mediale]]
+<!--SR:!2026-12-03,1,230-->
 ![[Diagfragma 2|700]]D?:: Crus dextrum/sinistrum
 <!--SR:!2026-12-03,1,190-->
 ![[Diagfragma 2|700]]E?:: [[M. psoas major]]

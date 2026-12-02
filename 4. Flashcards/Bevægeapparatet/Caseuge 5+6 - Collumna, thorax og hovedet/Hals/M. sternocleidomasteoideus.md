@@ -5,6 +5,7 @@
 - Hvilken muskelgruppe tilhøre m. sternocleidomasteoideus?:: Overfladiske halsmuskler
 <!--SR:!2026-12-04,4,270-->
 - Hvor dybt ligger m. sternocleidomasteoideus?:: Superficielt
+<!--SR:!2026-12-06,4,270-->
 
 ### Form
 - Hvilken form har m. sternocleidomasteoideus?

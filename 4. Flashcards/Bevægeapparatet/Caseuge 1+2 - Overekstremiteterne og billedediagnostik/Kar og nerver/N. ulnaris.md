@@ -6,6 +6,7 @@
 - Hvilken motorisk funktion har n. ulnaris?:: Den innerve [[M. flexor carpi ulnaris]] og dele af [[M. flexor digitorum profundus]] og en del af håndens muskler
 <!--SR:!2026-12-04,3,250-->
 - Hvilken sensorisk funktion har n. ulnaris?:: Ulnare dele af hånden
+<!--SR:!2026-12-05,3,250-->
 - Hvordan præsentere en patient med skade på n. ulnaris sig typisk?:: Klohånd og svært ved at sprede fingerne
 - Hvilke fingre er n. ulnaris ansvarlige for at flektere?:: 4+5
 <!--SR:!2026-11-27,4,270-->

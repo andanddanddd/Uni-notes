@@ -12,7 +12,7 @@
 
 ### Udspring
 - Hvor udspringer m. pronator quadratus?:: Distalt på [[Ulna]]s forflade
-<!--SR:!2026-12-02,26,270-->
+<!--SR:!2027-02-11,71,270-->
 
 ### Insertion
 - Hvor har m. pronator quadratus insertion?:: Distalt på [[Radius]] forflade

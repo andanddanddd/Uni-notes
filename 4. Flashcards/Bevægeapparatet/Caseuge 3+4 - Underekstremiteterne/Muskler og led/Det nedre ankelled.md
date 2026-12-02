@@ -11,7 +11,7 @@
 - Hvilke knogler består den bagerste del af den nedre ankelled af?:: [[Talus]] og [[Calcaneus]]
 <!--SR:!2026-12-05,4,270-->
 - Hvilke knogler består den forste del af den nedre ankelled af?:: [[Talus]] og [[Calcaneus]]
-<!--SR:!2026-11-29,12,270-->
+<!--SR:!2027-01-14,43,290-->
 
 ### Ledets strukture
 - Hvilken struktur opdeler den foreste og bagerste del af det nedre ankelled?:: Sinus tarsi

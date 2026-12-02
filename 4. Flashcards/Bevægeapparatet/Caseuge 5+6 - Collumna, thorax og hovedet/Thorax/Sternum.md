@@ -14,6 +14,7 @@
 <!--SR:!2026-12-01,4,270-->
 	- Hvor er manubrium sterni bredest?:: Opadtil
 	- Hvorfor er manubium sterni kraftig?:: Den skal tage imod "stød" fra skulderbæltet og dermed armen
+<!--SR:!2026-12-05,3,250-->
 	- Hvad hedder ledfladen på sternum?:: [[Incisura clavicularis]]
 	- Hvad hedder fordybningen øverst medialt på manubrium sterni?:: Insicura jugulares
 <!--SR:!2026-12-06,11,270-->

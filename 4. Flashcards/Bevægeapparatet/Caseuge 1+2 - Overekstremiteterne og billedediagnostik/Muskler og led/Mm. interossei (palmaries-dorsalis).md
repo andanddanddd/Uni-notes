@@ -20,6 +20,7 @@
 
 ### Insertion
 - Hvor har mm. interossei palmaries insertion?:: Væk fra finger 3 (dvs siden mod finger 3)
+<!--SR:!2026-12-05,3,250-->
 - Hvor har mm. interossei dorsalis insertion?:: hen mod finger 3 (dvs siden væk fra finger 3)
 <!--SR:!2026-12-06,12,270-->
 

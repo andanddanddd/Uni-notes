@@ -10,6 +10,7 @@
 <!--SR:!2026-12-01,4,270-->
 - Hvilken nerve påvirkes under karpaltunnelsyndrom?:: [[N. medianus]]
 - Hvorfor påvirker n. ulnaris ikke ved karpaltunnelsyndrom?:: Den er ikke i karpaltunnelen
+<!--SR:!2026-12-06,4,270-->
 - Hvad sker overordnet i karpaltunnelsyndrom?:: [[N. medianus]] klemmes
 <!--SR:!2026-12-11,14,290-->
 - Hvordan behandles karpaltunnelsyndrom?:: Natlig skinne og evt opperation

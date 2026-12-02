@@ -3,7 +3,7 @@
 
 ### Lokation
 - Hvilken muskelgruppe tilhøre m. mylohyoideus?:: Tungebenets muskler suprahyoide muskler
-<!--SR:!2026-11-28,1,230-->
+<!--SR:!2026-12-05,3,250-->
 - Hvor dybt ligger m. mylohyoideus?
 
 ### Form
