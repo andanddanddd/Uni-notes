@@ -19,6 +19,7 @@
 - Hvordan er det overordnede forløb (inkl udspring og insersion) af mm. transversospinalis og hvad er forskellen på de 3 dele?:: De går fra [[Tværtappe]] til overliggene [[Torntappe]], de forsskellige dele går forskellige længder op før de hæfter
 #### Udspring
 - Hvor udspringer mm. transversospinalis?:: [[Tværtappe]]
+<!--SR:!2026-12-06,4,270-->
 #### Insertion
 - Hvor har mm. transversospinalis insertion?:: [[Torntappe]]
 <!--SR:!2026-12-09,16,290-->

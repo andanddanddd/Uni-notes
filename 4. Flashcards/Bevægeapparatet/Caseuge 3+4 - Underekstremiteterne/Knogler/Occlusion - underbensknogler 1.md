@@ -11,7 +11,7 @@
 ![[Underbensknogler 1|600]]D?:: Malleolus lateralis
 <!--SR:!2027-02-01,67,310-->
 ![[Underbensknogler 1|600]]E?:: Condylus medialis
-<!--SR:!2026-11-30,14,290-->
+<!--SR:!2027-01-26,55,310-->
 ![[Underbensknogler 1|600]]F?:: Tuberositas tibiae
 <!--SR:!2027-01-13,42,290-->
 ![[Underbensknogler 1|600]]G?:: Linea musculi solei

@@ -5,6 +5,7 @@
 - Hvilken muskelgruppe tilhøre m. quadratus lumborium?:: Bugvæggens muskler
 <!--SR:!2026-12-05,4,270-->
 - Hvor findes m. quadratus lumborium?:: Bugvæggens bagvæg, lateralt for collumna lumbalis
+<!--SR:!2026-12-06,4,270-->
 - Hvor dybt ligger m. quadratus lumborium?
 
 ### Form

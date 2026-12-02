@@ -6,6 +6,7 @@
 <!--SR:!2026-12-08,15,290-->
 ![[Pasted image 20261111095655.png]]3?:: Os metacarpi l
 ![[Pasted image 20261111095655.png]]4?:: Phalanx proximalis l
+<!--SR:!2026-12-06,4,270-->
 ![[Pasted image 20261111095655.png]]5?:: Phalanx distalis I
 <!--SR:!2026-12-09,16,290-->
 ![[Pasted image 20261111095655.png]]6?:: Membrana interossea antebrachii

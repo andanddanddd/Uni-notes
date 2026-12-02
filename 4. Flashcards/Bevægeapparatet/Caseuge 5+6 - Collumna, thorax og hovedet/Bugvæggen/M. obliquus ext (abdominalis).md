@@ -19,6 +19,7 @@
 <!--SR:!2026-12-04,3,250-->
 #### Insertion
 - Hvor har m. obliquus ext. abdominalis insertion?:: Aponeurosis m. obliquus externi
+<!--SR:!2026-12-05,3,250-->
 	- Hvilken del af aponeurosis m. obliquua externi er forstærket og hvad hedder det?:: [[Lig. inguinale]]
 <!--SR:!2026-12-13,12,270-->
 - Hvor har fibrene i m. obliquus ext. abdominalis der udspringer fra det nederste ribben insersion?:: Crista iliaca (se [[Os ilium]])

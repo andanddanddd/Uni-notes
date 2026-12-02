@@ -1,6 +1,7 @@
 #flashcards/5/Bevægeapparatet 
 
 - Hvor kommer a. femoralis fra?:: Det er en direkte fortsættelse af [[A. ilica externa]]
+<!--SR:!2026-12-05,3,250-->
 - Hvad bliver a. femoralis til nedad?:: [[A. poplitea]]
 
 - Hvilken struktur afgrænser a, femoralis opadtil?:: [[Lig. inguinale]]

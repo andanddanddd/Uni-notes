@@ -21,6 +21,7 @@
 #### Insertion
 - Hvor har m. transversus abdominalis insertion?:: Aponeurose
 - Hvad kaldes linjen der afgrænser kødede fibre i m. transversus abdominalis?:: linea semilunaris
+<!--SR:!2026-12-03,1,230-->
 
 ### Funktion
 - Hvilke bevægelser udfører m. transversus abdominalis?:: Exspiration
