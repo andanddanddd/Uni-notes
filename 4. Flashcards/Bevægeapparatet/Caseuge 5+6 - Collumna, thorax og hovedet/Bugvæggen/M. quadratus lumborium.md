@@ -14,7 +14,7 @@
 ### Forløb
 #### Udspring
 - Hvor udspringer m. quadratus lumborium?:: Crista iliaca
-<!--SR:!2026-12-01,1,230-->
+<!--SR:!2026-12-03,1,210-->
 #### Insertion
 - Hvor har m. quadratus lumborium insertion?:: Ribben 12 og [[Tværtappe]] af L1-L5
 <!--SR:!2026-12-02,1,210-->

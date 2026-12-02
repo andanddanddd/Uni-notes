@@ -13,11 +13,11 @@
 
 - Hvad hedder den nederste mediale knogle på mandibula?:: Protuberna mentalis
 	- Hvad hedder de laterale flader af protuberna mentalis?:: Tuberculum mentale
-<!--SR:!2026-12-01,1,230-->
+<!--SR:!2026-12-05,3,250-->
 - Hvad hedder hullerne i corpus mandibulare?:: [[Foramen mentale]]
 - Hvad hedder den indvendige linje i midtlinje på corpus mandibula?:: Spina mentalis
 - Hvad hedder listen der strækker sig fra spina mentalis?:: Linea mylohyoidea
-<!--SR:!2026-11-29,1,210-->
+<!--SR:!2026-12-03,1,190-->
 - Hvad hedder de 2 strukture der skilles af linea mylohyoidea?:: Fovea sublingualis/submandibularis
 - Hvad hedder delen af corpus mandibulare som tænderne sidder i?:: Pars alveolaris
 

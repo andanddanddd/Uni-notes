@@ -1,7 +1,7 @@
 #flashcards/5/Bevægeapparatet 
 
 - Hvilke lag af rygmarven giver nerver til plexus lumbalis?:: T12-L4
-<!--SR:!2026-12-02,9,250-->
+<!--SR:!2027-01-02,31,270-->
 - Hvilken "type" spinalnerver indgår i plexus lumbalis?:: Rami ventralis (T12-L4)
 <!--SR:!2026-12-14,16,290-->
 
@@ -13,4 +13,4 @@
 - [[N. cutaneus femoris lateralis]]
 - [[N. obturatorius]]
 - [[N. femoralis]]
-<!--SR:!2026-12-01,1,230-->
+<!--SR:!2026-12-02,0,210-->

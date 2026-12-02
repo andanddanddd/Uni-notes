@@ -13,7 +13,7 @@
 ### Forløb
 #### Udspring
 - Hvor udspringer m. tibialis post.?:: membrana interossea (og  begge knogler i underbenet)
-<!--SR:!2026-12-01,12,270-->
+<!--SR:!2027-01-17,46,290-->
 #### Insertion
 - Hvor har m. tibialis post. insertion?:: [[Os naviculare]] og os cuniformia
 <!--SR:!2026-12-04,6,230-->

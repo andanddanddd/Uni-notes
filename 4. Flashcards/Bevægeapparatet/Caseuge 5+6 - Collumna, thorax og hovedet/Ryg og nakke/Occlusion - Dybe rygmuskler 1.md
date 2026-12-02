@@ -15,7 +15,7 @@
 <!--SR:!2026-12-03,3,250-->
 ![[Dybe rygmuskler 1|700]]G?:: [[N. obturatorius]]
 ![[Dybe rygmuskler 1|700]]H?:: [[N. genitofemoralis]]
-<!--SR:!2026-11-29,3,210-->
+<!--SR:!2026-12-12,10,230-->
 ![[Dybe rygmuskler 1|700]]J?:: [[N. iliohypogastricus]]
 ![[Dybe rygmuskler 1|700]]K?:: [[M. multifidus]]
 <!--SR:!2026-12-01,3,250-->

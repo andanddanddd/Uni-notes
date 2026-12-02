@@ -6,7 +6,7 @@
 - Hvilke lukkemekanismer har larynx?:: Strubelåget og stemmelæberne
 <!--SR:!2026-12-17,16,290-->
 - Hvad hedder strubelåget på latin?:: Epiglotis
-<!--SR:!2026-12-01,4,270-->
+<!--SR:!2026-12-17,15,290-->
 - Hvad er larynx skelet bygget af?:: Brusk
 ## Placering
 - Hvor lang er larynx?:: 4-5 cm
@@ -32,7 +32,7 @@
 - Hvilken type brusk består skjoldbrusken af?:: Hyalin brusk 
 #### Ringbrusken
 - Hvad hedder ringbrusken på latin?:: Cartilago cricoidea
-<!--SR:!2026-12-01,4,270-->
+<!--SR:!2026-12-18,16,290-->
 - Hvor sidder ringbrusken?:: Den forbinder larynx med trachea
 <!--SR:!2026-12-05,4,270-->
 - Hvilken type brusk består ringbrusken af?:: Hyalin brusk
@@ -44,7 +44,7 @@
 - Hvad hedder tudbrusken på latin?:: Cartilagines arytenoideae
 <!--SR:!2026-12-03,3,230-->
 - Hvilken funktion har tudbrusken?:: Hæfter stemmerlæberne
-<!--SR:!2026-12-01,3,250-->
+<!--SR:!2026-12-13,11,270-->
 - Hvilken type brusk består tudbrusken af?:: Både hyalin og elastisk brusk
 
 ## Histologi af strubehovedet
@@ -65,7 +65,7 @@
 ![[Strubehovedet 1]]F:: Cartilago arytenoidea
 <!--SR:!2026-12-03,3,250-->
 ![[Strubehovedet 1]]G:: Cartilago cricothyroidea
-<!--SR:!2026-11-30,3,250-->
+<!--SR:!2026-12-04,2,230-->
 
 ## Strubehovedet 2
 ![[strubehovedet 2.png]]
@@ -76,7 +76,7 @@
 <!--SR:!2026-11-30,2,230-->
 ![[Strubehovedet 2]]D:: Conus elasticus
 ![[Strubehovedet 2]]E:: Membrana thyrohyoidea
-<!--SR:!2026-11-29,1,210-->
+<!--SR:!2026-12-05,3,230-->
 ![[Strubehovedet 2]]F:: Membrana quadrangularis
 ![[Strubehovedet 2]]G:: Lig. vestibulare
 <!--SR:!2026-12-03,2,230-->

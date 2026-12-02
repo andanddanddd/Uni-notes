@@ -3,7 +3,7 @@
 
 ### Lokation
 - Hvor er m. flexor digitorum brevis overordnet?:: Den centrale loge af foden
-<!--SR:!2026-11-28,12,270-->
+<!--SR:!2027-01-18,47,290-->
 - Hvor dybt ligger m. flexor digitorum brevis?:: Superficielt
 <!--SR:!2026-11-30,3,250-->
 
@@ -13,14 +13,14 @@
 ### Forløb
 #### Udspring
 - Hvor udspringer m. flexor digitorum brevis?:: Tuber calcanei (forsiden) og [[Aponeurosis plantaris]] (profund flade)
-<!--SR:!2026-11-29,5,230-->
+<!--SR:!2026-12-15,13,230-->
 #### Insertion
 - Hvor har m. flexor digitorum brevis insertion?:: Phalanx media af de 4 laterale tær (2 snipper så senen fra [[M. flexor digitorum longus]] kan komme igennem)
 - 
 
 ### Funktion
 - Hvilke bevægelser udfører m. flexor digitorum brevis?:: Flektion af tærene
-<!--SR:!2026-12-01,4,270-->
+<!--SR:!2026-12-17,15,290-->
 
 ### Innerversion og reflekser
 - Hvilken nerve innervere m. flexor digitorum brevis?

@@ -13,7 +13,7 @@
 ### Forløb
 #### Udspring
 - Hvor udspringer m. vastus intermedius?:: Forfladen og lateralfladen af de proximale 2/3 af [[Femoris]]
-<!--SR:!2026-12-01,5,230-->
+<!--SR:!2026-12-15,13,230-->
 #### Insertion
 - Hvor har m. vastus intermedius insertion?:: Tuberositas tibia (sammen med resten af [[M. quadriceps femoris]])
 <!--SR:!2026-12-13,16,290-->

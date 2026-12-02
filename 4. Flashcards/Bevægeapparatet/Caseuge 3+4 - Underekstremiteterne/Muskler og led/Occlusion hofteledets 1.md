@@ -12,4 +12,4 @@
 ![[Hofteledet 1|600]]D?:: Epifyseskive
 <!--SR:!2026-12-06,16,290-->
 ![[Hofteledet 1|600]]E?:: Memrbana fibrosa
-<!--SR:!2026-12-02,9,250-->
+<!--SR:!2027-01-02,31,270-->

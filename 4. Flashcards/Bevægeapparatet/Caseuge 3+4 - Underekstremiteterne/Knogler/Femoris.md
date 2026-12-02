@@ -5,7 +5,7 @@
 - Hvad hedder femoris på dansk?:: Lårbenet
 <!--SR:!2026-11-28,4,270-->
 - Hvad kan længden af femoris bruges som mål for?:: Gestationsalder samt højde på antropologiske fund
-<!--SR:!2026-12-01,15,290-->
+<!--SR:!2027-02-03,63,310-->
 
 #### Placering og orientering
 - Hvor er femoris overordnet?:: Låret
@@ -20,13 +20,13 @@
 		- Hvor lang er collum femoris?:: 4-5 cm
 <!--SR:!2026-12-03,3,250-->
 - Hvad kaldes vinklen mellem collum femoris og skaftet?:: Inklinationsvinklen
-<!--SR:!2026-11-30,14,290-->
+<!--SR:!2027-01-28,57,310-->
 	- Hvornår er inklinationsvinklen størst?:: Ved fødsel
-<!--SR:!2026-11-30,14,290-->
+<!--SR:!2027-01-29,58,310-->
 	- Hvad sker med inklinationsvinklen med alderen?:: Den mindskes
 <!--SR:!2026-12-11,16,290-->
 	- Hvad kaldes tilstanden med for lille inklinationsvinkel?:: Coxa vara
-<!--SR:!2026-11-28,1,230-->
+<!--SR:!2026-12-04,2,230-->
 	- Hvad kaldes tilstanden med en for stor inklinationsvinkel?:: Coxa valga
 <!--SR:!2026-12-14,13,190-->
 - Hvad hedder de 2 knuder på den proximale ekstremitet af femoris?:: Trochanter major/minor

@@ -13,4 +13,4 @@
 - [[M. rhomboideus]]
 ![[overfladiske rygmuskler 1.png]]
 [[Occlusion overfladiske rygmuskler]]
-<!--SR:!2026-11-29,24,270-->
+<!--SR:!2027-03-03,91,290-->

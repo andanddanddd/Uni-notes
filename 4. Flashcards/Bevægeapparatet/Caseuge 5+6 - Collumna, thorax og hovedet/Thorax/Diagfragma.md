@@ -23,7 +23,7 @@
 - Hvor udspringer pars costalis af diagfragma?:: Nederste 6 ribben+ribbensbrusk
 <!--SR:!2026-11-29,2,230-->
 - Hvor udspringer pars lumbalis af diagfragma?:: [[Lig. arcuatum mediale]] og [[Lig. arcuatum laterale]]
-<!--SR:!2026-11-27,1,210-->
+<!--SR:!2026-12-03,1,190-->
 #### Insertion
 - Hvor har diagfragma insertion?:: Centrum tendineum
 <!--SR:!2026-12-03,3,250-->
@@ -40,7 +40,7 @@ Reflekser
 - Hvor er brochdals trekant?:: Mellem pars costalis og pars lumbalis
 <!--SR:!2026-12-02,1,230-->
 - Hvor er larreys spalte?:: Mellem pars sternalis og pars costalis
-<!--SR:!2026-11-27,1,190-->
+<!--SR:!2026-12-04,2,190-->
 
 
 

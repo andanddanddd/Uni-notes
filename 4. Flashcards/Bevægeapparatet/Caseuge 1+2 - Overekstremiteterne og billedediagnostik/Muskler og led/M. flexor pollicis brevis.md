@@ -13,7 +13,7 @@
 
 ### Udspring
 - Hvor udspringer m. flexor pollicis brevis?:: [[Retinaculum flexorum]] samt radiale mellemhåndsknogler ([[Os trapezium]] samt [[Os scaphodeum]])
-<!--SR:!2026-11-30,11,270-->
+<!--SR:!2027-01-11,40,290-->
 
 ### Insertion
 - Hvor har m. flexor pollicis brevis insertion?:: Tommelfingerens radiale sesamknogle samt basis af phalinx proximale
@@ -21,7 +21,7 @@
 
 ### Funktion
 - Hvilke bevægelser udfører m. flexor pollicis brevis?:: Flektion af tommelfingren
-<!--SR:!2026-12-02,16,290-->
+<!--SR:!2027-02-07,67,310-->
 ### Innerversion og reflekser
 - Hvilken nerve innervere m. flexor pollicis brevis?:: [[N. medianus]]
 <!--SR:!2026-12-24,38,290-->

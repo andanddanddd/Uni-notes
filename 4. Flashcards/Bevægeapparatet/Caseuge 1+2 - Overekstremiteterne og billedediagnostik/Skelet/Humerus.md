@@ -14,7 +14,7 @@
 	- Hvilken form har den distale del af corpus humeri?:: Trekantet (prisme)
 <!--SR:!2027-01-17,65,310-->
 	- Hvad kaldes muskelsporet der findes lateralt på corpus humeri?:: Tuberositas deltoidea
-<!--SR:!2026-12-02,20,250-->
+<!--SR:!2027-02-10,70,270-->
 ##### Proximal extremitet
 - Hvad kaldes ledfladen på den proximale ekstremitet af humerus?:: [[Caput humeri]]
 <!--SR:!2027-01-20,55,310-->

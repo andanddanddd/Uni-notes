@@ -6,12 +6,12 @@
 ![[Fodens ligamenter 2|600]]A?:: [[Membrana interossea cruris]]
 <!--SR:!2026-12-08,15,290-->
 ![[Fodens ligamenter 2|600]]B?:: [[Pars tibiotalaris posterior]]
-<!--SR:!2026-12-01,5,230-->
+<!--SR:!2026-12-19,17,250-->
 ![[Fodens ligamenter 2|600]]C?:: [[Tendo calcaneus]]
 <!--SR:!2027-01-14,44,290-->
 ![[Fodens ligamenter 2|600]]D?:: [[Lig. tibiofibulare posterius]]
 <!--SR:!2026-12-05,16,290-->
 ![[Fodens ligamenter 2|600]]E?:: [[Lig. talofibulare posterius]]
 ![[Fodens ligamenter 2|600]]F?:: [[Lig. cancaneofibulare]]
-<!--SR:!2026-11-29,12,270-->
+<!--SR:!2027-01-16,45,290-->
 

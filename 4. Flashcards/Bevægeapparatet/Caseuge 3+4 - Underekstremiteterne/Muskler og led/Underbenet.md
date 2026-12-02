@@ -3,7 +3,7 @@
 - Hvad hedder underbenet på latin?:: Crus
 <!--SR:!2026-12-04,3,250-->
 - Hvad hedder fascien på underbenet?:: Fascia cruris
-<!--SR:!2026-12-02,16,290-->
+<!--SR:!2027-02-04,64,310-->
 - Hvad hedder membranen/ligamentet der strækker sig mellem de 2 knogler i underbenet?:: Membrana interossea
 <!--SR:!2026-12-01,4,270-->
 - Hvilke 4 muskelloger inddeles udnerbenet i?:: Extensorloge, peroneerlogen, superficiel og profund extensorloge

@@ -25,7 +25,7 @@
 
 ### Funktion
 - Hvilke bevægelser udfører m. quadriceps femoris?:: Primært ekstension af knæledet (se de individulle dele)
-<!--SR:!2026-11-26,15,290-->
+<!--SR:!2027-02-03,63,310-->
 
 ### Innerversion og reflekser
 - Hvilken nerve innervere m. quadriceps femoris?

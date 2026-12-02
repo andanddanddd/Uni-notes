@@ -25,7 +25,7 @@
 - Hvilke 3 dele består et ribben overodnet af?:: Hoved, hals og skaft
 - Hvor findes ribbenhovedet?:: Ved ledet med [[Ryghvirvler]]ne
 - Hvor er halsen på ribbenen?:: Efter hovedet, dvs tæt ved ryghvirveler
-<!--SR:!2026-11-30,4,270-->
+<!--SR:!2026-12-16,14,290-->
 - Hvad hedder strukturen der danner grænse mellem hals og skaft af et ribben?:: Tuberculum costae
 <!--SR:!2026-12-13,16,290-->
 	- Hvad articulere tuberculum costae med?:: [[Tværtappe]]

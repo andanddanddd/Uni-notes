@@ -4,5 +4,5 @@
 <!--SR:!2026-12-07,14,290-->
 - Hvad er "truet hud" risikoen for at et fraktur vil bryde igennem huden
 - Hvad kaldes tilstanden når knæledene bøjer udad?:: Varus
-<!--SR:!2026-11-29,12,230-->
+<!--SR:!2027-01-10,39,250-->
 - Hvad kaldes tilstanden når knæledene bøjer indad?:: Valgus

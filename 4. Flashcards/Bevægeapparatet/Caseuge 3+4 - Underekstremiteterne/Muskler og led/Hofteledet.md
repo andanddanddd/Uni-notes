@@ -10,7 +10,7 @@
 
 ### Ledflader
 - Hvad hedder ledskålet i hofteledet?:: [[Acetabulum]]
-<!--SR:!2026-11-27,4,270-->
+<!--SR:!2026-12-18,16,290-->
 - Hvad hedder ledhovedet i hofteledet?:: [[Caput femoris]]
 <!--SR:!2026-12-02,16,290-->
 
@@ -18,7 +18,7 @@
 - Hvad hedder hofteledets ledlæbe?:: Labrum acetabuli
 <!--SR:!2026-12-09,12,270-->
 - Hvad hedder ligamentet der agere ldlæbe over inscisura acetabuli?:: [[Ligamentum transversus acetabuli]]
-<!--SR:!2026-12-02,15,290-->
+<!--SR:!2027-02-03,63,310-->
 - Hvad kaldes fedtlegemet der agere støddæmper i hofteledet?:: Pulvinar acetabuli
 <!--SR:!2026-11-29,2,230-->
 - Hvad hedder ligamentet der får mellem fovea capitis og [[Lig. sacroiliaca ventralia]]?:: [[Ligamentum capitis femoris]]
@@ -28,11 +28,11 @@
 - [[Lig. iliofemorale]]
 - [[Lig. ischiofemorale]]
 - [[Lig. pubofemorale]]
-<!--SR:!2026-12-01,4,270-->
+<!--SR:!2026-12-18,16,290-->
 
 ### Funktion
 - Hvilke bevægelser kan hofteledet lave?:: Adduktion-Abduction, Fleksion-ekstension og rotation (indad/udad)
-<!--SR:!2026-11-28,4,270-->
+<!--SR:!2026-12-16,14,290-->
 
 ### Klinik
 - Hvor stor er den ossøse stabilitet af hofteledet og hvorfor?:: Stor grundet dyb ledskål

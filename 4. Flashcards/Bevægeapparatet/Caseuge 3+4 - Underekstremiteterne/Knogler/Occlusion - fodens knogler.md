@@ -20,7 +20,7 @@
 ![[Fodens knogler 1|600]]H?:: Phalanx proximale
 <!--SR:!2026-12-31,43,290-->
 ![[Fodens knogler 1|600]]I?:: Phalanx media
-<!--SR:!2026-12-01,4,270-->
+<!--SR:!2026-12-16,14,290-->
 ![[Fodens knogler 1|600]]J?:: Phalanc distalis
 <!--SR:!2027-01-29,63,310-->
 ![[Fodens knogler 1|600]]K?:: Digitus minimus
@@ -30,12 +30,12 @@
 ![[Fodens knogler 1|600]]M?:: Processus posterior tali
 <!--SR:!2026-12-03,9,230-->
 ![[Fodens knogler 1|600]]N?:: Trochlea tali
-<!--SR:!2026-11-29,13,230-->
+<!--SR:!2027-01-01,30,230-->
 ![[Fodens knogler 1|600]]O?:: Caput tali
 <!--SR:!2026-12-13,13,230-->
 ![[Fodens knogler 1|600]]P?:: Tuberositas ossis navicularis
 <!--SR:!2026-12-09,20,250-->
 ![[Fodens knogler 1|600]]Q?:: Os naviculare
-<!--SR:!2026-11-28,16,290-->
+<!--SR:!2027-02-04,64,310-->
 ![[Fodens knogler 1|600]]R?:: Ossa metatarsi (I-V)
 <!--SR:!2027-01-26,64,310-->

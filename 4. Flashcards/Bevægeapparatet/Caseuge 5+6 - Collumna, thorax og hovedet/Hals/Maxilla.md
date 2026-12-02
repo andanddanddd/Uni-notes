@@ -6,7 +6,7 @@
 #### Placering og orientering
 #### Form og størrelse
 - Hvad hedder delen af maxilla der danner led med [[Os zygomaticum]]?:: Processus zygomaticus
-<!--SR:!2026-12-01,4,270-->
+<!--SR:!2026-12-18,16,290-->
 - Hvad kaldes delen af maxilla der danner en del af [[Øjenhulen]]?:: Proccesus frontalis
 - Hvad kaldes delen af maxilla der danner dele af den hårde gane?:: Processus palatinus
 <!--SR:!2026-12-04,4,270-->

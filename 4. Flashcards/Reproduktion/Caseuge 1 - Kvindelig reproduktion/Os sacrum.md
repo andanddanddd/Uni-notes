@@ -18,12 +18,12 @@
 	- Hvilke strukture går igennem foremian sacrale post.?:: Dorsale rami af spinalnerverne
 <!--SR:!2026-12-12,15,290-->
 - Hvad kaldes strukturem på os sacrum bestående af sammenvoksede [[Torntappe]]?:: Crista sacralis mediana
-<!--SR:!2026-12-02,9,250-->
+<!--SR:!2026-12-25,23,250-->
 - Hvad kaldes åbningen i bundet af os sacrum?:: Hiatus sacralis
 <!--SR:!2026-12-04,4,270-->
 - Hvad hedder strukturen bestående af sammenvoksede [[Tværtappe]]?:: Crista sacralis lateralis
 - Hvilken tap på os sacrum ser nærmest "normal" ud? (i forhold til resten af ryghvirvlerne):: De øverste [[Ledtappe]]
-<!--SR:!2026-12-01,4,270-->
+<!--SR:!2026-12-18,16,290-->
 - Hvad hedder "vingeren" lateralt for basis ossos sacri?:: Ala ossis sacri
 - Hvilken kønsforksel er der i os sacrum?:: Kvinders er kortere bredere og mindre krum
 <!--SR:!2026-12-08,15,290-->

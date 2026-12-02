@@ -13,7 +13,7 @@
 - Hvor kommer de profunde dele af m. sternocleidomasteoideus fra?:: Clavicula
 <!--SR:!2026-12-04,3,250-->
 - Hvordan kan forløbet af m. sternocleidomasteoideus forklare dens bevægelser?:: Den er skrueformer og der sker derfor en rotation
-<!--SR:!2026-11-28,4,270-->
+<!--SR:!2026-12-16,14,290-->
 #### Udspring
 - Hvor udspringer m. sternocleidomasteoideus?
 ?

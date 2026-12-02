@@ -1,9 +1,9 @@
 #flashcards/5/Bevægeapparatet 
 
 - Hvad er planta pedis?:: Fodsålen
-<!--SR:!2026-12-01,4,270-->
+<!--SR:!2026-12-18,16,290-->
 - Hvad kaldes det stærke bindevævsblad i fodsålen?:: [[Aponeurosis plantaris]]
-<!--SR:!2026-12-01,4,270-->
+<!--SR:!2026-12-18,16,290-->
 
 - Hvad kendetegner fedtet i fodsålen og hvorfor er det smart?:: Det har en lavere smeltetemperatur (28C) hvilket tillader at det forskydes mere og dermed agere trykpude bedre
 <!--SR:!2026-12-01,4,270-->

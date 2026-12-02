@@ -13,7 +13,7 @@
 - Hvad hedder forlængelsen af fascia antebrachii?:: [[Retinaculum extensorum]]
 <!--SR:!2027-02-03,67,270-->
 - Hvad hedder ligamentet der distalt binder [[Radius]] og [[Ulna]] sammen?:: [[Discus articularis]]
-<!--SR:!2026-11-30,5,230-->
+<!--SR:!2026-12-15,13,230-->
 
 ### Muskler til flektion
 - Hvilke muskler er i 1. lag af underarmens foreste loge?
@@ -25,7 +25,7 @@
 <!--SR:!2027-01-21,58,270-->
 
 - Hvilken muskel er i 2. lag af underarmens foreste loge?:: [[M. flexor digitorum superficialis]]
-<!--SR:!2026-12-02,26,270-->
+<!--SR:!2027-03-10,98,290-->
 - Hvilke muskler er i 3. lag af underarmens foreste loge?
 ?
 - [[M. flexor pollicis longus]]
@@ -54,7 +54,7 @@
 - [[M. extensor digitorum]]
 - [[M. extensor digiti minimi]]
 - [[M. extensor carpi ulnaris]]
-<!--SR:!2026-11-27,3,250-->
+<!--SR:!2026-12-10,8,250-->
 
 - Hvilke muskler er der i den profunde extensergruppe?
 ?

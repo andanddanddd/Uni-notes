@@ -13,7 +13,7 @@
 ### Forløb
 #### Udspring
 - Hvor udspringer m. adductor hallucis?:: [[Lig. metatarsale transversum profundum]] og senen fra [[M. peroneus longus]]
-<!--SR:!2026-11-29,1,190-->
+<!--SR:!2026-12-03,1,170-->
 #### Insertion
 - Hvor har m. adductor hallucis insertion?:: Basis af phalanx proximale I og det laterale sesamenben
 <!--SR:!2026-12-07,11,270-->
@@ -22,7 +22,7 @@
 - Hvilken ikke-bevægelsesmæssig funktion har m. adductor hallucis?:: Oprethold efodens tværbue
 <!--SR:!2026-12-08,10,250-->
 - Hvilke bevægelser udfører m. adductor hallucis?:: Adduction af storetåen
-<!--SR:!2026-11-30,4,270-->
+<!--SR:!2026-12-17,15,290-->
 
 ### Innerversion og reflekser
 - Hvilken nerve innervere m. adductor hallucis?

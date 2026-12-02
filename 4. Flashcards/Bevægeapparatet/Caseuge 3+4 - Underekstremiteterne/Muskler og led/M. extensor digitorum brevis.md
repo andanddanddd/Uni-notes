@@ -3,7 +3,7 @@
 
 ### Lokation
 - Hvor er m. extensor digitorum brevis overordnet?:: Fodryggen
-<!--SR:!2026-12-01,14,290-->
+<!--SR:!2027-01-27,56,310-->
 - Hvor dybt ligger m. extensor digitorum brevis?:: Dybt (hviler direkte på knoglerne)
 <!--SR:!2026-12-06,10,270-->
 

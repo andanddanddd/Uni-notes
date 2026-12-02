@@ -9,7 +9,7 @@
 - Hvor er sternum overordnet?:: Brystkassens forvæg
 #### Form og størrelse
 - Hvilken ende af sternum er tykkest?:: Den kranielle
-<!--SR:!2026-11-29,3,250-->
+<!--SR:!2026-12-04,2,230-->
 - Hvad kaldes den øverte del af sternum?:: Manubrium
 <!--SR:!2026-12-01,4,270-->
 	- Hvor er manubrium sterni bredest?:: Opadtil
@@ -20,13 +20,13 @@
 	- Hvorfor er der en ru fordybning på hver side af sternum?:: der hæfter costa I
 <!--SR:!2026-12-04,3,250-->
 - Hvad kaldes den midterste del af sternum?:: Corpus
-<!--SR:!2026-12-01,4,270-->
+<!--SR:!2026-12-17,15,290-->
 	- Hvorfor er der 3 horizontale linjer på sternum og hvad kaldes de?:: Sternebrae, de markere stederne de 4 dele af corpus sternum er sammenvokset
 <!--SR:!2026-12-04,3,250-->
 	- Hvad hedder de glatte udsnit på siderne af corpus sternum?:: Incisurae costales
 <!--SR:!2026-12-05,4,270-->
 		- Hvor mange insicura costales er på hver side af corpus sternum?:: 5
-<!--SR:!2026-12-01,4,270-->
+<!--SR:!2026-12-18,16,290-->
 		- Hvor er de 5 incisurae costales?:: Ved hver af de horizontale linjer på corpus sterni samt en ekstra på hhv det øvertse og nederste udsnit
 <!--SR:!2026-12-01,4,270-->
 - Hvad kaldes den nederste del af sternum?:: Processus xipoideus

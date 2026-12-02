@@ -3,7 +3,7 @@
 
 ### Lokation
 - Hvor er m. adductor magnus overordnet?:: Lårets mediale muskelgruppe
-<!--SR:!2026-12-01,15,290-->
+<!--SR:!2027-02-02,62,310-->
 - Hvor dybt ligger m. adductor magnus?
 
 ### Form

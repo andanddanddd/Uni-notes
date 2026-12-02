@@ -16,7 +16,7 @@
 <!--SR:!2026-12-22,24,250-->
 #### Insertion
 - Hvor har m. gracilis insertion?:: Pes anserinum (se [[Tibia]])
-<!--SR:!2026-12-01,3,170-->
+<!--SR:!2026-12-07,5,170-->
 
 ### Funktion
 - Hvilke bevægelser udfører m. gracilis?:: Adduction af hoften og inadrotation af underbenet ved flekteret knæ

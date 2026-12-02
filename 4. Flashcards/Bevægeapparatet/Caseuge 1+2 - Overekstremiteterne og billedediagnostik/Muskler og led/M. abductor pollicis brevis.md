@@ -3,7 +3,7 @@
 
 ### Lokation
 - Hvor er m. abductor pollicis brevis overordnet?:: Thenar (tommelfingerbaldens knogler)
-<!--SR:!2026-11-30,14,290-->
+<!--SR:!2027-01-25,54,310-->
 - Hvor dybt ligger m. abductor pollicis brevis?:: Superficielt
 <!--SR:!2027-01-06,44,290-->
 

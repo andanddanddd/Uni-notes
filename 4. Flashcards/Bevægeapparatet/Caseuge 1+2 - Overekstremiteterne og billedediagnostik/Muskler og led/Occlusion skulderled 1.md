@@ -18,6 +18,6 @@
 ![[Skulderled 1|600]]I?:: [[Ligamenta coracohumerale]]
 <!--SR:!2026-12-05,7,250-->
 ![[Skulderled 1|600]]J?:: [[M. subscapularis]]
-<!--SR:!2026-11-29,10,270-->
+<!--SR:!2027-01-08,37,290-->
 ![[Skulderled 1|600]]K?:: Bursa subtendinea m. subscapularis
 <!--SR:!2026-12-30,30,230-->

@@ -5,7 +5,7 @@
 
 #### Placering og orientering
 - Hvor er os trapezoideum?:: Distale række af håndrodsknoglerne
-<!--SR:!2026-12-01,15,290-->
+<!--SR:!2027-02-03,63,310-->
 #### Form og størrelse
 
 ### Relationer

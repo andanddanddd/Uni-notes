@@ -15,7 +15,7 @@
 - Hvor udspringer m. scalenus post.?:: [[Tværtappe]] på C4-C5 (tuberculi post.)
 #### Insertion
 - Hvor har m. scalenus post. insertion?:: Øvre flade af costa II
-<!--SR:!2026-12-01,1,210-->
+<!--SR:!2026-12-05,3,230-->
 
 ### Funktion
 - Hvilke bevægelser udfører m. scalenus post.?

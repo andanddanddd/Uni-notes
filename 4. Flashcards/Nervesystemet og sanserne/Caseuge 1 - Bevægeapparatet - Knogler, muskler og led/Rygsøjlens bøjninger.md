@@ -1,7 +1,7 @@
 #flashcards/3/Nervesystemet #flashcards/5/Bevægeapparatet 
 
 - Hvad er en kyfose?:: Foroverbøjning af rygsøjlen
-<!--SR:!2026-12-01,4,270-->
+<!--SR:!2026-12-18,16,290-->
 - Hor ses kyfoser?:: Thoraxområdet
 <!--SR:!2026-12-09,16,290-->
 - Hvad er en lordose?:: Bagudbøjning af ryggen

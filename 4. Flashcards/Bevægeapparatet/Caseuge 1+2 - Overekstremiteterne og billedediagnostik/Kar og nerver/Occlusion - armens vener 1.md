@@ -4,7 +4,7 @@
 
 
 ![[Armens vener 1|600]]A?:: [[V. cephalica]]
-<!--SR:!2026-12-02,5,250-->
+<!--SR:!2026-12-15,13,250-->
 ![[Armens vener 1|600]]B?:: [[V. brachialis]]
 <!--SR:!2026-12-15,14,290-->
 ![[Armens vener 1|600]]C?:: [[V. mediane cubiti]]

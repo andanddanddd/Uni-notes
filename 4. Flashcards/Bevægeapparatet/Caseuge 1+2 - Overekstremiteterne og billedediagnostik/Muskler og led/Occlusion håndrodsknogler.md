@@ -53,7 +53,7 @@
 ![[Hånd(knogler) anatomi 2]]D?:: Hamulus ossis hamati
 <!--SR:!2026-12-08,28,270-->
 ![[Hånd(knogler) anatomi 2]]E?:: Tuberositas phalangis distais
-<!--SR:!2026-11-29,25,270-->
+<!--SR:!2027-03-07,95,290-->
 ![[Hånd(knogler) anatomi 2]]F?:: Ossa sesamoidea
 <!--SR:!2026-12-26,47,290-->
 ![[Hånd(knogler) anatomi 2]]G?:: DIgitus minimus

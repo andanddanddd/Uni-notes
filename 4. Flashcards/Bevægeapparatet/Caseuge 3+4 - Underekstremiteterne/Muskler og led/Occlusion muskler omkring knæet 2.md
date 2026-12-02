@@ -3,9 +3,9 @@
 ![[knæets muskler 2.png]]
 
 ![[Knæets muskler 2|600]]A?:: [[M. semimembranosus]]
-<!--SR:!2026-12-01,12,270-->
+<!--SR:!2027-01-14,43,290-->
 ![[Knæets muskler 2|600]]B?:: [[Lig. collaterlae tibiale]]
-<!--SR:!2026-12-01,4,270-->
+<!--SR:!2026-12-16,14,290-->
 ![[Knæets muskler 2|600]]C?:: [[M. gastrocnemius]] Caput mediale
 ![[Knæets muskler 2|600]]D?:: [[M. gastrocnemius]] Caput laterale
 <!--SR:!2026-12-02,16,290-->

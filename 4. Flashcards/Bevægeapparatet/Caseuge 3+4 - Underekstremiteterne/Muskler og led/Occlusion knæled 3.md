@@ -13,4 +13,4 @@
 ![[Knæled 3|600]]E?:: [[Lig. collaterlae tibiale]]
 <!--SR:!2026-12-04,4,270-->
 ![[Knæled 3|600]]F?:: Lig. coronarium mediale
-<!--SR:!2026-11-30,2,230-->
+<!--SR:!2026-12-07,5,230-->

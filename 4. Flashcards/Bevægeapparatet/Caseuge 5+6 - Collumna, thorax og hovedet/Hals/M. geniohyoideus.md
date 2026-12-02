@@ -11,10 +11,10 @@
 ### Forløb
 #### Udspring
 - Hvor udspringer m. geniohyoideus?:: Spina mentalis (inderisden af corpus mandibulare)
-<!--SR:!2026-11-30,2,190-->
+<!--SR:!2026-12-03,1,170-->
 #### Insertion
 - Hvor har m. geniohyoideus insertion?:: [[Os hyoideum]]
-<!--SR:!2026-12-02,9,250-->
+<!--SR:!2027-01-03,32,270-->
 
 ### Funktion
 - Hvilke bevægelser udfører m. geniohyoideus?:: Løfter os hyoideum opad-fremad

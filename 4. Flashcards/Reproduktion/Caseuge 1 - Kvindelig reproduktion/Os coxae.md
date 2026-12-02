@@ -14,7 +14,7 @@
 <!--SR:!2026-12-03,16,290-->
 
 - Hvad kaldes den foreste vinkel under symfysen?:: [[Angulus subpubicus]]
-<!--SR:!2026-11-30,11,270-->
+<!--SR:!2027-01-12,41,290-->
 - Hvad kaldes hullet i den nedre del af os coxae?:: [[Foramen obturatum]]
 <!--SR:!2027-01-09,47,290-->
 ### Relationer

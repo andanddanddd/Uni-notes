@@ -13,7 +13,7 @@
 
 ### Udspring
 - Hvor udspringer m. gluteus minimus?:: Mellem linea glutea ant. og linea glutea inf.
-<!--SR:!2026-12-01,7,250-->
+<!--SR:!2026-12-20,18,250-->
 
 ### Insertion
 - Hvor har m. gluteus minimus insertion?:: Forkanten af trochanter major (se [[Femoris]])

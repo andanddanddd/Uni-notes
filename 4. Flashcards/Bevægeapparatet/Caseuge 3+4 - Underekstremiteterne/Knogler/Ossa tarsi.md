@@ -12,7 +12,7 @@
 - Hvad hedder den tibiale knogle i den proximale række af fodroden?:: [[Talus]]
 <!--SR:!2026-12-13,16,290-->
 - Hvad hedder den fibulare knogle i den proximale række af fodroden?:: [[Calcaneus]]
-<!--SR:!2026-12-01,15,290-->
+<!--SR:!2027-02-03,63,310-->
 - Hvad hedder de 5 knogler i den distale række af fodroden?
 ?
 - [[Os naviculare]]
