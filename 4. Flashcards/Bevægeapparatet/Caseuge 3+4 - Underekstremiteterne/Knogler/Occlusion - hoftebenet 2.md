@@ -11,7 +11,7 @@
 ![[Hoftebenet 2|700]]D?:: Incisura ischiadica major
 <!--SR:!2027-01-24,59,310-->
 ![[Hoftebenet 2|700]]E?:: Fossa acetabuli
-<!--SR:!2026-12-01,15,290-->
+<!--SR:!2027-01-31,60,310-->
 ![[Hoftebenet 2|700]]F?:: Spina ischiadica
 <!--SR:!2027-01-06,44,290-->
 ![[Hoftebenet 2|700]]G?:: Incisura ischiadica minor

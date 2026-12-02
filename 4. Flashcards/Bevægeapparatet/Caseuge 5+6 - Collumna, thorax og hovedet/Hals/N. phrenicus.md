@@ -5,4 +5,5 @@
 - Hvilke niveuer af rygmarven giver fibre til n. phrenicus?:: C3-C5 (primært C4)
 <!--SR:!2026-12-13,16,290-->
 - Hvilken stor muskel innerveres a n. ohrenicus?:: [[Diagfragma]]
+<!--SR:!2026-12-06,4,270-->
 - 

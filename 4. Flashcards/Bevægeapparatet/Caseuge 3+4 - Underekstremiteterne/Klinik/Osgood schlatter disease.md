@@ -4,3 +4,4 @@
 <!--SR:!2026-12-05,4,270-->
 - Hvorfor sker osgood schlatter disease?:: Gentagen træk i lig. patella (quadricepssenen)
 - Hvordan kan osgood schlatter disease ses?:: Der kan palperes en knude
+<!--SR:!2026-12-03,1,230-->

@@ -13,7 +13,7 @@
 ![[Pasted image 20261111093203.png]]7?:: [[Fibula]]
 <!--SR:!2026-12-17,15,290-->
 ![[Pasted image 20261111093203.png]]12?:: [[Lig. transversum genus]]
-<!--SR:!2026-11-28,5,230-->
+<!--SR:!2026-12-15,13,230-->
 ![[Pasted image 20261111093203.png]]3?:: Lig. collaterale fibulare
 <!--SR:!2026-12-04,8,250-->
 ![[Pasted image 20261111093203.png]]8?:: [[Tibia]]

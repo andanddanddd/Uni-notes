@@ -13,6 +13,7 @@
 ![[Ryghvirvler 1|800]]E?:: Pedunculus arcus vertebrae
 <!--SR:!2026-12-18,16,290-->
 ![[Ryghvirvler 1|800]]F?:: Processus transversus
+<!--SR:!2026-12-06,4,270-->
 ![[Ryghvirvler 1|800]]G?:: Lamina arcus vertebrae
 <!--SR:!2026-12-10,16,290-->
 ![[Ryghvirvler 1|800]]H?:: Processus spinosus

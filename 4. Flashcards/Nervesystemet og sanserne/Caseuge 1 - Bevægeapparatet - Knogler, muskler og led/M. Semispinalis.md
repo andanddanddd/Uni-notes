@@ -18,6 +18,7 @@
 - Hvor mange hvirvler overspringer m. semispinalis før den har insersion?:: 4 eller mere
 #### Udspring
 - Hvor udspringer m. semispinalis?:: [[Tværtappe]] (brysthvirvler og op)
+<!--SR:!2026-12-05,3,250-->
 #### Insertion
 - Hvor har m. semispinalis insertion?:: [[Torntappe]] og dele af [[Os occipitale]]
 <!--SR:!2026-12-05,7,250-->

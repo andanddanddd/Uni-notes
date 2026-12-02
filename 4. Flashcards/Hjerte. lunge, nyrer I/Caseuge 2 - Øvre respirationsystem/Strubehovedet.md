@@ -58,6 +58,7 @@
 ## Strubehovedet 1
 ![[strubehovedet 1.png]]
 ![[Strubehovedet 1]]A:: Cornu majus ossis hyoidei
+<!--SR:!2026-12-05,3,250-->
 ![[Strubehovedet 1]]B:: Membrana thyrohyoidea
 ![[Strubehovedet 1]]C:: Conus elasticus
 ![[Strubehovedet 1]]D:: Cartilage triticea

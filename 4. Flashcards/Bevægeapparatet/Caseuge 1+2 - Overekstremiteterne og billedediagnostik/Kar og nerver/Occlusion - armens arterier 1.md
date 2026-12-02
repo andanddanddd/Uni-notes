@@ -10,13 +10,14 @@
 ![[Armens arterier 1|700]]C?:: [[A. brachialis]]
 <!--SR:!2026-12-10,12,270-->
 ![[Armens arterier 1|700]]D?:: [[A. radialis]]
-<!--SR:!2026-12-01,4,270-->
+<!--SR:!2026-12-17,15,290-->
 ![[Armens arterier 1|700]]E?:: [[A. ulnaris]]
 ![[Armens arterier 1|700]]F?:: [[A. suprascapularis]]
 <!--SR:!2026-12-05,12,270-->
 ![[Armens arterier 1|700]]G?:: [[A. axillaris]]
 <!--SR:!2026-12-13,16,290-->
 ![[Armens arterier 1|700]]H?:: [[Truncus thyrocirvicalis]]
+<!--SR:!2026-12-05,3,250-->
 ![[Armens arterier 1|700]]I?:: [[A. thoracoacromialis]]
 <!--SR:!2026-12-03,2,230-->
 

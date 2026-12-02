@@ -3,6 +3,7 @@
 
 ### Generalt
 - Hvad hedder concha nasalis inf på dansk?:: Den nedre muslingeben
+<!--SR:!2026-12-06,4,270-->
 
 #### Placering og orientering
 #### Form og størrelse

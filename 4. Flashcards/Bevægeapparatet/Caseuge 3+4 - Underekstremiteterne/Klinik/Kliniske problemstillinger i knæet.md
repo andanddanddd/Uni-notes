@@ -3,6 +3,7 @@
 ![[Knæluksation]]
 
 - Hvad kaldes tilstanden hvor patella ikke er fuldt forbenet?:: [[Patella bipartita]]
+<!--SR:!2026-12-05,3,250-->
 - Hvad kaldes tilstanden der skyldes gentagen træk fra quadricepssenen?:: [[Osgood schlatter disease]]
 <!--SR:!2026-12-03,3,250-->
 - Hvad kaldes tilstanden hvor knæet har et ekstra sesamknogle der giver smerter?:: [[Fabella-syndrom]]

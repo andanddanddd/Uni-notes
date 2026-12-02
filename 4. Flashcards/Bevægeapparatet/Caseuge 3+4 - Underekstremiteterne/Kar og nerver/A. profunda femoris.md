@@ -1,7 +1,7 @@
 #flashcards/5/Bevægeapparatet 
 
 - Hvor kommer a. profunda femoris fra?:: Sidegran af [[A. femoralis]]
-<!--SR:!2026-11-30,11,270-->
+<!--SR:!2027-01-12,41,290-->
 - Hvilke grene afgiver a. profunda femoris?
 ?
 - [[A. circumflexa femoris lateralis]]

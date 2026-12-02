@@ -14,6 +14,7 @@
 <!--SR:!2026-12-01,4,270-->
 
 - Hvad sker med dimensionerne af rygvirvelrne i løbet af [[Rygsøjlen]]s forløb?:: Jo længere nede en ryghvirvel er jo større er den i alle dimensioner
+<!--SR:!2026-12-06,4,270-->
 	- Hvorfor er falder størelsen af ryghvirvler ved S1? (de har steget fra S1-L5):: Vægten er overført til hoften
 <!--SR:!2026-12-01,4,270-->
 

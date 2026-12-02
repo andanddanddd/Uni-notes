@@ -11,6 +11,7 @@
 ![[Ribben 1|800]]E?:: Collum costae
 <!--SR:!2026-11-30,3,250-->
 ![[Ribben 1|800]]F?:: Tuberculum costae
+<!--SR:!2026-12-06,4,270-->
 ![[Ribben 1|800]]G?:: Fascies articularis
 ![[Ribben 1|800]]H?:: Sulcus costae
 <!--SR:!2026-11-29,3,250-->

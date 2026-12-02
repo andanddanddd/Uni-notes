@@ -8,6 +8,7 @@
 ![[Skulderled 1|600]]C?:: Bursa subdeltoidea
 <!--SR:!2026-12-13,16,290-->
 ![[Skulderled 1|600]]D?:: [[M. infraspinatus]]
+<!--SR:!2026-12-06,4,270-->
 ![[Skulderled 1|600]]E?:: [[M. teres minor]]
 <!--SR:!2027-02-03,67,310-->
 ![[Skulderled 1|600]]F?:: [[Ligamenta glenohumeralia]]

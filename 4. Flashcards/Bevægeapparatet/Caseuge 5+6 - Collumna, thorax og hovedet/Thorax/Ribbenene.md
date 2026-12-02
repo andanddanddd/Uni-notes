@@ -23,6 +23,7 @@
 - Hvilke ribben ligner hinadne og hvilke gør ikke?:: Costa II-X er de "normale", Costa I,XI og XII er "unormale"
 <!--SR:!2026-12-05,4,270-->
 - Hvilke 3 dele består et ribben overodnet af?:: Hoved, hals og skaft
+<!--SR:!2026-12-06,4,270-->
 - Hvor findes ribbenhovedet?:: Ved ledet med [[Ryghvirvler]]ne
 - Hvor er halsen på ribbenen?:: Efter hovedet, dvs tæt ved ryghvirveler
 <!--SR:!2026-12-16,14,290-->

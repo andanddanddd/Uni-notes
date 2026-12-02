@@ -3,7 +3,7 @@
 
 ### Generalt
 - Hvad kaldes patella på dansk?:: Knæskallen
-<!--SR:!2026-12-02,16,290-->
+<!--SR:!2027-02-06,66,310-->
 
 #### Placering og orientering
 #### Form og størrelse

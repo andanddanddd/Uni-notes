@@ -23,6 +23,7 @@
 
 ### Funktion
 - Hvilke bevægelser udfører m. orbicularis oculi?:: Lukker øjnene
+<!--SR:!2026-12-06,4,270-->
 
 ### Innerversion og reflekser
 - Hvilken nerve innervere m. orbicularis oculi?

@@ -16,6 +16,7 @@
 ### Knogletype
 - Hvilken knogletype er os lacrimale?
 - Er os lacrimale parret eller uparret?:: Parret
+<!--SR:!2026-12-06,4,270-->
 ### Ossifikation og heeling
 - Type af ossifikation
 - Ossifikationstidpunkt

@@ -25,7 +25,7 @@
 - Hvilken funktion har den bagerste del af m. deltoideus?:: Extension, adduction og udadrotation (af armen)
 <!--SR:!2027-01-13,58,310-->
 - Hvilken funktion har den mellemste del af m. deltoideus?:: Abduction (af armen)
-<!--SR:!2026-12-01,26,270-->
+<!--SR:!2027-03-11,99,290-->
 
 ### Innerversion og reflekser
 Myotomer (hvilket niveu af rygmarven innervere musklen, ikke det præcise men mere den reneralle altså C,T,L,S)

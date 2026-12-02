@@ -20,5 +20,6 @@
 ![[Nakkemuskler 1|700]]J?:: [[M. Semispinalis]] (cervicis)
 <!--SR:!2026-12-04,2,190-->
 ![[Nakkemuskler 1|700]]K?:: [[A. vertabralis]]
+<!--SR:!2026-12-06,4,270-->
 ![[Nakkemuskler 1|700]]L?:: Processus spinosus axis
 <!--SR:!2026-12-10,12,270-->

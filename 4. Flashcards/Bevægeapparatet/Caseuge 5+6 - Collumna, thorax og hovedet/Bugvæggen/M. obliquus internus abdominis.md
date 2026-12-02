@@ -17,12 +17,13 @@
 - Nedderste del af [[Fascia thoracolumbalis]]
 - Foreste dele af crista iliaca (se [[Os ilium]])
 - Laterale dele af [[Lig. inguinale]]
+
 #### Insertion
 - Hvor har m. obliquus int. abdominalis insertion?
 ?
 - Ribbensbrusk på cosae VIII-X (se [[Ribbenene]])
 - Aponeurose
-<!--SR:!2026-11-28,1,230-->
+<!--SR:!2026-12-04,2,230-->
 
 - Hvad bliver aponeurosen fra m. obliquus int. abdominalis?:: [[Falx inguinalis]]
 

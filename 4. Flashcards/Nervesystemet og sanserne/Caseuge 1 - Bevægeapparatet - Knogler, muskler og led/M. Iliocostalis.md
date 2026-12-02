@@ -10,6 +10,7 @@
 - Hvilken muskelgruppe tilhøre m. iliocostalis?:: [[M. Erektor spinae]] (de dybe rygmuskler)
 <!--SR:!2026-12-09,16,290-->
 - Hvor dybt ligger m. iliocostalis?:: Superficielt af de dybe rygmuskler
+<!--SR:!2026-12-06,4,270-->
 - Hvor er m. iliocostalis i forhold til de andre dele af m. erektor spinae?:: Lateralt
 <!--SR:!2026-12-09,15,290-->
 

@@ -11,9 +11,10 @@
 
 ### Forløb
 - Hvilken kulisse går m. extensor hallucis longus igennem?:: 2. kulisse (se [[Retinaculum musculorum extensorum inferius]])
-<!--SR:!2026-12-02,7,250-->
+<!--SR:!2026-12-27,25,270-->
 #### Udspring
 - Hvor udspringer m. extensor hallucis longus?:: Primært membrana interossea men lidt fra [[Fibula]]
+<!--SR:!2026-12-05,3,250-->
 #### Insertion
 - Hvor har m. extensor hallucis longus insertion?:: Phalanx distale af storetåen
 <!--SR:!2026-12-11,18,250-->

@@ -3,6 +3,7 @@
 
 ### Lokation
 - Hvilken muskelgruppe tilhøre m. scalenus med.?:: Scalendergruppen af de dybe halsmuskler
+<!--SR:!2026-12-06,4,270-->
 - Hvor dybt ligger m. scalenus med.?:: Dybt (overfladisk nedadtil)
 <!--SR:!2026-12-18,16,290-->
 

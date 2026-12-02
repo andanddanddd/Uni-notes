@@ -5,3 +5,4 @@
 - Hvor løber v. saphena magna?:: Medialsiden af tibia (superficielt)
 <!--SR:!2026-12-05,4,270-->
 - Hvor tømmer v. saphena magna sig ud i?:: [[V. femoralis]]
+<!--SR:!2026-12-06,4,270-->
