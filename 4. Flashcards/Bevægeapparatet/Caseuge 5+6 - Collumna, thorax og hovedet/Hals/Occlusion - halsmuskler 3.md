@@ -8,6 +8,7 @@
 ![[Halsmuskler 3|600]]B?:: [[M. rectus capitis anterior]]
 <!--SR:!2026-12-04,2,230-->
 ![[Halsmuskler 3|600]]D?:: [[M. longus capitis]]
+<!--SR:!2026-12-05,3,250-->
 ![[Halsmuskler 3|600]]E?:: [[M. scalenus medius]]
 <!--SR:!2026-12-05,4,270-->
 ![[Halsmuskler 3|600]]F?:: [[M. scalenus posterior]]

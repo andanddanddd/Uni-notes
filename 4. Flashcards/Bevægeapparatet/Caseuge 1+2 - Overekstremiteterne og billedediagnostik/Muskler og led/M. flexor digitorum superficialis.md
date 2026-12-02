@@ -3,6 +3,7 @@
 
 ### Lokation
 - Hvor er m. felxor digitorum superficialis overordnet?:: Underarmens foreste loge lag 2
+<!--SR:!2026-12-06,4,270-->
 - Hvor dybt ligger m. felxor digitorum superficialis?:: Temmelig superficielt (lag 2)
 <!--SR:!2026-12-23,43,290-->
 

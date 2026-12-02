@@ -30,6 +30,7 @@
 
 ### Innerversion og reflekser
 - Hvilken nerve innervere mm. lumbricales?:: De 2 radiale fra [[N. medianus]] og de 2 ulnare fra [[N. ulnaris]]
+<!--SR:!2026-12-05,3,250-->
 Myotomer (hvilket niveu af rygmarven innervere musklen, ikke det præcise men mere den reneralle altså C,T,L,S)
 Reflekser
 ### Klinik

@@ -5,6 +5,7 @@
 
 #### Placering og orientering
 - Hvilken struktur danner vomer?:: Bagerste del af næsens skillevæg
+<!--SR:!2026-12-06,4,270-->
 #### Form og størrelse
 
 ### Relationer

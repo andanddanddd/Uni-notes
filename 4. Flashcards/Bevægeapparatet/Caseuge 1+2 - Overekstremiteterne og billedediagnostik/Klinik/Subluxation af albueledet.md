@@ -1,6 +1,7 @@
 #flashcards/5/Bevægeapparatet [[Albuen]] [[Articulatio cubiti]]
 
 - Hvad sker overordnet i en subluxation af albueledet?:: [[Radius]] trækkes ud af [[Ligamentum anulare radii]]
+<!--SR:!2026-12-06,4,270-->
 - Hvilken "faldsmekanisme" fører oftest til en subluxation af albueledet?:: Træk i børns arme eller man svinger dem rundt
 <!--SR:!2026-12-04,4,270-->
 - Hvem får oftest subluxation af albueledet?:: Børn i alderen 2-4

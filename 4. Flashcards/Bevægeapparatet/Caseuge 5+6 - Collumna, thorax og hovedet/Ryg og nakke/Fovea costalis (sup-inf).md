@@ -7,4 +7,5 @@
 
 - Hvad artikulere fovea costalis sup. med?:: Ribben af samme nummer som ryghvirlen
 - Hvad articulere fovea costalis inf med?:: Ribben med nummer en højere en hvirvelnummeret
+<!--SR:!2026-12-03,1,230-->
 - 

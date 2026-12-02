@@ -5,6 +5,7 @@
 #### Placering og orientering
 #### Form og størrelse
 - Hvad kaldes delen af os zygomaticum der danner en del af [[Øjenhulen]]?:: Processus fromtalis
+<!--SR:!2026-12-06,4,270-->
 - Hvad kaldes delen af os zygomaticum der danner kindbuen?:: Processys temporalis
 <!--SR:!2026-12-05,3,250-->
 

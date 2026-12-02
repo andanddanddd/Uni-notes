@@ -1,6 +1,7 @@
 #flashcards/5/Bevægeapparatet 
 
 - Hvad hedder det nedre ankelled på latin?:: Art. subtalaris
+<!--SR:!2026-12-03,1,230-->
 - Hvordan opdeles det nedre ankelled?:: Foreste og bagerste del
 
 ### Ledtype

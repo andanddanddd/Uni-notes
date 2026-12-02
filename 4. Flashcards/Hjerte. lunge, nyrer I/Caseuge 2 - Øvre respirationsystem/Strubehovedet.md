@@ -13,6 +13,7 @@
 - Hvor ligger larynx?:: medianplanen foran 4,5,6 halshvirvel
 <!--SR:!2026-12-03,3,250-->
 - Hvor i halsen ligger larynx?:: Forest
+<!--SR:!2026-12-06,4,270-->
 
 ## Brusk [[Brusk]]
 - Hvad er cartilago arytenoidea?:: 2 trekantsformede stykker brusk som er vigtige for stemmebåndets funtion
@@ -66,6 +67,7 @@
 ![[Strubehovedet 1]]B:: Membrana thyrohyoidea
 ![[Strubehovedet 1]]C:: Conus elasticus
 ![[Strubehovedet 1]]D:: Cartilage triticea
+<!--SR:!2026-12-05,3,250-->
 ![[Strubehovedet 1]]E:: Cartilago corniculata
 ![[Strubehovedet 1]]F:: Cartilago arytenoidea
 <!--SR:!2026-12-03,3,250-->

@@ -9,6 +9,7 @@
 ![[Lårmuskler 1|600]]D?:: [[M. tensor fasciae latae]]
 <!--SR:!2026-12-11,17,250-->
 ![[Lårmuskler 1|600]]E?:: [[Tractus iliotibialis]]
+<!--SR:!2026-12-06,4,270-->
 ![[Lårmuskler 1|600]]F?:: [[M. rectus femoris]]
 <!--SR:!2027-01-08,38,250-->
 ![[Lårmuskler 1|600]]G?:: [[M. vastus lateralis]]

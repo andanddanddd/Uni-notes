@@ -7,6 +7,7 @@
 ![[Hofte anatomi 2||650]]B?:: Canalis obturatorius
 <!--SR:!2027-01-21,57,310-->
 ![[Hofte anatomi 2||650]]C?:: [[Symphysis pubica]]
+<!--SR:!2026-12-05,3,250-->
 ![[Hofte anatomi 2||650]]D?:: Foramen suprapiriforme
 <!--SR:!2026-12-03,17,250-->
 ![[Hofte anatomi 2||650]]E?:: [[M. piriformis]]

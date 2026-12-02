@@ -12,7 +12,7 @@
 ### Forløb
 #### Udspring
 - Hvor udspringer m. thyrohyoideus?:: Lateralfladen af [[Strubehovedet#Skjoldbrusken]]
-<!--SR:!2026-12-02,5,230-->
+<!--SR:!2026-12-19,17,250-->
 #### Insertion
 - Hvor har m. thyrohyoideus insertion?::
 <!--SR:!2026-12-05,12,270-->

@@ -8,6 +8,7 @@
 
 ### Ledflader
 - Hvilke 2 knogler binder art. sacroiliaca sammen?:: [[Os ilium]] med [[Os sacrum]]
+<!--SR:!2026-12-06,4,270-->
 - Hvad hedder de 2 ledflader art. sacroiliaca binder sammen?:: [[Facies auricularis]] på både os sacrum og os ilium
 <!--SR:!2026-12-03,16,290-->
 

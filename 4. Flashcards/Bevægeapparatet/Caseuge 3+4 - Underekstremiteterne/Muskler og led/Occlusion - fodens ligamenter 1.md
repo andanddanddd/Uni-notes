@@ -6,7 +6,7 @@
 ![[Fodens ligamenter 1|600]]A?:: [[Lig. tibiofibulare posterius]]
 <!--SR:!2026-12-23,23,250-->
 ![[Fodens ligamenter 1|600]]B?:: [[Lig. talofibulare posterius]]
-<!--SR:!2026-11-30,7,250-->
+<!--SR:!2026-12-28,26,270-->
 ![[Fodens ligamenter 1|600]]C?:: [[Lig. calcaneofibulare]]
 <!--SR:!2026-12-21,24,250-->
 ![[Fodens ligamenter 1|600]]D?:: [[Lig. tibiofibulare anterius]]

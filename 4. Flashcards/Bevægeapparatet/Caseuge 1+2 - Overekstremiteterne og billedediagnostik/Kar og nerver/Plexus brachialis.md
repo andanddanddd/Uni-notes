@@ -1,6 +1,7 @@
 #flashcards/5/Bevægeapparatet 
 
 - Hvilke rygmarvsniveuer giver grene til plexus brachialis?:: C5-T1
+<!--SR:!2026-12-06,4,270-->
 - Hvilken del af nerverne fra rygmarven går til plexus brachialis?:: Rami ventralis nn spinalium
 <!--SR:!2026-12-11,16,290-->
 - Hvilke spinalnerver samles til trunki i plexus brachialis?:: C5+C6 og C8+T1 (C7 fortsætter som sin egen trunki)

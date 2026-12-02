@@ -13,6 +13,7 @@
 ![[Nakkemuskler 1|700]]E?:: [[M. Longissimus]] (capitis)
 <!--SR:!2026-12-03,3,250-->
 ![[Nakkemuskler 1|700]]F?:: Processus mastoideus
+<!--SR:!2026-12-03,1,230-->
 ![[Nakkemuskler 1|700]]G?:: [[M. obliquus capitis superior]]
 <!--SR:!2026-12-03,1,230-->
 ![[Nakkemuskler 1|700]]H?:: [[M. obliquus capitis inferior]]

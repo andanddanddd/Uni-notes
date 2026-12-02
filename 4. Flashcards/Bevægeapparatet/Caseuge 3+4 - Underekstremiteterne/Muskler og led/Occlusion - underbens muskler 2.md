@@ -7,6 +7,7 @@
 ![[Underbenets muskler 2|550]]B?:: [[M. peroneus longus]]
 ![[Underbenets muskler 2|550]]C?:: [[M. peroneus brevis]]
 ![[Underbenets muskler 2|550]]D?:: [[M. soleus]]
+<!--SR:!2026-12-06,4,270-->
 ![[Underbenets muskler 2|550]]E?:: Øvre peroneeretinakel
 <!--SR:!2026-12-14,16,290-->
 ![[Underbenets muskler 2|550]]F?:: Nedre peroneretinakel

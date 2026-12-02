@@ -22,6 +22,7 @@
 
 ### Funktion
 - Hvilke bevægelser udfører m. gastrocnemius?:: Plantarflektion
+<!--SR:!2026-12-06,4,270-->
 
 ### Innerversion og reflekser
 - Hvilken nerve innervere m. gastrocnemius?

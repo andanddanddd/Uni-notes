@@ -16,6 +16,7 @@
 ![[Lårmuskler 4|600]]F?:: [[M. tensor fasciae latae]]
 <!--SR:!2026-11-29,3,250-->
 ![[Lårmuskler 4|600]]G?:: [[Tractus iliotibialis]]
+<!--SR:!2026-12-06,4,270-->
 ![[Lårmuskler 4|600]]H?:: [[M. vastus lateralis]]
 <!--SR:!2026-12-04,2,230-->
 ![[Lårmuskler 4|600]]I? (hvilket hoved?):: [[M. biciptis]] caput longum
