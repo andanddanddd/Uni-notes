@@ -1,6 +1,7 @@
 #flashcards/5/Bevægeapparatet 
 
 - Hvad er retinaculum musculorum extensorum superius overordnet?:: En forstærkning af fascia cruris
+<!--SR:!2026-12-06,4,270-->
 - Hvor er retinaculum musculorum extensorum superius overordnet?:: Distalt på underbenets knogler
 <!--SR:!2026-12-04,10,270-->
 - Hvilken funktion har retinaculum musculorum extensorum superius?:: Binde ekstensorsenerne til tibia

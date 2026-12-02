@@ -16,7 +16,7 @@
 - Hvad kaldes knuden distalt for collum radii?:: tuberositas radii
 <!--SR:!2026-12-03,24,250-->
 - Hvad hedder udspringen lateralt på den distale ekstremitet af radius?:: Processus styloideus radii
-<!--SR:!2026-12-01,15,290-->
+<!--SR:!2027-02-01,61,310-->
 - Hvad hedder ledfladen på den disteale del af radius?:: Favies articularis radii
 <!--SR:!2026-12-03,1,210-->
 

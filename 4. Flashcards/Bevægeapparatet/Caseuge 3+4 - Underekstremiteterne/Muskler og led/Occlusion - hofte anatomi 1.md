@@ -4,7 +4,7 @@
 
 
 ![[Hofte anatomi 1|700]]A?:: [[M. gluteus medius]] (facie til højre)
-<!--SR:!2026-12-01,15,290-->
+<!--SR:!2027-01-30,59,310-->
 ![[Hofte anatomi 1|700]]B?:: [[M. gluteus minimus]]
 <!--SR:!2027-01-20,56,310-->
 ![[Hofte anatomi 1|700]]C?:: [[M. piriformis]]
@@ -18,5 +18,6 @@
 ![[Hofte anatomi 1|700]]G?:: [[N. pudendus]]
 <!--SR:!2026-12-07,11,270-->
 ![[Hofte anatomi 1|700]]H?:: [[Lig. sacrotuberale]]
+<!--SR:!2026-12-06,4,270-->
 ![[Hofte anatomi 1|700]]I?:: [[M. gluteus maximus]]
 

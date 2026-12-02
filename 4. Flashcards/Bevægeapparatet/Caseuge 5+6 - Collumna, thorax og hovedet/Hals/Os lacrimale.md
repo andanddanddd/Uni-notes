@@ -3,6 +3,7 @@
 
 ### Generalt
 - Hvad hedder os lacrimale på dansk?:: Tårebenet
+<!--SR:!2026-12-05,3,250-->
 
 #### Placering og orientering
 - Hvor er os lacrimale?:: [[Øjenhulen]]s medialvæg

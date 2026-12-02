@@ -16,6 +16,7 @@
 <!--SR:!2026-12-07,5,230-->
 #### Insertion
 - Hvor har m. popliteus insertion?:: [[Tibia]]s bagflade (proximalt for [[M. soleus]] udspring)
+<!--SR:!2026-12-05,3,250-->
 
 ### Funktion
 - Hvilken funktion har m. popliteus og hvordan opnås dette?:: "låse" knæet i en udadroteret stilling, m. popliteus forløber diagonalt

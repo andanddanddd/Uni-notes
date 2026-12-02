@@ -11,6 +11,7 @@
 ?
 - Beskyttelse
 - Muliggøre undertrykket nødvendigt for vejtræknin
+<!--SR:!2026-12-06,4,270-->
 
 #### Placering og orientering
 - Hvilken del af ribbenen har et ledhoved?:: Den dorsale del

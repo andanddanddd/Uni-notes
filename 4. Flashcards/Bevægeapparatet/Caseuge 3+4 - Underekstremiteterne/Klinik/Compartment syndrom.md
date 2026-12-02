@@ -2,11 +2,13 @@
 
 - Hvad hedder compartmentsyndrom på dansk?:: Logesyndrom
 - Hvad sker overordnet i compartment syndrom?:: Trykket stiger i en loge (typisk i underbenet)
+<!--SR:!2026-12-06,4,270-->
 - Hvad sker i compartmentsyndrom der fører til smerte
 ?
 1. Veneafløbet afsnøres hvilket fører til yderligere trykudligning
 2. Nerver og blodtilløb klemmes
 3. Musklerne får ikke når oxygen og der forekommer iskæmi (meget smeretfulgt og kan give langvarrige men)
+<!--SR:!2026-12-06,4,270-->
 
 - Hvilke etiologier kan logesyndrom have?
 ?

@@ -14,6 +14,7 @@
 - Hvad sker overordnet i karpaltunnelsyndrom?:: [[N. medianus]] klemmes
 <!--SR:!2026-12-11,14,290-->
 - Hvordan behandles karpaltunnelsyndrom?:: Natlig skinne og evt opperation
+<!--SR:!2026-12-05,3,250-->
 	- Hvordan opperes for karpaltunnelsyndrom?:: [[Retinaculum flexorum]] deles op
 <!--SR:!2026-12-17,16,290-->
 - Hvilke 3 specialtest kan laves for at diagnosticere karpaltunnelsyndrom?

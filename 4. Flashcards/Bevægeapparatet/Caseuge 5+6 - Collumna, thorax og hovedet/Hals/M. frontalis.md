@@ -20,6 +20,7 @@
 
 ### Innerversion og reflekser
 - Hvilken nerve innervere m. frontalis?:: [[N. facialis]]
+<!--SR:!2026-12-06,4,270-->
 Myotomer (hvilket niveu af rygmarven innervere musklen, ikke det præcise men mere den reneralle altså C,T,L,S)
 Reflekser
 ### Klinik
