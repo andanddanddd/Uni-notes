@@ -1,7 +1,7 @@
 #flashcards/5/Bevægeapparatet 
 
 - Hvad hedder albuen på latin?:: Cubitus
-<!--SR:!2026-12-02,26,270-->
+<!--SR:!2027-03-13,101,290-->
 - Hvad hedder albueledet på latin?:: [[Articulatio cubiti]]
 <!--SR:!2027-01-07,45,290-->
 

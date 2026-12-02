@@ -7,6 +7,7 @@
 - Hvad kaldes et ribben på latin?:: Os costales
 <!--SR:!2026-12-05,4,270-->
 - Hvor mange ribben har vi?:: 12 par
+<!--SR:!2026-12-06,4,270-->
 - Hvad er ribbenenes funktion?
 ?
 - Beskyttelse

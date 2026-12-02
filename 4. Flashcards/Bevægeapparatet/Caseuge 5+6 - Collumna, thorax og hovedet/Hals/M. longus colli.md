@@ -12,6 +12,7 @@
 ### Forløb
 #### Udspring
 - Hvor udspringer m. longus coli?:: [[Hvirvellegemet]] af T3 og opefter
+<!--SR:!2026-12-05,3,250-->
 #### Insertion
 - Hvor har m. longus coli insertion?:: Tuberculum ant. atlantis (se [[Atlas]]) og [[Tværtappe]]
 <!--SR:!2026-12-04,2,230-->

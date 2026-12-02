@@ -5,6 +5,7 @@
 - Overfladiske halsmuskler
 - Dybe halsmuskler
 - Tungebensmuskler
+<!--SR:!2026-12-06,4,270-->
 
 - Hvad hedder de 2 overfladiske ghlsmuskler?
 ?

@@ -55,7 +55,7 @@
 - Hvad hedder de 2 fremspring på den distale ekstremitet af femoris?:: Condylus medialis/lateralis
 <!--SR:!2026-12-04,4,270-->
 	- Hvor er de 2 condylus sammenhængende?:: Fortil
-<!--SR:!2026-11-30,3,250-->
+<!--SR:!2026-12-10,8,250-->
 	- Hvad hedder strukturen der adskiller de 2 condylus bagtil?:: Fossa intercondylaris
 <!--SR:!2026-11-30,3,250-->
 	- Hvad hedder de 2 fremspring på condylus medialis/lateralis?:: Epicondylus medialis/lateralis

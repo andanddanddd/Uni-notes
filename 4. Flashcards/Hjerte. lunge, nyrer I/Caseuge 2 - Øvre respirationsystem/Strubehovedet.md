@@ -37,6 +37,7 @@
 - Hvor sidder ringbrusken?:: Den forbinder larynx med trachea
 <!--SR:!2026-12-05,4,270-->
 - Hvilken type brusk består ringbrusken af?:: Hyalin brusk
+<!--SR:!2026-12-03,1,230-->
 #### Strubelågsbrusken
 - Hvad hedder strubelågsbrusken på latin?:: Cartilagines epiglottica
 - Hvilken type brusk består strubelågsbrusken af?:: Elastisk brusk
@@ -56,6 +57,7 @@
 
 ## Stemmelæberne
 - Hvad hæfter stemmelæberne i?:: Tudbrusken
+<!--SR:!2026-12-06,4,270-->
 
 ## Strubehovedet 1
 ![[strubehovedet 1.png]]
@@ -74,6 +76,7 @@
 ![[strubehovedet 2.png]]
 
 ![[Strubehovedet 2]]A:: Lig. Hyoepiglotticum
+<!--SR:!2026-12-05,3,250-->
 ![[Strubehovedet 2]]B:: Membrana thyrohyoidea
 ![[Strubehovedet 2]]C:: Lig. vocale
 <!--SR:!2026-12-07,5,230-->

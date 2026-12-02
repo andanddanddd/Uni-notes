@@ -9,6 +9,7 @@
 ![[Lårmuskler 5|600]]B?:: Intersectio tendinea
 <!--SR:!2026-12-01,4,210-->
 ![[Lårmuskler 5|600]]C?:: [[M. semimembranosus]]
+<!--SR:!2026-12-06,4,270-->
 ![[Lårmuskler 5|600]]D?:: [[M. semitendinosus]]
 <!--SR:!2026-12-12,16,290-->
 ![[Lårmuskler 5|600]]E?:: [[M. gluteus medius]]

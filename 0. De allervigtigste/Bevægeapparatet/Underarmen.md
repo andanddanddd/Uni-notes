@@ -63,7 +63,7 @@
 - [[M. extensor pollicis brevis]]
 - [[M. extensor pollici longus]]
 - [[M. extensor indicis]]
-<!--SR:!2026-12-02,9,250-->
+<!--SR:!2026-12-26,24,250-->
 
 #### Occlusion
 [[Occlusion - underarm bagved superficiel]]

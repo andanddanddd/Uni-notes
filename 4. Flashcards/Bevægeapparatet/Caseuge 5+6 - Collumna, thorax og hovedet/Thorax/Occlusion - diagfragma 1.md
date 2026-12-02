@@ -14,3 +14,4 @@
 ![[Diagfragma 1|700]]F?:: Centrum tendineum
 <!--SR:!2026-12-03,3,250-->
 ![[Diagfragma 1|700]]G?:: Hiatus aorticus
+<!--SR:!2026-12-03,1,230-->

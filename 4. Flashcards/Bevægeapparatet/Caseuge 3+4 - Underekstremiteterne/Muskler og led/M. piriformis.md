@@ -8,6 +8,7 @@
 
 ### Form
 - Hvilken form har m. piriformis?:: Pæreformet
+<!--SR:!2026-12-06,4,270-->
 
 ### Udspring
 - Hvor udspringer m. piriformis?:: Forfladen af [[Os sacrum]]

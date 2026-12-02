@@ -5,4 +5,4 @@
 - Hvor starter v. basilica?:: Håndrygen
 <!--SR:!2026-12-01,4,270-->
 - Hvor tømmer v. basilica ud i?:: [[V. brachialis]]
-<!--SR:!2026-12-01,8,250-->
+<!--SR:!2026-12-31,29,270-->

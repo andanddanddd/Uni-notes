@@ -3,7 +3,7 @@
 ![[hofteledet 2.png]]
 
 ![[Hofteledet 2|600]]A?:: [[Ligamentum capitis femoris]]
-<!--SR:!2026-11-27,4,270-->
+<!--SR:!2026-12-16,14,290-->
 ![[Hofteledet 2|600]]B?:: Pulvinar acetabuli
 <!--SR:!2026-11-28,1,230-->
 ![[Hofteledet 2|600]]C?:: [[Ligamentum transversus acetabuli]]

@@ -15,6 +15,7 @@
 <!--SR:!2026-12-04,11,270-->
 #### Insertion
 - Hvor har m. semitendinosus insertion?:: Pes anserinus (distalt for [[M. gracilis]]) (se [[Tibia]])
+<!--SR:!2026-12-05,3,250-->
 
 ### Funktion
 - Hvilke bevægelser udfører m. semitendinosus??

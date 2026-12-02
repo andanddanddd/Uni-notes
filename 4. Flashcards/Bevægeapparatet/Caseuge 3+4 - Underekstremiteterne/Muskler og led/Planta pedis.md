@@ -22,7 +22,7 @@
 - [[M. abductor hallucis]]
 - [[M. flexor hallucis brevis]]
 - [[M. adductor hallucis]]
-<!--SR:!2026-11-30,11,270-->
+<!--SR:!2027-01-11,40,290-->
 
 - Hvilke muskler findes i lilletåens muskelloge?
 ?

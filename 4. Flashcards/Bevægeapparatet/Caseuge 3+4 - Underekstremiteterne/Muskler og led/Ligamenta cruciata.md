@@ -12,4 +12,4 @@
 <!--SR:!2026-12-06,4,270-->
 
 - Hvad sker der hvis et korsbånd rives over?:: Knæet kan forskydes frem og tilbage (skuffesymptom)
-<!--SR:!2026-11-30,3,250-->
+<!--SR:!2026-12-13,11,270-->

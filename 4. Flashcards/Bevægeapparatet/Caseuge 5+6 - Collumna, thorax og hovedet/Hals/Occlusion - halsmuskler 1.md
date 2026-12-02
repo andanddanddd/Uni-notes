@@ -11,6 +11,7 @@
 ![[Halsmuskler 1|800]]F?:: [[M. digastricus]] (venter ant.)
 <!--SR:!2026-12-06,4,270-->
 ![[Halsmuskler 1|800]]G?:: [[Os hyoideum]]
+<!--SR:!2026-12-06,4,270-->
 ![[Halsmuskler 1|800]]H?:: [[M. omohyoideus]] (venter sup.)
 <!--SR:!2026-12-13,11,270-->
 ![[Halsmuskler 1|800]]I?:: [[M. sternocleidomasteoideus]]

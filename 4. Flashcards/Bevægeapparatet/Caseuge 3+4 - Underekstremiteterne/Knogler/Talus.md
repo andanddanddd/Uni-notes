@@ -7,7 +7,7 @@
 
 #### Placering og orientering
 - Hvor er talus overordnet?:: Fodroden
-<!--SR:!2026-12-02,16,290-->
+<!--SR:!2027-02-07,67,310-->
 - Hvor i fodroden er talus?:: Proximal række over [[Calcaneus]]
 <!--SR:!2027-02-02,67,310-->
 - Hvilken underbensknogle tilhører talus?:: [[Tibia]]

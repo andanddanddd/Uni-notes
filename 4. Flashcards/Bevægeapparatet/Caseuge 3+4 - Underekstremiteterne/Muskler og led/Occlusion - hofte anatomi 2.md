@@ -10,6 +10,7 @@
 ![[Hofte anatomi 2||650]]D?:: Foramen suprapiriforme
 <!--SR:!2026-12-03,17,250-->
 ![[Hofte anatomi 2||650]]E?:: [[M. piriformis]]
+<!--SR:!2026-12-06,4,270-->
 ![[Hofte anatomi 2||650]]F?:: Foramen inrapirifprme
 <!--SR:!2026-12-09,15,290-->
 ![[Hofte anatomi 2||650]]G?:: [[Lig. sacrospinale]]

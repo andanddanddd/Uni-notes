@@ -17,6 +17,7 @@
 
 ### Insertion
 - Hvor har m. gluteus medius insertion?:: Trochanter major (se [[Femoris]])
+<!--SR:!2026-12-06,4,270-->
 
 ### Funktion
 - Hvad er m. gluteus medius primære funktion?:: Bækkenkipning (holde bækkenet vandret ved stand)

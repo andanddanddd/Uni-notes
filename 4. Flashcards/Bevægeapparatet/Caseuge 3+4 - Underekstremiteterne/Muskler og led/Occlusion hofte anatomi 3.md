@@ -7,3 +7,4 @@
 ![[Hofte anatomi 3]]B?:: [[M. tensor fasciae latae]]
 <!--SR:!2026-12-22,26,270-->
 ![[Hofte anatomi 3]]C?:: [[Tractus iliotibialis]]
+<!--SR:!2026-12-06,4,270-->

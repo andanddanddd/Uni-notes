@@ -20,10 +20,11 @@
 
 ### Funktion
 - Hvilke bevægelser udfører m. opponens pollicis?:: Opposition af tommelfingeren (rotation + adduction agtigt)
+<!--SR:!2026-12-06,4,270-->
 
 ### Innerversion og reflekser'
 - Hvilken nerve innervere m. opponens pollicis?:: [[N. medianus]]
-<!--SR:!2026-12-02,16,290-->
+<!--SR:!2027-02-06,66,310-->
 
 Myotomer (hvilket niveu af rygmarven innervere musklen, ikke det præcise men mere den reneralle altså C,T,L,S)
 Reflekser

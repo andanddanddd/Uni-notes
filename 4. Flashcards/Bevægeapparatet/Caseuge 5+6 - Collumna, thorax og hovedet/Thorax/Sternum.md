@@ -14,6 +14,7 @@
 - Hvad kaldes den øverte del af sternum?:: Manubrium
 <!--SR:!2026-12-01,4,270-->
 	- Hvor er manubrium sterni bredest?:: Opadtil
+<!--SR:!2026-12-06,4,270-->
 	- Hvorfor er manubium sterni kraftig?:: Den skal tage imod "stød" fra skulderbæltet og dermed armen
 <!--SR:!2026-12-05,3,250-->
 	- Hvad hedder ledfladen på sternum?:: [[Incisura clavicularis]]
@@ -57,6 +58,7 @@
 - Type af ossifikation
 - Ossifikationstidpunkt
 - Hvor mange kerner ossificeres sternum udfra?:: 6 (en i manubrium og proccessus xipoideus og 1 i hver del af corpus sterni)
+<!--SR:!2026-12-06,4,270-->
 ### Inspektion og palpation
 ### Klinik
 

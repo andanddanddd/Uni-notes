@@ -3,6 +3,7 @@
 ![[Pasted image 20261112113831.png]]
 
 ![[Pasted image 20261112113841.png]]1?:: M. infraspinatus
+<!--SR:!2026-12-06,4,270-->
 ![[Pasted image 20261112113841.png]]2?:: M. teres minor
 <!--SR:!2026-12-17,15,290-->
 ![[Pasted image 20261112113841.png]]3?:: M. teres major
