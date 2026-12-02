@@ -5,6 +5,7 @@
 - Hvad hedder fascien der adskiller ryggens dybe og superficielle rygmuskler?:: [[Fascia thoracolumbalis]]
 <!--SR:!2026-12-05,4,270-->
 - Hvad er særligt ved bevægesle af rygraden?:: Det er primært styret af at kontrolere tyngdekraften, dvs styret af excentriske bevægelser
+<!--SR:!2026-12-06,4,270-->
 
 - Hvad hedder de 6 dybe rygmuskler?
 ?

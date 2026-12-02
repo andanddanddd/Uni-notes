@@ -6,6 +6,7 @@
 ![[Knæled 1|600]]A?:: Lig. cuciatum ant.
 <!--SR:!2026-12-05,3,250-->
 ![[Knæled 1|600]]B?:: Lig cruciatum post
+<!--SR:!2026-12-06,4,270-->
 ![[Knæled 1|600]]C?:: Recessus suprapatellaris
 <!--SR:!2026-12-05,8,230-->
 ![[Knæled 1|600]]D?:: Quadricepssene

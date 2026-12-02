@@ -10,6 +10,7 @@
 - Hvad er larynx skelet bygget af?:: Brusk
 ## Placering
 - Hvor lang er larynx?:: 4-5 cm
+<!--SR:!2026-12-05,3,250-->
 - Hvor ligger larynx?:: medianplanen foran 4,5,6 halshvirvel
 <!--SR:!2026-12-03,3,250-->
 - Hvor i halsen ligger larynx?:: Forest
@@ -42,6 +43,7 @@
 #### Strubelågsbrusken
 - Hvad hedder strubelågsbrusken på latin?:: Cartilagines epiglottica
 - Hvilken type brusk består strubelågsbrusken af?:: Elastisk brusk
+<!--SR:!2026-12-06,4,270-->
 
 #### Tudbrusken
 - Hvad hedder tudbrusken på latin?:: Cartilagines arytenoideae
@@ -65,7 +67,9 @@
 ![[Strubehovedet 1]]A:: Cornu majus ossis hyoidei
 <!--SR:!2026-12-05,3,250-->
 ![[Strubehovedet 1]]B:: Membrana thyrohyoidea
+<!--SR:!2026-12-06,4,270-->
 ![[Strubehovedet 1]]C:: Conus elasticus
+<!--SR:!2026-12-06,4,270-->
 ![[Strubehovedet 1]]D:: Cartilage triticea
 <!--SR:!2026-12-05,3,250-->
 ![[Strubehovedet 1]]E:: Cartilago corniculata

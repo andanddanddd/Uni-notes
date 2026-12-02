@@ -11,5 +11,6 @@
 - Hvad menes med smertebue?:: At der er et stykke bevægelse der gør ondt omgivet at bevægelser der ikke gør ondt, eks smerte ved 60-120 grader men smertefri ved 0-60+120-180
 <!--SR:!2026-12-14,16,290-->
 - Hvad tyder en smertebue ved abduction på 60-120 grader på og hvorfor?:: Skade på bursa eller omkringliggende bindevæv, ved denne bue er tuberculum major inde i den ydre ledskål
+<!--SR:!2026-12-06,4,270-->
 - Hvilken struktur er særligt tydlig ved en skulderluxation?:: Acromion
 <!--SR:!2026-12-14,16,290-->

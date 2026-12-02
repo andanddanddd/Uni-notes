@@ -8,6 +8,7 @@
 ![[Armens vener 1|600]]B?:: [[V. brachialis]]
 <!--SR:!2026-12-15,14,290-->
 ![[Armens vener 1|600]]C?:: [[V. mediane cubiti]]
+<!--SR:!2026-12-06,4,270-->
 ![[Armens vener 1|600]]E?:: [[V. basilica]]
 <!--SR:!2026-12-06,12,270-->
 ![[Armens vener 1|600]]F?:: Rete venosum dorsale manus

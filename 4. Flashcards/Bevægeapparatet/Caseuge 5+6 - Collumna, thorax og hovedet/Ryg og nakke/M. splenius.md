@@ -4,6 +4,7 @@
 ### Lokation
 - Hvilken muskelgruppe tilhøre m. splenius?
 - Hvor dybt ligger m. splenius?:: Temmelig overfladisk
+<!--SR:!2026-12-06,4,270-->
 
 ### Form
 - Hvilken form har m. splenius?

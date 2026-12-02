@@ -27,6 +27,7 @@
 - Hvilke bevægelser udfører m. transversus abdominalis?:: Exspiration
 <!--SR:!2026-12-17,16,290-->
 - Hvorfor har m. transversus abdominalis stor betydning for stabiliteten af collumna?:: Den påvriker inrtaabdominalt tryk
+<!--SR:!2026-12-06,4,270-->
 
 ### Innerversion og reflekser
 - Hvilken nerve innervere m. transversus abdominalis?

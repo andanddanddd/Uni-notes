@@ -8,6 +8,7 @@
 ![[Fodens muskler 4|600]]B?:: [[M. flexor digiti minimi brevis]]
 <!--SR:!2026-12-09,7,250-->
 ![[Fodens muskler 4|600]]C?:: [[Lig. plantare breve]]
+<!--SR:!2026-12-06,4,270-->
 ![[Fodens muskler 4|600]]D?:: [[Lig. plantare longum]]
 <!--SR:!2027-01-06,35,270-->
 ![[Fodens muskler 4|600]]E?:: [[M. flexor hallucis brevis]]
