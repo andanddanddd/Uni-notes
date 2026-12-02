@@ -14,6 +14,7 @@
 <!--SR:!2026-12-03,3,250-->
 ![[Nakkemuskler 1|700]]F?:: Processus mastoideus
 ![[Nakkemuskler 1|700]]G?:: [[M. obliquus capitis superior]]
+<!--SR:!2026-12-03,1,230-->
 ![[Nakkemuskler 1|700]]H?:: [[M. obliquus capitis inferior]]
 ![[Nakkemuskler 1|700]]I?:: [[N. occipitalis major]]
 <!--SR:!2026-12-12,15,290-->

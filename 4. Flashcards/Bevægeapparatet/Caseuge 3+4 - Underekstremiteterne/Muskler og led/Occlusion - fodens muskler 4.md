@@ -13,3 +13,4 @@
 ![[Fodens muskler 4|600]]E?:: [[M. flexor hallucis brevis]]
 <!--SR:!2026-12-07,12,270-->
 ![[Fodens muskler 4|600]]F?:: [[M. adductor hallucis]] (caput obliquum)
+<!--SR:!2026-12-05,3,250-->

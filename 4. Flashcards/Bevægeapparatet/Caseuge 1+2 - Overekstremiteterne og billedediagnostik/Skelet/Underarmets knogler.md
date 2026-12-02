@@ -29,7 +29,7 @@
 ![[Underarmsknogler anatomi 2|600]]A?:: Olecranon
 <!--SR:!2026-12-16,37,290-->
 ![[Underarmsknogler anatomi 2|600]]B?:: Caput ulnae
-<!--SR:!2026-11-30,26,270-->
+<!--SR:!2027-03-12,100,290-->
 ![[Underarmsknogler anatomi 2|600]]C?:: Processus styloideus ulnae
 <!--SR:!2026-12-25,30,230-->
 ![[Underarmsknogler anatomi 2|600]]D?:: Crista musculi supinatoris

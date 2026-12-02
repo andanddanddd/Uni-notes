@@ -7,6 +7,7 @@
 
 #### Placering og orientering
 - Hvor er sternum overordnet?:: Brystkassens forvæg
+<!--SR:!2026-12-06,4,270-->
 #### Form og størrelse
 - Hvilken ende af sternum er tykkest?:: Den kranielle
 <!--SR:!2026-12-04,2,230-->

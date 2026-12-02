@@ -25,7 +25,7 @@
 
 ### Funktion
 - Hvilken funktion har mm. lumbricales?:: Registrere proprioception særligt af de 2 yderste led
-<!--SR:!2026-11-29,3,250-->
+<!--SR:!2026-12-10,8,250-->
 - Hvilke bevægelser udfører mm. lumbricales?
 
 ### Innerversion og reflekser

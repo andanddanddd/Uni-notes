@@ -61,7 +61,7 @@
 	- Hvad hedder de 2 fremspring på condylus medialis/lateralis?:: Epicondylus medialis/lateralis
 <!--SR:!2027-02-03,67,310-->
 - Hvad kaldes ledfladen på den distale ekstremitet af femoris?:: [[Facies patellaris]]
-<!--SR:!2026-11-29,12,270-->
+<!--SR:!2027-01-16,45,290-->
 
 ### Relationer
 #### Led

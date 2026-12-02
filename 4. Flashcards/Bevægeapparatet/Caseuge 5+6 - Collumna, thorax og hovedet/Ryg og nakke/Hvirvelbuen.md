@@ -3,6 +3,7 @@
 - Hvad hedder hvirvelbuen på latin?:: Arcus vertebrae
 <!--SR:!2026-12-17,16,290-->
 - Hvad hedder delen af hvirvelbuen der sidder sammen med [[Hvirvellegemet]]?:: Pedunculus arcus vertebrales
+<!--SR:!2026-12-06,4,270-->
 - Hvad hedder den bagertse del ag hvirvelbuen der forbinder de 2 pedunckler?:: Lamina arcus vertebralis
 - Hvad hedder de 3 tappe der afgår fra hvirvelbuen?
 ?

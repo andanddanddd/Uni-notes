@@ -13,7 +13,7 @@
 ### Forløb
 #### Udspring
 - Hvor udspringer m. popliteus?:: Condylus lateralis af [[Femoris]]
-<!--SR:!2026-11-30,2,230-->
+<!--SR:!2026-12-07,5,230-->
 #### Insertion
 - Hvor har m. popliteus insertion?:: [[Tibia]]s bagflade (proximalt for [[M. soleus]] udspring)
 

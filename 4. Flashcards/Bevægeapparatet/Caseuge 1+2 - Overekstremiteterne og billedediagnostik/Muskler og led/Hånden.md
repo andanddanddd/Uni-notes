@@ -18,6 +18,7 @@
 - Hypothenar (ved lillefingeren)
 - Palma manus/den centrale loge (mellem tommel og lillefingeren)
 - I spatia interossa (dorsalsiden af hånden)
+<!--SR:!2026-12-06,4,270-->
 
 - Hvad hedder de 4 muskler i tommelfingerbaldens muskelgruppe?
 ?
