@@ -7,7 +7,7 @@
 - [[Tværsnitsstudier]]
 - [[Kohortestudier]]
 - [[Case-kontrol studier]]
-- [[Case-serier]]
+- [[Case-serier og case-rapporter]]
 - [[Økologiske studier]]
 
 ![[Pasted image 20261202135923.png]]

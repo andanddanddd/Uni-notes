@@ -10,3 +10,5 @@
 ![[Konstateringsbias]]
 
 ![[Spørgeskemabias]]
+
+![[Confounding]]

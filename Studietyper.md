@@ -14,7 +14,7 @@
 3. [[Kohortestudier]]'
 4. [[Case-kontrol studier]]
 5. [[Tværsnitsstudier]]
-6. [[Case-serier]] og case-rapporter
+6. [[Case-serier og case-rapporter]] og case-rapporter
 7. Ekspertvurderinger, konsensus og klinikeres egne erfahringer
 
 ![[Pasted image 20261201141838.png]]
