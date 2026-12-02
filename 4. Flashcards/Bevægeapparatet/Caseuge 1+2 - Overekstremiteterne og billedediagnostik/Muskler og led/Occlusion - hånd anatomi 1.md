@@ -6,7 +6,7 @@
 ![[Hånd anatomi 1]]A?:: [[Lig. metacarpale transversum superficiale]]
 <!--SR:!2026-12-04,11,270-->
 ![[Hånd anatomi 1]]B?:: Chiasma tendineum
-<!--SR:!2026-12-02,9,250-->
+<!--SR:!2026-12-26,24,250-->
 ![[Hånd anatomi 1]]C?:: [[M. flexor digitorum superficialis]] (sene)
 <!--SR:!2027-01-01,43,290-->
 ![[Hånd anatomi 1]]D?:: Lig. palmare

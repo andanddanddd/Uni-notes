@@ -22,7 +22,7 @@
 - Hofteekstension
 - Knæfleksion
 - Indadrotation af underben ved bøjet knæ
-<!--SR:!2026-12-02,9,250-->
+<!--SR:!2026-12-26,24,250-->
 
 ### Innerversion og reflekser
 - Hvilken nerve innervere m. semitendinosus?

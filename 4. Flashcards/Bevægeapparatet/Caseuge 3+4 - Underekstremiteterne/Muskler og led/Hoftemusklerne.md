@@ -10,7 +10,7 @@
 - [[M. gluteus medius]]
 - [[M. gluteus minimus]]
 - [[M. tensor fasciae latae]]
-<!--SR:!2026-11-30,14,290-->
+<!--SR:!2027-01-29,58,310-->
 
 - Hvad hedder hofteledets 5 små udadrotatorer?
 ?

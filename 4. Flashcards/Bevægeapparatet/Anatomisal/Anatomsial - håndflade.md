@@ -9,7 +9,7 @@
 ![[Pasted image 20261111100250.png]]4?:: Ossa metacarpi [metacarpalia]
 ![[Pasted image 20261111100250.png]]5?:: Retinaculum mm. flexorum
 ![[Pasted image 20261111100250.png]]6?:: Tuberculum os trapezii
-<!--SR:!2026-12-01,4,210-->
+<!--SR:!2026-12-11,9,210-->
 ![[Pasted image 20261111100250.png]]7?:: Os pisiforme
 <!--SR:!2026-12-13,16,290-->
 ![[Pasted image 20261111100250.png]]8?:: Phalanges proximales

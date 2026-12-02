@@ -14,7 +14,7 @@
 - Hvor udspringer m. adductor longus?:: [[Os pubis]] lig eunder tuberculum pubicum
 #### Insertion
 - Hvor har m. adductor longus insertion?:: Linea asperas mediale læbe (se [[Femoris]])
-<!--SR:!2026-11-29,12,270-->
+<!--SR:!2027-01-15,44,290-->
 
 ### Funktion
 - Hvilke bevægelser udfører m. adductor longus?:: Adduction af hoften

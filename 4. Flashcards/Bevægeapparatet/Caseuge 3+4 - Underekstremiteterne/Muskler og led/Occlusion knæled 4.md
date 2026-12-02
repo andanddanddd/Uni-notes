@@ -8,7 +8,7 @@
 ![[Knæled 4|600]]C?:: Lig cruciatum post.
 <!--SR:!2026-12-10,16,290-->
 ![[Knæled 4|600]]D?:: Lig. cruciatum ant.
-<!--SR:!2026-11-29,10,270-->
+<!--SR:!2027-01-08,37,290-->
 ![[Knæled 4|600]]E?:: [[Lig. meniscofemorale posterius]]
 <!--SR:!2026-12-23,26,270-->
 ![[Knæled 4|600]]F?:: [[Lig. collaterale fibulare]]
