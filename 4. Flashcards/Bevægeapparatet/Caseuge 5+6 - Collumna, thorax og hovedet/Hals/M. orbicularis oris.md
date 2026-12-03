@@ -17,6 +17,7 @@
 
 ### Funktion
 - Hvilke bevægelser udfører m. orbicularis oris?:: Lukker og former læberne (trutmund)
+<!--SR:!2026-12-07,4,270-->
 
 ### Innerversion og reflekser
 - Hvilken nerve innervere m. orbicularis oris?

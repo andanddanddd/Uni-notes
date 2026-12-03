@@ -15,6 +15,7 @@
 <!--SR:!2027-02-08,67,310-->
 #### Udspring
 - Hvor udspringer m. extensor digitorum brevis?:: Lateralt på [[Calcaneus]] dorsalflade
+<!--SR:!2026-12-06,3,250-->
 #### Insertion
 - Hvor har m. extensor digitorum brevis insertion?:: De 4 mediale tær (phanlanx mediale på 3/4 og phalanx proximale på storetåen)
 <!--SR:!2027-01-03,31,270-->

@@ -20,6 +20,7 @@
 
 ### Funktion
 - Hvilke bevægelser udfører m. piriformis?:: Udadrotation
+<!--SR:!2026-12-06,3,250-->
 
 ### Innerversion og reflekser
 - Hvilken nerve innervere m. piriformis?
