@@ -44,6 +44,7 @@
 ?
 - Løfte skulderen
 - Adduction af skulderen
+<!--SR:!2026-12-06,3,250-->
 
 ### Innerversion og reflekser
 - Hvilken nerve innervere m. trapezius?:: [[N. accesorius]]

@@ -16,6 +16,7 @@
 - Hvad er de 2 typer af stabiliserende ligamenter i knæet?:: Kolaterale ligamenter og intraarticulære ligamenter
 <!--SR:!2026-12-12,15,290-->
 - Hvad kaldes de intraarticulære ligamenter i knæet?:: Korsbånd
+<!--SR:!2026-12-07,4,270-->
 - Hvad hedder korsbåndene på latin?:: [[Ligamenta cruciata]]
 - Hvad hedder ligamenterne på siderne af knæet?:: [[Lig. collaterale fibulare]] og [[Lig. collaterlae tibiale]]
 <!--SR:!2027-02-06,65,310-->

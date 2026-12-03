@@ -9,5 +9,6 @@
 - Hvilken sensorisk funktion har n. ulnaris?:: Ulnare dele af hånden
 <!--SR:!2026-12-05,3,250-->
 - Hvordan præsentere en patient med skade på n. ulnaris sig typisk?:: Klohånd og svært ved at sprede fingerne
+<!--SR:!2026-12-07,4,270-->
 - Hvilke fingre er n. ulnaris ansvarlige for at flektere?:: 4+5
 <!--SR:!2026-12-19,16,290-->

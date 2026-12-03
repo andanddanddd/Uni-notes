@@ -31,8 +31,9 @@
 - Hvad hedder skjoldbrusken på latin?:: Cartilago thyroidea
 - Hvad kaldes skjoldbrusken i daglig tale?:: Adamsæblet
 - Hvilken funktion her skjoldbrusken?:: Beskytter strubehovedet og stemmebåndene.
-<!--SR:!2026-12-03,3,250-->
-- Hvilken type brusk består skjoldbrusken af?:: Hyalin brusk 
+<!--SR:!2026-12-15,12,270-->
+- Hvilken type brusk består skjoldbrusken af?:: Hyalin brusk
+<!--SR:!2026-12-07,4,270-->
 #### Ringbrusken
 - Hvad hedder ringbrusken på latin?:: Cartilago cricoidea
 <!--SR:!2026-12-18,16,290-->
@@ -84,6 +85,7 @@
 ![[Strubehovedet 2]]A:: Lig. Hyoepiglotticum
 <!--SR:!2026-12-05,3,250-->
 ![[Strubehovedet 2]]B:: Membrana thyrohyoidea
+<!--SR:!2026-12-04,1,230-->
 ![[Strubehovedet 2]]C:: Lig. vocale
 <!--SR:!2026-12-07,5,230-->
 ![[Strubehovedet 2]]D:: Conus elasticus

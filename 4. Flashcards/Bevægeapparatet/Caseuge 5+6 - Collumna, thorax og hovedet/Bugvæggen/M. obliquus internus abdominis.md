@@ -3,6 +3,7 @@
 
 ### Lokation
 - Hvilken muskelgruppe tilhøre m. obliquus int. abdominalis?:: Bugmusklerne
+<!--SR:!2026-12-07,4,270-->
 - Hvor dybt ligger m. obliquus int. abdominalis?:: Midten af de 3 laterale muskler
 
 ### Form

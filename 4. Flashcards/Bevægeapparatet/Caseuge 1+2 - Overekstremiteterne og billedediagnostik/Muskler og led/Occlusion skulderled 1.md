@@ -3,7 +3,7 @@
 ![[skulderled 1.png|627]]
 
 ![[Skulderled 1|600]] A?:: Acromion
-<!--SR:!2026-12-03,16,290-->
+<!--SR:!2027-02-08,67,310-->
 ![[Skulderled 1|600]]B?:: [[M. supraspinatus]]
 ![[Skulderled 1|600]]C?:: Bursa subdeltoidea
 <!--SR:!2026-12-13,16,290-->

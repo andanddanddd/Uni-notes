@@ -20,7 +20,8 @@
 ### Funktion
 - Hvilke bevægelser udfører m. digastricus ved fikseret kæbe?:: Trækker tungebenet opad
 <!--SR:!2026-12-09,7,250-->
-- Hvilke bevægelser udfører m. digastricus ved fikseret tungeben?:: Trækker underkææben nedad-bagud 
+- Hvilke bevægelser udfører m. digastricus ved fikseret tungeben?:: Trækker underkææben nedad-bagud
+<!--SR:!2026-12-07,4,270-->
 
 ### Innerversion og reflekser
 - Hvilken nerve innervere m. digastricus, venter post.?:: [[N. facialis]]

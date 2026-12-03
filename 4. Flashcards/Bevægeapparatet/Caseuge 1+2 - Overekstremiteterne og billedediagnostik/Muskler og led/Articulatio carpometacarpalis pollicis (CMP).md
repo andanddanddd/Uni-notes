@@ -15,6 +15,7 @@
 - Hvilke bevægelser kan CMP lave?:: Ekstension-fleksion, adducktion-abduction og opposition (combination af de 2 andre)
 <!--SR:!2027-01-22,63,310-->
 - Hvad menes med fleksiom-ekstension af tommelfingeren?:: Bevægelse i modsatte plan af neglen
+<!--SR:!2026-12-07,4,270-->
 
 ### Klinik
 

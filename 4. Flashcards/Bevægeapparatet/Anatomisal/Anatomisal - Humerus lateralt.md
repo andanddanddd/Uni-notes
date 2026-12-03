@@ -3,6 +3,7 @@
 ![[Pasted image 20261111102928.png]]
 
 ![[Pasted image 20261111102941.png]]1?:: Epicondylus medialis
+<!--SR:!2026-12-07,4,270-->
 ![[Pasted image 20261111102941.png]]2?:: Olecranon
 <!--SR:!2026-12-06,4,270-->
 ![[Pasted image 20261111102941.png]]3?:: Trochlea humeri

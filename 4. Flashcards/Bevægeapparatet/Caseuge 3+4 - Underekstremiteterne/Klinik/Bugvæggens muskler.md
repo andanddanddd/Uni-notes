@@ -13,3 +13,4 @@
 - [[M. rectus abdominis]]
 - [[M. pyramidalis]]
 - [[M. quadratus lumborium]]
+<!--SR:!2026-12-06,3,250-->

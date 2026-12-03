@@ -15,6 +15,7 @@
 ![[Pasted image 20261111094249.png]]7?:: [[Fibula]]
 <!--SR:!2026-12-11,16,290-->
 ![[Pasted image 20261111094249.png]]8?:: Membrana interossea cruris
+<!--SR:!2026-12-07,4,270-->
 ![[Pasted image 20261111094249.png]]9?:: Epicondylus medialis
 <!--SR:!2026-12-28,28,270-->
 ![[Pasted image 20261111094249.png]]10?:: Condulys medialis femoris

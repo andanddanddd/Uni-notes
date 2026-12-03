@@ -11,6 +11,7 @@
 ?
 - [[Platysma]]
 - [[M. sternocleidomasteoideus]]
+<!--SR:!2026-12-07,4,270-->
 
 - Hvad hedder de 4 suprahyoide tungebensmuskler?
 ?
@@ -26,6 +27,7 @@
 - [[M. omohyoideus]]
 - [[M. thyrohyoideus]]
 - [[M. sternothyroideus]]
+<!--SR:!2026-12-04,1,230-->
 
 - Hvad hedder de 4 dybe prævertebrale halsmuskler?
 ?

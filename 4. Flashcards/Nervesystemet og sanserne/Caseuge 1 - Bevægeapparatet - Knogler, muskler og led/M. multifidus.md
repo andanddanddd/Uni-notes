@@ -5,6 +5,7 @@
 <!--SR:!2026-12-04,11,270-->
 ### Lokation
 - Hvilken muskelgruppe tilhøre m. multifidus?:: [[Mm. Transversospinalis]] (dybe rygmuskler)
+<!--SR:!2026-12-07,4,270-->
 - Hvor dybt ligger m. multifidus?:: Dybt
 <!--SR:!2026-12-08,11,270-->
 

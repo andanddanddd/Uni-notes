@@ -32,6 +32,7 @@
 - Hvilke bevægelser kan det øvre ankelled lave?:: Fleksion-ekstension (dorsalfelktion-plantarfleksion)
 <!--SR:!2026-12-10,16,290-->
 - Hvordan sikres at ddet øvre ankelled agere hængselsled?:: Føringskam (tibia) og føringsfure (talus)
+<!--SR:!2026-12-04,1,230-->
 
 ### Klinik
 

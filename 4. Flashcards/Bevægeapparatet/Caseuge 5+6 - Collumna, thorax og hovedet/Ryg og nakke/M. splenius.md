@@ -15,6 +15,7 @@
 ?
 - Nederste halvdel af lig. nuchae
 - [[Torntappe]] af T1-T6
+<!--SR:!2026-12-04,1,230-->
 
 #### Insertion
 - Hvor har m. splenius capitis insertion?

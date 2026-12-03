@@ -12,6 +12,7 @@
 <!--SR:!2026-12-14,16,290-->
 ![[Underbenets muskler 2|550]]F?:: Nedre peroneretinakel
 ![[Underbenets muskler 2|550]]G?:: [[M. tibialis anterior]]
+<!--SR:!2026-12-04,1,230-->
 ![[Underbenets muskler 2|550]]H?:: [[M. extensor digitorum longus]]
 <!--SR:!2026-12-15,12,270-->
 ![[Underbenets muskler 2|550]]I?:: Øvre extensorretinakkel

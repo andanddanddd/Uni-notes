@@ -3,6 +3,7 @@
 
 ### Lokation
 - Hvilken muskelgruppe tilhøre m. longus coli?:: Prævertebrale dybe halsmuskler
+<!--SR:!2026-12-06,3,250-->
 - Hvor dybt ligger m. longus coli?:: Dybt
 <!--SR:!2026-12-14,16,290-->
 

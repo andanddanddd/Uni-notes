@@ -4,6 +4,7 @@
 
 
 ![[RIbbensmuskler 1|700]]A?:: [[M. intercostales externus]]
+<!--SR:!2026-12-07,4,270-->
 ![[RIbbensmuskler 1|700]]B?:: [[M. intercostalis internus]]
 <!--SR:!2026-12-18,16,290-->
 ![[RIbbensmuskler 1|700]]C?:: [[M. intercostalis intimus]]
