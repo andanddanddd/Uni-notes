@@ -2,6 +2,7 @@
 
 
 - Hvad kaldes det øvre ankelled på latin?:: Art. talocruraris
+<!--SR:!2026-12-04,1,230-->
 ### Ledtype
 - Hvilken ledtype er det øvre ankelled?:: Hængselsled (sammensat)
 <!--SR:!2026-12-12,16,290-->

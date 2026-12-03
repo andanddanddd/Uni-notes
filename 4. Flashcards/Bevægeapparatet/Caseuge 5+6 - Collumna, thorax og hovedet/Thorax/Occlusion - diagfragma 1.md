@@ -10,6 +10,7 @@
 ![[Diagfragma 1|700]]C?:: Pars sternalis
 <!--SR:!2026-12-06,4,270-->
 ![[Diagfragma 1|700]]D?:: Foramen venae cavae inf.
+<!--SR:!2026-12-07,4,270-->
 ![[Diagfragma 1|700]]E?:: Pars costalis
 <!--SR:!2026-12-19,16,290-->
 ![[Diagfragma 1|700]]F?:: Centrum tendineum

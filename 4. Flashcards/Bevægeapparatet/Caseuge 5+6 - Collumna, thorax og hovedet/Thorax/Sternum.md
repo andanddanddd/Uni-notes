@@ -12,7 +12,7 @@
 - Hvilken ende af sternum er tykkest?:: Den kranielle
 <!--SR:!2026-12-04,2,230-->
 - Hvad kaldes den øverte del af sternum?:: Manubrium
-<!--SR:!2026-12-01,4,270-->
+<!--SR:!2026-12-18,15,290-->
 	- Hvor er manubrium sterni bredest?:: Opadtil
 <!--SR:!2026-12-06,4,270-->
 	- Hvorfor er manubium sterni kraftig?:: Den skal tage imod "stød" fra skulderbæltet og dermed armen

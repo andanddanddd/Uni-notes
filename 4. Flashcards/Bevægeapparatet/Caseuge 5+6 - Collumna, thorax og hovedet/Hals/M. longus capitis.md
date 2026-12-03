@@ -5,6 +5,7 @@
 - Hvilken muskelgruppe tilhøre m. longus capitis?:: Prævertebrale dybe halsmuskler
 <!--SR:!2026-12-07,4,270-->
 - Hvor dybt ligger m. longus capitis?:: Dybt
+<!--SR:!2026-12-07,4,270-->
 
 ### Form
 - Hvilken form har m. longus capitis?
