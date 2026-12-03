@@ -3,6 +3,7 @@
 
 ### Lokation
 - Hvilken muskelgruppe tilhøre m. geniohyoideus?:: Tungebenets muskler suprahyoide muskler
+<!--SR:!2026-12-07,4,270-->
 - Hvor dybt ligger m. geniohyoideus?
 
 ### Form

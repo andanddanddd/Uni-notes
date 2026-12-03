@@ -16,6 +16,7 @@
 
 ### Funktion
 - Hvilke bevægelser udfører m. zygomaticus?:: Løfter mundvig og overlæben
+<!--SR:!2026-12-06,3,250-->
 
 ### Innerversion og reflekser
 - Hvilken nerve innervere m. zygomaticus?:: [[N. facialis]]

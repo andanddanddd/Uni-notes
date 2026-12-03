@@ -74,6 +74,7 @@
 ![[Strubehovedet 1]]D:: Cartilage triticea
 <!--SR:!2026-12-05,3,250-->
 ![[Strubehovedet 1]]E:: Cartilago corniculata
+<!--SR:!2026-12-06,3,250-->
 ![[Strubehovedet 1]]F:: Cartilago arytenoidea
 <!--SR:!2026-12-12,9,250-->
 ![[Strubehovedet 1]]G:: Cartilago cricothyroidea
@@ -92,6 +93,7 @@
 ![[Strubehovedet 2]]E:: Membrana thyrohyoidea
 <!--SR:!2026-12-05,3,230-->
 ![[Strubehovedet 2]]F:: Membrana quadrangularis
+<!--SR:!2026-12-04,1,230-->
 ![[Strubehovedet 2]]G:: Lig. vestibulare
 <!--SR:!2026-12-10,7,250-->
 

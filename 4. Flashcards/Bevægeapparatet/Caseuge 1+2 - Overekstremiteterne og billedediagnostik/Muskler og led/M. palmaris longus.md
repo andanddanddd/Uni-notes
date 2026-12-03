@@ -9,6 +9,7 @@
 
 ### Form
 - Hvad er særligt ved formen af m. palmaris longus i forhold til andre underarmsmuskler?:: Selve musklen er kort dvs senen er ekstra lang
+<!--SR:!2026-12-07,4,270-->
 
 ### Udspring
 - Hvor udspringer m. palmaris longus?:: Caput commune flexorum (epicondylus medialis)

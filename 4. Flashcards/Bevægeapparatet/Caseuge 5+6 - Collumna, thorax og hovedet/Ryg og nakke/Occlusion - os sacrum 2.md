@@ -6,6 +6,7 @@
 ![[Os sacrum 2|800]]A?:: Processus articularis sup.
 <!--SR:!2026-12-05,4,270-->
 ![[Os sacrum 2|800]]B?:: Crista sacralis mediana
+<!--SR:!2026-12-07,4,270-->
 ![[Os sacrum 2|800]]C?:: Apex ossis sacri
 <!--SR:!2026-12-06,4,270-->
 ![[Os sacrum 2|800]]D?:: Facies auricularis

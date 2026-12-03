@@ -40,7 +40,7 @@
 - [[M. flexor hallucis longus]]
 - [[M. flexor digitorum longus]]
 - [[M. tibialis posterior]]
-<!--SR:!2026-12-03,3,250-->
+<!--SR:!2026-12-15,12,270-->
 
 
 [[Occlusion - underbenests muskler 1]]

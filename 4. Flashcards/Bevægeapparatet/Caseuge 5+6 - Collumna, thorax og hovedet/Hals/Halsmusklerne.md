@@ -43,6 +43,7 @@
 - [[M. scalenus anterior]]
 - [[M. scalenus medius]]
 - [[M. scalenus posterior]]
+<!--SR:!2026-12-07,4,270-->
 
 [[Occlusion - halsmuskler 1]]
 [[Occlusion - halsmuskler 2]]

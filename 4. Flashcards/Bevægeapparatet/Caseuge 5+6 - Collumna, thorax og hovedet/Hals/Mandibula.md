@@ -12,7 +12,7 @@
 - 2 Ramus mandibulare (de horizontale dele i siderne)
 
 - Hvad hedder den nederste mediale knude på mandibula?:: Protuberna mentalis
-<!--SR:!2026-12-03,1,230-->
+<!--SR:!2026-12-04,1,210-->
 	- Hvad hedder de laterale flader af protuberna mentalis?:: Tuberculum mentale
 <!--SR:!2026-12-05,3,250-->
 - Hvad hedder hullerne i corpus mandibulare?:: [[Foramen mentale]]

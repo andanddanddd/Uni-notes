@@ -5,10 +5,13 @@
 ![[Pasted image 20261111100250.png]]1?:: Radius
 <!--SR:!2026-12-11,16,290-->
 ![[Pasted image 20261111100250.png]]2?:: Ulna
+<!--SR:!2026-12-07,4,270-->
 ![[Pasted image 20261111100250.png]]3?:: Membrana interossea
+<!--SR:!2026-12-07,4,270-->
 ![[Pasted image 20261111100250.png]]4?:: Ossa metacarpi [metacarpalia]
 <!--SR:!2026-12-06,3,250-->
 ![[Pasted image 20261111100250.png]]5?:: Retinaculum mm. flexorum
+<!--SR:!2026-12-07,4,270-->
 ![[Pasted image 20261111100250.png]]6?:: Tuberculum os trapezii
 <!--SR:!2026-12-11,9,210-->
 ![[Pasted image 20261111100250.png]]7?:: Os pisiforme

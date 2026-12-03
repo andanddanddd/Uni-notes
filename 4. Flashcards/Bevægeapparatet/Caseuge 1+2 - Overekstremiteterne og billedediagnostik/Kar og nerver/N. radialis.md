@@ -10,3 +10,4 @@
 <!--SR:!2026-12-08,11,270-->
 
 - Hvordan præsentere en patient med skade på n. radialis sig typisk?:: Pt kan ikke ekstendere håndled og fingre
+<!--SR:!2026-12-06,3,250-->

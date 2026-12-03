@@ -20,6 +20,7 @@
 - [[Lig. inguinale]]
 #### Insertion
 - Hvor har m. transversus abdominalis insertion?:: Aponeurose
+<!--SR:!2026-12-06,3,250-->
 - Hvad kaldes linjen der afgrænser kødede fibre i m. transversus abdominalis?:: linea semilunaris
 <!--SR:!2026-12-04,1,210-->
 

@@ -4,6 +4,7 @@
 
 
 ![[Diagfragma 1|700]]A?:: Hiatus eosophagus
+<!--SR:!2026-12-06,3,250-->
 ![[Diagfragma 1|700]]B?:: Pars lumbalis
 <!--SR:!2026-12-05,3,250-->
 ![[Diagfragma 1|700]]C?:: Pars sternalis

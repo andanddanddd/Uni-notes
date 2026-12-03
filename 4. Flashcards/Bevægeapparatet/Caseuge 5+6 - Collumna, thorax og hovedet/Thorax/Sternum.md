@@ -51,6 +51,7 @@
 ### Knogletype
 - Hvilken knogletype er sternum?:: Flad knogle
 - Er sternum parret eller uparret?:: Uparret
+<!--SR:!2026-12-07,4,270-->
 - Hvilken struktur har sternum?:: [[Spongiøst knoglevæv]]
 <!--SR:!2026-12-13,16,290-->
 - Hvilken type knoglemarv findes i sternum?:: [[Rød knoglemarv]] gennem hele livet

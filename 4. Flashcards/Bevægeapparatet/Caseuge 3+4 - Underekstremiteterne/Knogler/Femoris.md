@@ -3,7 +3,7 @@
 
 ### Generalt
 - Hvad hedder femoris på dansk?:: Lårbenet
-<!--SR:!2026-11-28,4,270-->
+<!--SR:!2026-12-19,16,290-->
 - Hvad kan længden af femoris bruges som mål for?:: Gestationsalder samt højde på antropologiske fund
 <!--SR:!2027-02-03,63,310-->
 
@@ -38,6 +38,7 @@
 	- Hvad hedder den lille kam der forbinder trochanter minor/major?:: Linea intertrochanterica
 <!--SR:!2026-12-05,19,250-->
 - Hvor er fossa trochanterica?:: Medialfladen af trochanter major
+<!--SR:!2026-12-07,4,270-->
 - Hvad hedder kammen på bagsidet af skaftete af femoris?:: Linea aspera
 <!--SR:!2026-12-05,10,270-->
 	- Hvad er funktionen af linea aspera?:: Forstækning af knoglen og muskeltilhæftning

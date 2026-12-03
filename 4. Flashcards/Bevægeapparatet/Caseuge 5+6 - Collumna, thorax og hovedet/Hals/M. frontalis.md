@@ -3,6 +3,7 @@
 
 ### Lokation
 - Hvilken muskelgruppe tilhøre m. frontalis?:: Ansigtsmusklerne
+<!--SR:!2026-12-07,4,270-->
 - Hvor dybt ligger m. frontalis?:: Superficielt (hud)
 <!--SR:!2026-12-04,4,270-->
 

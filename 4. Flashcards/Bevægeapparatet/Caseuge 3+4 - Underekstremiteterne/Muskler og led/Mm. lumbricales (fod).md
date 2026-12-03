@@ -12,7 +12,7 @@
 ### Forløb
 #### Udspring
 - Hvor udspringer Mm. lumbricales (fod)?:: Senerne fra [[M. flexor digitorum longus]]
-<!--SR:!2026-12-03,7,250-->
+<!--SR:!2026-12-28,25,270-->
 #### Insertion
 - Hvor har Mm. lumbricales (fod) insertion?:: Proximalt på phalanx media af de 4 laterale tær
 <!--SR:!2026-12-12,11,250-->
