@@ -11,6 +11,7 @@
 - Hvor i fodroden er osnaviculare?:: Distal række medialt
 <!--SR:!2026-12-19,16,290-->
 - Hvilken underbensknogle tilhører on naviculare?:: [[Tibia]]
+<!--SR:!2026-12-07,4,270-->
 #### Form og størrelse
 
 ### Relationer

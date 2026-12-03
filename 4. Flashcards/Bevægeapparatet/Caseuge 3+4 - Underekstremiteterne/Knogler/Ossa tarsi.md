@@ -5,7 +5,7 @@
 - Hvor mange ossa tarsi har vi?:: 7
 <!--SR:!2026-12-07,10,270-->
 - Hvordan er fodrodsknoglerne overordnet arrangeret?:: En proximal og distal række
-<!--SR:!2026-12-01,15,290-->
+<!--SR:!2027-02-04,63,310-->
 - Hvor mange knogler er i den proximale række af fodroden?:: 2
 <!--SR:!2027-01-19,55,310-->
 - Hvor mange knogler er i den distale række af fodroden?:: 5

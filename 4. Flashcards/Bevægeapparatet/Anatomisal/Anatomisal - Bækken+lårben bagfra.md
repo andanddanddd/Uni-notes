@@ -5,6 +5,7 @@
 ![[Pasted image 20261112112938.png]]1?:: Ligg. Sacroiliaca posteriora
 <!--SR:!2026-12-05,2,230-->
 ![[Pasted image 20261112112938.png]]2?:: Lig. Sacrospinale
+<!--SR:!2026-12-07,4,270-->
 ![[Pasted image 20261112112938.png]]3?:: Lig. Sacrotuberale
 <!--SR:!2026-12-12,16,290-->
 ![[Pasted image 20261112112938.png]]4?:: Tuber ischiadicum

@@ -7,6 +7,7 @@
 -  Hvad er os sacrum overordnet?:: En del af rygraden (S1-S5)
 <!--SR:!2027-01-24,62,310-->
 - Hvor mange bækkenhvirvler sækker os sacrum over?:: 5
+<!--SR:!2026-12-07,4,270-->
 - Hvad kaldes spinalnerverne i os sacrumP:: Canalis sacri
 #### Placering og orientering
 #### Form og størrelse

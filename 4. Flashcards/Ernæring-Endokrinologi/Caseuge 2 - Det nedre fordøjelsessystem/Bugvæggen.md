@@ -1,6 +1,7 @@
 #flashcards/2/Ernæring-Endokrinologi #flashcards/5/Bevægeapparatet 
 
 - Hvad er den øvre og nedre grænse af bugvæggen?:: Ribben og øvre kant af hofteben
+<!--SR:!2026-12-07,4,270-->
 - Hvad hedder den stærke vertikale sene i midten af bugvæggen?:: Linea alba abdominalis
 <!--SR:!2026-12-07,4,270-->
 	- Hvad binder linea alba abdominalis til?:: Processus xipoideus (se [[Sternum]])

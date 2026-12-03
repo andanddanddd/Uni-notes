@@ -29,3 +29,4 @@
 ![[Lårmuskler 1|600]]N?:: [[M. vastus medialis]]
 <!--SR:!2026-12-06,4,270-->
 ![[Lårmuskler 1|600]]O?:: Pes anseinus
+<!--SR:!2026-12-04,1,230-->

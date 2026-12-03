@@ -1,6 +1,7 @@
 #flashcards/5/Bevægeapparatet 
 
 - Hvordan er ansigtsmusklerne innerveret?:: [[N. facialis]]
+<!--SR:!2026-12-07,4,270-->
 - Hvilken overordnet funktion har ansigtets muskler?:: mimik og åbne og lukke hullerne i ansigtet
 <!--SR:!2026-12-04,4,270-->
 - Hvor udspringer ansigtsmusklerne overordnet?:: Kraniet

@@ -16,6 +16,7 @@
 ![[Femoris 1|600]]F?:: Facies patellaris
 <!--SR:!2026-12-15,12,270-->
 ![[Femoris 1|600]]G?:: Fovea capitis femoris
+<!--SR:!2026-12-07,4,270-->
 ![[Femoris 1|600]]H?:: Trochanter minor
 <!--SR:!2027-01-27,64,310-->
 ![[Femoris 1|600]]I?:: Linea pectinea

@@ -21,6 +21,7 @@
 - Mediale ende af [[Clavicula]] og manubrium sterni (se [[Sternum]])
 #### Insertion
 - Hvor har m. sternocleidomasteoideus insertion?:: Processus mastoideus (og laterale dele af linea nuchae sup.)
+<!--SR:!2026-12-06,3,250-->
 
 ### Funktion
 - Hvilke bevægelser udfører m. sternocleidomasteoideus når hele 1 m. sternocleidomasteoideus kontrahere?::Hovedet flekteres mod siden der kontrahere, samtidig roteres hovedet den modsatte vej

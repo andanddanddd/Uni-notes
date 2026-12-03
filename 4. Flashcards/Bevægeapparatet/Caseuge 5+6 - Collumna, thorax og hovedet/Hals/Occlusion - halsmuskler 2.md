@@ -21,6 +21,7 @@
 ![[Halsmuskler 2|700]]I?:: [[M. thyrohyoideus]]
 <!--SR:!2026-12-04,7,230-->
 ![[Halsmuskler 2|700]]J?:: Cartilago thyroidea
+<!--SR:!2026-12-06,3,250-->
 ![[Halsmuskler 2|700]]K?:: [[M. sternothyroideus]]
 <!--SR:!2026-12-03,1,230-->
 

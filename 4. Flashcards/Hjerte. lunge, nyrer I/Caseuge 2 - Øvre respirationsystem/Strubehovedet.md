@@ -91,6 +91,7 @@
 ![[Strubehovedet 2]]C:: Lig. vocale
 <!--SR:!2026-12-07,5,230-->
 ![[Strubehovedet 2]]D:: Conus elasticus
+<!--SR:!2026-12-04,1,230-->
 ![[Strubehovedet 2]]E:: Membrana thyrohyoidea
 <!--SR:!2026-12-05,3,230-->
 ![[Strubehovedet 2]]F:: Membrana quadrangularis

@@ -13,6 +13,7 @@
 ### Forløb
 #### Udspring
 - Hvor udspringer m. scalenus ant.?:: [[Tværtappe]] på 3-6 halvhvirvel (tubercula ant.)
+<!--SR:!2026-12-04,1,230-->
 #### Insertion
 - Hvor har m. scalenus ant. insertion?:: Costa 1
 <!--SR:!2026-12-04,3,250-->

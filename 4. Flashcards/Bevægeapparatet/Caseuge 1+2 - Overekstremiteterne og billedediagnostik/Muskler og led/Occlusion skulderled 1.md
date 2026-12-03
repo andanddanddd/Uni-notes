@@ -13,6 +13,7 @@
 ![[Skulderled 1|600]]E?:: [[M. teres minor]]
 <!--SR:!2027-02-03,67,310-->
 ![[Skulderled 1|600]]F?:: [[Ligamenta glenohumeralia]]
+<!--SR:!2026-12-07,4,270-->
 ![[Skulderled 1|600]]G?:: [[Ligamentum coracoacrominale]]
 <!--SR:!2027-02-02,67,310-->
 ![[Skulderled 1|600]]H?:: Processus coracoideus

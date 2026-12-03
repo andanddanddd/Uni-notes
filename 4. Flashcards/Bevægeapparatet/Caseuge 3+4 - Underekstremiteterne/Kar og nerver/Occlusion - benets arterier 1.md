@@ -10,3 +10,4 @@
 ![[Benets arterier 1]]C?:: [[A. femoralis]]
 <!--SR:!2026-12-06,4,270-->
 ![[Benets arterier 1]]D?:: [[A. tibialis anterior]]
+<!--SR:!2026-12-06,3,250-->

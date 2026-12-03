@@ -26,6 +26,7 @@
 
 ### Innerversion og reflekser
 - Hvilken nerve innervere m. extensor digitorum brevis?:: [[N. fibularis]] (profundus)
+<!--SR:!2026-12-04,1,230-->
 Myotomer (hvilket niveu af rygmarven innervere musklen, ikke det præcise men mere den reneralle altså C,T,L,S)
 Reflekser
 ### Klinik

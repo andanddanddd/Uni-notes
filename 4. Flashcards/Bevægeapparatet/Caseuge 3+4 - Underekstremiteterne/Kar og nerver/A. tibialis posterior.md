@@ -5,5 +5,6 @@
 - Hvilken retinakel skal a. tibialis post igennem?:: Fleksorretinakelet (3. kulisse)
 <!--SR:!2026-12-04,1,230-->
 - Hvilken sidegren afgiver a. tibialis post.?:: [[A. peronea]]
+<!--SR:!2026-12-04,1,230-->
 - Hvad hedder de 2 endegrene fra a. tibialis post?:: [[A. plantaris lateralis]] og [[A. plantaris medialis]]
 <!--SR:!2026-12-06,10,270-->
