@@ -11,6 +11,7 @@
 ![[Pasted image 20261111095300.png]]5?:: Condylus medialis tibiae
 <!--SR:!2026-12-10,16,290-->
 ![[Pasted image 20261111095300.png]]6?:: [[Tibia]]
+<!--SR:!2026-12-07,4,270-->
 ![[Pasted image 20261111095300.png]]7?:: Facies poplitea femoris
 <!--SR:!2026-12-05,3,250-->
 ![[Pasted image 20261111095300.png]]8?:: Condylus lateralis femoris

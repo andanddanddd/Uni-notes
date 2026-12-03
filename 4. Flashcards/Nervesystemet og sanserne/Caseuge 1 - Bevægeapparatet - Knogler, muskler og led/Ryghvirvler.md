@@ -5,6 +5,7 @@
 - Hvilken struktur har ryghvirvlernes knoglemasse?:: [[Spongiøst knoglevæv]]
 <!--SR:!2026-12-09,16,290-->
 	- Hvilken retning vender trabeklerne i ryghvirvler?:: Vertikalt primært
+<!--SR:!2026-12-07,4,270-->
 
 - Hvad hedder den store cylinderformede del af ryghvirvlerne? (dansk):: [[Hvirvellegemet]]
 <!--SR:!2026-12-07,14,290-->

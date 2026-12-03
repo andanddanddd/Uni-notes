@@ -36,6 +36,7 @@
 - Hvad kaldes den nederste del af sternum?:: Processus xipoideus
 <!--SR:!2026-12-07,11,270-->
 	- Hvilken form har proccesus zipoideus?:: Flad og trekantet
+<!--SR:!2026-12-07,4,270-->
 
 - Hvad hedder ledet mellem manubrium sterni og corpus sterni?:: Angulus sterni
 <!--SR:!2026-12-07,4,270-->

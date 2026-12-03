@@ -16,6 +16,7 @@
 #### Kar- og nerveforsyning
 ### Knogletype
 - Hvilken knogletype er os zygomaticum?:: Uregelmæssig knogle
+<!--SR:!2026-12-07,4,270-->
 - Er os zygomaticum parret eller uparret?:: Parret
 ### Ossifikation og heeling
 - Type af ossifikation

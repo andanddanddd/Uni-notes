@@ -16,6 +16,7 @@
 
 ### Insertion
 - Hvor har m. opponens digiti minimi insertion?:: Skaftet af os metacarpale V
+<!--SR:!2026-12-07,4,270-->
 
 ### Funktion
 - Hvilke bevægelser udfører m. opponens digiti minimi?:: Opponation af lillefingeren

@@ -19,6 +19,7 @@
 
 ### Funktion
 - Hvilke bevægelser udfører m. mylohyoideus?:: Løfter mundgulvet og tungen opad
+<!--SR:!2026-12-06,3,250-->
 
 ### Innerversion og reflekser
 - Hvilken nerve innervere m. mylohyoideus?:: [[N. mylohyoideus]]

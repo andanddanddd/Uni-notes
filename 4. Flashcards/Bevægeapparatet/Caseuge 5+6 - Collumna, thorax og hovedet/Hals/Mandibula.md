@@ -32,6 +32,7 @@
 	- Hvad hedder indskærringen mellem de 2 fremspring på mandibula?:: Insicura mandibulare
 <!--SR:!2026-12-05,2,230-->
 	- Hvor er processus condylaris?:: Bagerst øverst på ramus mandibulare
+<!--SR:!2026-12-07,4,270-->
 	- Hvor er processus coronoidus?:: Forste øverst på ramus mandibulare
 <!--SR:!2026-12-06,4,270-->
 	- Hvilken funktion har processus condylaris?:: Danne kæbens primære led

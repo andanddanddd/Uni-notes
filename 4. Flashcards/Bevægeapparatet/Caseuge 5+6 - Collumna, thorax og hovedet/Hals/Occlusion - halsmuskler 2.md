@@ -7,6 +7,7 @@
 ![[Halsmuskler 2|700]]B?:: [[M. digastricus]] (venter post.)
 <!--SR:!2026-12-03,2,230-->
 ![[Halsmuskler 2|700]]C?:: [[M. omohyoideus]] (venter sup.)
+<!--SR:!2026-12-07,4,270-->
 ![[Halsmuskler 2|700]]D?:: [[M. sternohyoideus]]
 <!--SR:!2026-12-06,5,230-->
 ![[Halsmuskler 2|700]]E?:: [[M. omohyoideus]] (venter inf.)

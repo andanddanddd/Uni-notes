@@ -6,6 +6,7 @@
 - Hvor har korsbånd sit navn fra?:: De 2 ligamenter krydser hinanden
 <!--SR:!2026-12-06,4,270-->
 - Hvilket korsbånd er stærkest?:: Det bagerste
+<!--SR:!2026-12-06,3,250-->
 - Hvor binder lig. cruciata ant.?:: Medialsiden af den laterale femorkondyl til et område anteriort på area intercondylaris (se [[Femoris]] og [[Tibia]])
 <!--SR:!2026-12-27,30,270-->
 - Hvor binder lig. cruciata post.?:: Lateralsiden af den mediale femorkondyl til et område posteriort på area intercondylaris (se [[Femoris]] og [[Tibia]])

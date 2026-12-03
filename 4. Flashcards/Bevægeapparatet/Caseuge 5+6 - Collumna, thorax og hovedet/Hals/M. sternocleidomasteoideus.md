@@ -32,6 +32,7 @@
 <!--SR:!2026-12-11,11,270-->
 
 - Hvad kaldes det når 1 m. sternocleidomasteoideus trækker sig sammen?:: Torticollis
+<!--SR:!2026-12-04,1,230-->
 
 ### Innerversion og reflekser
 - Hvilken nerve innervere m. sternocleidomasteoideus?:: [[N. accesorius]] (og lidt fra [[Plexus cervicalis]])

@@ -12,6 +12,7 @@
 ![[Armens arterier 2|600]]D?:: [[A. brachialis]]
 <!--SR:!2026-12-10,16,290-->
 ![[Armens arterier 2|600]]E?:: [[A. ulnaris]]
+<!--SR:!2026-12-07,4,270-->
 ![[Armens arterier 2|600]]F?:: Ramus palmaris profundus
 <!--SR:!2026-12-04,3,250-->
 ![[Armens arterier 2|600]]G?:: [[Arcus palmaris superficialis]]

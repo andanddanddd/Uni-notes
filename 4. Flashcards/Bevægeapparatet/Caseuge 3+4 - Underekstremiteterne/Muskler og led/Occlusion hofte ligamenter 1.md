@@ -16,6 +16,7 @@
 ![[Hofteligamenter 1|700]]G?:: Membrana obturatoria
 <!--SR:!2026-12-09,15,290-->
 ![[Hofteligamenter 1|700]]H?:: [[Lig. pubofemorale]]
+<!--SR:!2026-12-07,4,270-->
 ![[Hofteligamenter 1|700]]I?:: [[Lig. sacrotuberale]]
 <!--SR:!2026-12-08,15,290-->
 ![[Hofteligamenter 1|700]]J?:: [[Lig. sacrospinale]]

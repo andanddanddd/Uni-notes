@@ -19,6 +19,7 @@
 - Nedderste del af [[Fascia thoracolumbalis]]
 - Foreste dele af crista iliaca (se [[Os ilium]])
 - Laterale dele af [[Lig. inguinale]]
+<!--SR:!2026-12-04,1,230-->
 
 #### Insertion
 - Hvor har m. obliquus int. abdominalis insertion?

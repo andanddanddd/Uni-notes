@@ -32,6 +32,7 @@
 #### Kar- og nerveforsyning
 ### Knogletype
 - Hvilken knogletype er os coxae:: Flad uregelmæssig knogle
+<!--SR:!2026-12-06,3,250-->
 - Er os coxae parret eller uparret?:: Parret
 <!--SR:!2027-01-30,67,310-->
 ### Ossifikation og heeling

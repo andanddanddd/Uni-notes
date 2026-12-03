@@ -44,6 +44,7 @@
 - Type af ossifikation
 - Ossifikationstidpunkt
 - Hvornår er de 5 hvirvler i os sacrum sammenvokset?:: Engang i puberteten
+<!--SR:!2026-12-07,4,270-->
 ### Inspektion og palpation
 ### Klinik
 

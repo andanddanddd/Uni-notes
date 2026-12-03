@@ -3,6 +3,7 @@
 - Hvad dækker vicerokraniet?:: Næsehulen og tænderne
 <!--SR:!2026-12-05,4,270-->
 - Hvad kaldes den ossøse åbning ind til næsehulen?:: Aparatura nasalis ant.
+<!--SR:!2026-12-06,3,250-->
 - Hvad hedder de 6 parrede knogler i vicerokraniet
 ?
 - [[Maxilla]]
