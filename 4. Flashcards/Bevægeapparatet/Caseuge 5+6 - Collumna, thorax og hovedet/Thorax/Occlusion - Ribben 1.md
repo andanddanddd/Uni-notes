@@ -8,6 +8,7 @@
 ![[Ribben 1|800]]B?:: Fascies articularis
 <!--SR:!2026-12-06,4,270-->
 ![[Ribben 1|800]]C?:: Angulus costae
+<!--SR:!2026-12-07,4,270-->
 ![[Ribben 1|800]]D?:: Caput costae
 <!--SR:!2026-12-07,4,270-->
 ![[Ribben 1|800]]E?:: Collum costae

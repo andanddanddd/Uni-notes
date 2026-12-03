@@ -3,6 +3,7 @@
 
 ### Lokation
 - Hvilken muskelgruppe tilhøre m. intercostales ext.?:: Ribbenenes muskelr
+<!--SR:!2026-12-06,3,250-->
 - Hvor dybt ligger m. intercostales ext.?:: Superficielt
 <!--SR:!2026-12-18,16,290-->
 

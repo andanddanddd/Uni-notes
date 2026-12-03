@@ -7,6 +7,7 @@
 
 #### Placering og orientering
 - Hvor er os nasale?:: Foran [[Maxilla]] (processus frontalis)
+<!--SR:!2026-12-07,4,270-->
 - Hvilken struktur danner os nasale?:: Næseryg
 <!--SR:!2026-12-07,4,270-->
 #### Form og størrelse

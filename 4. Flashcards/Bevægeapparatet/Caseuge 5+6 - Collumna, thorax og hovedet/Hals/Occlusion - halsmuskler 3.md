@@ -4,6 +4,7 @@
 
 
 ![[Halsmuskler 3|600]]A?:: [[M. rectus capitis lateralis]]
+<!--SR:!2026-12-04,1,230-->
 ![[Halsmuskler 3|600]]C:: Tuberculum ant atlantis
 ![[Halsmuskler 3|600]]B?:: [[M. rectus capitis anterior]]
 <!--SR:!2026-12-04,2,230-->

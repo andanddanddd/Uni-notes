@@ -7,6 +7,7 @@
 ![[Knæets muskler 2|600]]B?:: [[Lig. collaterlae tibiale]]
 <!--SR:!2026-12-16,14,290-->
 ![[Knæets muskler 2|600]]C?:: [[M. gastrocnemius]] Caput mediale
+<!--SR:!2026-12-07,4,270-->
 ![[Knæets muskler 2|600]]D?:: [[M. gastrocnemius]] Caput laterale
 <!--SR:!2027-02-04,64,310-->
 ![[Knæets muskler 2|600]]E?:: [[Lig. collaterale fibulare]]

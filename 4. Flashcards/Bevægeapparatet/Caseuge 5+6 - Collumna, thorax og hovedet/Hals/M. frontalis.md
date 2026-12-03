@@ -18,6 +18,7 @@
 
 ### Funktion
 - Hvilke bevægelser udfører m. frontalis?:: LØfter øjenbryn
+<!--SR:!2026-12-07,4,270-->
 
 ### Innerversion og reflekser
 - Hvilken nerve innervere m. frontalis?:: [[N. facialis]]

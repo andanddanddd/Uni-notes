@@ -11,6 +11,7 @@
 - Hvilke grene deler de 3 trunki sig i i plexus brachialis?:: En anterior og en posterior gren
 <!--SR:!2026-12-05,16,290-->
 - Hvad sker med de 6 grene i plexus brachialis i axillen?:: De samler sig til fasciculi
+<!--SR:!2026-12-07,4,270-->
 - Hvad hedder de 3 fasciuli fra plexus brachialis?:: Fasciculus lat. med. og post.
 <!--SR:!2026-12-11,16,290-->
 - Hvilke trunki/grene kommer fasciculus latralis fra?:: De foreste grene fra truncus sup. og med.

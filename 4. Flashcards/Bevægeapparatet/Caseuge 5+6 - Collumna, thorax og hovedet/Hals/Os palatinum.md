@@ -3,6 +3,7 @@
 
 ### Generalt
 - Hvad hedder os palatinum på dansk?:: Ganebenet
+<!--SR:!2026-12-07,4,270-->
 
 #### Placering og orientering
 - Hvilken struktur danner os palatinum?:: Bagerte del af den hårde gane (se [[Ganen]]), (og næsehulens laterale væg)

@@ -20,6 +20,7 @@
 
 ### Funktion
 - Hvilke bevægelser udfører m. plantaris?:: Plantarflektion og inversion af foden samt flektion af knæet
+<!--SR:!2026-12-06,3,250-->
 
 ### Innerversion og reflekser
 - Hvilken nerve innervere m. plantaris?

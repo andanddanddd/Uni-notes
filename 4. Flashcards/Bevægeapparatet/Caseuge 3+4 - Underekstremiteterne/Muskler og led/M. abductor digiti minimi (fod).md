@@ -21,6 +21,7 @@
 
 ### Funktion
 - Hvilke bevægelser udfører m.  abductor digiti minimi (fod)?:: Abduction af lilletåen
+<!--SR:!2026-12-07,4,270-->
 
 ### Innerversion og reflekser
 - Hvilken nerve innervere m.  abductor digiti minimi (fod)?
