@@ -5,3 +5,4 @@
 - Hvor mange torntappe har hver ryghvirvel?:: 1
 <!--SR:!2026-12-09,16,290-->
 - Hvilken retning vender torntappen?:: Bagud
+<!--SR:!2026-12-07,4,270-->

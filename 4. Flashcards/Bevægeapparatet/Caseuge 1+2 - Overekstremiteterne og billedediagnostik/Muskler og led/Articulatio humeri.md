@@ -33,6 +33,7 @@
 - Indadrotation-udadrotation
 <!--SR:!2026-11-15,16,290-->
 - Hvorfor er art. humeri så ustabilt?:: Ledskålen er lille (i forhold til ledhovedet) og slap kapsel
+<!--SR:!2026-12-07,4,270-->
 
 ### Klinik
 

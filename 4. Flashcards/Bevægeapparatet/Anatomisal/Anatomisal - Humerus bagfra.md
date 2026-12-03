@@ -19,5 +19,6 @@
 ![[Pasted image 20261111103321.png]]8?:: Capsula articularis
 <!--SR:!2026-12-06,11,270-->
 ![[Pasted image 20261111103321.png]]9?:: Olecranon
+<!--SR:!2026-12-06,3,250-->
 ![[Pasted image 20261111103321.png]]10?:: Ulna
 <!--SR:!2026-12-07,14,290-->

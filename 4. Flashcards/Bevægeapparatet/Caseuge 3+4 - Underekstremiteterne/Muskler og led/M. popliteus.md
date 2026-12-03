@@ -21,6 +21,7 @@
 
 ### Funktion
 - Hvilken funktion har m. popliteus og hvordan opnås dette?:: "låse" knæet i en udadroteret stilling, m. popliteus forløber diagonalt
+<!--SR:!2026-12-07,4,270-->
 - Hvilke bevægelser udfører m. popliteus?
 
 ### Innerversion og reflekser

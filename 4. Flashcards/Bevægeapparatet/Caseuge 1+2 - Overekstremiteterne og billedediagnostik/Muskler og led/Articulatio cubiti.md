@@ -6,7 +6,7 @@
 - Articulatio humeroulnaris
 - Articulatio humeroradialis
 - Articulatio radioulnaris proximalis
-<!--SR:!2026-12-02,9,250-->
+<!--SR:!2027-01-04,32,270-->
 
 ### Ledtype
 - Hvilken ledtype er articulatio cubiti?:: Hængselsled (sammensat led) med indbygget drejeled

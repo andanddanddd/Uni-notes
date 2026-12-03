@@ -2,6 +2,7 @@
 
 
 - Hvilke strukture er forbundet via spælget?:: Pharynx med trachea
+<!--SR:!2026-12-07,4,270-->
 - Hvilke funktioner har larynx?:: Luftvej og tonegenerator
 <!--SR:!2026-12-07,4,270-->
 - Hvilke lukkemekanismer har larynx?:: Strubelåget og stemmelæberne
@@ -33,6 +34,7 @@
 - Hvad hedder skjoldbrusken på latin?:: Cartilago thyroidea
 <!--SR:!2026-12-07,4,270-->
 - Hvad kaldes skjoldbrusken i daglig tale?:: Adamsæblet
+<!--SR:!2026-12-07,4,270-->
 - Hvilken funktion her skjoldbrusken?:: Beskytter strubehovedet og stemmebåndene.
 <!--SR:!2026-12-15,12,270-->
 - Hvilken type brusk består skjoldbrusken af?:: Hyalin brusk
@@ -56,6 +58,7 @@
 - Hvilken funktion har tudbrusken?:: Hæfter stemmerlæberne
 <!--SR:!2026-12-13,11,270-->
 - Hvilken type brusk består tudbrusken af?:: Både hyalin og elastisk brusk
+<!--SR:!2026-12-07,4,270-->
 
 ## Histologi af strubehovedet
 - Hvorfor har nogle områder i larynx flerlaget pladeepitel?:: Fordi de er mekanisk udsatte

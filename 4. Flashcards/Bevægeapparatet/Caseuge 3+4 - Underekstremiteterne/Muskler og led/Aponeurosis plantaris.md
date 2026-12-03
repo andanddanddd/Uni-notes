@@ -9,6 +9,7 @@
 - Hvor dybt ligger aponeurosis plantaris?:: Lige under subcutis
 <!--SR:!2026-12-16,15,290-->
 - Hvornår spændes aponeurosis plantaris?:: Når man løfter tæerne (står på tær)
+<!--SR:!2026-12-07,4,270-->
 - Hvad er funktionen af aponeurosis plantaris?
 ?
 - Beskytte den cenrtale loge (blødstrukture i foden)

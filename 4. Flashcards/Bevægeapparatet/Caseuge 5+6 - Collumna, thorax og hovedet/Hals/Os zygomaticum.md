@@ -19,6 +19,7 @@
 - Hvilken knogletype er os zygomaticum?:: Uregelmæssig knogle
 <!--SR:!2026-12-07,4,270-->
 - Er os zygomaticum parret eller uparret?:: Parret
+<!--SR:!2026-12-07,4,270-->
 ### Ossifikation og heeling
 - Type af ossifikation
 - Ossifikationstidpunkt

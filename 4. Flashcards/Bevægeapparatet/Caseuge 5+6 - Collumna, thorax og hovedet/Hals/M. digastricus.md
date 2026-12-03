@@ -11,6 +11,7 @@
 ### Forløb
 #### Udspring
 - Hvor udspringer m. digastricus, venter post.?:: Medialsiden af processus mastoideus
+<!--SR:!2026-12-04,1,230-->
 - Hvor udspringer m. digastricus, venter ant.?:: Corpus mandibulare
 <!--SR:!2026-12-04,1,210-->
 #### Insertion

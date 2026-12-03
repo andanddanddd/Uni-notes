@@ -22,6 +22,7 @@
 <!--SR:!2026-12-04,1,210-->
 
 - Hvilket ekstra hul har halsvirvlerne?:: Foramen transversarium
+<!--SR:!2026-12-07,4,270-->
 - Hvad hedder C1?:: [[Atlas]]
 <!--SR:!2026-12-06,4,270-->
 - Hvad hedder C2?:: [[Axis]]

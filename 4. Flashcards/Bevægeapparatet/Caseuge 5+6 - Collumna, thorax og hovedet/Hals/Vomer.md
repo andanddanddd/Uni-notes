@@ -16,6 +16,7 @@
 ### Knogletype
 - Hvilken knogletype er vomer?
 - Er vomer parret eller uparret?:: Uparret
+<!--SR:!2026-12-07,4,270-->
 ### Ossifikation og heeling
 - Type af ossifikation
 - Ossifikationstidpunkt

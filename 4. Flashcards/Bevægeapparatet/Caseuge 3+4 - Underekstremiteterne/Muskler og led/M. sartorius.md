@@ -3,7 +3,7 @@
 
 ### Lokation
 - Hvor er m. sartorius overordnet?:: Lårets foreste muskelgruppe
-<!--SR:!2026-12-03,16,290-->
+<!--SR:!2027-02-07,66,310-->
 - Hvor dybt ligger m. sartorius?:: Superficielt
 <!--SR:!2026-12-04,4,270-->
 

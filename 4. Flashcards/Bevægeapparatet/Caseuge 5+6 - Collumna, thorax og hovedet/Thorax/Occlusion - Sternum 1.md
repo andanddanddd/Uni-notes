@@ -6,6 +6,7 @@
 ![[Sternum 1|600]]A?:: Manibirum sterni
 <!--SR:!2026-12-13,16,290-->
 ![[Sternum 1|600]]B?:: Corpus sterni
+<!--SR:!2026-12-07,4,270-->
 ![[Sternum 1|600]]C?:: Processus xipoideus
 <!--SR:!2026-12-06,4,270-->
 ![[Sternum 1|600]]D?:: Incisura jugularis

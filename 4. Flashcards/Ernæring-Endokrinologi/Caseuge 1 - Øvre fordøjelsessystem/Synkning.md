@@ -1,6 +1,7 @@
 #flashcards/2/Ernæring-Endokrinologi #flashcards/5/Bevægeapparatet 
 
 - Hvad kaldes mad i munden?:: Bolus
+<!--SR:!2026-12-07,4,270-->
 - Hvad er formålet med at tygge?:: Øge overfladeareal og beskytte fordøjelseskanalen mod skarpe ting
 <!--SR:!2026-12-16,14,290-->
 - Hvad gør [[Tungen]] når man sluger?:: Danner et halvrør og bevæger sig opad mod ganen

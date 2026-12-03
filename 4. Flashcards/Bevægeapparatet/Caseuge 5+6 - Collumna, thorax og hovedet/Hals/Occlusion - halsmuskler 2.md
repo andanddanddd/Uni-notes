@@ -4,6 +4,7 @@
 
 
 ![[Halsmuskler 2|700]]A?:: Processus mastoideus
+<!--SR:!2026-12-06,3,250-->
 ![[Halsmuskler 2|700]]B?:: [[M. digastricus]] (venter post.)
 <!--SR:!2026-12-10,7,250-->
 ![[Halsmuskler 2|700]]C?:: [[M. omohyoideus]] (venter sup.)

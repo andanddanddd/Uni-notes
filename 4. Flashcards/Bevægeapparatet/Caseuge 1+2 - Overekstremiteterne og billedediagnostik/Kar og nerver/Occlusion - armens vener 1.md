@@ -16,3 +16,4 @@
 ![[Armens vener 1|600]]G?:: [[V. axillaris]]
 <!--SR:!2026-12-08,14,290-->
 ![[Armens vener 1|600]]H?:: [[V. thoracoepigastrica]]
+<!--SR:!2026-12-07,4,270-->

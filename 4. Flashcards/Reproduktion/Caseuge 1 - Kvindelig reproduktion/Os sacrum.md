@@ -13,6 +13,7 @@
 #### Placering og orientering
 #### Form og størrelse
 - Hvad hedder de 4 parrede huller foran på os sacrum?:: Foramina sacrale ant
+<!--SR:!2026-12-07,4,270-->
 	- Hvilke strukture går igennem foramina sacrale ant.?:: Ventrale rami af spinalnervere
 <!--SR:!2026-12-11,16,290-->
 - Hvad hedder de 4 parrede huller bagpå os sacrum?:: Foramina sacrale post
