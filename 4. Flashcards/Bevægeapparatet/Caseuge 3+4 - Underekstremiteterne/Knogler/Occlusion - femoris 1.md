@@ -24,6 +24,7 @@
 ![[Femoris 1|600]]J?:: Caput ossis femoris
 <!--SR:!2026-12-19,24,250-->
 ![[Femoris 1|600]]K?:: Linea aspera
+<!--SR:!2026-12-07,4,270-->
 ![[Femoris 1|600]]L?:: Labium mediale
 <!--SR:!2027-02-06,65,310-->
 ![[Femoris 1|600]]M?:: Tuberculum adductorium

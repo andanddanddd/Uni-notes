@@ -28,6 +28,7 @@
 - Ekstension af de 4 laterale tær
 - Dorsiflektion
 - Evasion
+<!--SR:!2026-12-06,3,250-->
 
 ### Innerversion og reflekser
 - Hvilken nerve innervere m. extensor digitorum longus?

@@ -18,3 +18,4 @@
 ![[Dybe rygmuskler 2]]G?:: [[M. serratus posterior inferior]]
 <!--SR:!2026-12-10,16,290-->
 ![[Dybe rygmuskler 2]]H?:: [[M. Erektor spinae]]
+<!--SR:!2026-12-07,4,270-->

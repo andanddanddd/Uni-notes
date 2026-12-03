@@ -15,4 +15,4 @@
 <!--SR:!2026-12-05,2,230-->
 ![[Armens vener 1|600]]G?:: [[V. axillaris]]
 <!--SR:!2026-12-08,14,290-->
-H?:: [[V. thoracoepigastrica]]
+![[Armens vener 1|600]]H?:: [[V. thoracoepigastrica]]

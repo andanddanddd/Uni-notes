@@ -16,6 +16,7 @@
 <!--SR:!2026-12-06,10,270-->
 #### Insertion
 - Hvor har m. sternothyroideus insertion?:: Lateralsiden af skjoldbrusken (se [[Strubehovedet#Skjoldbrusken]])
+<!--SR:!2026-12-06,3,250-->
 
 ### Funktion
 - Hvilke bevægelser udfører m. sternothyroideus?

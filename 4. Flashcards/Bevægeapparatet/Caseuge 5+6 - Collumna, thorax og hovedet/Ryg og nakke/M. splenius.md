@@ -25,6 +25,7 @@
 <!--SR:!2026-12-05,3,250-->
 
 - Hvor har m. splenius capitis cervicis insersion?:: [[Tværtappe]] af de 2-3 øvertse halvshvirvler
+<!--SR:!2026-12-07,4,270-->
 
 ### Funktion
 - Hvilke bevægelser udfører m. splenius?

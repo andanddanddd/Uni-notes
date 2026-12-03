@@ -3,6 +3,7 @@
 ![[lårmuskler 1.png]]
 
 ![[Lårmuskler 1|600]]A?:: M. psoas major
+<!--SR:!2026-12-07,4,270-->
 ![[Lårmuskler 1|600]]B?:: M. iliacus
 <!--SR:!2026-12-05,3,250-->
 ![[Lårmuskler 1|600]]C?:: Spina iliaca ant. sup.

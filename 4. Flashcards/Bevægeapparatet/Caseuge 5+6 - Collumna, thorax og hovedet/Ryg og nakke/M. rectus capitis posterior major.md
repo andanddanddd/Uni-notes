@@ -12,6 +12,7 @@
 ### Forløb
 #### Udspring
 - Hvor udspringer mm. rectus capitis posterior major?:: [[Torntappe]]n på C2 ([[Axis]])
+<!--SR:!2026-12-07,4,270-->
 #### Insertion
 - Hvor har mm. rectus capitis posterior major insertion?:: Under linea nuchalis inf. (se [[Os occipitale]])
 <!--SR:!2026-12-04,2,190-->

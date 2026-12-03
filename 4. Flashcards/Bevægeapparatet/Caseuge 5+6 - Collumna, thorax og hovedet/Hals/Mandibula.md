@@ -31,6 +31,7 @@
 - Hvad hedder hulet i ramus mandibulare?:: Foramen mandibulare (fortsætter i canalis mandibulare)
 <!--SR:!2026-12-06,4,270-->
 - Hvad hedder de 2 fremspring på ramus mandibulare?:: Processus condylaris og processus coronoideus
+<!--SR:!2026-12-04,1,230-->
 	- Hvad hedder indskærringen mellem de 2 fremspring på mandibula?:: Insicura mandibulare
 <!--SR:!2026-12-05,2,230-->
 	- Hvor er processus condylaris?:: Bagerst øverst på ramus mandibulare

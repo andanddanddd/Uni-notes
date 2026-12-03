@@ -1,6 +1,7 @@
 #flashcards/5/Bevægeapparatet 
 
 - Hvilke knogler er indvoldveret i en knæluksation?:: [[Femoris]] og [[Tibia]] (IKKE [[Patella]])
+<!--SR:!2026-12-06,3,250-->
 - Hvordan kan en knæluksation ses på et menneske?:: Det giver [[Dropfod]]
 <!--SR:!2026-12-11,8,250-->
 - Hvilket kar kan skades ved en knæluksation?:: [[A. poplitea]]
