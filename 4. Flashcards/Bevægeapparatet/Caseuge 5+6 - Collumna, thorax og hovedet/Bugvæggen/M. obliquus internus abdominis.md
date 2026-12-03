@@ -29,6 +29,7 @@
 <!--SR:!2026-12-04,2,230-->
 
 - Hvad bliver aponeurosen fra m. obliquus int. abdominalis?:: [[Falx inguinalis]]
+<!--SR:!2026-12-07,4,270-->
 
 ### Funktion
 - Hvilke bevægelser udfører m. obliquus int. abdominalis?:: Dreje collumna (lidt lateralfleksion også, og hjælper minimalt til exspiration)

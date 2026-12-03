@@ -9,6 +9,7 @@
 - [[M. intercostalis intimus]]
 - [[M. transversus thoracis]]
 - [[Mm. subcostales]]
+<!--SR:!2026-12-06,3,250-->
 
 [[Occlusion - ribbensmuskler 1]]
 

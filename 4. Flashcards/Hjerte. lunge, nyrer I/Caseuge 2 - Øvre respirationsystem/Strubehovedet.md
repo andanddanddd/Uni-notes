@@ -43,6 +43,7 @@
 <!--SR:!2026-12-06,3,250-->
 #### Strubelågsbrusken
 - Hvad hedder strubelågsbrusken på latin?:: Cartilagines epiglottica
+<!--SR:!2026-12-06,3,250-->
 - Hvilken type brusk består strubelågsbrusken af?:: Elastisk brusk
 <!--SR:!2026-12-06,4,270-->
 

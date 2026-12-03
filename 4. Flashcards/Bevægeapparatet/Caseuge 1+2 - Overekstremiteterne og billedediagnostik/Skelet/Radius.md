@@ -18,7 +18,7 @@
 - Hvad hedder udspringen lateralt på den distale ekstremitet af radius?:: Processus styloideus radii
 <!--SR:!2027-02-01,61,310-->
 - Hvad hedder ledfladen på den disteale del af radius?:: Favies articularis radii
-<!--SR:!2026-12-03,1,210-->
+<!--SR:!2026-12-06,3,230-->
 
 ### Relationer
 #### Led

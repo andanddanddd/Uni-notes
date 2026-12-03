@@ -10,6 +10,7 @@
 ?
 - Corpus mandibulare (den nederste store horizontale del)
 - 2 Ramus mandibulare (de horizontale dele i siderne)
+<!--SR:!2026-12-07,4,270-->
 
 - Hvad hedder den nederste mediale knude på mandibula?:: Protuberna mentalis
 <!--SR:!2026-12-04,1,210-->
@@ -49,6 +50,7 @@
 <!--SR:!2026-12-05,4,270-->
 - Hvilken knogletype er mandibula?
 - Er mandibula parret eller uparret?:: Uparret
+<!--SR:!2026-12-07,4,270-->
 ### Ossifikation og heeling
 - Type af ossifikation
 - Ossifikationstidpunkt

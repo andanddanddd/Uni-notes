@@ -14,6 +14,7 @@
 
 ### Forløb
 - Hvormange hvirvler spinger m. multifidus over før den hæfter?:: 2-3
+<!--SR:!2026-12-06,3,250-->
 #### Udspring
 - Hvor udspringer m. multifidus?
 ?

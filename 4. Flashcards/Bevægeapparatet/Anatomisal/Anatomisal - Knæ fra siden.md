@@ -5,6 +5,7 @@
 ![[Pasted image 20261111095106.png]]2?:: Epicondylus medialis
 <!--SR:!2026-12-05,12,270-->
 ![[Pasted image 20261111095106.png]]3?:: Meniscus medialis
+<!--SR:!2026-12-07,4,270-->
 ![[Pasted image 20261111095106.png]]4?:: [[Lig. patellae]]
 <!--SR:!2026-12-18,16,290-->
 ![[Pasted image 20261111095106.png]]5?:: [[Patella]]

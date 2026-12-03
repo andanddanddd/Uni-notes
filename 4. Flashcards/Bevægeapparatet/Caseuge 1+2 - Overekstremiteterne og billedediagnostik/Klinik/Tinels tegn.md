@@ -1,6 +1,7 @@
 #flashcards/5/Bevægeapparatet 
 
 - Hvornår testes for tinels tegn?:: Ved mistanke om [[Karpaltunnelsyndrom]]
+<!--SR:!2026-12-07,4,270-->
 - Hvad sker ved postitiv tinels tegn?:: Paræstesier
 - Hvordan testes for tinels tegn?:: Perkusion over [[Canalis carpi (carpaltunnelen)]]
 <!--SR:!2026-12-13,16,290-->

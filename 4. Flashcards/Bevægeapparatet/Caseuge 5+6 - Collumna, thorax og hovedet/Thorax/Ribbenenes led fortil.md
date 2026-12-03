@@ -12,6 +12,7 @@
 <!--SR:!2026-12-04,4,270-->
 
 - Hvilke ribben hæfter på sternum?:: Costa I-VII
+<!--SR:!2026-12-07,4,270-->
 - Hvilke ribben hæfter til overliggende ribbensbrusk?:: Costa VIII-X
 <!--SR:!2026-12-05,3,250-->
 - Hvilke ribben ender frit forudtil?:: Costa XI og XII

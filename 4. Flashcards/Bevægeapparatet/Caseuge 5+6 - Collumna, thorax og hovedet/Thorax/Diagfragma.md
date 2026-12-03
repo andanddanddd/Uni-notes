@@ -15,7 +15,7 @@
 - Foramen venae cavae
 - Hiatus oesophagus
 - Hiatus aorticus
-<!--SR:!2026-12-03,1,230-->
+<!--SR:!2026-12-06,3,250-->
 
 ### Forløb
 #### Udspring

@@ -23,6 +23,7 @@
 - [[Phalens test]]
 - [[Tinels tegn]]
 - [[Durkans test]]
+<!--SR:!2026-12-04,1,230-->
 
 - Hvad er en paræstesi?:: Unormal sanseoplevelse (prikken, stkken eller snuren)
 <!--SR:!2026-12-13,16,290-->
