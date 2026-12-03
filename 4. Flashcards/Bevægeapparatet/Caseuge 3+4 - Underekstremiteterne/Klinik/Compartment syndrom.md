@@ -1,6 +1,7 @@
 #flashcards/5/Bevægeapparatet 
 
 - Hvad hedder compartmentsyndrom på dansk?:: Logesyndrom
+<!--SR:!2026-12-07,4,270-->
 - Hvad sker overordnet i compartment syndrom?:: Trykket stiger i en loge (typisk i underbenet)
 <!--SR:!2026-12-06,4,270-->
 - Hvad sker i compartmentsyndrom der fører til smerte

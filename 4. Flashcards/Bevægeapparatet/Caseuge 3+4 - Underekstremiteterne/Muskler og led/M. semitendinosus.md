@@ -10,6 +10,7 @@
 
 ### Forløb
 - Hvad kendetegner m. semitendinosus forløb ved knæet?:: Det løber medialt om knæet
+<!--SR:!2026-12-07,4,270-->
 #### Udspring
 - Hvor udspringer m. semitendinosus?:: Tuber ischiadicum (se [[Os ischii]])
 <!--SR:!2026-12-04,11,270-->

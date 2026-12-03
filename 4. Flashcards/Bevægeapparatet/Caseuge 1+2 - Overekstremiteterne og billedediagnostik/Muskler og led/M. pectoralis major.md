@@ -8,7 +8,7 @@
 
 ### Form
 - Hvilken form har m. pectoralis major?:: Stor flad vifteformet
-<!--SR:!2026-12-01,25,270-->
+<!--SR:!2027-03-07,94,290-->
 
 ### Udspring
 - Hvor udspringer m. pectoralis major?

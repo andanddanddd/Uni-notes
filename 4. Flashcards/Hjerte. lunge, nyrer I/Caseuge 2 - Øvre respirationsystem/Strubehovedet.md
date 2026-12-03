@@ -3,11 +3,13 @@
 
 - Hvilke strukture er forbundet via spælget?:: Pharynx med trachea
 - Hvilke funktioner har larynx?:: Luftvej og tonegenerator
+<!--SR:!2026-12-07,4,270-->
 - Hvilke lukkemekanismer har larynx?:: Strubelåget og stemmelæberne
 <!--SR:!2026-12-17,16,290-->
 - Hvad hedder strubelåget på latin?:: Epiglotis
 <!--SR:!2026-12-17,15,290-->
 - Hvad er larynx skelet bygget af?:: Brusk
+<!--SR:!2026-12-07,4,270-->
 ## Placering
 - Hvor lang er larynx?:: 4-5 cm
 <!--SR:!2026-12-05,3,250-->
@@ -29,6 +31,7 @@
 
 #### Skjoldbrusken
 - Hvad hedder skjoldbrusken på latin?:: Cartilago thyroidea
+<!--SR:!2026-12-07,4,270-->
 - Hvad kaldes skjoldbrusken i daglig tale?:: Adamsæblet
 - Hvilken funktion her skjoldbrusken?:: Beskytter strubehovedet og stemmebåndene.
 <!--SR:!2026-12-15,12,270-->

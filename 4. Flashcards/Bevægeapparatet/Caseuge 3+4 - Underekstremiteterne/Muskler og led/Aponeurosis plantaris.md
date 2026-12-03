@@ -5,6 +5,7 @@
 - Hvordan er strukturen overordnet af aponeurosis plantaris?:: Meget ligesom aponeurosis palmaris, dvs der både er længdegående og tværgående trøg, her er dog et dybt og et superficielt lag
 <!--SR:!2026-12-14,16,290-->
 - Hvad sidder fast til det dybe lag af aponeurosis plantaris?:: Sagitale septa så der laves kanaler til sener
+<!--SR:!2026-12-06,3,250-->
 - Hvor dybt ligger aponeurosis plantaris?:: Lige under subcutis
 <!--SR:!2026-12-16,15,290-->
 - Hvornår spændes aponeurosis plantaris?:: Når man løfter tæerne (står på tær)

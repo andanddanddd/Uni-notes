@@ -9,6 +9,7 @@
 - Hvor mange bækkenhvirvler sækker os sacrum over?:: 5
 <!--SR:!2026-12-07,4,270-->
 - Hvad kaldes spinalnerverne i os sacrumP:: Canalis sacri
+<!--SR:!2026-12-06,3,250-->
 #### Placering og orientering
 #### Form og størrelse
 - Hvad hedder de 4 parrede huller foran på os sacrum?:: Foramina sacrale ant

@@ -11,6 +11,7 @@
 
 ### Forløb
 - Hvor maneg ryghvirvler springer m. rotatores over før den har insersion?:: 0-1
+<!--SR:!2026-12-07,4,270-->
 #### Udspring
 - Hvor udspringer m. rotatores?:: [[Tværtappe]]
 <!--SR:!2026-12-19,16,290-->

@@ -7,4 +7,4 @@
 - Hvilken funktion har retinaculum musculorum extensorum superius?:: Binde ekstensorsenerne til tibia
 <!--SR:!2026-12-19,16,290-->
 - Hvilke kulisser indeholder retinaculum musculorum extensorum sup.?:: Kun 1. kulisse
-<!--SR:!2026-12-01,15,290-->
+<!--SR:!2027-02-03,62,310-->

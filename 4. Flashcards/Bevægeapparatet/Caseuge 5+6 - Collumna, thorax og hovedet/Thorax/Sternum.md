@@ -51,6 +51,7 @@
 #### Kar- og nerveforsyning
 ### Knogletype
 - Hvilken knogletype er sternum?:: Flad knogle
+<!--SR:!2026-12-07,4,270-->
 - Er sternum parret eller uparret?:: Uparret
 <!--SR:!2026-12-07,4,270-->
 - Hvilken struktur har sternum?:: [[Spongiøst knoglevæv]]

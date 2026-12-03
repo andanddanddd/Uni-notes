@@ -22,6 +22,7 @@
 ![[Hofteligamenter 1|700]]J?:: [[Lig. sacrospinale]]
 <!--SR:!2026-12-11,16,290-->
 ![[Hofteligamenter 1|700]]K?:: [[Lig. iliofemorale]]
+<!--SR:!2026-12-07,4,270-->
 ![[Hofteligamenter 1|700]]L?:: [[Lig. ischiofemorale]]
 <!--SR:!2026-12-06,10,270-->
 ![[Hofteligamenter 1|700]]M?:: Zona orbicularis

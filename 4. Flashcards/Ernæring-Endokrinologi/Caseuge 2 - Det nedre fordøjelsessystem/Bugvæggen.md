@@ -13,7 +13,7 @@
 ?
 - Hjælper med venetilbageløb
 - Stabilitet i collumna
-<!--SR:!2026-11-28,4,270-->
+<!--SR:!2026-12-17,14,290-->
 
 ![[Bugvæggens muskler]]
 

@@ -5,6 +5,7 @@
 - Hvor er m. opponens pollicis overordnet?:: Thenar (tommelfingerbaldens muskelgruppe)
 <!--SR:!2027-02-03,63,310-->
 - Hvor dybt ligger m. opponens pollicis?:: Profund for de andre muskler i thenar
+<!--SR:!2026-12-07,4,270-->
 
 ### Form
 - Hvilken form har m. opponens pollicis?:: Kort og kraftig

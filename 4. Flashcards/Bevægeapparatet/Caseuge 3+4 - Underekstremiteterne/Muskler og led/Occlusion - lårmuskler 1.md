@@ -18,6 +18,7 @@
 ![[Lårmuskler 1|600]]H?:: [[Lig. patellae]]
 <!--SR:!2026-12-04,4,270-->
 ![[Lårmuskler 1|600]]I?:: Tuberositas tibiae
+<!--SR:!2026-12-07,4,270-->
 ![[Lårmuskler 1|600]]J?:: [[M. pectineus]]
 <!--SR:!2026-12-29,26,210-->
 ![[Lårmuskler 1|600]]K?:: [[M. adductor longus]]

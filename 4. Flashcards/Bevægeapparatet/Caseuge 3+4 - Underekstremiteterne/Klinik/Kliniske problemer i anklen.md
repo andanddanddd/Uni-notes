@@ -9,6 +9,7 @@
 - Elevation
 - Komression
 - Afkøling
+<!--SR:!2026-12-06,3,250-->
 
 - Hvad kaldes en fod der er naturligt inadroteres?:: Pes varus
 <!--SR:!2026-12-19,16,290-->

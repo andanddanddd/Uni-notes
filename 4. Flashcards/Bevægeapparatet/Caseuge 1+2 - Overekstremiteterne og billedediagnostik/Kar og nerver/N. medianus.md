@@ -5,6 +5,7 @@
 - Hvilke rygmarvssegmenter dannes n. medianus udfra?:: C6-T1
 <!--SR:!2026-12-30,29,270-->
 - Hvilken motorisk funktion har n. medianus?:: Innerversion af underarmens flexorer (herunder pronatorer) samt de fleste af musklerne i thenar (tommelfingerbaldens muskelgruppe)
+<!--SR:!2026-12-06,3,250-->
 - Hvilken sensorisk funktion n. medianus?:: Palmart og ved neglene på de radiale fingre
 <!--SR:!2026-12-05,12,270-->
 

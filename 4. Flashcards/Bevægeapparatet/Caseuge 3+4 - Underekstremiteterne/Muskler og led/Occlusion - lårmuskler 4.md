@@ -14,7 +14,7 @@
 ![[Lårmuskler 4|600]]E? (hvilket hoved?):: [[M. gastrocnemius]] caput mediale
 <!--SR:!2026-12-05,4,270-->
 ![[Lårmuskler 4|600]]F?:: [[M. tensor fasciae latae]]
-<!--SR:!2026-11-29,3,250-->
+<!--SR:!2026-12-11,8,250-->
 ![[Lårmuskler 4|600]]G?:: [[Tractus iliotibialis]]
 <!--SR:!2026-12-06,4,270-->
 ![[Lårmuskler 4|600]]H?:: [[M. vastus lateralis]]

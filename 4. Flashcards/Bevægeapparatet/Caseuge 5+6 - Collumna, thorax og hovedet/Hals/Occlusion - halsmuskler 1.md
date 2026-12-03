@@ -4,6 +4,7 @@
 
 
 ![[Halsmuskler 1|800]]A?:: [[M. stylohyoideus]]
+<!--SR:!2026-12-04,1,230-->
 ![[Halsmuskler 1|800]]B?:: [[M. digastricus]] (venter post.)
 ![[Halsmuskler 1|800]]C?:: [[M. sternocleidomasteoideus]]
 <!--SR:!2026-12-07,4,270-->

@@ -7,6 +7,7 @@
 ![[Pasted image 20261111094249.png]]2?:: Epicondylus lateralis
 <!--SR:!2027-02-04,63,310-->
 ![[Pasted image 20261111094249.png]]3?:: [[Lig. collaterale fibulare]]
+<!--SR:!2026-12-07,4,270-->
 ![[Pasted image 20261111094249.png]]4?:: Meniscus lateralis
 <!--SR:!2026-12-12,12,270-->
 ![[Pasted image 20261111094249.png]]5?:: Condylus lateralis tibiae

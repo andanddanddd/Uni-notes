@@ -7,7 +7,7 @@
 ![[Lårmuskler 5|600]]A?:: Tuber ischiadicum
 <!--SR:!2026-12-17,20,250-->
 ![[Lårmuskler 5|600]]B?:: Intersectio tendinea
-<!--SR:!2026-12-01,4,210-->
+<!--SR:!2026-12-12,9,210-->
 ![[Lårmuskler 5|600]]C?:: [[M. semimembranosus]]
 <!--SR:!2026-12-06,4,270-->
 ![[Lårmuskler 5|600]]D?:: [[M. semitendinosus]]

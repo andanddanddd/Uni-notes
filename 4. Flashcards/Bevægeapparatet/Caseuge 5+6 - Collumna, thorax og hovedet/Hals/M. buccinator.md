@@ -19,6 +19,7 @@
 
 ### Funktion
 - Hvilke bevægelser udfører m. buccinator?:: Presser kinden mod tænderne
+<!--SR:!2026-12-06,3,250-->
 
 ### Innerversion og reflekser
 - Hvilken nerve innervere m. buccinator?:: [[N. facialis]]

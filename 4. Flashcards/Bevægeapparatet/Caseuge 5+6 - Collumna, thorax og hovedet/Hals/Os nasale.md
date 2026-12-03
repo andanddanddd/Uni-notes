@@ -3,6 +3,7 @@
 
 ### Generalt
 - Hvad hedder os nasale på dansk?:: Næsebenet
+<!--SR:!2026-12-07,4,270-->
 
 #### Placering og orientering
 - Hvor er os nasale?:: Foran [[Maxilla]] (processus frontalis)

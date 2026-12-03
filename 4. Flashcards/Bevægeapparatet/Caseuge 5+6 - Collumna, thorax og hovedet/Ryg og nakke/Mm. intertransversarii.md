@@ -12,6 +12,7 @@
 
 ### Forløb
 - Hvordan er det overordnede forløb af ,,. intertransversarii?:: Mellem 2 på hinanden følgende tværtappe
+<!--SR:!2026-12-07,4,270-->
 #### Udspring
 - Hvor udspringer mm. intertransversarii?:: [[Tværtappe]]
 <!--SR:!2026-12-12,15,290-->

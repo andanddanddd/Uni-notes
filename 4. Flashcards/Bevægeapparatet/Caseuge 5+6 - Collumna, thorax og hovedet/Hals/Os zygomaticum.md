@@ -2,6 +2,7 @@
 
 ### Generalt
 - Hvad hedder os zygomaticum på dansk?:: Kindbenet
+<!--SR:!2026-12-07,4,270-->
 #### Placering og orientering
 #### Form og størrelse
 - Hvad kaldes delen af os zygomaticum der danner en del af [[Øjenhulen]]?:: Processus fromtalis
