@@ -280,15 +280,14 @@
       "bases:Create new base": false,
       "obsidian-excalidraw-plugin:New drawing": false,
       "obsidian-git:Open Git source control": false,
-      "table-editor-obsidian:Advanced Tables Toolbar": false,
-      "obsidian-spaced-repetition:Review flashcards": false
+      "table-editor-obsidian:Advanced Tables Toolbar": false
     }
   },
-  "active": "e6c0b8e9b359bd4c",
+  "active": "0620d66ef0f3a4b2",
   "lastOpenFiles": [
+    "Økologiske studier.md",
     "Pasted image 20261202141020.png",
     "Observationelle studier.md",
-    "Økologiske studier.md",
     "3. Forelæsninger/Statistik/Forelæsning - Studiedesigns.md",
     "Case-serier og case-rapporter.md",
     "Bias.md",
@@ -331,7 +330,6 @@
     "Externe dokumenter/Statistik/Stata filer",
     "Billeder/Statistik/Kursusgang 1/Pasted image 20261130111402.png",
     "Billeder/Statistik/Kursusgang 1/Pasted image 20261130111243.png",
-    "Billeder/Statistik/Kursusgang 1/Pasted image 20261130110634.png",
     "Untitled.canvas"
   ]
 }

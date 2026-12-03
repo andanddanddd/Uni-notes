@@ -4,7 +4,7 @@
 
 
 ![[Underarm bagved 2]]A?:: [[M. flexor pollicis longus]]
-<!--SR:!2026-12-03,7,250-->
+<!--SR:!2026-12-21,18,250-->
 ![[Underarm bagved 2]]B?:: [[M. extensor indicis]]
 <!--SR:!2027-01-24,62,310-->
 ![[Underarm bagved 2]]C?:: [[M. supinator]]

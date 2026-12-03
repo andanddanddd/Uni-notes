@@ -5,7 +5,7 @@
 - Hvor er m. pollicis brevis overordnet?:: Dorsalt på underarmen
 <!--SR:!2027-01-02,44,290-->
 - Hvor dybt ligger m. pollicis brevis?:: Dybt
-<!--SR:!2026-11-28,8,270-->
+<!--SR:!2027-01-02,30,290-->
 
 ### Form
 - Hvilken form har m. pollicis brevis?

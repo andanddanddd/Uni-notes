@@ -7,7 +7,7 @@
 ![[Pasted image 20261112112219.png]]2?:: Spina iliaca anterior superior
 <!--SR:!2026-12-14,16,290-->
 ![[Pasted image 20261112112219.png]]3?:: Ligamentum inguinale
-<!--SR:!2026-11-28,3,250-->
+<!--SR:!2026-12-15,12,270-->
 ![[Pasted image 20261112112219.png]]4?:: Caput femoris
 <!--SR:!2026-12-17,15,290-->
 ![[Pasted image 20261112112219.png]]5?:: Trochanter major

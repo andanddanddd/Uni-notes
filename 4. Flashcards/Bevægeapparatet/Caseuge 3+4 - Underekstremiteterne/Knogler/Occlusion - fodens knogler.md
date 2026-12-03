@@ -28,7 +28,7 @@
 ![[Fodens knogler 1|600]]L?:: Digitus medius
 <!--SR:!2026-12-15,22,250-->
 ![[Fodens knogler 1|600]]M?:: Processus posterior tali
-<!--SR:!2026-12-03,9,230-->
+<!--SR:!2026-12-24,21,230-->
 ![[Fodens knogler 1|600]]N?:: Trochlea tali
 <!--SR:!2027-01-01,30,230-->
 ![[Fodens knogler 1|600]]O?:: Caput tali

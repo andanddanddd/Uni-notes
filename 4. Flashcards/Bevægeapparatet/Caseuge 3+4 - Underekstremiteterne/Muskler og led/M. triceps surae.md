@@ -18,7 +18,7 @@
 - Hvor har m. triceps surae insertion?:: Tuber calcanei (se [[Calcaneus]])
 <!--SR:!2026-12-04,11,270-->
 - Hvilken sene bruger m. triceps surae til insertion?:: [[Tendo calcaneus]]
-<!--SR:!2026-11-29,10,270-->
+<!--SR:!2026-12-30,27,270-->
 
 ### Funktion
 - Hvilke bevægelser udfører m. triceps surae?:: Plantarflektion (kraftig)

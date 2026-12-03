@@ -22,7 +22,7 @@
 - Hvilket led stabiliseres af m. abductor hallucis?:: 1. tarsometatarsalled
 <!--SR:!2026-12-12,10,270-->
 - Hvilke bevægelser udfører m. abductor hallucis?:: Abduction af storetåen
-<!--SR:!2026-11-30,14,290-->
+<!--SR:!2027-01-30,58,310-->
 
 ### Innerversion og reflekser
 - Hvilken nerve innervere m. abductor hallucis?
