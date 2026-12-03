@@ -21,6 +21,7 @@
 <!--SR:!2026-12-06,4,270-->
 
 - Hvad består den ydre ledskål af art. humeri af?:: Acromion og processus coracoideus (se [[Scapula]]) samt [[Ligamentum coracoacrominale]]
+<!--SR:!2026-12-07,4,270-->
 - Hvilke strukture agere "ydre ledhule"?:: Bursa subacrominalis og bursa subdeltoidea
 <!--SR:!2026-12-27,33,270-->
 

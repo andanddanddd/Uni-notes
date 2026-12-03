@@ -15,6 +15,7 @@
 <!--SR:!2026-12-11,16,290-->
 #### Udspring
 - Hvor udspringer m. vastus medialis?:: Linea aspara (og dens forlængelser) (se [[Femoris]])
+<!--SR:!2026-12-07,4,270-->
 #### Insertion
 - Hvor har m. vastus medialis insertion?:: [[Patella]]s medialkant og tuberositas tibia (sammen med resten af [[M. quadriceps femoris]])
 <!--SR:!2027-01-17,46,290-->

@@ -12,6 +12,7 @@
 
 ### Udspring
 - Hvor udspringer m. pronator teres?:: Primært caput commune flexorum (epicondylus medialis), men den har også et lille hoved der udspringer fra processus coronideus ulnae (se [[Ulna]])
+<!--SR:!2026-12-06,3,250-->
 
 ### Insertion
 - Hvor har m. pronator teres insertion?:: Lateralfladen af [[Radius]]

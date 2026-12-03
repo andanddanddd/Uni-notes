@@ -8,6 +8,7 @@
 ![[Halsmuskler 1|800]]C?:: [[M. sternocleidomasteoideus]]
 ![[Halsmuskler 1|800]]D?:: [[M. trapezius]] (pars decendens)
 ![[Halsmuskler 1|800]]E?:: [[M. omohyoideus]] (venter inf.)
+<!--SR:!2026-12-07,4,270-->
 ![[Halsmuskler 1|800]]F?:: [[M. digastricus]] (venter ant.)
 <!--SR:!2026-12-06,4,270-->
 ![[Halsmuskler 1|800]]G?:: [[Os hyoideum]]
