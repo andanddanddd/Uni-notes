@@ -28,6 +28,7 @@
 
 ### Funktion
 - Hvilke bevægelser udfører m. obliquus ext. abdominalis?:: Dreje collumna (lidt lateralfleksion også, og hjælper minimalt til exspiration)
+<!--SR:!2026-12-07,4,270-->
 
 ### Innerversion og reflekser
 - Hvilken nerve innervere m. obliquus ext. abdominalis?

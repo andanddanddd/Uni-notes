@@ -5,6 +5,7 @@
 ![[Skulderled 1|600]] A?:: Acromion
 <!--SR:!2027-02-08,67,310-->
 ![[Skulderled 1|600]]B?:: [[M. supraspinatus]]
+<!--SR:!2026-12-07,4,270-->
 ![[Skulderled 1|600]]C?:: Bursa subdeltoidea
 <!--SR:!2026-12-13,16,290-->
 ![[Skulderled 1|600]]D?:: [[M. infraspinatus]]

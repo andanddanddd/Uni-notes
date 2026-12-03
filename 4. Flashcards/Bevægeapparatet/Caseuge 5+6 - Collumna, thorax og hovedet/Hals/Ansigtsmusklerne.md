@@ -6,6 +6,7 @@
 - Hvor udspringer ansigtsmusklerne overordnet?:: Kraniet
 <!--SR:!2026-12-06,4,270-->
 - Hvor hæfter ansigtsmusklerne overordnet?:: Huden
+<!--SR:!2026-12-07,4,270-->
 - Hvad hedder de 5(6) ansigtsmuskler?
 ?
 - [[M. frontalis]]

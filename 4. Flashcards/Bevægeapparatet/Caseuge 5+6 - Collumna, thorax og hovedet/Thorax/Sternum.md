@@ -38,6 +38,7 @@
 	- Hvilken form har proccesus zipoideus?:: Flad og trekantet
 
 - Hvad hedder ledet mellem manubrium sterni og corpus sterni?:: Angulus sterni
+<!--SR:!2026-12-07,4,270-->
 	- Hvilken ledtype er angulus sterni?:: Primær [[Synchondroser]]
 <!--SR:!2026-12-05,7,250-->
 

@@ -7,6 +7,7 @@
 ![[Pasted image 20261111100250.png]]2?:: Ulna
 ![[Pasted image 20261111100250.png]]3?:: Membrana interossea
 ![[Pasted image 20261111100250.png]]4?:: Ossa metacarpi [metacarpalia]
+<!--SR:!2026-12-06,3,250-->
 ![[Pasted image 20261111100250.png]]5?:: Retinaculum mm. flexorum
 ![[Pasted image 20261111100250.png]]6?:: Tuberculum os trapezii
 <!--SR:!2026-12-11,9,210-->

@@ -3,6 +3,7 @@
 - Hvad er den hyppigste ankelfraktur?:: [[Malleolus lateralis fraktur]]
 <!--SR:!2026-12-17,16,290-->
 - Hvilken faldsmekanisme leder typisk til forstuvet ankel?:: Flektion + inversion
+<!--SR:!2026-12-06,3,250-->
 - Hvordan behanldes en forstuvet ankel?
 ?
 - Elevation

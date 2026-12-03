@@ -7,5 +7,6 @@
 - Hvilken struktur afgrænser v. femoralis opadtil?:: [[Lig. inguinale]]
 <!--SR:!2026-12-01,4,270-->
 - Hvilken struktur afgrænser v. femoralis nedadtil?:: Hiatus adductorium
+<!--SR:!2026-12-07,4,270-->
 - Hvilken større vener tømmes ud i v. femoralis?:: [[V. saphena magna]]
 <!--SR:!2026-12-09,7,250-->
