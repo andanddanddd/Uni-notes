@@ -10,8 +10,8 @@
 <!--SR:!2026-12-06,4,270-->
 ![[Diagfragma 1|700]]D?:: Foramen venae cavae inf.
 ![[Diagfragma 1|700]]E?:: Pars costalis
-<!--SR:!2026-12-01,4,270-->
+<!--SR:!2026-12-19,16,290-->
 ![[Diagfragma 1|700]]F?:: Centrum tendineum
-<!--SR:!2026-12-03,3,250-->
+<!--SR:!2026-12-15,12,270-->
 ![[Diagfragma 1|700]]G?:: Hiatus aorticus
-<!--SR:!2026-12-03,1,230-->
+<!--SR:!2026-12-06,3,250-->

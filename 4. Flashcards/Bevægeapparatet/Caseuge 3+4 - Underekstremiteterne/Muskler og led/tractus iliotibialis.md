@@ -10,4 +10,4 @@
 <!--SR:!2026-12-04,3,250-->
 
 - Hvor ender tractus iliotibilais?:: Condylus lateralis (tuberculum anterolaterale) (se [[Tibia]])
-<!--SR:!2026-12-03,10,270-->
+<!--SR:!2026-12-30,27,270-->

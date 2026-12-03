@@ -9,4 +9,4 @@
 - Hvad indeholder 3. kulisse af retinaculum musculorum extensorum inferius?:: Kar og nerver
 <!--SR:!2026-12-06,4,270-->
 - Hvad indeholder 4. kulisse af retinaculum musculorum extensorum inferius?:: [[M. extensor digitorum longus]] of [[M. peroneus tertius]]
-<!--SR:!2026-11-30,5,230-->
+<!--SR:!2026-12-16,13,230-->

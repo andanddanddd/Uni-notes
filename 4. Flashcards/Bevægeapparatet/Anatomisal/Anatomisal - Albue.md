@@ -11,7 +11,7 @@
 ![[Pasted image 20261111100437.png]]4?:: Capitulum humeri
 <!--SR:!2026-12-08,11,270-->
 ![[Pasted image 20261111100437.png]]5?:: Trochlea humeri
-<!--SR:!2026-12-03,3,250-->
+<!--SR:!2026-12-11,8,250-->
 ![[Pasted image 20261111100437.png]]6?:: Lig. collaterale radiale
 <!--SR:!2026-12-06,4,270-->
 ![[Pasted image 20261111100437.png]]7?:: Lig. anulare radii
@@ -23,4 +23,4 @@
 ![[Pasted image 20261111100437.png]]11?:: Processus coronoideus
 <!--SR:!2026-12-11,17,250-->
 ![[Pasted image 20261111100437.png]]12?:: Crista supracondylaris lateralis
-<!--SR:!2026-11-29,5,230-->
+<!--SR:!2026-12-16,13,230-->

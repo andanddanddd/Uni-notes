@@ -18,7 +18,7 @@
 - [[M. stylohyoideus]]
 - [[M. mylohyoideus]]
 - [[M. geniohyoideus]]
-<!--SR:!2026-12-03,1,210-->
+<!--SR:!2026-12-05,2,210-->
 
 - Hvad hedder de 4 infrahyoide tungebensmuskler?
 ?
@@ -35,7 +35,7 @@
 - [[M. rectus capitis lateralis]]
 
 - Hvor har scalendergruppen af de dybe halsmuskler fået sit navn fra?:: Scalender betyder skrå
-<!--SR:!2026-11-28,1,230-->
+<!--SR:!2026-12-06,3,250-->
 - Hvad hedder de 3 dybe halsmuskler i scalenergrupen?
 ?
 - [[M. scalenus anterior]]

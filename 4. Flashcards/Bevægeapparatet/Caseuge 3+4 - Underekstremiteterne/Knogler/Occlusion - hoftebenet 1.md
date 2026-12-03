@@ -5,13 +5,13 @@
 ![[Hoftebenet 1|600]]A?:: Crista iliaca
 <!--SR:!2027-01-13,55,310-->
 ![[Hoftebenet 1|600]]B?:: Fossa iliaca
-<!--SR:!2026-12-01,8,250-->
+<!--SR:!2027-01-01,29,270-->
 ![[Hoftebenet 1|600]]C?:: Spina iliaca ant. sup.
 <!--SR:!2027-01-24,62,310-->
 ![[Hoftebenet 1|600]]D?:: Spina iliaca ant. inf.
 <!--SR:!2027-01-25,62,310-->
 ![[Hoftebenet 1|600]]E?:: Eminentia iliopubica
-<!--SR:!2026-12-03,5,230-->
+<!--SR:!2026-12-16,13,230-->
 ![[Hoftebenet 1|600]]F?:: Pecten ossis pubis
 <!--SR:!2027-01-30,67,310-->
 ![[Hoftebenet 1|600]]G?:: Tuberculum pubicum

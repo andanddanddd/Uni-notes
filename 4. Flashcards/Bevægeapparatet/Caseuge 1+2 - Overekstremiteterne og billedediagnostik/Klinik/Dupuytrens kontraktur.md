@@ -5,4 +5,4 @@
 - Hvilke symptomer har dupuytrens kontraktur?:: Permanent bøjede fingre i grundledet (PIP) særligt finger 4+5
 <!--SR:!2026-12-05,3,250-->
 - Hvordan behandles dupuytrens kontraktur?:: Opperation i aponeurosis palmaris
-<!--SR:!2026-12-01,1,230-->
+<!--SR:!2026-12-06,3,250-->

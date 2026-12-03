@@ -9,4 +9,4 @@
 ![[Fodens muskler 3|600]]C?:: [[M. flexor hallucis longus]]
 <!--SR:!2026-12-18,16,290-->
 ![[Fodens muskler 3|600]]D?:: [[M. flexor digitorum longus]]
-<!--SR:!2026-12-01,4,270-->
+<!--SR:!2026-12-19,16,290-->

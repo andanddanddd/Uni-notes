@@ -12,7 +12,7 @@
 
 ### Udspring
 - Hvor udspringer m. flexor pollicis longus?:: Forfladen af radius og membrana interossea
-<!--SR:!2026-11-29,16,210-->
+<!--SR:!2027-01-19,47,230-->
 
 ### Insertion
 - Hvor har m. flexor pollicis longus insertion?:: Phalanx distales på tommelfingeren (se [[Fingrene (skelet)]])

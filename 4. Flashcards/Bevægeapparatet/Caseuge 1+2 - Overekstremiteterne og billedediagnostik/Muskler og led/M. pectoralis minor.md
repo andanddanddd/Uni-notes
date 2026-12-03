@@ -15,7 +15,7 @@
 
 ### Insertion
 - Hvor har m. pectoralis minor insersion?:: proccesus carocoideus scapulae (se [[Scapula]])
-<!--SR:!2026-12-03,20,250-->
+<!--SR:!2026-12-14,11,230-->
 
 ### Funktion
 - Hvilken funktion har m. pectoralis minor?:: Trække skulderbladet fremad og nedad ved inadrotation

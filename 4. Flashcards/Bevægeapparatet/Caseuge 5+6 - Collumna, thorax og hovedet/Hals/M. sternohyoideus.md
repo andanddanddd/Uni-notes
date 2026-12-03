@@ -3,7 +3,7 @@
 
 ### Lokation
 - Hvilken muskelgruppe tilhøre m. sternohyoideus?:: Tungebenets infrahyoide muskler
-<!--SR:!2026-11-29,3,250-->
+<!--SR:!2026-12-15,12,270-->
 - Hvor dybt ligger m. sternohyoideus?:: Dybt
 
 ### Form
@@ -14,7 +14,7 @@
 - Hvor udspringer m. sternohyoideus?:: Bagfladen af manubrium sterni (se [[Sternum]])
 #### Insertion
 - Hvor har m. sternohyoideus insertion?:: Nederste rand af [[Os hyoideum]]
-<!--SR:!2026-12-03,3,250-->
+<!--SR:!2026-12-15,12,270-->
 
 ### Funktion
 - Hvilke bevægelser udfører m. sternohyoideus?:: Trække [[Os hyoideum]] nedad

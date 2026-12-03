@@ -16,21 +16,21 @@
 	- Hvad hedder de laterale flader af protuberna mentalis?:: Tuberculum mentale
 <!--SR:!2026-12-05,3,250-->
 - Hvad hedder hullerne i corpus mandibulare?:: [[Foramen mentale]]
-<!--SR:!2026-12-03,1,230-->
+<!--SR:!2026-12-06,3,250-->
 - Hvad hedder den indvendige linje i midtlinje på corpus mandibula?:: Spina mentalis
 <!--SR:!2026-12-05,3,250-->
 - Hvad hedder listen der strækker sig fra spina mentalis?:: Linea mylohyoidea
-<!--SR:!2026-12-03,1,190-->
+<!--SR:!2026-12-04,1,170-->
 - Hvad hedder de 2 strukture der skilles af linea mylohyoidea?:: Fovea sublingualis/submandibularis
-<!--SR:!2026-12-03,1,230-->
+<!--SR:!2026-12-06,3,250-->
 - Hvad hedder delen af corpus mandibulare som tænderne sidder i?:: Pars alveolaris
-<!--SR:!2026-12-03,1,230-->
+<!--SR:!2026-12-05,2,230-->
 
 - Hvad hedder hulet i ramus mandibulare?:: Foramen mandibulare (fortsætter i canalis mandibulare)
 <!--SR:!2026-12-06,4,270-->
 - Hvad hedder de 2 fremspring på ramus mandibulare?:: Processus condylaris og processus coronoideus
 	- Hvad hedder indskærringen mellem de 2 fremspring på mandibula?:: Insicura mandibulare
-<!--SR:!2026-12-03,1,230-->
+<!--SR:!2026-12-05,2,230-->
 	- Hvor er processus condylaris?:: Bagerst øverst på ramus mandibulare
 	- Hvor er processus coronoidus?:: Forste øverst på ramus mandibulare
 <!--SR:!2026-12-06,4,270-->

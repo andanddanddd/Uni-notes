@@ -12,7 +12,7 @@
 - Hvad hedder ledskålet i hofteledet?:: [[Acetabulum]]
 <!--SR:!2026-12-18,16,290-->
 - Hvad hedder ledhovedet i hofteledet?:: [[Caput femoris]]
-<!--SR:!2026-12-02,16,290-->
+<!--SR:!2027-02-06,65,310-->
 
 ### Ledets strukture
 - Hvad hedder hofteledets ledlæbe?:: Labrum acetabuli
@@ -20,7 +20,7 @@
 - Hvad hedder ligamentet der agere ldlæbe over inscisura acetabuli?:: [[Ligamentum transversus acetabuli]]
 <!--SR:!2027-02-03,63,310-->
 - Hvad kaldes fedtlegemet der agere støddæmper i hofteledet?:: Pulvinar acetabuli
-<!--SR:!2026-12-03,1,210-->
+<!--SR:!2026-12-04,1,190-->
 - Hvad hedder ligamentet der får mellem fovea capitis og [[Lig. sacroiliaca ventralia]]?:: [[Ligamentum capitis femoris]]
 <!--SR:!2026-12-04,3,250-->
 - Hvad hedder de 3 store ligamenter der forstærker hofteledet?

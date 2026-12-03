@@ -21,7 +21,7 @@
 <!--SR:!2026-12-08,14,290-->
 ![[Underbensknogler 1|600]]J?:: Margo medialis
 ![[Underbensknogler 1|600]]K?:: Malleolus medialis
-<!--SR:!2026-12-03,16,290-->
+<!--SR:!2027-02-07,66,310-->
 ![[Underbensknogler 1|600]]L?:: Eminentia intercondylaris
 <!--SR:!2026-12-10,21,250-->
 ![[Underbensknogler 1|600]]M?:: Apex capitis fibulae

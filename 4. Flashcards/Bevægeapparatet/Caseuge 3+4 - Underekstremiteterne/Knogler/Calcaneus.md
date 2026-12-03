@@ -14,7 +14,7 @@
 <!--SR:!2026-12-17,16,290-->
 #### Form og størrelse
 - Hvor stor er calcaneus?:: Den strøst efodrodsknogle
-<!--SR:!2026-11-27,16,290-->
+<!--SR:!2027-02-06,65,310-->
 
 ### Relationer
 #### Led

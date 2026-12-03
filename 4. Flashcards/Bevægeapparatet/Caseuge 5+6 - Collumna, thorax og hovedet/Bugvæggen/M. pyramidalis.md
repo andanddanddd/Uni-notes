@@ -12,7 +12,7 @@
 ### Forløb
 #### Udspring
 - Hvor udspringer m. pyramidalis?:: Crista pubica
-<!--SR:!2026-11-29,1,210-->
+<!--SR:!2026-12-05,2,210-->
 #### Insertion
 - Hvor har m. pyramidalis insertion?:: Linea alba
 <!--SR:!2026-12-03,1,230-->

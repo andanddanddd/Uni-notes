@@ -1,13 +1,13 @@
 #flashcards/5/Bevægeapparatet [[Canalis carpi (carpaltunnelen)]]
 
 - Hvad er det primære symptom ved karpaltunnelsyndrom?:: Sovende fingre og muskelsvaghed
-<!--SR:!2026-12-01,4,270-->
+<!--SR:!2026-12-19,16,290-->
 - Hvornår er symptomerne i karpaltunnelsyndrom værst?:: Natten
 <!--SR:!2026-12-14,16,290-->
 - Hvordan lindres symptomerne ved karpaltunnelsyndrom?:: Ryster hånden
 <!--SR:!2026-12-04,4,270-->
 - Hvem får oftest karpaltunnelsyndrom?:: Folk der laver gentagende bevægelser herunder madlavning og computerarbejde (kvinder oftere end mænd)
-<!--SR:!2026-12-01,4,270-->
+<!--SR:!2026-12-19,16,290-->
 - Hvilken nerve påvirkes under karpaltunnelsyndrom?:: [[N. medianus]]
 - Hvorfor påvirker n. ulnaris ikke ved karpaltunnelsyndrom?:: Den er ikke i karpaltunnelen
 <!--SR:!2026-12-06,4,270-->

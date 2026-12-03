@@ -25,7 +25,7 @@
 ?
 - Medialfladen af [[Os cuneiforme mediale]]
 - Basis af ossis metatarsalis I
-<!--SR:!2026-12-03,3,250-->
+<!--SR:!2026-12-12,9,250-->
 
 ### Funktion
 - Hvilke bevægelser udfører m. tibialis ant.?:: Dorsalflektion og inversion af foden

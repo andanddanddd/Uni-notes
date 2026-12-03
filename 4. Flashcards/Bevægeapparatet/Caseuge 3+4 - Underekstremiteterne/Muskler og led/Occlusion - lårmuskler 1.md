@@ -19,7 +19,7 @@
 <!--SR:!2026-12-04,4,270-->
 ![[Lårmuskler 1|600]]I?:: Tuberositas tibiae
 ![[Lårmuskler 1|600]]J?:: [[M. pectineus]]
-<!--SR:!2026-11-28,12,210-->
+<!--SR:!2026-12-29,26,210-->
 ![[Lårmuskler 1|600]]K?:: [[M. adductor longus]]
 <!--SR:!2026-12-04,11,190-->
 ![[Lårmuskler 1|600]]L?:: [[M. gracilis]]

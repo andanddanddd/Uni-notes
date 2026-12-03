@@ -1,7 +1,7 @@
 #flashcards/5/Bevægeapparatet 
 
 - Hvad kaldes m. peroneus tertius også?:: M. fibularis tertius
-<!--SR:!2026-11-28,4,270-->
+<!--SR:!2026-12-19,16,290-->
 ### Lokation
 - Hvor er m. peroneus tertius overordnet?:: Underbenets forste loge
 <!--SR:!2026-12-08,15,290-->
@@ -18,7 +18,7 @@
 <!--SR:!2026-12-08,7,250-->
 #### Insertion
 - Hvor har m. peroneus tertius insertion?:: Dorsalfalden af corpus af ossis metatarsales V
-<!--SR:!2026-11-29,1,150-->
+<!--SR:!2026-12-05,2,150-->
 
 ### Funktion
 - Hvilke bevægelser udfører m. peroneus tertius?:: Dorsiflektion og eversion

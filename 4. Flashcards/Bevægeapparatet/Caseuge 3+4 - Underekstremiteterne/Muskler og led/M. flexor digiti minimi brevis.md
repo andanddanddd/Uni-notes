@@ -13,7 +13,7 @@
 ### Forløb
 #### Udspring
 - Hvor udspringer m.  flexor digiti minimi brevis?:: Proximalt på os metatarsalis V
-<!--SR:!2026-11-28,5,230-->
+<!--SR:!2026-12-20,17,250-->
 #### Insertion
 - Hvor har m.  flexor digiti minimi brevis insertion?:: Basis af phalanx proxiamle V
 <!--SR:!2026-12-05,4,270-->

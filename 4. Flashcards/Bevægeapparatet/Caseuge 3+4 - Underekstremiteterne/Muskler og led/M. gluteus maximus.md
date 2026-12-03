@@ -21,7 +21,7 @@
 
 ### Insertion
 - Hvor har m. gluteus maximus insertion?:: Tuberositas glutea ossis femoris (se [[Femoris]]) samt [[Tractus iliotibialis]]
-<!--SR:!2026-11-30,7,250-->
+<!--SR:!2026-12-21,18,250-->
 
 ### Funktion
 - Hvilken primær bevægelse udfører m. gluteus maximus?:: Ekstension af hofteledet

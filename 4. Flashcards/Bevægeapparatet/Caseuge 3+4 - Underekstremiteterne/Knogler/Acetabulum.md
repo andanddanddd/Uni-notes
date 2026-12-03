@@ -5,7 +5,7 @@
 - Hvilken ledtype er acetabulum efter puberteten?:: [[Synotoser]]
 <!--SR:!2026-12-22,33,270-->
 - Hvor er acetabulum overordnet?:: Lateralsiden af [[Os coxae]], der danner ledskål for [[Caput femoris]]
-<!--SR:!2026-11-30,14,290-->
+<!--SR:!2027-01-30,58,310-->
 - Hvad er acetabulum overordnet?:: Sammenvoksningen af de 3 dele af os coxae ([[Os ilium]], [[Os pubis]] og [[Os ischii]])
 <!--SR:!2027-01-23,58,310-->
 - Hvad hedder kanten af acetabulum?:: Limbus acetabuli

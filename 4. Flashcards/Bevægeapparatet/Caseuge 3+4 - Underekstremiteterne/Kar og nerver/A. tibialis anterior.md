@@ -5,4 +5,4 @@
 <!--SR:!2026-12-04,2,210-->
 
 - Hvilken struktur afgrænser a. tibialis ant. nedadtil?:: Nedre ekstensorretinakel
-<!--SR:!2026-12-03,7,250-->
+<!--SR:!2026-12-29,26,270-->

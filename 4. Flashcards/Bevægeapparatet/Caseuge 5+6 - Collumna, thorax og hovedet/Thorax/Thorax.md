@@ -5,4 +5,4 @@
 - Hvad kaldes tilstanen når thorax har en dyb synlig inskærring?:: [[Pecten excavatum]]
 <!--SR:!2026-12-06,4,270-->
 - Hvad kaldes tilstanden når thorax har en udbuling?:: [[Pecten carinatum]]
-<!--SR:!2026-12-01,1,190-->
+<!--SR:!2026-12-04,1,170-->

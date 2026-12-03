@@ -6,7 +6,7 @@
 <!--SR:!2026-12-18,16,290-->
 
 - Hvad kendetegner fedtet i fodsålen og hvorfor er det smart?:: Det har en lavere smeltetemperatur (28C) hvilket tillader at det forskydes mere og dermed agere trykpude bedre
-<!--SR:!2026-12-01,4,270-->
+<!--SR:!2026-12-19,16,290-->
 - Hvad kendetegner huden i fodsålen og hvorfor er det smart?:: Det er forankret godt til dybere strukture så det ikke skrider når vi går eller løber og dermed glider vi mindre
 <!--SR:!2026-12-06,4,270-->
 
@@ -37,7 +37,7 @@
 - [[M. flexor digitorum brevis]]
 - [[M. quadratus plantae]]
 - [[Mm. lumbricales (fod)]]
-<!--SR:!2026-11-29,5,230-->
+<!--SR:!2026-12-20,17,250-->
 
 - Hvad hedder musklerne der ligger inde mellem tærene?:: [[Mm. interossei (fod)]]
 <!--SR:!2026-12-13,16,290-->

@@ -5,7 +5,7 @@
 ### Lokation
 - Hvor er m. peroneus brevis overordnet?
 - Hvor dybt ligger m. peroneus brevis?:: Dybt
-<!--SR:!2026-11-29,12,270-->
+<!--SR:!2027-01-16,44,290-->
 
 ### Form
 - Hvilken form har m. peroneus brevis?

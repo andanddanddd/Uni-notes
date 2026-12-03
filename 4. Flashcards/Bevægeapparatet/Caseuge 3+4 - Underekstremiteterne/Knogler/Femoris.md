@@ -18,7 +18,7 @@
 	- Hvad hedder strukturen der "bærer" caput femoris?:: Collum femoris
 <!--SR:!2026-12-05,4,270-->
 		- Hvor lang er collum femoris?:: 4-5 cm
-<!--SR:!2026-12-03,3,250-->
+<!--SR:!2026-12-15,12,270-->
 - Hvad kaldes vinklen mellem collum femoris og skaftet?:: Inklinationsvinklen
 <!--SR:!2027-01-28,57,310-->
 	- Hvornår er inklinationsvinklen størst?:: Ved fødsel
@@ -34,7 +34,7 @@
 	- Hvad hedder fordybningen i trochanter major?:: Fossa trochanterica
 <!--SR:!2027-01-27,65,310-->
 	- Hvad hedder den store kam der forbinder trochanter minor/major?:: Crista intertrochanterica
-<!--SR:!2026-12-03,9,250-->
+<!--SR:!2027-01-03,31,270-->
 	- Hvad hedder den lille kam der forbinder trochanter minor/major?:: Linea intertrochanterica
 <!--SR:!2026-12-05,19,250-->
 - Hvor er fossa trochanterica?:: Medialfladen af trochanter major
@@ -57,7 +57,7 @@
 	- Hvor er de 2 condylus sammenhængende?:: Fortil
 <!--SR:!2026-12-10,8,250-->
 	- Hvad hedder strukturen der adskiller de 2 condylus bagtil?:: Fossa intercondylaris
-<!--SR:!2026-11-30,3,250-->
+<!--SR:!2026-12-05,2,230-->
 	- Hvad hedder de 2 fremspring på condylus medialis/lateralis?:: Epicondylus medialis/lateralis
 <!--SR:!2027-02-03,67,310-->
 - Hvad kaldes ledfladen på den distale ekstremitet af femoris?:: [[Facies patellaris]]

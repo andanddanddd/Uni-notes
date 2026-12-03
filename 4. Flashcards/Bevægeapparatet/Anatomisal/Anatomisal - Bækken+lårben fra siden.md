@@ -12,7 +12,7 @@
 ![[Pasted image 20261112112413.png]]5?:: Femur
 <!--SR:!2026-12-12,16,290-->
 ![[Pasted image 20261112112413.png]]6?:: Crista iliaca
-<!--SR:!2026-11-28,4,270-->
+<!--SR:!2026-12-19,16,290-->
 ![[Pasted image 20261112112413.png]]7?:: Spina iliaca anterior superior
 <!--SR:!2026-12-05,8,250-->
 ![[Pasted image 20261112112413.png]]8?:: Spina iliaca anterior inferior
@@ -20,4 +20,4 @@
 ![[Pasted image 20261112112413.png]]9?:: Lig. inguinale
 <!--SR:!2026-12-06,4,270-->
 ![[Pasted image 20261112112413.png]]10?:: Os pubis
-<!--SR:!2026-12-03,3,250-->
+<!--SR:!2026-12-11,8,250-->

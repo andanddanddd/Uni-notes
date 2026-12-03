@@ -5,7 +5,7 @@
 - Hvor er m. flexor digitorum brevis overordnet?:: Den centrale loge af foden
 <!--SR:!2027-01-18,47,290-->
 - Hvor dybt ligger m. flexor digitorum brevis?:: Superficielt
-<!--SR:!2026-11-30,3,250-->
+<!--SR:!2026-12-11,8,250-->
 
 ### Form
 - Hvilken form har m. flexor digitorum brevis?

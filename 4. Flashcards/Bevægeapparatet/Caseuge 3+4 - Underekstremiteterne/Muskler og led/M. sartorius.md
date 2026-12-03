@@ -23,7 +23,7 @@
 
 ### Funktion
 - Hvordan kan bevægelserne af m. sartorius huskes?:: Kig under en sko mens man står på et ben
-<!--SR:!2026-12-03,16,290-->
+<!--SR:!2027-02-07,66,310-->
 - Hvilke bevægelser udfører m. sartorius?
 ?
 - Flektion af hofte

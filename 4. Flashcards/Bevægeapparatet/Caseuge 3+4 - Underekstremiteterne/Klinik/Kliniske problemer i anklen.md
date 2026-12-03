@@ -10,7 +10,7 @@
 - Afkøling
 
 - Hvad kaldes en fod der er naturligt inadroteres?:: Pes varus
-<!--SR:!2026-11-28,4,270-->
+<!--SR:!2026-12-19,16,290-->
 - Hvad kaldes en fod der er naturligt udadroteres?:: Pes valgus
 <!--SR:!2026-12-04,2,230-->
 

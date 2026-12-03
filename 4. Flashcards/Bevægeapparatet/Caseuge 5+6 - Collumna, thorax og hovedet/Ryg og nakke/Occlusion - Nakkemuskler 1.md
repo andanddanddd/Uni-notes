@@ -7,15 +7,15 @@
 ![[Nakkemuskler 1|700]]B?:: [[M. rectus capitis posterior minor]]
 <!--SR:!2026-12-04,2,150-->
 ![[Nakkemuskler 1|700]]C?:: [[M. Semispinalis]] (capitis)
-<!--SR:!2026-12-03,1,190-->
+<!--SR:!2026-12-04,1,170-->
 ![[Nakkemuskler 1|700]]D?:: [[M. splenius]]
 <!--SR:!2026-12-04,2,170-->
 ![[Nakkemuskler 1|700]]E?:: [[M. Longissimus]] (capitis)
-<!--SR:!2026-12-03,3,250-->
+<!--SR:!2026-12-05,2,230-->
 ![[Nakkemuskler 1|700]]F?:: Processus mastoideus
-<!--SR:!2026-12-03,1,230-->
+<!--SR:!2026-12-05,2,230-->
 ![[Nakkemuskler 1|700]]G?:: [[M. obliquus capitis superior]]
-<!--SR:!2026-12-03,1,230-->
+<!--SR:!2026-12-05,2,230-->
 ![[Nakkemuskler 1|700]]H?:: [[M. obliquus capitis inferior]]
 ![[Nakkemuskler 1|700]]I?:: [[N. occipitalis major]]
 <!--SR:!2026-12-12,15,290-->

@@ -10,15 +10,15 @@
 ![[Dybe rygmuskler 1|700]]C?:: [[M. quadratus lumborium]]
 <!--SR:!2026-12-04,11,270-->
 ![[Dybe rygmuskler 1|700]]D?:: [[M. obliquus internus abdominis]]
-<!--SR:!2026-12-03,3,250-->
+<!--SR:!2026-12-11,8,250-->
 ![[Dybe rygmuskler 1|700]]F?:: [[M. psoas major]]
-<!--SR:!2026-12-03,3,250-->
+<!--SR:!2026-12-15,12,270-->
 ![[Dybe rygmuskler 1|700]]G?:: [[N. obturatorius]]
 ![[Dybe rygmuskler 1|700]]H?:: [[N. genitofemoralis]]
 <!--SR:!2026-12-12,10,230-->
 ![[Dybe rygmuskler 1|700]]J?:: [[N. iliohypogastricus]]
 ![[Dybe rygmuskler 1|700]]K?:: [[M. multifidus]]
-<!--SR:!2026-12-01,3,250-->
+<!--SR:!2026-12-15,12,270-->
 ![[Dybe rygmuskler 1|700]]L(A)?:: [[M. Erektor spinae]] ([[M. Spinalis]])
 ![[Dybe rygmuskler 1|700]]L(B)?:: [[M. Erektor spinae]] ([[M. Longissimus]])
 <!--SR:!2026-12-07,11,270-->

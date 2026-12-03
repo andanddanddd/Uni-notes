@@ -9,7 +9,7 @@
 - Hvor er os naviculare overordnet?:: Fodroden
 <!--SR:!2027-01-24,60,310-->
 - Hvor i fodroden er osnaviculare?:: Distal række medialt
-<!--SR:!2026-11-28,4,270-->
+<!--SR:!2026-12-19,16,290-->
 - Hvilken underbensknogle tilhører on naviculare?:: [[Tibia]]
 #### Form og størrelse
 

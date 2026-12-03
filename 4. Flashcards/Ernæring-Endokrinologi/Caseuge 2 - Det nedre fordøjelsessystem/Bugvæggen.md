@@ -6,7 +6,7 @@
 <!--SR:!2026-12-05,3,250-->
 - Hvad hedder den dybe fascie i bugvæggen?:: [[Fascia transversis]]
 - Hvad hedder den superficielle fascie i bugvæggen?:: [[Fascia abdominalis superficialis]]
-<!--SR:!2026-12-03,3,250-->
+<!--SR:!2026-12-15,12,270-->
 - Hvorfor er det smart at have let forøget intraabdominalt tryk?
 ?
 - Hjælper med venetilbageløb

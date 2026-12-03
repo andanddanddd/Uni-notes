@@ -10,7 +10,7 @@
 ![[Lårmuskler 4|600]]C?:: [[M. semitendinosus]]
 <!--SR:!2026-12-15,21,250-->
 ![[Lårmuskler 4|600]]D?:: [[M. semimembranosus]]
-<!--SR:!2026-12-03,3,250-->
+<!--SR:!2026-12-15,12,270-->
 ![[Lårmuskler 4|600]]E? (hvilket hoved?):: [[M. gastrocnemius]] caput mediale
 <!--SR:!2026-12-05,4,270-->
 ![[Lårmuskler 4|600]]F?:: [[M. tensor fasciae latae]]
@@ -24,6 +24,6 @@
 ![[Lårmuskler 4|600]]J? (hvilket hoved?):: [[M. biciptis]] caput breve
 <!--SR:!2026-12-10,12,270-->
 ![[Lårmuskler 4|600]]K? (hvilket hoved?):: [[M. gastrocnemius]] caput lateale
-<!--SR:!2026-11-29,12,230-->
+<!--SR:!2027-01-11,39,250-->
 ![[Lårmuskler 4|600]]L?:: [[M. soleus]]
 <!--SR:!2026-12-10,17,250-->

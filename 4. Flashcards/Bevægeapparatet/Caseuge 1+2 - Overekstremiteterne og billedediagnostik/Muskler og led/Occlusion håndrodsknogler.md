@@ -29,7 +29,7 @@
 ![[Hånd(knogle) anatomi 1]]2?:: Os lunatum
 <!--SR:!2027-01-08,42,250-->
 ![[Hånd(knogle) anatomi 1]]3?:: Os triquetrum
-<!--SR:!2026-12-03,10,190-->
+<!--SR:!2026-12-31,28,210-->
 ![[Hånd(knogle) anatomi 1]]4?:: Os pisiforme
 <!--SR:!2027-01-25,67,310-->
 ![[Hånd(knogle) anatomi 1]]5?:: Os trapezium

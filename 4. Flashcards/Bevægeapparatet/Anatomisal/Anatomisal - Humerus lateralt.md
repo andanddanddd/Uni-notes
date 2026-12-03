@@ -12,7 +12,7 @@
 ![[Pasted image 20261111102941.png]]5?:: Ulna
 <!--SR:!2026-12-09,16,290-->
 ![[Pasted image 20261111102941.png]]6?:: Membrana interossea
-<!--SR:!2026-12-01,4,270-->
+<!--SR:!2026-12-19,16,290-->
 ![[Pasted image 20261111102941.png]]7?:: Humerus
 <!--SR:!2027-01-28,57,310-->
 ![[Pasted image 20261111102941.png]]8?:: Capsula articularis

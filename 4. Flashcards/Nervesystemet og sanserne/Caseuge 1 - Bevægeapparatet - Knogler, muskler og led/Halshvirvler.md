@@ -19,7 +19,7 @@
 - Hvad er specielt ved kanterne af hvirvelleget på halshvirvelerne?:: Siderne (lateralt) på toppen af halshvirvlerne er "trukket op"
 <!--SR:!2026-12-04,4,270-->
 	- Hvad kaldes de laterale kanter på toppen af halsvirvlerne?:: Uncus corporis
-<!--SR:!2026-12-03,1,230-->
+<!--SR:!2026-12-04,1,210-->
 
 - Hvilket ekstra hul har halsvirvlerne?:: Foramen transversarium
 - Hvad hedder C1?:: [[Atlas]]

@@ -10,11 +10,11 @@
 ![[Femoris 1|600]]C?:: [[Caput femoralis]]
 <!--SR:!2027-01-17,55,310-->
 ![[Femoris 1|600]]D?:: Collum femoris
-<!--SR:!2026-11-30,14,290-->
+<!--SR:!2027-01-30,58,310-->
 ![[Femoris 1|600]]E?:: Linea intertrochanterica
 <!--SR:!2026-12-08,15,290-->
 ![[Femoris 1|600]]F?:: Facies patellaris
-<!--SR:!2026-12-03,3,250-->
+<!--SR:!2026-12-15,12,270-->
 ![[Femoris 1|600]]G?:: Fovea capitis femoris
 ![[Femoris 1|600]]H?:: Trochanter minor
 <!--SR:!2027-01-27,64,310-->
@@ -24,7 +24,7 @@
 <!--SR:!2026-12-19,24,250-->
 ![[Femoris 1|600]]K?:: Linea aspera
 ![[Femoris 1|600]]L?:: Labium mediale
-<!--SR:!2026-12-02,16,290-->
+<!--SR:!2027-02-06,65,310-->
 ![[Femoris 1|600]]M?:: Tuberculum adductorium
 <!--SR:!2026-12-13,25,270-->
 ![[Femoris 1|600]]N?:: Fossa trochanterica
@@ -42,7 +42,7 @@
 ![[Femoris 1|600]]T?:: Condylus lateralis
 <!--SR:!2026-12-26,43,290-->
 ![[Femoris 1|600]]U?:: Fossa inercondylaris
-<!--SR:!2026-11-29,2,230-->
+<!--SR:!2026-12-10,7,250-->
 ![[Femoris 1|600]]V?:: Condylus medialis
 <!--SR:!2027-01-29,63,310-->
 

@@ -3,7 +3,7 @@
 
 ### Lokation
 - Hvilken muskelgruppe tilhøre m. omohyoideus?:: Tungebenets infrahyoide muskler
-<!--SR:!2026-11-30,4,270-->
+<!--SR:!2026-12-19,16,290-->
 - Hvor dybt ligger m. omohyoideus?:: Superficielt
 <!--SR:!2026-12-16,14,290-->
 
@@ -16,7 +16,7 @@
 <!--SR:!2026-12-06,12,270-->
 #### Insertion
 - Hvor har m. omohyoideus insertion?:: Margo sup. af [[Scapula]]
-<!--SR:!2026-12-03,1,210-->
+<!--SR:!2026-12-05,2,210-->
 
 ### Funktion
 - Hvilke bevægelser udfører m. omohyoideus?:: Trække [[Os hyoideum]] nedad

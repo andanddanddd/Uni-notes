@@ -17,7 +17,7 @@
 <!--SR:!2026-12-10,12,250-->
 #### Insertion
 - Hvor har m. pectinus insertion?:: Linea pectinea (forlængelse af linea asparta se [[Femoris]]])
-<!--SR:!2026-12-03,17,250-->
+<!--SR:!2027-02-04,63,270-->
 
 ### Funktion
 - Hvilke bevægelser udfører m. pectinus?:: Adduction af hoften

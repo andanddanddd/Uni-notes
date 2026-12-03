@@ -8,4 +8,4 @@
 <!--SR:!2027-01-25,62,310-->
 
 - Hvad er den samlede betegnelse for seneskederne i hånden?:: [[Bursa manus]]
-<!--SR:!2026-11-28,12,270-->
+<!--SR:!2027-01-17,45,290-->

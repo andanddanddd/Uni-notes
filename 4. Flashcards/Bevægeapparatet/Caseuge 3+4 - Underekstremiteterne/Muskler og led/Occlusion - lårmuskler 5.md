@@ -21,4 +21,4 @@
 ![[Lårmuskler 5|600]]H? (hvilket hoved?):: [[M. biciptis]] caput longum
 <!--SR:!2026-12-05,8,250-->
 ![[Lårmuskler 5|600]]I? (hvilket hoved?):: [[M. biciptis]] caput breve
-<!--SR:!2026-12-03,7,250-->
+<!--SR:!2026-12-27,24,270-->

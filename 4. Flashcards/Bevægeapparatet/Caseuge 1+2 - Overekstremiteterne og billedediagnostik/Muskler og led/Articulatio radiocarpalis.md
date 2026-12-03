@@ -19,7 +19,7 @@
 - Hvilken side af hånden/underarmen har de stærkest eligamenter til art. radiocarpalis?:: Palmarsiden
 <!--SR:!2027-01-31,67,310-->
 - Hvad hedder de 2 ligamenter der giver stabilitet til art. radiocarpales?:: [[Lig. radiocarpalia palmaria]] [[Lig. radiocarpalia dorsalia]]
-<!--SR:!2026-12-03,1,230-->
+<!--SR:!2026-12-06,3,250-->
 
 ### Funktion
 - Hvilke bevægelser kan art. radiocarpalis lave?:: Palmarfleksion-dorsalfleksion og adduktion (ulnarfelksion/deviation)-abduction (radialflektion/deviation)

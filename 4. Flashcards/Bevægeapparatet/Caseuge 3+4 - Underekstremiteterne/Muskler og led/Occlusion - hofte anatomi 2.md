@@ -9,7 +9,7 @@
 ![[Hofte anatomi 2||650]]C?:: [[Symphysis pubica]]
 <!--SR:!2026-12-05,3,250-->
 ![[Hofte anatomi 2||650]]D?:: Foramen suprapiriforme
-<!--SR:!2026-12-03,17,250-->
+<!--SR:!2027-02-04,63,270-->
 ![[Hofte anatomi 2||650]]E?:: [[M. piriformis]]
 <!--SR:!2026-12-06,4,270-->
 ![[Hofte anatomi 2||650]]F?:: Foramen inrapirifprme
@@ -17,9 +17,9 @@
 ![[Hofte anatomi 2||650]]G?:: [[Lig. sacrospinale]]
 <!--SR:!2026-12-11,16,290-->
 ![[Hofte anatomi 2||650]]H?:: Spina ischiadica
-<!--SR:!2026-12-03,16,290-->
+<!--SR:!2027-01-18,46,290-->
 ![[Hofte anatomi 2||650]]I?:: Foramen ischiadicum minus
-<!--SR:!2026-12-03,3,250-->
+<!--SR:!2026-12-15,12,270-->
 ![[Hofte anatomi 2||650]]J?:: [[Lig. sacrotuberale]]
 <!--SR:!2026-12-08,15,290-->
 

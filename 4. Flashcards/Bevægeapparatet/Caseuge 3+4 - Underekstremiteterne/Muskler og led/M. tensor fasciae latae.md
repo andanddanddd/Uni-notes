@@ -15,7 +15,7 @@
 
 ### Insertion
 - Hvor har m. tensor fasciae latea insertion?:: [[Tractus iliotibialis]]
-<!--SR:!2026-12-01,15,290-->
+<!--SR:!2027-02-04,63,310-->
 
 ### Funktion
 - Hvad er den primære funktion af m. tensor fasciae latea?:: Stabilisering af bækkenet

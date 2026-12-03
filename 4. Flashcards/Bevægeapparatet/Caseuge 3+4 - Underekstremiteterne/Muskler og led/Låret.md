@@ -39,7 +39,7 @@
 - [[M. biceps femoris]]
 - [[M. semitendinosus]]
 - [[M. semimembranosus]]
-<!--SR:!2026-11-29,3,250-->
+<!--SR:!2026-12-15,12,270-->
 
 [[Occlusion - lårmuskler 1]]
 [[Occlusion - lårmuskler 2]]

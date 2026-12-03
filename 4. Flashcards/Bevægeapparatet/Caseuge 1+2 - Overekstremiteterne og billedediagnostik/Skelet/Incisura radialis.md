@@ -3,4 +3,4 @@
 - Hvilken knogle sidder incisura radialis på?:: [[Ulna]]
 <!--SR:!2027-01-24,61,310-->
 - Hvilken ledflade articulere incisura radialis med?:: [[Caput radii]]
-<!--SR:!2026-12-01,26,270-->
+<!--SR:!2027-03-14,101,290-->

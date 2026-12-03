@@ -10,7 +10,7 @@
 - Hvilken muskelgruppe tilhøre mm. suboccipitales?:: Dybe rygmuskler
 <!--SR:!2026-12-04,4,270-->
 - Hvor er mm. suboccipitales overordnet?:: Mellem de 2 øverste halshvirvler og hovedet
-<!--SR:!2026-11-30,3,250-->
+<!--SR:!2026-12-15,12,270-->
 - Hvor dybt ligger mm. suboccipitales?
 
 ### Form
@@ -25,7 +25,7 @@
 ### Funktion
 - Hvilke bevægelser udfører mm. suboccipitales?
 - Hvilken ikke-bevægelsesmæssig funktion har mm. suboccipitales?:: Proprioception
-<!--SR:!2026-12-03,3,250-->
+<!--SR:!2026-12-15,12,270-->
 
 ### Innerversion og reflekser
 - Hvilken nerve innervere mm. suboccipitales?

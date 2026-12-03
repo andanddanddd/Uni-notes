@@ -13,7 +13,7 @@
 ### Forløb
 #### Udspring
 - Hvor udspringer m. adductor hallucis?:: [[Lig. metatarsale transversum profundum]] og senen fra [[M. peroneus longus]]
-<!--SR:!2026-12-03,1,170-->
+<!--SR:!2026-12-05,2,170-->
 #### Insertion
 - Hvor har m. adductor hallucis insertion?:: Basis af phalanx proximale I og det laterale sesamenben
 <!--SR:!2026-12-07,11,270-->

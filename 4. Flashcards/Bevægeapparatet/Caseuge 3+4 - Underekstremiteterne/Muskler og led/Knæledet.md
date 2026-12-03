@@ -18,7 +18,7 @@
 - Hvad kaldes de intraarticulære ligamenter i knæet?:: Korsbånd
 - Hvad hedder korsbåndene på latin?:: [[Ligamenta cruciata]]
 - Hvad hedder ligamenterne på siderne af knæet?:: [[Lig. collaterale fibulare]] og [[Lig. collaterlae tibiale]]
-<!--SR:!2026-12-03,16,290-->
+<!--SR:!2027-02-06,65,310-->
 - Hvad hedder ligamentet der forstærker knæets kapsel?:: [[Lig. coronaria]]
 <!--SR:!2026-12-06,8,250-->
 - Hvad hedder knæledets største bursa og hvor er dne?:: Recessus suprapatellaris, den ligger under quadricepssenen
@@ -45,7 +45,7 @@
 - Hvorfor er mænd ofte mere "hjulbenet" (genu varum) en kvinder?:: Deres hofte er smaldere
 <!--SR:!2027-02-05,65,310-->
 - Hvem er typisk mest "hjulbenet" (genu varum) og hvorfor?:: Nyfødte grundet deres position i moderen
-<!--SR:!2026-12-01,1,230-->
+<!--SR:!2026-12-06,3,250-->
 - Hvilken næringsmangel kan fære til "hjulben" (genu varum)?:: Mangel på [[D-vitamin]]
 <!--SR:!2026-12-05,3,250-->
 - Hvorfor skal knæet være så kraftigt?:: Det lægger mellem de 2 længste knogler i kroppen (så store krafter fysik yesyes)

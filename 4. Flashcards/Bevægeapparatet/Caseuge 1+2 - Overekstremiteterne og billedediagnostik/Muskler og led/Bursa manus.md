@@ -10,5 +10,5 @@
 - Hvordan er senerne fra [[M. flexor digitorum superficialis]] arrangeret i bursa ulnaris?:: På en linje
 <!--SR:!2026-12-30,43,290-->
 - Hvordan er senerne fra [[M. flexor digitorum profundus]] arrangeret i bursa ulnaris?:: 2 par over hinanden (senerne til finger 3+4 ligger øverst)
-<!--SR:!2026-12-01,15,290-->
+<!--SR:!2027-02-04,63,310-->
 - 

@@ -11,14 +11,14 @@
 ### Forløb
 #### Udspring
 - Hvor udspringer m. flexor hallucis brevis?:: Ossa cuneiformia (og [[Lig. plantare longum]])
-<!--SR:!2026-12-01,1,210-->
+<!--SR:!2026-12-05,2,210-->
 #### Insertion
 - Hvor har m. flexor hallucis brevis insertion?:: Basis af phalanx proximale I via storetåens sesamknogler (en på hver side)
 <!--SR:!2026-12-08,11,270-->
 
 ### Funktion
 - Hvilke bevægelser udfører m. flexor hallucis brevis?:: Flektion af storetåen
-<!--SR:!2026-11-30,14,290-->
+<!--SR:!2027-01-30,58,310-->
 
 ### Innerversion og reflekser
 - Hvilken nerve innervere m. flexor hallucis brevis?

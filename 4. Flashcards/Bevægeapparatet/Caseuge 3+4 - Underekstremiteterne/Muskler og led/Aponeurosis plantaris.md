@@ -13,7 +13,7 @@
 - Beskytte den cenrtale loge (blødstrukture i foden)
 - Forankre huden
 - Holde foden den rigtige form
-<!--SR:!2026-12-03,3,250-->
+<!--SR:!2026-12-15,12,270-->
 
 - Hvor mange snipper deler aponeurosis plantaris sig i?:: 5
 - Hvad hedder ligamentet der afgrænser "ruderne" mellem snipperne af aponeurosis plantaris?:: [[Lig. metatarsale transversum superficiele]]

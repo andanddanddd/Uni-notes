@@ -7,7 +7,7 @@
 ![[Pasted image 20261112113647.png]]2?:: Acromion
 <!--SR:!2026-12-13,12,270-->
 ![[Pasted image 20261112113647.png]]3?:: Ligg. glenohumeralia
-<!--SR:!2026-12-03,7,250-->
+<!--SR:!2026-12-28,25,270-->
 ![[Pasted image 20261112113647.png]]4?:: Margo lateralis
 <!--SR:!2026-12-08,15,290-->
 ![[Pasted image 20261112113647.png]]5?:: Humerus
@@ -15,7 +15,7 @@
 ![[Pasted image 20261112113647.png]]6?:: Angulus superior
 <!--SR:!2026-12-09,16,290-->
 ![[Pasted image 20261112113647.png]]7?:: Lig.Transversum scapulae superius
-<!--SR:!2026-11-28,1,230-->
+<!--SR:!2026-12-05,2,230-->
 ![[Pasted image 20261112113647.png]]8?:: Spina scapulae
 <!--SR:!2026-12-09,16,290-->
 ![[Pasted image 20261112113647.png]]9?:: Margo medialis

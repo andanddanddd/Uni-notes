@@ -2,7 +2,7 @@
 
 ### Generalt
 - Hvad er os coxae overordnet?:: De store hofteknogler
-<!--SR:!2026-12-03,16,290-->
+<!--SR:!2027-02-07,66,310-->
 #### Placering og orientering
 
 #### Form og størrelse
@@ -11,7 +11,7 @@
 - [[Os pubis]]
 - [[Os ischii]]
 - [[Os ilium]]
-<!--SR:!2026-12-03,16,290-->
+<!--SR:!2027-02-08,67,310-->
 
 - Hvad kaldes den foreste vinkel under symfysen?:: [[Angulus subpubicus]]
 <!--SR:!2027-01-12,41,290-->

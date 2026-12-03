@@ -3,7 +3,7 @@
 - Hvordan starter v. poplitea?:: Ved sammenløb af [[Vv. comitantes]] fra crus
 <!--SR:!2026-12-05,4,270-->
 - Hvilken stor vene tømmes ud i v. poplites?:: [[V. saphena parva]]
-<!--SR:!2026-12-03,9,250-->
+<!--SR:!2027-01-04,32,270-->
 - Hvilken struktur afgrænser v. poplitea opadtil?:: Hiatus adductorius
 <!--SR:!2026-12-10,12,270-->
 - Hvad bliver v. poplitea til?:: [[V. femoralis]]

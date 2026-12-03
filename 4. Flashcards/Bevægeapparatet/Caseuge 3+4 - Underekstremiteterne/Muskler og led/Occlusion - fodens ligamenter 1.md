@@ -12,6 +12,6 @@
 ![[Fodens ligamenter 1|600]]D?:: [[Lig. tibiofibulare anterius]]
 <!--SR:!2026-12-06,4,270-->
 ![[Fodens ligamenter 1|600]]E?:: [[Lig. talofibulare anterius]]
-<!--SR:!2026-11-28,4,270-->
+<!--SR:!2026-12-19,16,290-->
 ![[Fodens ligamenter 1|600]]F?:: [[Lig bifurcatum]]
 <!--SR:!2026-12-04,11,270-->

@@ -16,7 +16,7 @@
 ![[Pasted image 20261111095655.png]]8?:: Caput ulna
 <!--SR:!2026-12-07,14,290-->
 ![[Pasted image 20261111095655.png]]9?:: Art. metacarpophalangealis (MCP)
-<!--SR:!2026-12-03,3,250-->
+<!--SR:!2026-12-15,12,270-->
 ![[Pasted image 20261111095655.png]]10?:: Art. interphalangealis proximalis V
 <!--SR:!2026-12-04,4,270-->
 ![[Pasted image 20261111095655.png]]11?:: Phalanx media V

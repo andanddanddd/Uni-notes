@@ -16,7 +16,7 @@
 - Hvor udspringer caput longum af m. biceps femoris?:: Tuber ischiadicum (se [[Os ischii]])
 <!--SR:!2026-12-22,26,270-->
 - Hvor udspringer caput breve af m. biceps femoris?:: Linea asperas laterale kant (se [[Femoris]])
-<!--SR:!2026-11-27,1,210-->
+<!--SR:!2026-12-05,2,210-->
 #### Insertion
 - Hvor har m. biceps femoris insertion?:: Caput fibulae (se [[Fibula]])
 

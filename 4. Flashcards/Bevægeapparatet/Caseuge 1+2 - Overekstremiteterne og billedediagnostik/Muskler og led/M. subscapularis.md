@@ -8,7 +8,7 @@
 
 ### Form
 - Hvilken form har m. subscapularis?:: Tyk, multipennant, vifteformet
-<!--SR:!2026-12-03,24,250-->
+<!--SR:!2027-02-04,63,250-->
 
 ### Udspring
 - Hvor udspringer m. subscapularis?:: [[Scapula]]s forflade

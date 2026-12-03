@@ -4,7 +4,7 @@
 
 
 ![[Fodens muskler 4|600]]A?:: [[M. adductor hallucis]] (caput transversum)
-<!--SR:!2026-12-02,16,290-->
+<!--SR:!2027-01-18,46,290-->
 ![[Fodens muskler 4|600]]B?:: [[M. flexor digiti minimi brevis]]
 <!--SR:!2026-12-09,7,250-->
 ![[Fodens muskler 4|600]]C?:: [[Lig. plantare breve]]

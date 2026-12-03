@@ -12,7 +12,7 @@
 #### Udspring
 - Hvor udspringer m. digastricus, venter post.?:: Medialsiden af processus mastoideus
 - Hvor udspringer m. digastricus, venter ant.?:: Corpus mandibulare
-<!--SR:!2026-12-03,1,230-->
+<!--SR:!2026-12-04,1,210-->
 #### Insertion
 - Hvor har m. digastricus insertion?:: En bindevævsslynge der sidder på [[Os hyoideum]]
 <!--SR:!2026-12-07,5,230-->
@@ -26,7 +26,7 @@
 - Hvilken nerve innervere m. digastricus, venter post.?:: [[N. facialis]]
 <!--SR:!2026-12-05,3,250-->
 - Hvilken nerve innervere m. digastricus, venter ant.?:: [[N. mylohyoideus]]
-<!--SR:!2026-12-01,1,230-->
+<!--SR:!2026-12-05,2,230-->
 Myotomer (hvilket niveu af rygmarven innervere musklen, ikke det præcise men mere den reneralle altså C,T,L,S)
 Reflekser
 ### Klinik

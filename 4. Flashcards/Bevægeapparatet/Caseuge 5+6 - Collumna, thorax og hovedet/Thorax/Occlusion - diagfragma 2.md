@@ -10,8 +10,8 @@
 ![[Diagfragma 2|700]]C?:: [[Lig. arcuatum mediale]]
 <!--SR:!2026-12-03,1,230-->
 ![[Diagfragma 2|700]]D?:: Crus dextrum/sinistrum
-<!--SR:!2026-12-03,1,190-->
+<!--SR:!2026-12-04,1,170-->
 ![[Diagfragma 2|700]]E?:: [[M. psoas major]]
 <!--SR:!2026-12-04,4,270-->
 ![[Diagfragma 2|700]]F?:: [[M. quadratus lumborium]]
-<!--SR:!2026-12-03,3,250-->
+<!--SR:!2026-12-15,12,270-->
