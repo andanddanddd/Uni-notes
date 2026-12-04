@@ -12,84 +12,12 @@
             "id": "2b6a0bd90481e83b",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "image",
               "state": {
-                "file": "Occlusion - bugvæggens muskler 1.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
+                "file": "Billeder/Bevægeapparatet/Truncus/ribbensmuskler 2.png"
               },
-              "icon": "lucide-file",
-              "title": "Occlusion - bugvæggens muskler 1"
-            }
-          },
-          {
-            "id": "4287fbe18d035449",
-            "type": "leaf",
-            "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "Excalidraw/Bevægeapparatet/Truncus/Buvæggens muskler 1.md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "Buvæggens muskler 1"
-            }
-          },
-          {
-            "id": "228b1349e5b85ede",
-            "type": "leaf",
-            "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "Excalidraw/Bevægeapparatet/Truncus/Diagfragma 3.md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "Diagfragma 3"
-            }
-          },
-          {
-            "id": "de24e3f9283ae90d",
-            "type": "leaf",
-            "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "Excalidraw/Bevægeapparatet/Truncus/Ribbensmuskler 2.md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "Ribbensmuskler 2"
-            }
-          },
-          {
-            "id": "ec2e8cbd12ecf7c2",
-            "type": "leaf",
-            "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "Excalidraw/Bevægeapparatet/Ryggen/Rygsøjlens ligamenter 1.md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "Rygsøjlens ligamenter 1"
-            }
-          },
-          {
-            "id": "1bb504c5687b7d49",
-            "type": "leaf",
-            "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "Excalidraw/Bevægeapparatet/Ryggen/Os Occiitale 1.md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "Os Occiitale 1"
+              "icon": "lucide-image",
+              "title": "ribbensmuskler 2"
             }
           }
         ]
@@ -314,30 +242,31 @@
   },
   "active": "2b6a0bd90481e83b",
   "lastOpenFiles": [
-    "bugvæggens muskler 1.png",
+    "Excalidraw/Bevægeapparatet/Ryggen/Os Occiitale 1.md",
+    "Excalidraw/Bevægeapparatet/Ryggen/Rygsøjlens ligamenter 1.md",
+    "Excalidraw/Bevægeapparatet/Truncus/Ribbensmuskler 2.md",
+    "Excalidraw/Bevægeapparatet/Truncus/Diagfragma 3.md",
+    "Billeder/Bevægeapparatet/Truncus/ribbensmuskler 2.png",
+    "4. Flashcards/Bevægeapparatet/Caseuge 5+6 - Collumna, thorax og hovedet/Bugvæggen/Occlusion - ribbensmuskler 2.md",
+    "4. Flashcards/Bevægeapparatet/Caseuge 5+6 - Collumna, thorax og hovedet/Bugvæggen/Occlusion - bugvæggens muskler 1.md",
+    "4. Flashcards/Bevægeapparatet/Caseuge 5+6 - Collumna, thorax og hovedet/Bugvæggen/M. rectus abdominis.md",
     "Excalidraw/Bevægeapparatet/Truncus/Buvæggens muskler 1.md",
-    "Occlusion - bugvæggens muskler 1.md",
+    "Billeder/Bevægeapparatet/Truncus/bugvæggens muskler 1.png",
     "4. Flashcards/Bevægeapparatet/Caseuge 3+4 - Underekstremiteterne/Klinik/Bugvæggens muskler.md",
     "4. Flashcards/Ernæring-Endokrinologi/Caseuge 2 - Det nedre fordøjelsessystem/Bugvæggen.md",
-    "Occlusion - diagfragma 3.md",
-    "Excalidraw/Bevægeapparatet/Truncus/Diagfragma 3.md",
-    "diagfragma 3.png",
+    "4. Flashcards/Bevægeapparatet/Caseuge 5+6 - Collumna, thorax og hovedet/Bugvæggen/Occlusion - diagfragma 3.md",
+    "Billeder/Bevægeapparatet/Truncus/diagfragma 3.png",
     "4. Flashcards/Bevægeapparatet/Caseuge 5+6 - Collumna, thorax og hovedet/Thorax/Diagfragma.md",
     "4. Flashcards/Bevægeapparatet/Caseuge 5+6 - Collumna, thorax og hovedet/Thorax/Occlusion - diagfragma 2.md",
     "4. Flashcards/Bevægeapparatet/Caseuge 5+6 - Collumna, thorax og hovedet/Thorax/Occlusion - diagfragma 1.md",
-    "Occlusion - ribbensmuskler 2.md",
-    "Excalidraw/Bevægeapparatet/Truncus/Ribbensmuskler 2.md",
-    "ribbensmuskler 2.png",
     "4. Flashcards/Bevægeapparatet/Caseuge 5+6 - Collumna, thorax og hovedet/Thorax/Ribbensmuskler.md",
     "3. Forelæsninger/Bevægeapparatet/Caseuge 5+6 - Collumna, thorax og hovedet/Forelæsning - Truncus anatomi.md",
     "4. Flashcards/Bevægeapparatet/Caseuge 5+6 - Collumna, thorax og hovedet/Thorax/Thorax.md",
     "4. Flashcards/Bevægeapparatet/Caseuge 5+6 - Collumna, thorax og hovedet/Ryg og nakke/Rygsøjlens ligamenter.md",
     "4. Flashcards/Bevægeapparatet/Caseuge 5+6 - Collumna, thorax og hovedet/Ryg og nakke/Occlusion - rygsøjlens ligamenter 1.md",
     "Billeder/Bevægeapparatet/Ryg, nakke og hals/rygsøjlens ligamenter 1.png",
-    "Excalidraw/Bevægeapparatet/Ryggen/Rygsøjlens ligamenter 1.md",
     "4. Flashcards/Nervesystemet og sanserne/Caseuge 1 - Bevægeapparatet - Knogler, muskler og led/Rygsøjlen.md",
     "4. Flashcards/Bevægeapparatet/Caseuge 5+6 - Collumna, thorax og hovedet/Ryg og nakke/Occlusion - os occipitale 1.md",
-    "Excalidraw/Bevægeapparatet/Ryggen/Os Occiitale 1.md",
     "Billeder/Bevægeapparatet/Ryg, nakke og hals/os occipitale 1.png",
     "4. Flashcards/Bevægeapparatet/Caseuge 5+6 - Collumna, thorax og hovedet/Ryg og nakke/Os occipitale.md",
     "4. Flashcards/Bevægeapparatet/Caseuge 5+6 - Collumna, thorax og hovedet/Ryg og nakke/Condyli occipitales.md",
@@ -349,7 +278,6 @@
     "Billeder/Statistik/Kursusgang 2/Pasted image 20261201141838.png",
     "Billeder/Statistik/Kursusgang 2",
     "Billeder/Statistik/Kursusgang 2/Pasted image 20261202135923.png",
-    "4. Flashcards/Bevægeapparatet/Caseuge 1+2 - Overekstremiteterne og billedediagnostik/Skelet/Scapula.md",
     "Billeder/Statistik/Kursusgang 2/Pasted image 20261202140812.png",
     "Billeder/Statistik/Kursusgang 2/Pasted image 20261201144149.png",
     "Externe dokumenter/Statistik/Slides/Slides - studiedesign.pdf",

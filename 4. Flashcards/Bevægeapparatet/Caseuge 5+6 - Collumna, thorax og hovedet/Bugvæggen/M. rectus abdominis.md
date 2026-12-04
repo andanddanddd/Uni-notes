@@ -2,29 +2,29 @@
 
 
 ### Lokation
-- Hvilken muskelgruppe tilhøre m. rectus?:: Bugvægen muskler
+- Hvilken muskelgruppe tilhøre m. rectus abdominalis?:: Bugvægen muskler
 <!--SR:!2026-12-05,4,270-->
 - Hvor findes m. rectus abdominalis?:: Medialt på maven (6-pack-musklerne)
 <!--SR:!2026-12-06,4,270-->
-- Hvor dybt ligger m. rectus?:: Superficeilt
+- Hvor dybt ligger m. rectus abdominalis?:: Superficeilt
 <!--SR:!2026-12-07,4,270-->
 
 ### Form
-- Hvilken form har m. rectus?:: Bred båndformet
+- Hvilken form har m. rectus abdominalis?:: Bred båndformet
 <!--SR:!2026-12-07,4,270-->
 
 ### Forløb
 - Hvad kaldes senerne der opdeler m. rectus abdominalis?:: INtersectio tendinea
 <!--SR:!2026-12-06,3,250-->
 #### Udspring
-- Hvor udspringer m. rectus?:: KOrt krftig sene omkring [[Symphysis pubica]]
+- Hvor udspringer m. rectus abdominalis?:: Kort krftig sene omkring [[Symphysis pubica]]
 <!--SR:!2026-12-09,12,270-->
 #### Insertion
-- Hvor har m. rectus insertion?:: RIbbensbrusk af ribben V-VII
+- Hvor har m. rectus abdominalis insertion?:: RIbbensbrusk af ribben V-VII
 <!--SR:!2026-12-05,3,250-->
 
 ### Funktion
-- Hvilke bevægelser udfører m. rectus?:: Enten løfter symfysen eller flektere rygsøjlen (afhængig af hvad der er fikseret)
+- Hvilke bevægelser udfører m. rectus abdominalis?:: Enten løfter symfysen eller flektere rygsøjlen (afhængig af hvad der er fikseret)
 <!--SR:!2026-12-07,10,270-->
 
 ### Innerversion og reflekser
