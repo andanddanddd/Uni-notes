@@ -1,0 +1,14 @@
+#flashcards/5/Bevægeapparatet 
+
+![[rygsøjlens ligamenter 1.png|700]]
+
+
+![[Rygsøjlens ligamenter 1|850]]A?:: [[Lig. lonitudinale anterius]]
+![[Rygsøjlens ligamenter 1|850]]B?:: Art. zygopophysialis
+![[Rygsøjlens ligamenter 1|850]]C?:: [[Lig. interspinale]]
+![[Rygsøjlens ligamenter 1|850]]D?:: [[Lig. supraspinale]]
+![[Rygsøjlens ligamenter 1|850]]E?:: [[discus intervertebralis]]
+![[Rygsøjlens ligamenter 1|850]]F?:: Foramen intervertebrale
+![[Rygsøjlens ligamenter 1|850]]G?:: [[Lig. intertransversale]]
+![[Rygsøjlens ligamenter 1|850]]H?:: [[Lig. longitudinale posterius]]
+![[Rygsøjlens ligamenter 1|850]]I?:: [[Lig. flavum]]

@@ -17,3 +17,5 @@
 ![[Rygsøjlens bøjninger]]
 
 ![[Ryghvirvler]]
+
+![[Rygsøjlens ligamenter]]

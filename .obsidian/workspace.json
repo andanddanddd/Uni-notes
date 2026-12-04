@@ -6,7 +6,7 @@
       {
         "id": "15c23a5854216dd3",
         "type": "tabs",
-        "dimension": 41.76784847013113,
+        "dimension": 75.27127355796688,
         "children": [
           {
             "id": "2b6a0bd90481e83b",
@@ -14,12 +14,46 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Occlusion - os occipitale 1.md",
+                "file": "Occlusion - ribbensmuskler 2.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
               },
               "icon": "lucide-file",
-              "title": "Occlusion - os occipitale 1"
+              "title": "Occlusion - ribbensmuskler 2"
+            }
+          },
+          {
+            "id": "de24e3f9283ae90d",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Excalidraw/Bevægeapparatet/Thorax/Ribbensmuskler 2.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "Ribbensmuskler 2"
+            }
+          },
+          {
+            "id": "ec2e8cbd12ecf7c2",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Excalidraw/Bevægeapparatet/Ryggen/Rygsøjlens ligamenter 1.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "Rygsøjlens ligamenter 1"
             }
           },
           {
@@ -34,12 +68,13 @@
               "title": "Os Occiitale 1"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       },
       {
         "id": "d6a845a27b882733",
         "type": "tabs",
-        "dimension": 58.23215152986887,
+        "dimension": 24.728726442033125,
         "children": [
           {
             "id": "714fcb5e056f2a6d",
@@ -87,7 +122,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "os occi",
+                "query": "thora",
                 "matchingCase": true,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -254,11 +289,22 @@
       "obsidian-spaced-repetition:Review flashcards": false
     }
   },
-  "active": "2b6a0bd90481e83b",
+  "active": "750616f935318b58",
   "lastOpenFiles": [
+    "Occlusion - ribbensmuskler 2.md",
+    "Excalidraw/Bevægeapparatet/Thorax/Ribbensmuskler 2.md",
+    "Pasted image 20261204102020.png",
+    "4. Flashcards/Bevægeapparatet/Caseuge 5+6 - Collumna, thorax og hovedet/Thorax/Ribbensmuskler.md",
+    "3. Forelæsninger/Bevægeapparatet/Caseuge 5+6 - Collumna, thorax og hovedet/Forelæsning - Truncus anatomi.md",
+    "4. Flashcards/Bevægeapparatet/Caseuge 5+6 - Collumna, thorax og hovedet/Thorax/Thorax.md",
+    "4. Flashcards/Bevægeapparatet/Caseuge 5+6 - Collumna, thorax og hovedet/Ryg og nakke/Rygsøjlens ligamenter.md",
+    "4. Flashcards/Bevægeapparatet/Caseuge 5+6 - Collumna, thorax og hovedet/Ryg og nakke/Occlusion - rygsøjlens ligamenter 1.md",
+    "Billeder/Bevægeapparatet/Ryg, nakke og hals/rygsøjlens ligamenter 1.png",
+    "Excalidraw/Bevægeapparatet/Ryggen/Rygsøjlens ligamenter 1.md",
+    "4. Flashcards/Nervesystemet og sanserne/Caseuge 1 - Bevægeapparatet - Knogler, muskler og led/Rygsøjlen.md",
+    "4. Flashcards/Bevægeapparatet/Caseuge 5+6 - Collumna, thorax og hovedet/Ryg og nakke/Occlusion - os occipitale 1.md",
     "Excalidraw/Bevægeapparatet/Ryggen/Os Occiitale 1.md",
-    "Occlusion - os occipitale 1.md",
-    "os occipitale 1.png",
+    "Billeder/Bevægeapparatet/Ryg, nakke og hals/os occipitale 1.png",
     "4. Flashcards/Bevægeapparatet/Caseuge 5+6 - Collumna, thorax og hovedet/Ryg og nakke/Os occipitale.md",
     "4. Flashcards/Bevægeapparatet/Caseuge 5+6 - Collumna, thorax og hovedet/Ryg og nakke/Condyli occipitales.md",
     "4. Flashcards/Statistik/Kursusgang 2/Vurderingbias.md",
@@ -281,27 +327,16 @@
     "4. Flashcards/Statistik/Kursusgang 2/Confounding.md",
     "Billeder/Statistik/Kursusgang 2/Pasted image 20261202140812.png",
     "4. Flashcards/Statistik/Kursusgang 2/Spørgeskemabias.md",
-    "4. Flashcards/Statistik/Kursusgang 2/Konstateringsbias.md",
-    "4. Flashcards/Statistik/Kursusgang 2/Case-kontrol studier.md",
-    "4. Flashcards/Statistik/Kursusgang 2/Kohortestudier.md",
-    "4. Flashcards/Statistik/Kursusgang 2/Tværsnitsstudier.md",
-    "4. Flashcards/Statistik/Kursusgang 2/Selektionsbias.md",
-    "4. Flashcards/Statistik/Kursusgang 2/Responsbias.md",
-    "4. Flashcards/Bevægeapparatet/Anatomisal/Anatomisal - Bøkken+lårben indefra.md",
-    "4. Flashcards/Bevægeapparatet/Anatomisal/Anatomisal - Bækken+lårben bagfra.md",
-    "4. Flashcards/Statistik/Kursusgang 2/Eksperimentelle studier.md",
     "Billeder/Statistik/Kursusgang 2/Pasted image 20261201144149.png",
     "Billeder/Statistik/Kursusgang 2/Pasted image 20261201143907.png",
     "Externe dokumenter/Statistik/Slides/Slides - studiedesign.pdf",
     "Billeder/Statistik/Kursusgang 2/Pasted image 20261201141931.png",
-    "Billeder/Statistik/Kursusgang 2/Pasted image 20261201141904.png",
     "Externe dokumenter/Statistik/Slides/slides.pdf",
     "Externe dokumenter/Statistik/slides.pdf",
     "Externe dokumenter/Batchlorprojekt/Bachelor Project Catalogue 2027 - V1-1.pdf",
     "Externe dokumenter/Bachelor Project Catalogue 2027 - V1-1.pdf",
     "Externe dokumenter/Statistik/Stata filer/Stata deskriptiv statistik 1.dta",
     "Externe dokumenter/Statistik/Stata deskriptiv statistik 1.dta",
-    "Billeder/Statistik/Kursusgang 1/Pasted image 20261130111402.png",
     "Untitled.canvas"
   ]
 }
