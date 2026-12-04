@@ -16,7 +16,7 @@
 
 ### Insertion
 - Hvor har m. piriformis insertion?:: Fascia lata og [[Tractus iliotibialis]]
-<!--SR:!2026-12-04,7,250-->
+<!--SR:!2026-12-23,19,250-->
 
 ### Funktion
 - Hvilke bevægelser udfører m. piriformis?:: Udadrotation

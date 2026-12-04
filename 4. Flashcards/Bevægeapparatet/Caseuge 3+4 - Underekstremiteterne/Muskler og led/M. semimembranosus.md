@@ -18,14 +18,14 @@
 - Medialt i knæets kapsel
 - Cpndylu smedialis af [[Tibia]]
 - [[Ligamentum popliteum obliquum]]
-<!--SR:!2026-12-04,1,130-->
+<!--SR:!2026-12-05,1,130-->
 
 ### Funktion
 - Hvilke bevægelser udfører m. semimembranosus?
 ?
 - Hofteekstension
 - Knæfleksion
-<!--SR:!2026-12-04,3,250-->
+<!--SR:!2026-12-16,12,270-->
 
 ### Innerversion og reflekser
 - Hvilken nerve innervere m. semimembranosus?

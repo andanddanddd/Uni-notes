@@ -1,7 +1,7 @@
 #flashcards/5/Bevægeapparatet 
 
 - Hvad hedder hofteledet på latin?:: Articulatio coxae
-<!--SR:!2026-12-04,8,250-->
+<!--SR:!2027-01-01,28,270-->
 
 
 ### Ledtype
@@ -22,7 +22,7 @@
 - Hvad kaldes fedtlegemet der agere støddæmper i hofteledet?:: Pulvinar acetabuli
 <!--SR:!2026-12-04,1,190-->
 - Hvad hedder ligamentet der får mellem fovea capitis og [[Lig. sacroiliaca ventralia]]?:: [[Ligamentum capitis femoris]]
-<!--SR:!2026-12-04,3,250-->
+<!--SR:!2026-12-16,12,270-->
 - Hvad hedder de 3 store ligamenter der forstærker hofteledet?
 ?
 - [[Lig. iliofemorale]]

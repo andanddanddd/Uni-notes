@@ -17,7 +17,7 @@
 <!--SR:!2026-12-05,3,250-->
 #### Udspring
 - Hvor udspringer m. obliquus ext. abdominalis?:: 8 nederste ribben
-<!--SR:!2026-12-04,3,250-->
+<!--SR:!2026-12-16,12,270-->
 #### Insertion
 - Hvor har m. obliquus ext. abdominalis insertion?:: Aponeurosis m. obliquus externi
 <!--SR:!2026-12-05,3,250-->

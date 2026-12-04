@@ -1,7 +1,7 @@
 #flashcards/5/Bevægeapparatet 
 
 - Hvor sker brudes ved et colles fraktur?:: Distale del af [[Radius]]
-<!--SR:!2026-12-04,4,270-->
+<!--SR:!2026-12-20,16,290-->
 - Hvad er den typiske faldsmekanisme til colles fraktur?:: Fald på strakt bagudbøjet hånd
 <!--SR:!2026-12-14,16,290-->
 - Hvor hyppig er colles fraktur?:: Hyppigste fraktur hos mennesker

@@ -5,7 +5,7 @@
 - Hvornår er symptomerne i karpaltunnelsyndrom værst?:: Natten
 <!--SR:!2026-12-14,16,290-->
 - Hvordan lindres symptomerne ved karpaltunnelsyndrom?:: Ryster hånden
-<!--SR:!2026-12-04,4,270-->
+<!--SR:!2026-12-20,16,290-->
 - Hvem får oftest karpaltunnelsyndrom?:: Folk der laver gentagende bevægelser herunder madlavning og computerarbejde (kvinder oftere end mænd)
 <!--SR:!2026-12-19,16,290-->
 - Hvilken nerve påvirkes under karpaltunnelsyndrom?:: [[N. medianus]]
@@ -23,7 +23,7 @@
 - [[Phalens test]]
 - [[Tinels tegn]]
 - [[Durkans test]]
-<!--SR:!2026-12-04,1,230-->
+<!--SR:!2026-12-06,2,230-->
 
 - Hvad er en paræstesi?:: Unormal sanseoplevelse (prikken, stkken eller snuren)
 <!--SR:!2026-12-13,16,290-->

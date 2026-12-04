@@ -14,7 +14,7 @@
 ### Forløb
 #### Udspring
 - Hvor udspringer m. rectus femoris?:: Spina iliaca ant. inf (se [[Os coxae]]) og en lille sene fra lige over [[Acetabulum]]
-<!--SR:!2026-12-04,1,230-->
+<!--SR:!2026-12-06,2,230-->
 #### Insertion
 - Hvor har m. rectus femoris insertion?:: Tuberositas tibiae (sammen med resten af [[M. quadriceps femoris]])
 <!--SR:!2027-01-16,45,290-->

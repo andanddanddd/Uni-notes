@@ -12,7 +12,7 @@
 ![[Dybe rygmuskler 2]]D?:: [[M. Spinalis]]
 <!--SR:!2026-12-06,3,250-->
 ![[Dybe rygmuskler 2]]E?:: [[M. Longissimus]]
-<!--SR:!2026-12-04,4,270-->
+<!--SR:!2026-12-19,15,290-->
 ![[Dybe rygmuskler 2]]F?:: [[M. Iliocostalis]]
 <!--SR:!2026-12-11,9,250-->
 ![[Dybe rygmuskler 2]]G?:: [[M. serratus posterior inferior]]

@@ -17,7 +17,7 @@
 ![[Pasted image 20261111100437.png]]7?:: Lig. anulare radii
 <!--SR:!2026-12-07,4,270-->
 ![[Pasted image 20261111100437.png]]8?:: Epicondylus medialis
-<!--SR:!2026-12-04,4,270-->
+<!--SR:!2026-12-20,16,290-->
 ![[Pasted image 20261111100437.png]]9?:: Epicondylus lateralis
 <!--SR:!2026-12-07,4,270-->
 ![[Pasted image 20261111100437.png]]10?:: Capsula articularis

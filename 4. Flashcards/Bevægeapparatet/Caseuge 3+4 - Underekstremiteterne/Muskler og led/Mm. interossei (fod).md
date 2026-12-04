@@ -9,7 +9,7 @@
 - Hvor er mm. interossei (fod) overordnet?:: Mellem tærene
 <!--SR:!2026-12-07,4,270-->
 - Hvor dybt ligger mm. interossei (fod)?:: Dybt
-<!--SR:!2026-12-04,4,270-->
+<!--SR:!2026-12-19,15,290-->
 
 ### Form
 - Hvilken form har mm. interossei planatris?:: Semipennant
@@ -23,7 +23,7 @@
 <!--SR:!2026-12-06,3,250-->
 #### Insertion
 - Hvor har mm. interossei (fod) insertion?:: Basis af phalanx proximale
-<!--SR:!2026-12-04,7,250-->
+<!--SR:!2026-12-23,19,250-->
 
 ### Funktion
 - Hvilke bevægelser udfører mm. interossei plantaris?:: Adduction

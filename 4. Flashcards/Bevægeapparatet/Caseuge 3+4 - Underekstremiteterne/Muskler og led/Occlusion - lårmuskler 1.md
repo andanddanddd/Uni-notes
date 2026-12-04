@@ -23,7 +23,7 @@
 ![[Lårmuskler 1|600]]J?:: [[M. pectineus]]
 <!--SR:!2026-12-29,26,210-->
 ![[Lårmuskler 1|600]]K?:: [[M. adductor longus]]
-<!--SR:!2026-12-04,11,190-->
+<!--SR:!2026-12-26,22,190-->
 ![[Lårmuskler 1|600]]L?:: [[M. gracilis]]
 <!--SR:!2027-01-09,43,290-->
 ![[Lårmuskler 1|600]]M?:: [[M. sartorius]]
@@ -31,4 +31,4 @@
 ![[Lårmuskler 1|600]]N?:: [[M. vastus medialis]]
 <!--SR:!2026-12-06,4,270-->
 ![[Lårmuskler 1|600]]O?:: Pes anseinus
-<!--SR:!2026-12-04,1,230-->
+<!--SR:!2026-12-05,1,210-->

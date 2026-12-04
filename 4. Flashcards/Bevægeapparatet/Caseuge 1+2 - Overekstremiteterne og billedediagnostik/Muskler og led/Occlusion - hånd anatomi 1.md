@@ -4,7 +4,7 @@
 
 
 ![[Hånd anatomi 1]]A?:: [[Lig. metacarpale transversum superficiale]]
-<!--SR:!2026-12-04,11,270-->
+<!--SR:!2027-01-13,40,290-->
 ![[Hånd anatomi 1]]B?:: Chiasma tendineum
 <!--SR:!2026-12-26,24,250-->
 ![[Hånd anatomi 1]]C?:: [[M. flexor digitorum superficialis]] (sene)
@@ -12,7 +12,7 @@
 ![[Hånd anatomi 1]]D?:: Lig. palmare
 <!--SR:!2026-12-15,29,270-->
 ![[Hånd anatomi 1]]E?:: [[Mm lumbricales]]
-<!--SR:!2026-12-04,3,250-->
+<!--SR:!2026-12-16,12,270-->
 ![[Hånd anatomi 1]]F?:: [[Retinaculum flexorum]]
 <!--SR:!2027-01-25,62,310-->
 ![[Hånd anatomi 1]]G?:: [[M. flexor pollicis longus]] (sene)

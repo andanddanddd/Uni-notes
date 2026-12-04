@@ -4,7 +4,7 @@
 
 
 ![[Ryghvirvler 1|800]]A?:: Ambitius eminens
-<!--SR:!2026-12-04,3,250-->
+<!--SR:!2026-12-16,12,270-->
 ![[Ryghvirvler 1|800]]B?:: Foramen vertebrale
 <!--SR:!2026-12-13,16,290-->
 ![[Ryghvirvler 1|800]]C?:: Processus articularis sup.

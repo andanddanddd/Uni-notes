@@ -85,7 +85,7 @@
 ![[Strubehovedet 1]]F:: Cartilago arytenoidea
 <!--SR:!2026-12-12,9,250-->
 ![[Strubehovedet 1]]G:: Cartilago cricothyroidea
-<!--SR:!2026-12-04,2,230-->
+<!--SR:!2026-12-11,7,250-->
 
 ## Strubehovedet 2
 ![[strubehovedet 2.png]]
@@ -97,11 +97,11 @@
 ![[Strubehovedet 2]]C:: Lig. vocale
 <!--SR:!2026-12-07,5,230-->
 ![[Strubehovedet 2]]D:: Conus elasticus
-<!--SR:!2026-12-04,1,230-->
+<!--SR:!2026-12-07,3,250-->
 ![[Strubehovedet 2]]E:: Membrana thyrohyoidea
 <!--SR:!2026-12-05,3,230-->
 ![[Strubehovedet 2]]F:: Membrana quadrangularis
-<!--SR:!2026-12-04,1,230-->
+<!--SR:!2026-12-05,1,210-->
 ![[Strubehovedet 2]]G:: Lig. vestibulare
 <!--SR:!2026-12-10,7,250-->
 

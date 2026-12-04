@@ -2,7 +2,7 @@
 
 ### Lokation
 - Hvilken muskelgruppe tilhøre m. digastricus?:: Tungebensmusklerne suprahyoide muskler
-<!--SR:!2026-12-04,4,270-->
+<!--SR:!2026-12-20,16,290-->
 - Hvor dybt ligger m. digastricus?
 
 ### Form
@@ -11,7 +11,7 @@
 ### Forløb
 #### Udspring
 - Hvor udspringer m. digastricus, venter post.?:: Medialsiden af processus mastoideus
-<!--SR:!2026-12-04,1,230-->
+<!--SR:!2026-12-05,1,210-->
 - Hvor udspringer m. digastricus, venter ant.?:: Corpus mandibulare
 <!--SR:!2026-12-04,1,210-->
 #### Insertion

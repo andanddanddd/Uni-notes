@@ -7,7 +7,7 @@
 - [[M. gluteus maximus]]
 - [[M. tensor fasciae latae]]
 - [[M. piriformis]]
-<!--SR:!2026-12-04,3,250-->
+<!--SR:!2026-12-14,10,270-->
 
 - Hvor ender tractus iliotibilais?:: Condylus lateralis (tuberculum anterolaterale) (se [[Tibia]])
 <!--SR:!2026-12-30,27,270-->

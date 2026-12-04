@@ -86,13 +86,14 @@
 <!--SR:!2026-12-18,31,230-->
 ![[Scapula Anatomi 1|700]]K?:: Angulus inferior
 <!--SR:!2027-01-07,57,310-->
-![[Scapula Anatomi 1|700]]L?:: Margo medialis
+![[Scapula Anatomi 1|800]]L?:: Margo medialis
 <!--SR:!2027-01-11,60,310-->
 ![[Scapula Anatomi 1|700]]M?:: Fossa supraspinata
 <!--SR:!2026-12-04,9,250-->
 ![[Scapula Anatomi 1|700]]N?:: Dorsalis scapulae
 <!--SR:!2027-02-02,68,270-->
 ![[Scapula Anatomi 1|700]]O?:: Suprascapulae
-<!--SR:!2026-12-04,11,210-->
+<!--SR:!2026-12-28,24,210-->
 ![[Scapula Anatomi 1|700]]P?:: Infraspinata
 <!--SR:!2026-12-06,27,290-->
+![[Scapula Anatomi 1|800]]R?:: Spina scapulae

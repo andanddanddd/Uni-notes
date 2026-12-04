@@ -1,7 +1,7 @@
 #flashcards/5/Bevægeapparatet 
 
 - Hvad hedder underbenet på latin?:: Crus
-<!--SR:!2026-12-04,3,250-->
+<!--SR:!2026-12-16,12,270-->
 - Hvad hedder fascien på underbenet?:: Fascia cruris
 <!--SR:!2027-02-04,64,310-->
 - Hvad hedder membranen/ligamentet der strækker sig mellem de 2 knogler i underbenet?:: Membrana interossea
@@ -27,7 +27,7 @@
 ?
 - [[M. peroneus longus]]
 - [[M. peroneus brevis]]
-<!--SR:!2026-12-04,4,270-->
+<!--SR:!2026-12-19,15,290-->
 
 - Hvad hedder de overfladiske muskler i underbenets bagerste muskelgruppe?
 ?

@@ -13,7 +13,7 @@
 <!--SR:!2026-12-07,4,270-->
 #### Udspring
 - Hvor udspringer m. semitendinosus?:: Tuber ischiadicum (se [[Os ischii]])
-<!--SR:!2026-12-04,11,270-->
+<!--SR:!2027-01-16,43,290-->
 #### Insertion
 - Hvor har m. semitendinosus insertion?:: Pes anserinus (distalt for [[M. gracilis]]) (se [[Tibia]])
 <!--SR:!2026-12-05,3,250-->

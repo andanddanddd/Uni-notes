@@ -5,7 +5,7 @@
 - Hvad gør musklerne i låret overordnet?:: bevæger knæledet samt adducere hofteledet
 <!--SR:!2027-01-21,56,310-->
 - Hvad hedder facien i låret?:: *Fascia lata*
-<!--SR:!2026-12-04,11,270-->
+<!--SR:!2027-01-13,40,290-->
 - Hvor i låret binder bindevævssepta der opdeler låret?:: Linea aspera samt dens forlængelser (se [[Femoris]])
 <!--SR:!2026-12-14,12,270-->
 - Hvor i låret er de store kar?:: Mellem extensorgruppen og adductorgruppen

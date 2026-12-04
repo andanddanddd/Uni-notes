@@ -9,7 +9,7 @@
 
 ### Form
 - Hvilken form har platysma?:: Tynd flad
-<!--SR:!2026-12-04,4,270-->
+<!--SR:!2026-12-20,16,290-->
 
 ### Forløb
 #### Udspring

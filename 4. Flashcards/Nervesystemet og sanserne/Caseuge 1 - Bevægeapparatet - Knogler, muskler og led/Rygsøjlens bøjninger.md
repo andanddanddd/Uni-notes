@@ -5,7 +5,7 @@
 - Hor ses kyfoser?:: Thoraxområdet
 <!--SR:!2026-12-09,16,290-->
 - Hvad er en lordose?:: Bagudbøjning af ryggen
-<!--SR:!2026-12-04,4,270-->
+<!--SR:!2026-12-20,16,290-->
 - Hvor ses lordoser?:: I lænden og nakken
 <!--SR:!2026-12-06,4,270-->
 

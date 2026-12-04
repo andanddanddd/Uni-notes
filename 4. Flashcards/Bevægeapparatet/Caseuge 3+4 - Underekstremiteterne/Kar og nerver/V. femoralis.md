@@ -1,7 +1,7 @@
 #flashcards/5/Bevægeapparatet 
 
 - Hvor kommer v. femoralis fra?:: Direkte fortsættelse af [[V. poplitea]]
-<!--SR:!2026-12-04,11,270-->
+<!--SR:!2027-01-14,41,290-->
 - Hvad bliver v. femoralis til?:: [[V. ilica externa]]
 <!--SR:!2026-12-09,16,290-->
 - Hvilken struktur afgrænser v. femoralis opadtil?:: [[Lig. inguinale]]

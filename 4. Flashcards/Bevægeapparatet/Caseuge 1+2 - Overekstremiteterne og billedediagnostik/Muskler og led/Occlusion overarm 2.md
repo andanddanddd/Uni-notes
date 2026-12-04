@@ -8,7 +8,7 @@
 ![[Overarm muskler 2]]B?:: [[M. deltoideus]]
 <!--SR:!2027-01-12,54,310-->
 ![[Overarm muskler 2]]C?:: [[M. infraspinatus]]
-<!--SR:!2026-12-04,25,270-->
+<!--SR:!2027-02-13,71,270-->
 ![[Overarm muskler 2]]D?:: [[M. teres minor]]
 <!--SR:!2026-12-30,44,290-->
 ![[Overarm muskler 2]]E?:: [[M. teres major]]

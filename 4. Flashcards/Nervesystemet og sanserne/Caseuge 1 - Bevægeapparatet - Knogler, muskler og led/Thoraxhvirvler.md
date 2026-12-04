@@ -6,9 +6,9 @@
 <!--SR:!2026-12-13,12,270-->
 
 - Hvordan kan corpus vertebrae indentiviferes på thorakale rygvirler?:: Den er hjerteformen
-<!--SR:!2026-12-04,4,270-->
+<!--SR:!2026-12-19,15,290-->
 - Hvilken tap er speciel ved thoraxvirvlerne?:: Processus spinosus er extra lang [[Torntappe]] og vender nedad
-<!--SR:!2026-12-04,4,270-->
+<!--SR:!2026-12-20,16,290-->
 
 - Hvad kaldes de 2 ektsra ledflader thoraxhvirvlerne har?:: [[Fovea costalis (sup-inf)]]
 <!--SR:!2026-12-06,3,250-->

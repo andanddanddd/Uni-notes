@@ -1,6 +1,6 @@
 #flashcards/5/Bevægeapparatet 
 
 - Hvad hedder halsens primær fascie?:: [[Fascia cervicalis]]
-<!--SR:!2026-12-04,4,270-->
+<!--SR:!2026-12-20,16,290-->
 - Hvad kaldes bindevævsrummet i halsen der indeholder de store kar, nerv og vicera?:: Spatium peripharyngeum
 <!--SR:!2026-12-05,2,170-->

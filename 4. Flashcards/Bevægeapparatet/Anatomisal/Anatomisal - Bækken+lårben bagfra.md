@@ -9,7 +9,7 @@
 ![[Pasted image 20261112112938.png]]3?:: Lig. Sacrotuberale
 <!--SR:!2026-12-12,16,290-->
 ![[Pasted image 20261112112938.png]]4?:: Tuber ischiadicum
-<!--SR:!2026-12-04,4,270-->
+<!--SR:!2026-12-20,16,290-->
 ![[Pasted image 20261112112938.png]]5?:: Trochanter minor
 <!--SR:!2026-12-06,4,270-->
 ![[Pasted image 20261112112938.png]]6?:: Linea pectinea
@@ -17,7 +17,7 @@
 ![[Pasted image 20261112112938.png]]7?:: Crista iliaca
 <!--SR:!2026-12-05,4,270-->
 ![[Pasted image 20261112112938.png]]8?:: Ileum
-<!--SR:!2026-12-04,11,270-->
+<!--SR:!2027-01-14,41,290-->
 ![[Pasted image 20261112112938.png]]9?:: Spina iliaca posterior superior
 <!--SR:!2026-12-05,8,250-->
 ![[Pasted image 20261112112938.png]]10?:: Foramen ischiadicum majus

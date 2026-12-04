@@ -10,7 +10,7 @@
 - Hvad kaldes delen af maxilla der danner en del af [[Øjenhulen]]?:: Proccesus frontalis
 <!--SR:!2026-12-07,4,270-->
 - Hvad kaldes delen af maxilla der danner dele af den hårde gane?:: Processus palatinus
-<!--SR:!2026-12-04,4,270-->
+<!--SR:!2026-12-20,16,290-->
 - Hvad kaldes delen af maxilla hvor de øverte tænder er hæftede?:: Processus alveolaris
 <!--SR:!2026-12-05,3,250-->
 - Hvilke 4 flader har maxilla?

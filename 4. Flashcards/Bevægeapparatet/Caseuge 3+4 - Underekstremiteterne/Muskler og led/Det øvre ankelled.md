@@ -2,7 +2,7 @@
 
 
 - Hvad kaldes det øvre ankelled på latin?:: Art. talocruraris
-<!--SR:!2026-12-04,1,230-->
+<!--SR:!2026-12-05,1,210-->
 ### Ledtype
 - Hvilken ledtype er det øvre ankelled?:: Hængselsled (sammensat)
 <!--SR:!2026-12-12,16,290-->
@@ -33,7 +33,7 @@
 - Hvilke bevægelser kan det øvre ankelled lave?:: Fleksion-ekstension (dorsalfelktion-plantarfleksion)
 <!--SR:!2026-12-10,16,290-->
 - Hvordan sikres at ddet øvre ankelled agere hængselsled?:: Føringskam (tibia) og føringsfure (talus)
-<!--SR:!2026-12-04,1,230-->
+<!--SR:!2026-12-07,3,250-->
 
 ### Klinik
 

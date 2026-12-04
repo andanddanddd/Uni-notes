@@ -16,7 +16,7 @@
 - Hvor udspringer m. triceps surae?
 #### Insertion
 - Hvor har m. triceps surae insertion?:: Tuber calcanei (se [[Calcaneus]])
-<!--SR:!2026-12-04,11,270-->
+<!--SR:!2027-01-12,39,290-->
 - Hvilken sene bruger m. triceps surae til insertion?:: [[Tendo calcaneus]]
 <!--SR:!2026-12-30,27,270-->
 

@@ -26,7 +26,7 @@
 	- Hvad sker med inklinationsvinklen med alderen?:: Den mindskes
 <!--SR:!2026-12-11,16,290-->
 	- Hvad kaldes tilstanden med for lille inklinationsvinkel?:: Coxa vara
-<!--SR:!2026-12-04,2,230-->
+<!--SR:!2026-12-09,5,230-->
 	- Hvad kaldes tilstanden med en for stor inklinationsvinkel?:: Coxa valga
 <!--SR:!2026-12-14,13,190-->
 - Hvad hedder de 2 knuder på den proximale ekstremitet af femoris?:: Trochanter major/minor
@@ -54,7 +54,7 @@
 - Hvordan er den distale ekstremitet af femoris overordnet opbygget?:: Af 2 fremspring
 <!--SR:!2026-12-10,16,290-->
 - Hvad hedder de 2 fremspring på den distale ekstremitet af femoris?:: Condylus medialis/lateralis
-<!--SR:!2026-12-04,4,270-->
+<!--SR:!2026-12-20,16,290-->
 	- Hvor er de 2 condylus sammenhængende?:: Fortil
 <!--SR:!2026-12-10,8,250-->
 	- Hvad hedder strukturen der adskiller de 2 condylus bagtil?:: Fossa intercondylaris

@@ -5,7 +5,7 @@
 - Hvad er formålet med at tygge?:: Øge overfladeareal og beskytte fordøjelseskanalen mod skarpe ting
 <!--SR:!2026-12-16,14,290-->
 - Hvad gør [[Tungen]] når man sluger?:: Danner et halvrør og bevæger sig opad mod ganen
-<!--SR:!2026-12-04,4,270-->
+<!--SR:!2026-12-20,16,290-->
 - Hvilken nerve registrere at maden er i den bagerste del af munden?::  [[N. glossophanygeus]]
 <!--SR:!2026-12-05,3,250-->
 - Hvilken nerve innervere palatum molle?:: [[N. vagus]]

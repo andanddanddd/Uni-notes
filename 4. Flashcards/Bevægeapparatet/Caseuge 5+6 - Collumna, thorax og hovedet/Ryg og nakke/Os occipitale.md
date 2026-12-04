@@ -10,9 +10,9 @@
 - Hvad hedder det store hul i os occipitale?:: [[Foramen magna]]
 <!--SR:!2026-12-19,16,290-->
 - Hvad hedder ledfladeren lateralt for foramen magnus?:: [[Condyli occipitales]]
-<!--SR:!2026-12-04,1,230-->
+<!--SR:!2026-12-05,1,210-->
 - Hvad hedder der strækker sig vertikalt lige over foramen magna?:: Crista occipitalis externa
-<!--SR:!2026-12-04,1,190-->
+<!--SR:!2026-12-05,1,170-->
 	- Hvor ender crista occipitalis externa opadtil?:: Protuberantia occipitalis externa
 <!--SR:!2026-12-14,16,290-->
 

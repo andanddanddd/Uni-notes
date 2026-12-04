@@ -21,7 +21,7 @@
 ![[Pasted image 20261111094249.png]]9?:: Epicondylus medialis
 <!--SR:!2026-12-28,28,270-->
 ![[Pasted image 20261111094249.png]]10?:: Condulys medialis femoris
-<!--SR:!2026-12-04,3,250-->
+<!--SR:!2026-12-16,12,270-->
 ![[Pasted image 20261111094249.png]]11?:: Lig. cruciatum ant.
 <!--SR:!2026-12-04,11,270-->
 ![[Pasted image 20261111094249.png]]12?:: Lig transversum genus

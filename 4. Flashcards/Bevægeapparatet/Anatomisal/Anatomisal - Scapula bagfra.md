@@ -11,7 +11,7 @@
 ![[Pasted image 20261112113647.png]]4?:: Margo lateralis
 <!--SR:!2026-12-08,15,290-->
 ![[Pasted image 20261112113647.png]]5?:: Humerus
-<!--SR:!2026-12-04,4,270-->
+<!--SR:!2026-12-18,14,290-->
 ![[Pasted image 20261112113647.png]]6?:: Angulus superior
 <!--SR:!2026-12-09,16,290-->
 ![[Pasted image 20261112113647.png]]7?:: Lig.Transversum scapulae superius

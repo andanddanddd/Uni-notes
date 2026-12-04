@@ -12,7 +12,7 @@
 ### Forløb
 #### Udspring
 - Hvor udspringer m. opponens digiti minimi (fod)?:: Plantare ligamenter
-<!--SR:!2026-12-04,6,230-->
+<!--SR:!2026-12-17,13,230-->
 #### Insertion
 - Hvor har m. opponens digiti minimi (fod) insertion?:: Skaftet af os metatarsales V
 <!--SR:!2026-12-10,7,270-->

@@ -27,7 +27,7 @@
 - [[M. omohyoideus]]
 - [[M. thyrohyoideus]]
 - [[M. sternothyroideus]]
-<!--SR:!2026-12-04,1,230-->
+<!--SR:!2026-12-06,2,230-->
 
 - Hvad hedder de 4 dybe prævertebrale halsmuskler?
 ?

@@ -15,7 +15,7 @@
 <!--SR:!2026-12-04,1,210-->
 #### Insertion
 - Hvor har m. stylohyoideus insertion?:: Cornu minus (se [[Os hyoideum]])
-<!--SR:!2026-12-04,3,250-->
+<!--SR:!2026-12-16,12,270-->
 
 ### Funktion
 - Hvilke bevægelser udfører m. stylohyoideus?:: Trække tungebenet opad-bagud

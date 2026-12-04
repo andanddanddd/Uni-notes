@@ -26,7 +26,7 @@
 - Hvilken knogletype er clavicula?:: Lang knogle
 <!--SR:!2027-01-23,58,310-->
 - Er clavicula parret eller uparret?:: Parret
-<!--SR:!2026-12-04,4,270-->
+<!--SR:!2026-12-18,14,290-->
 - Form og størrelse
 ### Ossifikation og heeling
 - Hvilken type ossifikation er clavicula lavet udfra?:: [[Endochondral ossifikation]]

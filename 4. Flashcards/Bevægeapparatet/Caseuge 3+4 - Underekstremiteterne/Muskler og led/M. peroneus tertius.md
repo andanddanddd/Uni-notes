@@ -22,7 +22,7 @@
 
 ### Funktion
 - Hvilke bevægelser udfører m. peroneus tertius?:: Dorsiflektion og eversion
-<!--SR:!2026-12-04,8,250-->
+<!--SR:!2027-01-01,28,270-->
 
 ### Innerversion og reflekser
 - Hvilken nerve innervere m. peroneus tertius?

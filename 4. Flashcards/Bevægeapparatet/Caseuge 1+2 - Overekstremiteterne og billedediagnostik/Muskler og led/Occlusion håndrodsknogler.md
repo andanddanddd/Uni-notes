@@ -39,7 +39,7 @@
 ![[Hånd(knogle) anatomi 1]]7?:: Os capitatum
 <!--SR:!2026-12-10,16,250-->
 ![[Hånd(knogle) anatomi 1]]8?:: Os hamatum
-<!--SR:!2026-12-04,16,290-->
+<!--SR:!2027-02-09,67,310-->
 
 
 ## 2

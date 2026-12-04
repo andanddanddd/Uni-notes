@@ -43,7 +43,7 @@
 ?
 - De articuelre kun med 1 ryghvirvel
 - De har ikke ribbensbrusk
-<!--SR:!2026-12-04,4,270-->
+<!--SR:!2026-12-20,16,290-->
 
 ### Relationer
 #### Led

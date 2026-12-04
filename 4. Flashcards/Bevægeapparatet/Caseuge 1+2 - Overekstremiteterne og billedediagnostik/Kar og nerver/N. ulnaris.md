@@ -1,7 +1,7 @@
 #flashcards/5/Bevægeapparatet 
 
 - Hvilke fascikler af [[Plexus brachialis]] kommer n. ulnaris fra?:: Det mediale
-<!--SR:!2026-12-04,4,270-->
+<!--SR:!2026-12-16,12,270-->
 - Hvilke rygmarvssegmenter innervere n. ulnaris?:: C8-T1
 <!--SR:!2026-12-05,3,250-->
 - Hvilken motorisk funktion har n. ulnaris?:: Den innerve [[M. flexor carpi ulnaris]] og dele af [[M. flexor digitorum profundus]] og en del af håndens muskler

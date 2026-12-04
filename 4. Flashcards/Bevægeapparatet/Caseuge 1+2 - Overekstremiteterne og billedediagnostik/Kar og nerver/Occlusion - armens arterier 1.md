@@ -4,9 +4,9 @@
 
 
 ![[Armens arterier 1|700]]A?:: A circumflexa humeri post
-<!--SR:!2026-12-04,4,270-->
+<!--SR:!2026-12-20,16,290-->
 ![[Armens arterier 1|700]]B?:: A. circumflexa humeri ant.
-<!--SR:!2026-12-04,11,270-->
+<!--SR:!2027-01-15,42,290-->
 ![[Armens arterier 1|700]]C?:: [[A. brachialis]]
 <!--SR:!2026-12-10,12,270-->
 ![[Armens arterier 1|700]]D?:: [[A. radialis]]

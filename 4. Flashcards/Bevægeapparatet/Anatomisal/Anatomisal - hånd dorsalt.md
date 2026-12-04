@@ -13,13 +13,13 @@
 ![[Pasted image 20261111095655.png]]6?:: Membrana interossea antebrachii
 <!--SR:!2026-12-10,16,290-->
 ![[Pasted image 20261111095655.png]]7?:: Ulna
-<!--SR:!2026-12-04,4,270-->
+<!--SR:!2026-12-19,15,290-->
 ![[Pasted image 20261111095655.png]]8?:: Caput ulna
 <!--SR:!2026-12-07,14,290-->
 ![[Pasted image 20261111095655.png]]9?:: Art. metacarpophalangealis (MCP)
 <!--SR:!2026-12-15,12,270-->
 ![[Pasted image 20261111095655.png]]10?:: Art. interphalangealis proximalis V
-<!--SR:!2026-12-04,4,270-->
+<!--SR:!2026-12-20,16,290-->
 ![[Pasted image 20261111095655.png]]11?:: Phalanx media V
 <!--SR:!2026-12-06,4,270-->
 ![[Pasted image 20261111095655.png]]12?:: Art. interphalangealis proximalis IV

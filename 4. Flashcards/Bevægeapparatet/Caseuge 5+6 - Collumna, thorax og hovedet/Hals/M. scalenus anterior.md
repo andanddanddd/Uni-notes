@@ -16,7 +16,7 @@
 <!--SR:!2026-12-04,1,230-->
 #### Insertion
 - Hvor har m. scalenus ant. insertion?:: Costa 1
-<!--SR:!2026-12-04,3,250-->
+<!--SR:!2026-12-16,12,270-->
 
 ### Funktion
 - Hvilke bevægelser udfører m. scalenus ant.?

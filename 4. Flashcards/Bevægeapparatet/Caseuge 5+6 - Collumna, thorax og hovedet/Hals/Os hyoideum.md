@@ -8,7 +8,7 @@
 #### Placering og orientering
 #### Form og størrelse
 - Hvordan inddeles os hyoideum overordnet?:: Corpus + 2 store og 2 små "horn"
-<!--SR:!2026-12-04,4,270-->
+<!--SR:!2026-12-20,16,290-->
 
 ### Relationer
 #### Led

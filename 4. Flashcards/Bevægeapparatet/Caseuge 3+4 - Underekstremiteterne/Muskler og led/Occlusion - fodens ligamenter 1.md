@@ -14,4 +14,4 @@
 ![[Fodens ligamenter 1|600]]E?:: [[Lig. talofibulare anterius]]
 <!--SR:!2026-12-19,16,290-->
 ![[Fodens ligamenter 1|600]]F?:: [[Lig bifurcatum]]
-<!--SR:!2026-12-04,11,270-->
+<!--SR:!2027-01-14,41,290-->

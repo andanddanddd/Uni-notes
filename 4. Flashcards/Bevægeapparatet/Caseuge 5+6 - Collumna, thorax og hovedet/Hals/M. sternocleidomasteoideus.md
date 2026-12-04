@@ -3,7 +3,7 @@
 
 ### Lokation
 - Hvilken muskelgruppe tilhøre m. sternocleidomasteoideus?:: Overfladiske halsmuskler
-<!--SR:!2026-12-04,4,270-->
+<!--SR:!2026-12-20,16,290-->
 - Hvor dybt ligger m. sternocleidomasteoideus?:: Superficielt
 <!--SR:!2026-12-06,4,270-->
 
@@ -12,7 +12,7 @@
 
 ### Forløb
 - Hvor kommer de profunde dele af m. sternocleidomasteoideus fra?:: Clavicula
-<!--SR:!2026-12-04,3,250-->
+<!--SR:!2026-12-16,12,270-->
 - Hvordan kan forløbet af m. sternocleidomasteoideus forklare dens bevægelser?:: Den er skrueformer og der sker derfor en rotation
 <!--SR:!2026-12-16,14,290-->
 #### Udspring
@@ -37,7 +37,7 @@
 
 ### Innerversion og reflekser
 - Hvilken nerve innervere m. sternocleidomasteoideus?:: [[N. accesorius]] (og lidt fra [[Plexus cervicalis]])
-<!--SR:!2026-12-04,3,250-->
+<!--SR:!2026-12-15,11,270-->
 Myotomer (hvilket niveu af rygmarven innervere musklen, ikke det præcise men mere den reneralle altså C,T,L,S)
 Reflekser
 ### Klinik

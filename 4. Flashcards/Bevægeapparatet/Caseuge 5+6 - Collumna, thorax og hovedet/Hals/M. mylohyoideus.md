@@ -15,7 +15,7 @@
 <!--SR:!2026-12-06,3,250-->
 #### Insertion
 - Hvor har m. mylohyoideus insertion?:: [[Os hyoideum]]
-<!--SR:!2026-12-04,4,270-->
+<!--SR:!2026-12-18,14,290-->
 
 ### Funktion
 - Hvilke bevægelser udfører m. mylohyoideus?:: Løfter mundgulvet og tungen opad

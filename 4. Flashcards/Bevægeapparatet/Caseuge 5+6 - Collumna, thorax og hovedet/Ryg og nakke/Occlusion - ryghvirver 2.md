@@ -7,4 +7,4 @@
 ![[Pasted image 20261116130115.png]]Hvilken ryghvirvel ses på billedet?:: [[Lændehvirver]]
 <!--SR:!2026-12-07,4,270-->
 ![[Pasted image 20261116130133.png]]Hvilken ryghvirvel ses på billedet?:: sacralhvirvel
-<!--SR:!2026-12-04,4,270-->
+<!--SR:!2026-12-18,14,290-->

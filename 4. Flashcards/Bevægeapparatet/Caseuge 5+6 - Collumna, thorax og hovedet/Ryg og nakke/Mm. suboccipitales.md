@@ -8,7 +8,7 @@
 - [[M. obliquus capitis inferior]]
 ### Lokation
 - Hvilken muskelgruppe tilhøre mm. suboccipitales?:: Dybe rygmuskler
-<!--SR:!2026-12-04,4,270-->
+<!--SR:!2026-12-19,15,290-->
 - Hvor er mm. suboccipitales overordnet?:: Mellem de 2 øverste halshvirvler og hovedet
 <!--SR:!2026-12-15,12,270-->
 - Hvor dybt ligger mm. suboccipitales?

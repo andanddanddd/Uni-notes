@@ -16,7 +16,7 @@
 <!--SR:!2027-01-23,54,310-->
 #### Insertion
 - Hvor har m. abductor hallucis insertion?:: Basis af phalinx proximale I (medialsiden)
-<!--SR:!2026-12-04,9,250-->
+<!--SR:!2027-01-05,32,270-->
 
 ### Funktion
 - Hvilket led stabiliseres af m. abductor hallucis?:: 1. tarsometatarsalled

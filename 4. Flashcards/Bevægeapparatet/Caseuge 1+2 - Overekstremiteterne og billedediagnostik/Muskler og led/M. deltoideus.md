@@ -11,7 +11,7 @@
 - Forkanten af den laterale 1/3 af [[Clavicula]] (foreste del)
 - Acromion (se [[Scapula]]) (midsterste del)
 - Bagkanten af spina scapulae (se scapula) (bagerste del)
-<!--SR:!2026-12-04,2,230-->
+<!--SR:!2026-12-11,7,250-->
 
 ### Insertion
 - Hvor har m. deltoideus insersion?:: Tuberositas deltoidea (se [[Humerus]])

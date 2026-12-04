@@ -17,7 +17,7 @@
 - [[Tværtappe]]ne på C2 (se [[Atlas]])
 #### Insertion
 - Hvor har mm. obliquus capitis inf. insertion?
-<!--SR:!2026-12-04,1,190-->
+<!--SR:!2026-12-06,2,190-->
 
 ### Funktion
 - Hvilke bevægelser udfører mm. obliquus capitis inf.?
