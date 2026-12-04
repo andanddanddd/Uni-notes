@@ -14,7 +14,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Occlusion - ribbensmuskler 2.md",
+                "file": "Occlusion - bugvæggens muskler 1.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -29,7 +29,31 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Occlusion - ribbensmuskler 2"
+              "title": "Occlusion - bugvæggens muskler 1"
+            }
+          },
+          {
+            "id": "4287fbe18d035449",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Excalidraw/Bevægeapparatet/Truncus/Buvæggens muskler 1.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "Buvæggens muskler 1"
+            }
+          },
+          {
+            "id": "228b1349e5b85ede",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Excalidraw/Bevægeapparatet/Truncus/Diagfragma 3.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "Diagfragma 3"
             }
           },
           {
@@ -38,7 +62,7 @@
             "state": {
               "type": "excalidraw",
               "state": {
-                "file": "Excalidraw/Bevægeapparatet/Thorax/Ribbensmuskler 2.md"
+                "file": "Excalidraw/Bevægeapparatet/Truncus/Ribbensmuskler 2.md"
               },
               "icon": "excalidraw-icon",
               "title": "Ribbensmuskler 2"
@@ -68,8 +92,7 @@
               "title": "Os Occiitale 1"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       },
       {
         "id": "d6a845a27b882733",
@@ -122,7 +145,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "thora",
+                "query": "bugv",
                 "matchingCase": true,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -289,11 +312,22 @@
       "obsidian-spaced-repetition:Review flashcards": false
     }
   },
-  "active": "750616f935318b58",
+  "active": "2b6a0bd90481e83b",
   "lastOpenFiles": [
+    "bugvæggens muskler 1.png",
+    "Excalidraw/Bevægeapparatet/Truncus/Buvæggens muskler 1.md",
+    "Occlusion - bugvæggens muskler 1.md",
+    "4. Flashcards/Bevægeapparatet/Caseuge 3+4 - Underekstremiteterne/Klinik/Bugvæggens muskler.md",
+    "4. Flashcards/Ernæring-Endokrinologi/Caseuge 2 - Det nedre fordøjelsessystem/Bugvæggen.md",
+    "Occlusion - diagfragma 3.md",
+    "Excalidraw/Bevægeapparatet/Truncus/Diagfragma 3.md",
+    "diagfragma 3.png",
+    "4. Flashcards/Bevægeapparatet/Caseuge 5+6 - Collumna, thorax og hovedet/Thorax/Diagfragma.md",
+    "4. Flashcards/Bevægeapparatet/Caseuge 5+6 - Collumna, thorax og hovedet/Thorax/Occlusion - diagfragma 2.md",
+    "4. Flashcards/Bevægeapparatet/Caseuge 5+6 - Collumna, thorax og hovedet/Thorax/Occlusion - diagfragma 1.md",
     "Occlusion - ribbensmuskler 2.md",
-    "Excalidraw/Bevægeapparatet/Thorax/Ribbensmuskler 2.md",
-    "Pasted image 20261204102020.png",
+    "Excalidraw/Bevægeapparatet/Truncus/Ribbensmuskler 2.md",
+    "ribbensmuskler 2.png",
     "4. Flashcards/Bevægeapparatet/Caseuge 5+6 - Collumna, thorax og hovedet/Thorax/Ribbensmuskler.md",
     "3. Forelæsninger/Bevægeapparatet/Caseuge 5+6 - Collumna, thorax og hovedet/Forelæsning - Truncus anatomi.md",
     "4. Flashcards/Bevægeapparatet/Caseuge 5+6 - Collumna, thorax og hovedet/Thorax/Thorax.md",
@@ -316,21 +350,9 @@
     "Billeder/Statistik/Kursusgang 2",
     "Billeder/Statistik/Kursusgang 2/Pasted image 20261202135923.png",
     "4. Flashcards/Bevægeapparatet/Caseuge 1+2 - Overekstremiteterne og billedediagnostik/Skelet/Scapula.md",
-    "Excalidraw/Bevægeapparatet/Overekstremiteter/Skelet/Scapula Anatomi 1.md",
-    "4. Flashcards/Bevægeapparatet/Caseuge 1+2 - Overekstremiteterne og billedediagnostik/Kar og nerver/Occlusion - armens vener 1.md",
-    "4. Flashcards/Bevægeapparatet/Anatomisal/Anatomisal - Skulder bagfra.md",
-    "4. Flashcards/Statistik/Kursusgang 2/Økologiske studier.md",
-    "4. Flashcards/Statistik/Kursusgang 2/Observationelle studier.md",
-    "3. Forelæsninger/Statistik/Forelæsning - Studiedesigns.md",
-    "4. Flashcards/Statistik/Kursusgang 2/Case-serier og case-rapporter.md",
-    "4. Flashcards/Statistik/Kursusgang 2/Bias.md",
-    "4. Flashcards/Statistik/Kursusgang 2/Confounding.md",
     "Billeder/Statistik/Kursusgang 2/Pasted image 20261202140812.png",
-    "4. Flashcards/Statistik/Kursusgang 2/Spørgeskemabias.md",
     "Billeder/Statistik/Kursusgang 2/Pasted image 20261201144149.png",
-    "Billeder/Statistik/Kursusgang 2/Pasted image 20261201143907.png",
     "Externe dokumenter/Statistik/Slides/Slides - studiedesign.pdf",
-    "Billeder/Statistik/Kursusgang 2/Pasted image 20261201141931.png",
     "Externe dokumenter/Statistik/Slides/slides.pdf",
     "Externe dokumenter/Statistik/slides.pdf",
     "Externe dokumenter/Batchlorprojekt/Bachelor Project Catalogue 2027 - V1-1.pdf",

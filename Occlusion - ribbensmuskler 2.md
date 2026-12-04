@@ -1,32 +1,12 @@
 #flashcards/5/Bevægeapparatet 
 
 
-![[Pasted image 20261204102020.png|562]]
+![[ribbensmuskler 2.png|562]]
 
 
-A?::
-B?::
-C?::
-D?::
-E?::
-F?::
-G?::
-H?::
-I?::
-J?::
-K?::
-L?::
-M?::
-N?::
-O?::
-P?::
-Q?::
-R?::
-S?::
-T?::
-U?::
-V?::
-W?::
-X?::
-Y?::
-Z?::
+![[Ribbensmuskler 2|700]]A?:: [[M. sternohyoideus]]
+![[Ribbensmuskler 2|700]]B?:: [[M. sternothyroideus]]
+![[Ribbensmuskler 2|700]]C?:: [[Clavicula]]
+![[Ribbensmuskler 2|700]]D?:: A/V thoratica interna
+![[Ribbensmuskler 2|700]]E?:: [[M. intercostalis intimus]]
+![[Ribbensmuskler 2|700]]F?:: [[M. transversus thoracis]]

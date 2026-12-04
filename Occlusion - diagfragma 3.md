@@ -1,0 +1,13 @@
+#flashcards/5/Bevægeapparatet 
+
+![[diagfragma 3.png]]
+
+
+![[Diagfragma 3|700]]A?:: [[M. psoas major]]
+![[Diagfragma 3|700]]B?:: [[M. quadratus lumborium]]
+![[Diagfragma 3|700]]C?:: Crus dxt/sin
+![[Diagfragma 3|700]]D?:: Pars sternalis
+![[Diagfragma 3|700]]E?:: Centrum tebdineum
+![[Diagfragma 3|700]]F?:: Pars costalis
+![[Diagfragma 3|700]]G?:: Lig. arcuatum lat/med
+![[Diagfragma 3|700]]H?:: lig arcuatum medianum
