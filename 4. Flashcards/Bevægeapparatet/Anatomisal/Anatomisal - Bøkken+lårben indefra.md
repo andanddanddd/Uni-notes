@@ -19,7 +19,7 @@
 ![[Pasted image 20261116101136.png]]8?:: Os saccrum
 <!--SR:!2026-12-05,3,250-->
 ![[Pasted image 20261116101136.png]]9?:: Os coccygis
-<!--SR:!2026-12-04,4,270-->
+<!--SR:!2026-12-18,14,290-->
 ![[Pasted image 20261116101136.png]]10?:: Foramen ischiadicum majus
 <!--SR:!2026-12-05,4,270-->
 ![[Pasted image 20261116101136.png]]11?:: Ligamentum sacrospinale

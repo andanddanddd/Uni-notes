@@ -12,7 +12,9 @@
 ![[Rygsøjlens ligamenter 1|850]]E?:: [[discus intervertebralis]]
 <!--SR:!2026-12-08,4,270-->
 ![[Rygsøjlens ligamenter 1|850]]F?:: Foramen intervertebrale
+<!--SR:!2026-12-07,3,250-->
 ![[Rygsøjlens ligamenter 1|850]]G?:: [[Lig. intertransversale]]
+<!--SR:!2026-12-05,1,230-->
 ![[Rygsøjlens ligamenter 1|850]]H?:: [[Lig. longitudinale posterius]]
 ![[Rygsøjlens ligamenter 1|850]]I?:: [[Lig. flavum]]
 <!--SR:!2026-12-05,1,230-->

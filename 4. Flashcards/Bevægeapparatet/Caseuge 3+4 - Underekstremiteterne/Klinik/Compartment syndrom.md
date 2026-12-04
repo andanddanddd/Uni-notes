@@ -26,4 +26,4 @@
 <!--SR:!2026-12-06,3,250-->
 
 - Hvordan behandles compartment syndrom?:: Trykudligning ved at skære i fascien
-<!--SR:!2026-12-04,4,270-->
+<!--SR:!2026-12-19,15,290-->

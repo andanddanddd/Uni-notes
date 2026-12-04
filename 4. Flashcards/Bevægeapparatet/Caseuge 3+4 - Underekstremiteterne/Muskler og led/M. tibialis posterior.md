@@ -16,7 +16,7 @@
 <!--SR:!2027-01-17,46,290-->
 #### Insertion
 - Hvor har m. tibialis post. insertion?:: [[Os naviculare]] og os cuniformia
-<!--SR:!2026-12-04,6,230-->
+<!--SR:!2026-12-17,13,230-->
 
 ### Funktion
 - Hvilke bevægelser udfører m. tibialis post.?:: Plantarflektion og inversion

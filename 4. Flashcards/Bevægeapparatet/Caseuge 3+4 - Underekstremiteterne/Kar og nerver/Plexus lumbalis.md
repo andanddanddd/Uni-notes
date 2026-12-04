@@ -13,4 +13,4 @@
 - [[N. cutaneus femoris lateralis]]
 - [[N. obturatorius]]
 - [[N. femoralis]]
-<!--SR:!2026-12-04,1,190-->
+<!--SR:!2026-12-06,2,190-->

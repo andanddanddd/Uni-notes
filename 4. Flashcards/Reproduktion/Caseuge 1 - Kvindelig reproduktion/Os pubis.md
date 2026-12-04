@@ -22,7 +22,7 @@
 - Hvad er ramus sup ossis pubis?:: Delen der går ind mod resten af [[Os coxae]] ([[Acetabulum]])
 <!--SR:!2027-01-26,63,310-->
 - Hvad kaldes sammenvoksningen af os pubis og [[Os ilium]]?:: Emenentia iliopubica
-<!--SR:!2026-12-04,1,230-->
+<!--SR:!2026-12-07,3,250-->
 - Hvad kaldes den skarpe kant af ramus sup. ossis pubis?:: Pecten ossis pubis
 <!--SR:!2027-01-27,65,310-->
 ### Relationer
