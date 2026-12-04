@@ -14,12 +14,24 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "4. Flashcards/Bevægeapparatet/Caseuge 1+2 - Overekstremiteterne og billedediagnostik/Skelet/Scapula.md",
+                "file": "Occlusion - os occipitale 1.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Scapula"
+              "title": "Occlusion - os occipitale 1"
+            }
+          },
+          {
+            "id": "1bb504c5687b7d49",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Excalidraw/Bevægeapparatet/Ryggen/Os Occiitale 1.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "Os Occiitale 1"
             }
           }
         ]
@@ -75,7 +87,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "proje",
+                "query": "os occi",
                 "matchingCase": true,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -103,8 +115,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 308.05348205566406,
-    "collapsed": true
+    "width": 308.05348205566406
   },
   "right": {
     "id": "7b58e3336d696721",
@@ -245,52 +256,52 @@
   },
   "active": "2b6a0bd90481e83b",
   "lastOpenFiles": [
-    "Excalidraw/Bevægeapparatet/Overekstremiteter/Skelet/Scapula Anatomi 1.md",
+    "Excalidraw/Bevægeapparatet/Ryggen/Os Occiitale 1.md",
+    "Occlusion - os occipitale 1.md",
+    "os occipitale 1.png",
+    "4. Flashcards/Bevægeapparatet/Caseuge 5+6 - Collumna, thorax og hovedet/Ryg og nakke/Os occipitale.md",
+    "4. Flashcards/Bevægeapparatet/Caseuge 5+6 - Collumna, thorax og hovedet/Ryg og nakke/Condyli occipitales.md",
+    "4. Flashcards/Statistik/Kursusgang 2/Vurderingbias.md",
+    "Billeder/Statistik/Kursusgang 2/Pasted image 20261202141020.png",
+    "4. Flashcards/Statistik/Kursusgang 2",
+    "4. Flashcards/Statistik",
+    "4. Flashcards/Statistik/Kursusgang 2/Randomiseret kontrolleret forsøg (RTC).md",
+    "Billeder/Statistik/Kursusgang 2/Pasted image 20261201141838.png",
+    "Billeder/Statistik/Kursusgang 2",
+    "Billeder/Statistik/Kursusgang 2/Pasted image 20261202135923.png",
     "4. Flashcards/Bevægeapparatet/Caseuge 1+2 - Overekstremiteterne og billedediagnostik/Skelet/Scapula.md",
+    "Excalidraw/Bevægeapparatet/Overekstremiteter/Skelet/Scapula Anatomi 1.md",
     "4. Flashcards/Bevægeapparatet/Caseuge 1+2 - Overekstremiteterne og billedediagnostik/Kar og nerver/Occlusion - armens vener 1.md",
     "4. Flashcards/Bevægeapparatet/Anatomisal/Anatomisal - Skulder bagfra.md",
-    "Økologiske studier.md",
-    "Pasted image 20261202141020.png",
-    "Observationelle studier.md",
+    "4. Flashcards/Statistik/Kursusgang 2/Økologiske studier.md",
+    "4. Flashcards/Statistik/Kursusgang 2/Observationelle studier.md",
     "3. Forelæsninger/Statistik/Forelæsning - Studiedesigns.md",
-    "Case-serier og case-rapporter.md",
-    "Bias.md",
-    "Confounding.md",
-    "Pasted image 20261202140812.png",
-    "Spørgeskemabias.md",
-    "Konstateringsbias.md",
-    "Case-kontrol studier.md",
-    "Kohortestudier.md",
-    "Pasted image 20261202135923.png",
-    "Tværsnitsstudier.md",
-    "Selektionsbias.md",
-    "Responsbias.md",
-    "Randomiseret kontrolleret forsøg (RTC).md",
+    "4. Flashcards/Statistik/Kursusgang 2/Case-serier og case-rapporter.md",
+    "4. Flashcards/Statistik/Kursusgang 2/Bias.md",
+    "4. Flashcards/Statistik/Kursusgang 2/Confounding.md",
+    "Billeder/Statistik/Kursusgang 2/Pasted image 20261202140812.png",
+    "4. Flashcards/Statistik/Kursusgang 2/Spørgeskemabias.md",
+    "4. Flashcards/Statistik/Kursusgang 2/Konstateringsbias.md",
+    "4. Flashcards/Statistik/Kursusgang 2/Case-kontrol studier.md",
+    "4. Flashcards/Statistik/Kursusgang 2/Kohortestudier.md",
+    "4. Flashcards/Statistik/Kursusgang 2/Tværsnitsstudier.md",
+    "4. Flashcards/Statistik/Kursusgang 2/Selektionsbias.md",
+    "4. Flashcards/Statistik/Kursusgang 2/Responsbias.md",
     "4. Flashcards/Bevægeapparatet/Anatomisal/Anatomisal - Bøkken+lårben indefra.md",
     "4. Flashcards/Bevægeapparatet/Anatomisal/Anatomisal - Bækken+lårben bagfra.md",
-    "Eksperimentelle studier.md",
-    "Laboratorieforsøg.md",
-    "Pasted image 20261201144149.png",
-    "Pasted image 20261201143907.png",
+    "4. Flashcards/Statistik/Kursusgang 2/Eksperimentelle studier.md",
+    "Billeder/Statistik/Kursusgang 2/Pasted image 20261201144149.png",
+    "Billeder/Statistik/Kursusgang 2/Pasted image 20261201143907.png",
     "Externe dokumenter/Statistik/Slides/Slides - studiedesign.pdf",
-    "Vurderingbias.md",
-    "Pasted image 20261201141931.png",
-    "Pasted image 20261201141904.png",
-    "Studietyper.md",
-    "Pasted image 20261201141838.png",
-    "1. Fag/Statistik.md",
-    "Opgaver statistik.md",
+    "Billeder/Statistik/Kursusgang 2/Pasted image 20261201141931.png",
+    "Billeder/Statistik/Kursusgang 2/Pasted image 20261201141904.png",
     "Externe dokumenter/Statistik/Slides/slides.pdf",
     "Externe dokumenter/Statistik/slides.pdf",
     "Externe dokumenter/Batchlorprojekt/Bachelor Project Catalogue 2027 - V1-1.pdf",
     "Externe dokumenter/Bachelor Project Catalogue 2027 - V1-1.pdf",
     "Externe dokumenter/Statistik/Stata filer/Stata deskriptiv statistik 1.dta",
     "Externe dokumenter/Statistik/Stata deskriptiv statistik 1.dta",
-    "Externe dokumenter/Statistik/Stata filer/Stata deskriptiv statitsik 3.dta",
-    "Externe dokumenter/Statistik/Stata filer/Stata deskriptiv statitsik 2.dta",
-    "Externe dokumenter/Statistik/Stata filer",
     "Billeder/Statistik/Kursusgang 1/Pasted image 20261130111402.png",
-    "Billeder/Statistik/Kursusgang 1/Pasted image 20261130111243.png",
     "Untitled.canvas"
   ]
 }

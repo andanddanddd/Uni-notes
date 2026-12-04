@@ -15,7 +15,7 @@
 <!--SR:!2026-12-07,4,270-->
 #### Insertion
 - Hvor har mm. rectus capitis posterior major insertion?:: Under linea nuchalis inf. (se [[Os occipitale]])
-<!--SR:!2026-12-04,2,190-->
+<!--SR:!2026-12-08,4,190-->
 
 ### Funktion
 - Hvilke bevægelser udfører mm. rectus capitis posterior major?

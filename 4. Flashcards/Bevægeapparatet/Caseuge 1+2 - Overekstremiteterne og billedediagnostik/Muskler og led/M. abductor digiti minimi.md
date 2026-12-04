@@ -5,7 +5,7 @@
 - Hvor er m. abductor digiti minimi overordnet?:: Hypothenar (lillefingerbaldens muskler)
 <!--SR:!2027-01-21,57,310-->
 - Hvor dybt ligger m. abductor digiti minimi?:: Superficielt
-<!--SR:!2026-12-04,10,270-->
+<!--SR:!2027-01-10,37,290-->
 
 ### Form
 - Hvilken form har m. abductor digiti minimi?

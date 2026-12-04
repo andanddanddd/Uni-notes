@@ -29,3 +29,5 @@
 - Ossifikationstidpunkt
 ### Inspektion og palpation
 ### Klinik
+
+[[Occlusion - os occipitale 1]]
