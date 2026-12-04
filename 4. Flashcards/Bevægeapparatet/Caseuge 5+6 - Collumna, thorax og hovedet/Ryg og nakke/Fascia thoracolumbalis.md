@@ -7,6 +7,6 @@
 - Hvor på ryghirvlerne hæfter det dorsale blad af fascia thoracolumbalis?:: [[Torntappe]]n
 <!--SR:!2026-12-16,16,290-->
 - Hvor på ryghirvlerne hæfter det ventrale blad af fascia thoracolumbalis?:: [[Tværtappe]]ne
-<!--SR:!2026-12-04,4,270-->
+<!--SR:!2026-12-20,16,290-->
 - Hvor er fascia thoracolumbalis tykkest?:: Lænden (gradvist tyndere opadtil)
 <!--SR:!2026-12-08,15,290-->

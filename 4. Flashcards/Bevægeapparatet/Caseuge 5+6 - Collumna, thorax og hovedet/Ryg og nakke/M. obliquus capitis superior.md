@@ -3,7 +3,7 @@
 
 ### Lokation
 - Hvilken muskelgruppe tilhøre mm. obliquus capitis superior?:: [[Mm. suboccipitales]]
-<!--SR:!2026-12-04,7,270-->
+<!--SR:!2026-12-31,27,290-->
 - Hvor dybt ligger mm. obliquus capitis superior?
 
 ### Form

@@ -4,14 +4,18 @@
 
 
 ![[Diagfragma 3|700]]A?:: [[M. psoas major]]
+<!--SR:!2026-12-08,4,270-->
 ![[Diagfragma 3|700]]B?:: [[M. quadratus lumborium]]
 <!--SR:!2026-12-08,4,270-->
 ![[Diagfragma 3|700]]C?:: Crus dxt/sin
+<!--SR:!2026-12-08,4,270-->
 ![[Diagfragma 3|700]]D?:: Pars sternalis
 <!--SR:!2026-12-08,4,270-->
 ![[Diagfragma 3|700]]E?:: Centrum tebdineum
+<!--SR:!2026-12-08,4,270-->
 ![[Diagfragma 3|700]]F?:: Pars costalis
 <!--SR:!2026-12-08,4,270-->
 ![[Diagfragma 3|700]]G?:: Lig. arcuatum lat/med
+<!--SR:!2026-12-08,4,270-->
 ![[Diagfragma 3|700]]H?:: lig arcuatum medianum
 <!--SR:!2026-12-07,3,250-->

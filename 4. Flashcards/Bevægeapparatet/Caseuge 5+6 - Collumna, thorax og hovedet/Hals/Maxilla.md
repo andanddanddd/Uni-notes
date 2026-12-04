@@ -19,7 +19,7 @@
 - Bagfralde
 - Orbital flade
 - Nasal flade
-<!--SR:!2026-12-04,1,230-->
+<!--SR:!2026-12-07,3,250-->
 
 ### Relationer
 #### Led

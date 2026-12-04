@@ -12,7 +12,7 @@
 
 ### Forløb
 - Hvilken retning vender m. intercostalis int.?:: Skråt-bagud-nedad
-<!--SR:!2026-12-04,4,270-->
+<!--SR:!2026-12-18,14,290-->
 #### Udspring
 - Hvor udspringer m. intercostales int.?
 #### Insertion

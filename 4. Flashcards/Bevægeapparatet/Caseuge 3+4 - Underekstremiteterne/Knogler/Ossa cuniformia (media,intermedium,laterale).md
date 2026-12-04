@@ -7,7 +7,7 @@
 
 #### Placering og orientering
 - Hvor er ossa connuformia overordnet?:: Fodroden
-<!--SR:!2026-12-04,4,270-->
+<!--SR:!2026-12-18,14,290-->
 - Hvor i foderoden er ossa cuniformia?:: Distal række
 <!--SR:!2027-01-31,65,310-->
 - Hvilken underbensknogle tilhører ossa cuniformia?:: [[Tibia]]

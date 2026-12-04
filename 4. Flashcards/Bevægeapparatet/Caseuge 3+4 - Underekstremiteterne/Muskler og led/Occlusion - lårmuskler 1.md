@@ -17,7 +17,7 @@
 ![[Lårmuskler 1|600]]G?:: [[M. vastus lateralis]]
 <!--SR:!2026-12-10,9,250-->
 ![[Lårmuskler 1|600]]H?:: [[Lig. patellae]]
-<!--SR:!2026-12-04,4,270-->
+<!--SR:!2026-12-19,15,290-->
 ![[Lårmuskler 1|600]]I?:: Tuberositas tibiae
 <!--SR:!2026-12-07,4,270-->
 ![[Lårmuskler 1|600]]J?:: [[M. pectineus]]

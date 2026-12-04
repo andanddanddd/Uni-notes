@@ -15,7 +15,7 @@
 ?
 - Mediale halvdel af [[Clavicula]]s forflade
 - Forfladen af [[Sternum]]
-<!--SR:!2026-12-04,3,250-->
+<!--SR:!2026-12-12,8,250-->
 
 ### Insertion
 - Hvor har m. pectoralis major insersion?:: Crista tuberculi majoris (se [[Humerus]])

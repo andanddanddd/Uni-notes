@@ -89,7 +89,7 @@
 ![[Scapula Anatomi 1|800]]L?:: Margo medialis
 <!--SR:!2027-01-11,60,310-->
 ![[Scapula Anatomi 1|700]]M?:: Fossa supraspinata
-<!--SR:!2026-12-04,9,250-->
+<!--SR:!2027-01-05,32,270-->
 ![[Scapula Anatomi 1|700]]N?:: Dorsalis scapulae
 <!--SR:!2027-02-02,68,270-->
 ![[Scapula Anatomi 1|700]]O?:: Suprascapulae

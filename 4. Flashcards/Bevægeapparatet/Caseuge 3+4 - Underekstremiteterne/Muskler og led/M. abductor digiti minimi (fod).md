@@ -17,7 +17,7 @@
 <!--SR:!2026-12-13,9,250-->
 #### Insertion
 - Hvor har m.  abductor digiti minimi (fod) insertion?:: Basis af phalanx proximale V
-<!--SR:!2026-12-04,11,270-->
+<!--SR:!2027-01-13,40,290-->
 
 ### Funktion
 - Hvilke bevægelser udfører m.  abductor digiti minimi (fod)?:: Abduction af lilletåen

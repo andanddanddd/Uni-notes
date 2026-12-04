@@ -8,7 +8,7 @@
 
 ### Form
 - Hvilken form har m. adductor brevis?:: Flad trekantet
-<!--SR:!2026-12-04,11,270-->
+<!--SR:!2027-01-15,42,290-->
 
 ### Forløb
 #### Udspring

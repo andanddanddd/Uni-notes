@@ -44,7 +44,7 @@ Reflekser
 - Hvor er brochdals trekant?:: Mellem pars costalis og pars lumbalis
 <!--SR:!2026-12-05,3,250-->
 - Hvor er larreys spalte?:: Mellem pars sternalis og pars costalis
-<!--SR:!2026-12-04,2,190-->
+<!--SR:!2026-12-09,5,210-->
 
 
 

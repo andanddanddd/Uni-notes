@@ -26,7 +26,7 @@
 ?
 - Ribbensbrusk på cosae VIII-X (se [[Ribbenene]])
 - Aponeurose
-<!--SR:!2026-12-04,2,230-->
+<!--SR:!2026-12-11,7,250-->
 
 - Hvad bliver aponeurosen fra m. obliquus int. abdominalis?:: [[Falx inguinalis]]
 <!--SR:!2026-12-07,4,270-->

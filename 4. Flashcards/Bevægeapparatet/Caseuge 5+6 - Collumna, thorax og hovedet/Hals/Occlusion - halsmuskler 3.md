@@ -18,4 +18,4 @@
 ![[Halsmuskler 3|600]]G?:: [[M. scalenus anterior]]
 <!--SR:!2026-12-07,5,210-->
 ![[Halsmuskler 3|600]]H?:: [[M. longus colli]]
-<!--SR:!2026-12-04,1,150-->
+<!--SR:!2026-12-06,2,170-->

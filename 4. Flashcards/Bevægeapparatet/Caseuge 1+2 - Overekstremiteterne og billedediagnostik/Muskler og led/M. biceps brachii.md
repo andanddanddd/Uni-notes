@@ -16,7 +16,7 @@
 - Hvad hedder de 2 sener som m. biceps brachii udspringer med?:: caput breve og caput longum
 <!--SR:!2026-12-20,39,290-->
 - Hvor udspringer caput breve?:: Processus corocoideus (se [[Scapula]])
-<!--SR:!2026-12-04,23,250-->
+<!--SR:!2027-02-01,59,250-->
 - Hvor udspringer caput longum henne?:: Tuberculum supraglenoidale (se [[Scapula]])
 <!--SR:!2026-12-09,9,150-->
 

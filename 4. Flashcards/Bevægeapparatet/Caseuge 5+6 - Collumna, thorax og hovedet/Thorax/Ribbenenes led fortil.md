@@ -10,7 +10,7 @@
 - Hvor på sternum hæfter costa VII?:: Overgangen mellem corpus sterni og processus xipoideus
 <!--SR:!2026-12-06,3,250-->
 - Hviken ledtype er ledet mellem [[Ribbenene]] og [[Sternum]]?:: Ægte led (glideled nok)
-<!--SR:!2026-12-04,4,270-->
+<!--SR:!2026-12-20,16,290-->
 
 - Hvilke ribben hæfter på sternum?:: Costa I-VII
 <!--SR:!2026-12-07,4,270-->
