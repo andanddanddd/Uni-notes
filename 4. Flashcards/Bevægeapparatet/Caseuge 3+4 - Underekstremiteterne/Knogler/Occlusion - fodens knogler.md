@@ -14,7 +14,7 @@
 ![[Fodens knogler 1|600]]E?:: Talus
 <!--SR:!2026-12-26,43,290-->
 ![[Fodens knogler 1|600]]F?:: [[Os cuboideum]]
-<!--SR:!2026-12-04,3,250-->
+<!--SR:!2026-12-16,12,270-->
 ![[Fodens knogler 1|600]]G?:: Tuberositas ossis metatarsalis V
 <!--SR:!2026-12-23,27,270-->
 ![[Fodens knogler 1|600]]H?:: Phalanx proximale

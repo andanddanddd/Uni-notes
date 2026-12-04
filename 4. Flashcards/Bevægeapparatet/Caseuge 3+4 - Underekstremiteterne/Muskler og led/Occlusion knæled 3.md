@@ -12,6 +12,6 @@
 ![[Knæled 3|600]]D?:: Lig. cruciatum post.
 <!--SR:!2026-12-27,29,270-->
 ![[Knæled 3|600]]E?:: [[Lig. collaterlae tibiale]]
-<!--SR:!2026-12-04,4,270-->
+<!--SR:!2026-12-20,16,290-->
 ![[Knæled 3|600]]F?:: Lig. coronarium mediale
 <!--SR:!2026-12-07,5,230-->

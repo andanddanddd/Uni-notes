@@ -3,7 +3,7 @@
 - Hvad er retinaculum musculorum extensorum superius overordnet?:: En forstærkning af fascia cruris
 <!--SR:!2026-12-06,4,270-->
 - Hvor er retinaculum musculorum extensorum superius overordnet?:: Distalt på underbenets knogler
-<!--SR:!2026-12-04,10,270-->
+<!--SR:!2027-01-11,38,290-->
 - Hvilken funktion har retinaculum musculorum extensorum superius?:: Binde ekstensorsenerne til tibia
 <!--SR:!2026-12-19,16,290-->
 - Hvilke kulisser indeholder retinaculum musculorum extensorum sup.?:: Kun 1. kulisse

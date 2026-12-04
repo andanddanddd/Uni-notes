@@ -15,4 +15,4 @@
 ![[Knæets muskler 2|600]]F?:: Lig. popliteum arcuatum
 <!--SR:!2026-12-04,2,230-->
 ![[Knæets muskler 2|600]]G?:: [[M. popliteus]]
-<!--SR:!2026-12-04,4,270-->
+<!--SR:!2026-12-20,16,290-->

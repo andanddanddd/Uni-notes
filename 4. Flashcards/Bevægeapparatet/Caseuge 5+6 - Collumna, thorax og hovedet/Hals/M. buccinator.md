@@ -3,7 +3,7 @@
 
 ### Lokation
 - Hvilken muskelgruppe tilhøre m. buccinator?:: Ansigtsmusklerne
-<!--SR:!2026-12-04,4,270-->
+<!--SR:!2026-12-20,16,290-->
 - Hvor dybt ligger m. buccinator?:: Superficielt (hud)
 <!--SR:!2026-12-07,4,270-->
 

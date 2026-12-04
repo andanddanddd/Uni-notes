@@ -15,7 +15,7 @@
 ![[Underbensknogler 1|600]]F?:: Tuberositas tibiae
 <!--SR:!2027-01-13,42,290-->
 ![[Underbensknogler 1|600]]G?:: Linea musculi solei
-<!--SR:!2026-12-04,1,230-->
+<!--SR:!2026-12-07,3,250-->
 ![[Underbensknogler 1|600]]H?:: Facies medialis
 <!--SR:!2026-12-29,33,270-->
 ![[Underbensknogler 1|600]]I?:: Margo anterior

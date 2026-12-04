@@ -7,7 +7,7 @@
 - Hvilke spinalnerver samles til trunki i plexus brachialis?:: C5+C6 og C8+T1 (C7 fortsætter som sin egen trunki)
 <!--SR:!2026-12-06,10,270-->
 - Had hedder de 3 trunki der danner plexus bracialis?:: Truncus sup. med. og inf.
-<!--SR:!2026-12-04,2,230-->
+<!--SR:!2026-12-09,5,230-->
 - Hvilke grene deler de 3 trunki sig i i plexus brachialis?:: En anterior og en posterior gren
 <!--SR:!2026-12-05,16,290-->
 - Hvad sker med de 6 grene i plexus brachialis i axillen?:: De samler sig til fasciculi

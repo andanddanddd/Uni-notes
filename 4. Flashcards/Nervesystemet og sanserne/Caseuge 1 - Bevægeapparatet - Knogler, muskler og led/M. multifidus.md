@@ -2,7 +2,7 @@
 
 
 - Hvor på rygvirvlerne hæfter den?:: Den går fra proccessus transversi til en højere processus spniosus, [[Tværtappe]], [[Torntappe]]
-<!--SR:!2026-12-04,11,270-->
+<!--SR:!2027-01-02,29,270-->
 ### Lokation
 - Hvilken muskelgruppe tilhøre m. multifidus?:: [[Mm. Transversospinalis]] (dybe rygmuskler)
 <!--SR:!2026-12-07,4,270-->

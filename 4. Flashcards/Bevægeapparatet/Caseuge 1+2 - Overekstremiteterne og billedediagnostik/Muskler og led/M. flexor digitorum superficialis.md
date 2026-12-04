@@ -13,7 +13,7 @@
 
 ### Udspring
 - Hvor udspringer m. felxor digitorum superficialis?:: caput commune flexorum (epicondylus medialis)
-<!--SR:!2026-12-04,3,250-->
+<!--SR:!2026-12-16,12,270-->
 
 ### Insertion
 - Hvor har m. felxor digitorum superficialis insertion?:: Phalanx media på de 4 ulnare fingre

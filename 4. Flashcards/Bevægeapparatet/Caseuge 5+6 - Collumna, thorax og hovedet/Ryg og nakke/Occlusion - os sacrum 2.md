@@ -10,7 +10,7 @@
 ![[Os sacrum 2|800]]C?:: Apex ossis sacri
 <!--SR:!2026-12-06,4,270-->
 ![[Os sacrum 2|800]]D?:: Facies auricularis
-<!--SR:!2026-12-04,7,250-->
+<!--SR:!2026-12-30,26,270-->
 ![[Os sacrum 2|800]]E?:: Crista sacralis lateralis
 <!--SR:!2026-12-04,2,230-->
 ![[Os sacrum 2|800]]F?:: Foramen sacrale post.
