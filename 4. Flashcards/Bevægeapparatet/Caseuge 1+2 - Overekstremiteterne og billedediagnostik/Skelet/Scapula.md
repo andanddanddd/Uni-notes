@@ -97,3 +97,4 @@
 ![[Scapula Anatomi 1|700]]P?:: Infraspinata
 <!--SR:!2026-12-06,27,290-->
 ![[Scapula Anatomi 1|800]]R?:: Spina scapulae
+<!--SR:!2026-12-08,4,270-->

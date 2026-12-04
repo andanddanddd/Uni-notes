@@ -7,7 +7,7 @@
 
 ### Ledflader
 - Hvilke knogler indgår i CMP?:: Os metacarpale I og [[Os trapezium]]
-<!--SR:!2026-12-04,4,270-->
+<!--SR:!2026-12-20,16,290-->
 
 ### Ledets strukture
 

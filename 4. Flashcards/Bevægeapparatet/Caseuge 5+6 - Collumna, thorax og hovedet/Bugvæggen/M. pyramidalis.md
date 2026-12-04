@@ -8,7 +8,7 @@
 
 ### Form
 - Hvilken form har m. pyramidalis?:: Lille trekant
-<!--SR:!2026-12-04,4,270-->
+<!--SR:!2026-12-18,14,290-->
 
 ### Forløb
 #### Udspring

@@ -22,7 +22,7 @@
 	- Hvad hedder fordybningen øverst medialt på manubrium sterni?:: Insicura jugulares
 <!--SR:!2026-12-06,11,270-->
 	- Hvorfor er der en ru fordybning på hver side af sternum?:: der hæfter costa I
-<!--SR:!2026-12-04,3,250-->
+<!--SR:!2026-12-15,11,270-->
 - Hvad kaldes den midterste del af sternum?:: Corpus
 <!--SR:!2026-12-17,15,290-->
 	- Hvorfor er der 3 horizontale linjer på sternum og hvad kaldes de?:: Sternebrae, de markere stederne de 4 dele af corpus sternum er sammenvokset

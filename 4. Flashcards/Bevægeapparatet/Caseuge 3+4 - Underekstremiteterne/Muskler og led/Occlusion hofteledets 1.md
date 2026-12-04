@@ -4,7 +4,7 @@
 
 
 ![[Hofteledet 1|600]]A?:: Labrum acetbuli
-<!--SR:!2026-12-04,11,270-->
+<!--SR:!2027-01-14,41,290-->
 ![[Hofteledet 1|600]]B?:: Membrana synovialis
 <!--SR:!2026-12-08,11,270-->
 ![[Hofteledet 1|600]]C?:: Zona orbicularis

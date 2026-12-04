@@ -5,8 +5,13 @@
 
 
 ![[Ribbensmuskler 2|700]]A?:: [[M. sternohyoideus]]
+<!--SR:!2026-12-08,4,270-->
 ![[Ribbensmuskler 2|700]]B?:: [[M. sternothyroideus]]
+<!--SR:!2026-12-08,4,270-->
 ![[Ribbensmuskler 2|700]]C?:: [[Clavicula]]
+<!--SR:!2026-12-08,4,270-->
 ![[Ribbensmuskler 2|700]]D?:: A/V thoratica interna
 ![[Ribbensmuskler 2|700]]E?:: [[M. intercostalis intimus]]
+<!--SR:!2026-12-08,4,270-->
 ![[Ribbensmuskler 2|700]]F?:: [[M. transversus thoracis]]
+<!--SR:!2026-12-08,4,270-->

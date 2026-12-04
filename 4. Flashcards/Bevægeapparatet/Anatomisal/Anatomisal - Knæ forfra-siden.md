@@ -23,7 +23,7 @@
 ![[Pasted image 20261111094249.png]]10?:: Condulys medialis femoris
 <!--SR:!2026-12-16,12,270-->
 ![[Pasted image 20261111094249.png]]11?:: Lig. cruciatum ant.
-<!--SR:!2026-12-04,11,270-->
+<!--SR:!2027-01-03,30,270-->
 ![[Pasted image 20261111094249.png]]12?:: Lig transversum genus
 <!--SR:!2026-12-05,11,270-->
 ![[Pasted image 20261111094249.png]]13?:: Codylus medialis tibiae

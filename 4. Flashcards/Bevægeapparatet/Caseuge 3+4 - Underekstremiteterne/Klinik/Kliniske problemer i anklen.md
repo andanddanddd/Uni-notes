@@ -14,7 +14,7 @@
 - Hvad kaldes en fod der er naturligt inadroteres?:: Pes varus
 <!--SR:!2026-12-19,16,290-->
 - Hvad kaldes en fod der er naturligt udadroteres?:: Pes valgus
-<!--SR:!2026-12-04,2,230-->
+<!--SR:!2026-12-09,5,230-->
 
 ![[Akilleseneruptur]]
 

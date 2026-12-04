@@ -6,7 +6,7 @@
 
 ### Ledtype
 - Hvilken ledtype er hofteledet?:: [[Kugleled]]
-<!--SR:!2026-12-04,15,290-->
+<!--SR:!2027-02-05,63,310-->
 
 ### Ledflader
 - Hvad hedder ledskålet i hofteledet?:: [[Acetabulum]]
