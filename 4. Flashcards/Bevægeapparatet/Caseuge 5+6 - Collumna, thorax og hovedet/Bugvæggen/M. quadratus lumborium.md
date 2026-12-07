@@ -18,7 +18,7 @@
 <!--SR:!2026-12-06,2,190-->
 #### Insertion
 - Hvor har m. quadratus lumborium insertion?:: Ribben 12 og [[Tværtappe]] af L1-L5
-<!--SR:!2026-12-05,2,210-->
+<!--SR:!2026-12-11,4,210-->
 
 ### Funktion
 - Hvilke bevægelser udfører m. quadratus lumborium?

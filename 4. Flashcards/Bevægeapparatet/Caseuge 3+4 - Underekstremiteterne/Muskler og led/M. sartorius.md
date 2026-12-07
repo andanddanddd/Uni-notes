@@ -16,7 +16,7 @@
 <!--SR:!2026-12-13,16,290-->
 #### Udspring
 - Hvor udspringer m. sartorius?:: Spina iliaca ant. sup (se [[Os ilium]])
-<!--SR:!2026-12-07,5,210-->
+<!--SR:!2026-12-22,15,230-->
 #### Insertion
 - Hvor har m. sartorius insertion?:: Foreste øverste del af [[Tibia]]s medialflade
 <!--SR:!2027-01-01,26,250-->

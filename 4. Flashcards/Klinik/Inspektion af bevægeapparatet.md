@@ -6,4 +6,4 @@
 - Hvad kaldes tilstanden når knæledene bøjer udad?:: Varus
 <!--SR:!2027-01-10,39,250-->
 - Hvad kaldes tilstanden når knæledene bøjer indad?:: Valgus
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-23,16,290-->

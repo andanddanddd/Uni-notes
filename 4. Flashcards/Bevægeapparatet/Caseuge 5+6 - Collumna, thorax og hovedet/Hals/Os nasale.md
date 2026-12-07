@@ -20,7 +20,7 @@
 ### Knogletype
 - Hvilken knogletype er os nasale?
 - Er os nasale parret eller uparret?:: Parret
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-21,14,290-->
 ### Ossifikation og heeling
 - Type af ossifikation
 - Ossifikationstidpunkt

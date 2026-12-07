@@ -5,7 +5,7 @@
 - Hvor er m. gastrocnemius overordnet?:: Undebenets bagertse loge
 <!--SR:!2027-02-01,62,310-->
 - Hvor dybt ligger m. gastrocnemius?:: Superficielt
-<!--SR:!2026-12-07,14,290-->
+<!--SR:!2027-02-03,58,310-->
 
 ### Form
 - Hvilken form har m. gastrocnemius?:: Semipennat

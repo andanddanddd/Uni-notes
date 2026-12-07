@@ -15,7 +15,7 @@
 <!--SR:!2026-12-27,25,270-->
 #### Udspring
 - Hvor udspringer m. extensor hallucis longus?:: Primært membrana interossea men lidt fra [[Fibula]]
-<!--SR:!2026-12-05,3,250-->
+<!--SR:!2026-12-17,10,270-->
 #### Insertion
 - Hvor har m. extensor hallucis longus insertion?:: Phalanx distale af storetåen
 <!--SR:!2026-12-11,18,250-->

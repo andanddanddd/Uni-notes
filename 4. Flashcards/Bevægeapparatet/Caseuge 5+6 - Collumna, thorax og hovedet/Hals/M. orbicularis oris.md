@@ -9,7 +9,7 @@
 
 ### Form
 - Hvilken form har m. orbicularis oris?:: Ringmuskel
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-22,15,290-->
 
 ### Forløb
 #### Udspring

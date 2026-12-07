@@ -29,6 +29,6 @@
 ![[Pasted image 20261111094249.png]]13?:: Codylus medialis tibiae
 <!--SR:!2026-12-09,12,270-->
 ![[Pasted image 20261111094249.png]]14?:: [[Lig. patellae]]
-<!--SR:!2026-12-07,14,290-->
+<!--SR:!2027-02-01,56,310-->
 ![[Pasted image 20261111094249.png]]15?:: [[Patella]]
 <!--SR:!2027-02-04,63,310-->

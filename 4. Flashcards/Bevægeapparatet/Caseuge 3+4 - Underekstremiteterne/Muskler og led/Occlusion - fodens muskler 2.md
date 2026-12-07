@@ -7,4 +7,4 @@
 ![[Fodens muskler 2]]B?:: [[M. flexor digitorum brevis]]
 <!--SR:!2026-12-13,16,290-->
 ![[Fodens muskler 2]]C?:: [[M. abductor hallucis]]
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-19,12,270-->

@@ -9,7 +9,7 @@
 - Hvad hedder knuden bagerst på atlas?:: Tuberculum post.
 <!--SR:!2026-12-18,16,290-->
 	- Hvilken "funktion" har tuberculum post?:: Agere torntap
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-23,16,290-->
 - Hvilken del af atlas bruges til at overføre vægten fra hovedet til resten af rygsøjlen?:: Massa lateralis
 <!--SR:!2026-12-14,16,290-->
 - Hvilke tapper mangler atlas?:: Torntap, og ledtappene er erstattet med en falde der danner led [[Torntappe]], [[Ledtappe]]

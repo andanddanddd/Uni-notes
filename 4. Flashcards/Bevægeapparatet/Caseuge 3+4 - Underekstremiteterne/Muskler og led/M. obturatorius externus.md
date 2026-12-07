@@ -8,7 +8,7 @@
 
 ### Form
 - Hvilken form har m. obturatus externus?:: Flad vifteformet
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-22,15,290-->
 
 ### Udspring
 - Hvor udspringer m. obturatus externus?:: Udvendige falde af membrana obturatoris (se [[Foramen obturatum]])
