@@ -20,7 +20,7 @@
 
 ### Funktion
 - Hvilke bevægelser udfører m. flexor hallucis longus?:: Fleksion af storetåen, plantarflektion og inversion af foden
-<!--SR:!2026-12-06,12,270-->
+<!--SR:!2027-01-07,31,270-->
 
 ### Innerversion og reflekser
 - Hvilken nerve innervere m. flexor hallucis longus?

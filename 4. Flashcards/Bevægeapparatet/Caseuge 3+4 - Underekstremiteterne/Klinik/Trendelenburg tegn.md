@@ -5,4 +5,4 @@
 - Hvordan ses trendelenburg tegn?:: Bækkenet falder når man står på et ben, det falder til siden der løftes
 <!--SR:!2026-12-19,16,290-->
 - Hvordan kompensere kroppen mod trendelenburg tegn?:: Overkroppen lænes mod siden man str på
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-23,16,290-->

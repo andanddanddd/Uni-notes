@@ -5,7 +5,7 @@
 - Hvad hedder ligamentet der binder de 2 mensiker sammen?:: [[Lig. transversum genus]]
 <!--SR:!2026-12-29,24,250-->
 - Hvad er knæets meniscus medialis fastbundet til?:: Kapslen, [[Tibia]] (areae intercondylares) og [[Lig. collaterlae tibiale]]
-<!--SR:!2026-12-07,11,270-->
+<!--SR:!2027-01-18,42,290-->
 - Hvad er knæet meniscus lateralis fastbundet til?:: Kapslen, [[Tibia]] (emenentia intercondylares) og [[Lig. meniscofemorale posterius]]
 <!--SR:!2026-12-29,26,270-->
 - Hvilken funktion har knæets menisker?:: Trykpuder (støddæmpning)

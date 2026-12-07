@@ -21,7 +21,7 @@
 ![[Pasted image 20261111095300.png]]10?:: Meniscus lateralis
 <!--SR:!2026-12-15,8,250-->
 ![[Pasted image 20261111095300.png]]11?:: Caput fibulae
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-22,15,290-->
 ![[Pasted image 20261111095300.png]]12?:: Collum fibulae
 <!--SR:!2026-12-12,16,290-->
 ![[Pasted image 20261111095300.png]]13?:: [[Fibula]]

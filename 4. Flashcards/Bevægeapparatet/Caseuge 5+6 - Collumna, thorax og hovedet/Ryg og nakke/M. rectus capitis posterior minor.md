@@ -3,7 +3,7 @@
 
 ### Lokation
 - Hvilken muskelgruppe tilhøre mm. rectus capitis posterior minor?:: [[Mm. suboccipitales]]
-<!--SR:!2026-12-05,4,270-->
+<!--SR:!2026-12-21,14,290-->
 - Hvor dybt ligger mm. rectus capitis posterior minor?
 
 ### Form

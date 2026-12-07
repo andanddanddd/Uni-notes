@@ -25,7 +25,7 @@
 ![[Hoftebenet 2|700]]K?:: Tuberculum iliacum
 <!--SR:!2026-12-10,28,270-->
 ![[Hoftebenet 2|700]]L?:: Spina iliaca ant. sup
-<!--SR:!2026-12-06,4,270-->
+<!--SR:!2026-12-23,16,290-->
 ![[Hoftebenet 2|700]]M?:: Spina iliaca ant. inf.
 <!--SR:!2027-01-06,42,290-->
 ![[Hoftebenet 2|700]]N?:: Facies lunata

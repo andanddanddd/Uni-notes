@@ -21,7 +21,7 @@
 ![[Pasted image 20261111100437.png]]9?:: Epicondylus lateralis
 <!--SR:!2026-12-07,4,270-->
 ![[Pasted image 20261111100437.png]]10?:: Capsula articularis
-<!--SR:!2026-12-06,12,270-->
+<!--SR:!2027-01-20,44,290-->
 ![[Pasted image 20261111100437.png]]11?:: Processus coronoideus
 <!--SR:!2026-12-11,17,250-->
 ![[Pasted image 20261111100437.png]]12?:: Crista supracondylaris lateralis

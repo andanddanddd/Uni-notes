@@ -6,7 +6,7 @@
 <!--SR:!2026-12-17,11,270-->
 
 - Hvilken struktur afgrænser a, femoralis opadtil?:: [[Lig. inguinale]]
-<!--SR:!2026-12-07,9,250-->
+<!--SR:!2027-01-07,31,270-->
 - Hvilken struktur afgrænser a. femoralis nedadtil?:: Hiatus adductorius
 <!--SR:!2027-01-11,37,290-->
 

@@ -9,7 +9,7 @@
 1. Veneafløbet afsnøres hvilket fører til yderligere trykudligning
 2. Nerver og blodtilløb klemmes
 3. Musklerne får ikke når oxygen og der forekommer iskæmi (meget smeretfulgt og kan give langvarrige men)
-<!--SR:!2026-12-06,4,270-->
+<!--SR:!2026-12-21,14,290-->
 
 - Hvilke etiologier kan logesyndrom have?
 ?

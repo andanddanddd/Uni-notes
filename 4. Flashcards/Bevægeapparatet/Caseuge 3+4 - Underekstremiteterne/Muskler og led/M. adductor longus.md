@@ -13,7 +13,7 @@
 ### Forløb
 #### Udspring
 - Hvor udspringer m. adductor longus?:: [[Os pubis]] lig eunder tuberculum pubicum
-<!--SR:!2026-12-06,3,250-->
+<!--SR:!2026-12-09,2,230-->
 #### Insertion
 - Hvor har m. adductor longus insertion?:: Linea asperas mediale læbe (se [[Femoris]])
 <!--SR:!2027-01-15,44,290-->

@@ -17,7 +17,7 @@
 ![[Pasted image 20261111103321.png]]7?:: Epicondylus medialis
 <!--SR:!2026-12-12,16,290-->
 ![[Pasted image 20261111103321.png]]8?:: Capsula articularis
-<!--SR:!2026-12-06,11,270-->
+<!--SR:!2027-01-16,40,290-->
 ![[Pasted image 20261111103321.png]]9?:: Olecranon
 <!--SR:!2026-12-18,12,270-->
 ![[Pasted image 20261111103321.png]]10?:: Ulna

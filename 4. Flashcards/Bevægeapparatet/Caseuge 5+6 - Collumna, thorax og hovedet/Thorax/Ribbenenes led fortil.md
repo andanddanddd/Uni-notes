@@ -8,7 +8,7 @@
 - Hvilket ribben hæfter på den nederste incisurae costales?:: Costa VI
 <!--SR:!2026-12-09,15,290-->
 - Hvor på sternum hæfter costa VII?:: Overgangen mellem corpus sterni og processus xipoideus
-<!--SR:!2026-12-06,3,250-->
+<!--SR:!2026-12-17,10,270-->
 - Hviken ledtype er ledet mellem [[Ribbenene]] og [[Sternum]]?:: Ægte led (glideled nok)
 <!--SR:!2026-12-20,16,290-->
 

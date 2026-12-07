@@ -18,7 +18,7 @@
 	- Hvad hedder de laterale flader af protuberna mentalis?:: Tuberculum mentale
 <!--SR:!2026-12-18,12,270-->
 - Hvad hedder hullerne i corpus mandibulare?:: [[Foramen mentale]]
-<!--SR:!2026-12-06,3,250-->
+<!--SR:!2026-12-19,12,270-->
 - Hvad hedder den indvendige linje i midtlinje på corpus mandibula?:: Spina mentalis
 <!--SR:!2026-12-18,12,270-->
 - Hvad hedder listen der strækker sig fra spina mentalis?:: Linea mylohyoidea
@@ -26,7 +26,7 @@
 - Hvad hedder de 2 strukture der skilles af linea mylohyoidea?:: Fovea sublingualis/submandibularis
 <!--SR:!2026-12-16,10,270-->
 - Hvad hedder delen af corpus mandibulare som tænderne sidder i?:: Pars alveolaris
-<!--SR:!2026-12-05,2,230-->
+<!--SR:!2026-12-12,5,230-->
 
 - Hvad hedder hulet i ramus mandibulare?:: Foramen mandibulare (fortsætter i canalis mandibulare)
 <!--SR:!2026-12-06,4,270-->

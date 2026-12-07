@@ -16,7 +16,7 @@
 <!--SR:!2026-12-20,16,190-->
 #### Insertion
 - Hvor har m. adductor brevis insertion?:: Linea aspara (se [[Femoris]])
-<!--SR:!2026-12-06,13,230-->
+<!--SR:!2027-01-06,30,230-->
 
 ### Funktion
 - Hvilke bevægelser udfører m. adductor brevis?:: Adduction af hoften

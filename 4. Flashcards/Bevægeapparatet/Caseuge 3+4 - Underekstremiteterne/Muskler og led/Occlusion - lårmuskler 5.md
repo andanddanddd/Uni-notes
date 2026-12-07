@@ -9,7 +9,7 @@
 ![[Lårmuskler 5|600]]B?:: Intersectio tendinea
 <!--SR:!2026-12-12,9,210-->
 ![[Lårmuskler 5|600]]C?:: [[M. semimembranosus]]
-<!--SR:!2026-12-06,4,270-->
+<!--SR:!2026-12-21,14,290-->
 ![[Lårmuskler 5|600]]D?:: [[M. semitendinosus]]
 <!--SR:!2026-12-12,16,290-->
 ![[Lårmuskler 5|600]]E?:: [[M. gluteus medius]]
@@ -17,7 +17,7 @@
 ![[Lårmuskler 5|600]]F?:: [[M. piriformis]]
 <!--SR:!2027-01-17,46,290-->
 ![[Lårmuskler 5|600]]G?:: [[M. quadratus femoris]]
-<!--SR:!2026-12-05,3,250-->
+<!--SR:!2026-12-17,10,270-->
 ![[Lårmuskler 5|600]]H? (hvilket hoved?):: [[M. biciptis]] caput longum
 <!--SR:!2026-12-05,8,250-->
 ![[Lårmuskler 5|600]]I? (hvilket hoved?):: [[M. biciptis]] caput breve

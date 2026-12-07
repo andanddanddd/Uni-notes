@@ -3,7 +3,7 @@
 ![[Pasted image 20261111093654.png]]
 
 ![[Pasted image 20261111094249.png]]1?:: [[Femoris]]
-<!--SR:!2026-12-06,4,270-->
+<!--SR:!2026-12-22,15,290-->
 ![[Pasted image 20261111094249.png]]2?:: Epicondylus lateralis
 <!--SR:!2027-02-04,63,310-->
 ![[Pasted image 20261111094249.png]]3?:: [[Lig. collaterale fibulare]]

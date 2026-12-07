@@ -10,7 +10,7 @@
 ![[Ryghvirvler 1|800]]C?:: Processus articularis sup.
 <!--SR:!2026-12-05,4,270-->
 ![[Ryghvirvler 1|800]]D?:: Corpus vertebrae
-<!--SR:!2026-12-06,4,270-->
+<!--SR:!2026-12-23,16,290-->
 ![[Ryghvirvler 1|800]]E?:: Pedunculus arcus vertebrae
 <!--SR:!2026-12-18,16,290-->
 ![[Ryghvirvler 1|800]]F?:: Processus transversus

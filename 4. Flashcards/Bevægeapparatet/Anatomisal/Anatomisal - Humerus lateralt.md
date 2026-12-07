@@ -19,7 +19,7 @@
 ![[Pasted image 20261111102941.png]]8?:: Capsula articularis
 <!--SR:!2027-01-15,39,290-->
 ![[Pasted image 20261111102941.png]]9?:: Capitulum humeri
-<!--SR:!2026-12-06,3,250-->
+<!--SR:!2026-12-17,10,270-->
 ![[Pasted image 20261111102941.png]]10?:: Lig?:: anulare radii
 <!--SR:!2026-12-16,14,290-->
 ![[Pasted image 20261111102941.png]]11?:: Tuberositas radii

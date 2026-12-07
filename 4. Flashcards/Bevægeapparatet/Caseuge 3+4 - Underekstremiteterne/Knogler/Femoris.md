@@ -16,7 +16,7 @@
 - Hvad hedder ledfladen i den proximale ende af femoris?:: [[Caput femoris]]
 <!--SR:!2027-01-10,44,290-->
 	- Hvad hedder strukturen der "bærer" caput femoris?:: Collum femoris
-<!--SR:!2026-12-05,4,270-->
+<!--SR:!2026-12-23,16,290-->
 		- Hvor lang er collum femoris?:: 4-5 cm
 <!--SR:!2026-12-15,12,270-->
 - Hvad kaldes vinklen mellem collum femoris og skaftet?:: Inklinationsvinklen

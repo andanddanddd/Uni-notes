@@ -20,7 +20,7 @@
 - Hvad hedder ligamentet der agere ldlæbe over inscisura acetabuli?:: [[Ligamentum transversus acetabuli]]
 <!--SR:!2027-02-03,63,310-->
 - Hvad kaldes fedtlegemet der agere støddæmper i hofteledet?:: Pulvinar acetabuli
-<!--SR:!2026-12-07,3,210-->
+<!--SR:!2026-12-16,9,230-->
 - Hvad hedder ligamentet der får mellem fovea capitis og [[Lig. sacroiliaca ventralia]]?:: [[Ligamentum capitis femoris]]
 <!--SR:!2026-12-16,12,270-->
 - Hvad hedder de 3 store ligamenter der forstærker hofteledet?

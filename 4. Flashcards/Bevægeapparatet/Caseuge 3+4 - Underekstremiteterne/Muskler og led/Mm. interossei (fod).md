@@ -20,7 +20,7 @@
 ### Forløb
 #### Udspring
 - Hvor udspringer mm. interossei (fod)?:: Skaftet af ossa metatasales
-<!--SR:!2026-12-06,3,250-->
+<!--SR:!2026-12-18,11,270-->
 #### Insertion
 - Hvor har mm. interossei (fod) insertion?:: Basis af phalanx proximale
 <!--SR:!2026-12-23,19,250-->

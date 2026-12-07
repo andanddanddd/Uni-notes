@@ -8,7 +8,7 @@
 - Hvad hedder de 2 store superficiele vener på armen?:: [[V. cephalica]] og [[V. basilica]]
 <!--SR:!2026-12-17,11,270-->
 - Hvad hedder den superficielle vener der løber imellem [[V. cephalica]] og [[V. basilica]]?:: [[V. mediane cubiti]]
-<!--SR:!2026-12-07,10,270-->
+<!--SR:!2027-01-15,39,290-->
 - Hvordan er de profunde vener overordnet arrangeres i underarmen?:: En vene på hver side af en arterie
 <!--SR:!2026-12-11,16,290-->
 - Hvordan er de profunde vener overordnet arrangeret i overarmen?:: En vene per arterie

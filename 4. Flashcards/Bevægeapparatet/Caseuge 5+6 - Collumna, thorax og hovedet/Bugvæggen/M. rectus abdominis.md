@@ -11,7 +11,7 @@
 
 ### Form
 - Hvilken form har m. rectus abdominalis?:: Bred båndformet
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-22,15,290-->
 
 ### Forløb
 - Hvad kaldes senerne der opdeler m. rectus abdominalis?:: INtersectio tendinea

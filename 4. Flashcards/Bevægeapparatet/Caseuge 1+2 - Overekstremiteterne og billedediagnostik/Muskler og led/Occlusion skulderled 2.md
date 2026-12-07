@@ -9,4 +9,4 @@
 ![[Skulderled 2|600]]C?:: [[M. deltoideus]]
 <!--SR:!2026-12-13,16,290-->
 ![[Skulderled 2|600]]D?:: Labrum glenoidale
-<!--SR:!2026-12-07,14,290-->
+<!--SR:!2027-01-31,55,310-->
