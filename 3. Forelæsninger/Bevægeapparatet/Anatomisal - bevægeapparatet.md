@@ -19,6 +19,11 @@
 [[Anatomisal - scapula forfra]]
 [[Anatomisal - Scapula bagfra]]
 [[Anatomisal - Skulder bagfra]]
+[[Anatomisal - Skulder muskler]]
 
 [[Anatomisal - collumna vertebralis 1]]
 [[Anatomisal - collumna vertebralis 2]]
+[[Anatomisal - Truncus 1]]
+[[Anatomisal - Truncus 2]]
+[[Anatomisal - Truncus 3]]
+[[Anatomisal - Hoved og hals 1]]

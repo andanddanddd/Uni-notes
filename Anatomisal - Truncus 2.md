@@ -1,0 +1,8 @@
+#flashcards/5/Bevægeapparatet 
+
+![[Pasted image 20261207132234.png]]
+
+![[Pasted image 20261207132359.png]]1?:: M. iliacus
+![[Pasted image 20261207132359.png]]2?:: [[M. transversus abdominalis]]
+![[Pasted image 20261207132359.png]]3?:: [[M. obliquus internus abdominis]]
+![[Pasted image 20261207132359.png]]4?:: M. psoas major
