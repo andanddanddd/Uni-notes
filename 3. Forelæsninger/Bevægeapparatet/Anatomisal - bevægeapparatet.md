@@ -36,3 +36,10 @@
 [[Anatomisal - Underekstremiteternes muskler 3]]
 [[Anatomisal - Underekstremiteternes muskler 4]]
 [[Anatomisal - Underekstremiteternes muskler 5]]
+
+[[Anatomisal - Overekstreiternes muskler 1]]
+[[Anatomisal - Overekstreiternes muskler 2]]
+[[Anatomisal - Overekstreiternes muskler 3]]
+[[Anatomisal - Overekstreiternes muskler 4]]
+[[Anatomisal - Overekstreiternes muskler 5]]
+[[ana]]

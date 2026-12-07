@@ -1,0 +1,9 @@
+#flashcards/5/Bevægeapparatet 
+
+![[Pasted image 20261207150223.png]]
+
+![[Pasted image 20261207150319.png]]1?:: [[A. radialis]]
+![[Pasted image 20261207150319.png]]2?:: [[M. flexor digitorum profundus]] (sene)
+![[Pasted image 20261207150319.png]]3?:: [[N. ulnaris]]
+![[Pasted image 20261207150319.png]]4?:: [[A. ulnaris]]
+![[Pasted image 20261207150319.png]]5?:: Ramus dorsalis n. ulnaris
