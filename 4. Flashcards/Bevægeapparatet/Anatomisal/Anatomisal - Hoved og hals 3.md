@@ -1,0 +1,12 @@
+#flashcards/5/Bevægeapparatet 
+
+![[Pasted image 20261207133047.png]]
+
+![[Hoved og hals 3|700]]1?:: [[Kæbespytkirtlen]]
+![[Hoved og hals 3|700]]2?:: [[M. sternohyoideus]]
+![[Hoved og hals 3|700]]3?:: [[M. omohyoideus]] (venter sup.)
+![[Hoved og hals 3|700]]4?:: [[A. carotis communis]]
+![[Hoved og hals 3|700]]5?:: [[Ansa cervicalis]]
+![[Hoved og hals 3|700]]6?:: [[M. sternocleidomasteoideus]]
+![[Hoved og hals 3|700]]7?:: Nn. supraclaviculares
+![[Hoved og hals 3|700]]8?:: [[M. omohyoideus]] (venter inf.)

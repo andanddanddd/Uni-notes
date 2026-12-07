@@ -27,3 +27,7 @@
 [[Anatomisal - Truncus 2]]
 [[Anatomisal - Truncus 3]]
 [[Anatomisal - Hoved og hals 1]]
+[[Anatomisal - Hoved og hals 2]]
+[[Anatomisal - Hoved og hals 3]]
+
+
