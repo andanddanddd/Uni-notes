@@ -8,6 +8,6 @@
 ![[Længdemuskel 1|500]]B?:: M. psoas minor
 <!--SR:!2026-12-23,16,290-->
 ![[Længdemuskel 1|500]]C?:: [[M. quadratus lumborium]]
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-22,15,290-->
 ![[Længdemuskel 1|500]]D?:: M. iliacus
 <!--SR:!2027-01-24,60,310-->

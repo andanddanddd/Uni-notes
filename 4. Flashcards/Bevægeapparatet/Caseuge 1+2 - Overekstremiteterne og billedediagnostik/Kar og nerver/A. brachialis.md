@@ -8,4 +8,4 @@
 - Hvilken struktur afgrænser a. brachialis opad?:: Bagerste axilfold
 <!--SR:!2026-12-29,26,270-->
 - Hvor deler a brachialis sig ti lsine endegrene?:: Fossa cubitalis (proximalt for M. pronator teres)
-<!--SR:!2026-12-05,3,250-->
+<!--SR:!2026-12-15,8,250-->

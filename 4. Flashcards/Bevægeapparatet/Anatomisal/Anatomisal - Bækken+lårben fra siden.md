@@ -2,7 +2,7 @@
 
 ![[Pasted image 20261112112403.png]]
 ![[Pasted image 20261112112413.png]]1?:: Spina iliaca posterior superior
-<!--SR:!2026-12-07,12,270-->
+<!--SR:!2027-01-22,46,290-->
 ![[Pasted image 20261112112413.png]]2?:: Incisura ischiadica major
 <!--SR:!2026-12-28,21,250-->
 ![[Pasted image 20261112112413.png]]3?:: Lig. sacrotuberale

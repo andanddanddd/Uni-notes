@@ -8,4 +8,4 @@
 - Hvor på cavitas glenoidalis findes ru områder?:: Øverste og nederste kant
 <!--SR:!2027-01-30,58,310-->
 	- Hvad kaldes de ru områder på cavitas glenoidalis?:: Tuberculum supraglenoidale og yuberculum infraglenoidale
-<!--SR:!2026-12-05,9,230-->
+<!--SR:!2026-12-29,22,230-->

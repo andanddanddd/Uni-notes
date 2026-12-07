@@ -35,4 +35,4 @@ Reflekser
 	- Hvorfor sker degenration af m. supraspinatus sene?:: Der er et stykke mellem ledhule og bursa af skulderled, dermed skal denne del få blod fra siderne hvilket kan skæres fra ved langvarige statiske bevægelser
 <!--SR:!2026-12-23,16,290-->
 - Hvor kan skade på senen fra m. supraspinatus sprede sig hen?:: [[Burititis af bursaer i skudleren]]
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-22,15,290-->

@@ -3,7 +3,7 @@
 - Hvad er retinaculum musculorum extensorum inferius overordnet?:: Bindevævsbånd
 <!--SR:!2026-12-08,15,290-->
 - Hvilken form har retinaculum musculorum extensorum inferius?:: Y-formet (som en sandal)
-<!--SR:!2026-12-06,3,250-->
+<!--SR:!2026-12-18,11,270-->
 - Hvad indeholder 1. kulisse af retinaculum musculorum extensorum inferius?:: [[M. tibialis anterior]]
 <!--SR:!2026-12-22,15,290-->
 - Hvad indeholder 2. kulisse af retinaculum musculorum extensorum inferius?:: [[M. extensor hallucis longus]]

@@ -13,7 +13,7 @@
 - Hvad er specielt ved halsvirvlernes torntap?:: Den er tvedelt (undtagen C7 og C1-C2) [[Torntappe]]
 <!--SR:!2026-12-17,11,270-->
 - Hvad er specielt ved halsvirvlernes ledtap?:: Det er en flade [[Ledtappe]]
-<!--SR:!2026-12-05,4,270-->
+<!--SR:!2026-12-18,11,270-->
 - Hvad er specielt ved [[Hvirvellegemet]] på halshvirvlerne?:: Det er rektangulært
 <!--SR:!2026-12-17,15,290-->
 - Hvad er specielt ved kanterne af hvirvelleget på halshvirvelerne?:: Siderne (lateralt) på toppen af halshvirvlerne er "trukket op"
@@ -26,5 +26,5 @@
 - Hvad hedder C1?:: [[Atlas]]
 <!--SR:!2026-12-22,16,290-->
 - Hvad hedder C2?:: [[Axis]]
-<!--SR:!2026-12-06,4,270-->
+<!--SR:!2026-12-22,15,290-->
   

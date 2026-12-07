@@ -14,7 +14,7 @@
 <!--SR:!2026-12-11,17,250-->
 #### Udspring
 - Hvor udspringer m. peroneus longus?:: Caput fibulae (se [[Fibula]]), proximale del af fibulas lateralflade samt fascia cruris
-<!--SR:!2026-12-05,3,250-->
+<!--SR:!2026-12-15,8,250-->
 #### Insertion
 - Hvor har m. peroneus longus insertion?:: Basis af os metatarsales I og [[Os cuneiforme mediale]]
 <!--SR:!2026-12-10,3,230-->

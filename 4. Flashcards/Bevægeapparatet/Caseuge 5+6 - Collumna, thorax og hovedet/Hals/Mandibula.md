@@ -29,13 +29,13 @@
 <!--SR:!2026-12-12,5,230-->
 
 - Hvad hedder hulet i ramus mandibulare?:: Foramen mandibulare (fortsætter i canalis mandibulare)
-<!--SR:!2026-12-06,4,270-->
+<!--SR:!2026-12-23,16,290-->
 - Hvad hedder de 2 fremspring på ramus mandibulare?:: Processus condylaris og processus coronoideus
-<!--SR:!2026-12-07,3,250-->
+<!--SR:!2026-12-18,11,270-->
 	- Hvad hedder indskærringen mellem de 2 fremspring på mandibula?:: Insicura mandibulare
 <!--SR:!2026-12-12,7,250-->
 	- Hvor er processus condylaris?:: Bagerst øverst på ramus mandibulare
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-21,14,290-->
 	- Hvor er processus coronoidus?:: Forste øverst på ramus mandibulare
 <!--SR:!2026-12-21,15,290-->
 	- Hvilken funktion har processus condylaris?:: Danne kæbens primære led

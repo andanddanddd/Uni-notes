@@ -5,7 +5,7 @@
 - Hvor er m. gluteus medius overordnet?:: Bagpå hoften
 <!--SR:!2027-01-25,54,310-->
 - Hvor dybt ligger m. gluteus medius?:: lag 2 dvs der både er muskler der ligger dybere og mere superficielt (øverste del er superficiel)
-<!--SR:!2026-12-05,3,250-->
+<!--SR:!2026-12-17,10,270-->
 
 ### Form
 - Hvilken form har m. gluteus medius?:: Bred

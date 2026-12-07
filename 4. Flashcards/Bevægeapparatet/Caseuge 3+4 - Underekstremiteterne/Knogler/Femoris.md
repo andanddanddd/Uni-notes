@@ -36,7 +36,7 @@
 	- Hvad hedder den store kam der forbinder trochanter minor/major?:: Crista intertrochanterica
 <!--SR:!2027-01-03,31,270-->
 	- Hvad hedder den lille kam der forbinder trochanter minor/major?:: Linea intertrochanterica
-<!--SR:!2026-12-05,19,250-->
+<!--SR:!2027-02-14,69,270-->
 - Hvor er fossa trochanterica?:: Medialfladen af trochanter major
 <!--SR:!2026-12-21,14,290-->
 - Hvad hedder kammen på bagsidet af skaftete af femoris?:: Linea aspera

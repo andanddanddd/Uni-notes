@@ -3,7 +3,7 @@
 ![[Pasted image 20261111095106.png]]1?:: [[Femoris]]
 <!--SR:!2026-12-09,16,290-->
 ![[Pasted image 20261111095106.png]]2?:: Epicondylus medialis
-<!--SR:!2026-12-05,12,270-->
+<!--SR:!2027-01-20,44,290-->
 ![[Pasted image 20261111095106.png]]3?:: Meniscus medialis
 <!--SR:!2026-12-23,16,290-->
 ![[Pasted image 20261111095106.png]]4?:: [[Lig. patellae]]

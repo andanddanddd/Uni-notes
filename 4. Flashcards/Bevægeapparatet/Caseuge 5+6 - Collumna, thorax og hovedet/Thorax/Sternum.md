@@ -14,7 +14,7 @@
 - Hvad kaldes den øverte del af sternum?:: Manubrium
 <!--SR:!2026-12-18,15,290-->
 	- Hvor er manubrium sterni bredest?:: Opadtil
-<!--SR:!2026-12-06,4,270-->
+<!--SR:!2026-12-23,16,290-->
 	- Hvorfor er manubium sterni kraftig?:: Den skal tage imod "stød" fra skulderbæltet og dermed armen
 <!--SR:!2026-12-18,12,270-->
 	- Hvad hedder ledfladen på sternum?:: [[Incisura clavicularis]]
@@ -28,7 +28,7 @@
 	- Hvorfor er der 3 horizontale linjer på sternum og hvad kaldes de?:: Sternebrae, de markere stederne de 4 dele af corpus sternum er sammenvokset
 <!--SR:!2026-12-13,9,250-->
 	- Hvad hedder de glatte udsnit på siderne af corpus sternum?:: Incisurae costales
-<!--SR:!2026-12-05,4,270-->
+<!--SR:!2026-12-21,14,290-->
 		- Hvor mange insicura costales er på hver side af corpus sternum?:: 5
 <!--SR:!2026-12-18,16,290-->
 		- Hvor er de 5 incisurae costales?:: Ved hver af de horizontale linjer på corpus sterni samt en ekstra på hhv det øvertse og nederste udsnit
@@ -36,7 +36,7 @@
 - Hvad kaldes den nederste del af sternum?:: Processus xipoideus
 <!--SR:!2027-01-18,42,290-->
 	- Hvilken form har proccesus zipoideus?:: Flad og trekantet
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-22,15,290-->
 
 - Hvad hedder ledet mellem manubrium sterni og corpus sterni?:: Angulus sterni
 <!--SR:!2026-12-23,16,290-->

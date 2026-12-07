@@ -19,7 +19,7 @@
 
 ### Funktion
 - Hvilke bevægelser udfører m. stylohyoideus?:: Trække tungebenet opad-bagud
-<!--SR:!2026-12-06,5,250-->
+<!--SR:!2026-12-20,13,250-->
 
 ### Innerversion og reflekser
 - Hvilken nerve innervere m. stylohyoideus?:: [[N. facialis]]

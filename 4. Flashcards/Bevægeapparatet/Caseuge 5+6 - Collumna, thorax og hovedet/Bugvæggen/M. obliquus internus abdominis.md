@@ -33,7 +33,7 @@
 
 ### Funktion
 - Hvilke bevægelser udfører m. obliquus int. abdominalis?:: Dreje collumna (lidt lateralfleksion også, og hjælper minimalt til exspiration)
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-23,16,290-->
 
 ### Innerversion og reflekser
 - Hvilken nerve innervere m. obliquus int. abdominalis?

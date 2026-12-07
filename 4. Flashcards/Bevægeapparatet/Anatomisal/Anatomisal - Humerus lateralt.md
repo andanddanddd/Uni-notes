@@ -7,7 +7,7 @@
 ![[Pasted image 20261111102941.png]]2?:: Olecranon
 <!--SR:!2026-12-22,16,290-->
 ![[Pasted image 20261111102941.png]]3?:: Trochlea humeri
-<!--SR:!2026-12-07,10,270-->
+<!--SR:!2027-01-13,37,290-->
 ![[Pasted image 20261111102941.png]]4?:: Processus coronoideus
 <!--SR:!2026-12-10,16,290-->
 ![[Pasted image 20261111102941.png]]5?:: Ulna

@@ -4,11 +4,11 @@
 
 
 ![[Halsmuskler 2|700]]A?:: Processus mastoideus
-<!--SR:!2026-12-06,3,250-->
+<!--SR:!2026-12-19,12,270-->
 ![[Halsmuskler 2|700]]B?:: [[M. digastricus]] (venter post.)
 <!--SR:!2026-12-10,7,250-->
 ![[Halsmuskler 2|700]]C?:: [[M. omohyoideus]] (venter sup.)
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-21,14,290-->
 ![[Halsmuskler 2|700]]D?:: [[M. sternohyoideus]]
 <!--SR:!2026-12-24,17,250-->
 ![[Halsmuskler 2|700]]E?:: [[M. omohyoideus]] (venter inf.)
@@ -24,5 +24,5 @@
 ![[Halsmuskler 2|700]]J?:: Cartilago thyroidea
 <!--SR:!2026-12-19,12,270-->
 ![[Halsmuskler 2|700]]K?:: [[M. sternothyroideus]]
-<!--SR:!2026-12-07,3,230-->
+<!--SR:!2026-12-16,9,250-->
 

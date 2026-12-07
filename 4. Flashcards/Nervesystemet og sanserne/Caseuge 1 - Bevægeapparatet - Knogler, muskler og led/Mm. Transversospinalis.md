@@ -11,7 +11,7 @@
 - Hvilken muskelgruppe tilhøre mm. transversospinalis?:: De dybe rygmuskler
 <!--SR:!2026-12-21,15,290-->
 - Hvor dybt ligger mm. transversospinalis?:: Dybt
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-21,14,290-->
 
 ### Form
 - Hvilken form har mm. transversospinalis?

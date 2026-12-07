@@ -1,7 +1,7 @@
 #flashcards/3/Nervesystemet #flashcards/5/Bevægeapparatet 
 
 - Hvad hedder tværtappene på altin?:: Processus transversus
-<!--SR:!2026-12-07,14,290-->
+<!--SR:!2027-02-03,58,310-->
 - Hvad er formålet med tværtappene?:: Hæfte muskler (og agere vægtstang for dem)
 <!--SR:!2026-12-23,16,290-->
 - Hvor mange tværtappe har hver ryghvivel?:: 2

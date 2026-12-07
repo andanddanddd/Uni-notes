@@ -22,5 +22,5 @@
 ![[Underbenets muskler 2|550]]I?:: Øvre extensorretinakkel
 <!--SR:!2026-12-10,16,290-->
 ![[Underbenets muskler 2|550]]J?:: Nedre extensorretinakel
-<!--SR:!2026-12-07,14,290-->
+<!--SR:!2027-02-01,56,310-->
 

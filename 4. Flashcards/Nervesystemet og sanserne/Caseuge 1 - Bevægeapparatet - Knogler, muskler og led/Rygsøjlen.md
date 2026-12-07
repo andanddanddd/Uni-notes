@@ -9,7 +9,7 @@
 - Pars lumbalis
 - Pars pelvina
 - Pars caudalis
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-22,15,290-->
 
 - Hvilken struktur adskiller ryghvirvlerne?:: [[Rygsøjlens båndskiver]]
 <!--SR:!2027-01-16,40,290-->

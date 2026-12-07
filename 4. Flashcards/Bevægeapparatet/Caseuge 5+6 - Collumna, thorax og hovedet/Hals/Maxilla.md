@@ -12,7 +12,7 @@
 - Hvad kaldes delen af maxilla der danner dele af den hårde gane?:: Processus palatinus
 <!--SR:!2026-12-20,16,290-->
 - Hvad kaldes delen af maxilla hvor de øverte tænder er hæftede?:: Processus alveolaris
-<!--SR:!2026-12-05,3,250-->
+<!--SR:!2026-12-15,8,250-->
 - Hvilke 4 flader har maxilla?
 ?
 - Forflade

@@ -5,7 +5,7 @@
 - Hvor er m. tibialis post. overordnet?:: Underbenets bagerste loge
 <!--SR:!2026-12-08,15,290-->
 - Hvor dybt ligger m. tibialis post.?:: Dybt
-<!--SR:!2026-12-07,14,290-->
+<!--SR:!2027-01-31,55,310-->
 
 ### Form
 - Hvilken form har m. tibialis post.?

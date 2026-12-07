@@ -3,7 +3,7 @@
 
 ### Lokation
 - Hvilken muskelgruppe tilhøre platysma?:: Overfladiske halsmuskler
-<!--SR:!2026-12-05,12,270-->
+<!--SR:!2027-01-23,47,290-->
 - Hvor dybt ligger platysma?:: Superficielt (hudmuskel)
 <!--SR:!2026-12-21,15,290-->
 

@@ -18,7 +18,7 @@
 ![[Dybe rygmuskler 1|700]]H?:: [[N. genitofemoralis]]
 <!--SR:!2026-12-12,10,230-->
 ![[Dybe rygmuskler 1|700]]J?:: [[N. iliohypogastricus]]
-<!--SR:!2026-12-07,3,250-->
+<!--SR:!2026-12-17,10,270-->
 ![[Dybe rygmuskler 1|700]]K?:: [[M. multifidus]]
 <!--SR:!2026-12-15,12,270-->
 ![[Dybe rygmuskler 1|700]]L(A)?:: [[M. Erektor spinae]] ([[M. Spinalis]])

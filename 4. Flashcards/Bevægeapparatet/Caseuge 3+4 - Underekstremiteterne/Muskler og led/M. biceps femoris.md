@@ -20,7 +20,7 @@
 <!--SR:!2026-12-11,4,210-->
 #### Insertion
 - Hvor har m. biceps femoris insertion?:: Caput fibulae (se [[Fibula]])
-<!--SR:!2026-12-05,1,210-->
+<!--SR:!2026-12-10,3,230-->
 
 ### Funktion
 - Hvilke bevægelser udfører m. biceps femoris?

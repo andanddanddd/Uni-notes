@@ -5,4 +5,4 @@
 - Hvilke synptomer har tarsaltunnelsyndrom?:: Brændende smerte med paræstesier i fodsålen
 <!--SR:!2026-12-17,11,270-->
 - Hvad er tarsaltunnelsyndrom overordnet?:: Komprimeret tarsaltunnel (flexorretinaculum)
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-23,16,290-->

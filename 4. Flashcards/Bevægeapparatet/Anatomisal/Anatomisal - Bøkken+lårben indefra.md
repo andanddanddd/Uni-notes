@@ -15,7 +15,7 @@
 ![[Pasted image 20261116101136.png]]6?:: Membrana obturatoria
 <!--SR:!2027-01-23,47,290-->
 ![[Pasted image 20261116101136.png]]7?:: Facies symphysialis
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-23,16,290-->
 ![[Pasted image 20261116101136.png]]8?:: Os saccrum
 <!--SR:!2026-12-18,11,270-->
 ![[Pasted image 20261116101136.png]]9?:: Os coccygis

@@ -10,4 +10,4 @@
 ![[Fodens ligamenter 3|600]]C?:: Pars tibiotalaris post
 <!--SR:!2026-12-18,12,270-->
 ![[Fodens ligamenter 3|600]]D?:: Pars tibiocalcanea
-<!--SR:!2026-12-06,3,210-->
+<!--SR:!2026-12-16,9,230-->

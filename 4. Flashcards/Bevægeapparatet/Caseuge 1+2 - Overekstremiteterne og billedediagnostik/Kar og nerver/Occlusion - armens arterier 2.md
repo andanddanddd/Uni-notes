@@ -18,6 +18,6 @@
 ![[Armens arterier 2|600]]G?:: [[Arcus palmaris superficialis]]
 <!--SR:!2026-12-12,12,270-->
 ![[Armens arterier 2|600]]H?:: [[Aa. digitales palmares communes]]
-<!--SR:!2026-12-06,8,250-->
+<!--SR:!2026-12-28,21,250-->
 ![[Armens arterier 2|600]]I?:: [[Aa. digitales palmares propriae]]
 <!--SR:!2026-12-14,9,190-->

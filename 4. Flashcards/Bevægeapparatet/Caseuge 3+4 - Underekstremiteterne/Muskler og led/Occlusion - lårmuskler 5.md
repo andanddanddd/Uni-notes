@@ -19,6 +19,6 @@
 ![[Lårmuskler 5|600]]G?:: [[M. quadratus femoris]]
 <!--SR:!2026-12-17,10,270-->
 ![[Lårmuskler 5|600]]H? (hvilket hoved?):: [[M. biciptis]] caput longum
-<!--SR:!2026-12-05,8,250-->
+<!--SR:!2027-01-04,28,270-->
 ![[Lårmuskler 5|600]]I? (hvilket hoved?):: [[M. biciptis]] caput breve
 <!--SR:!2026-12-27,24,270-->

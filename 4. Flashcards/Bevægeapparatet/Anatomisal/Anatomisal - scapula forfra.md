@@ -13,7 +13,7 @@
 ![[Pasted image 20261116114125.png]]5?:: Fossa subscapularis
 <!--SR:!2026-12-09,2,230-->
 ![[Pasted image 20261116114125.png]]6?:: Margo medialis
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-21,14,290-->
 ![[Pasted image 20261116114125.png]]7?:: Angulus inf.
 <!--SR:!2026-12-22,16,290-->
 ![[Pasted image 20261116114125.png]]8?:: Margo inf.

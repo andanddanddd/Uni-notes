@@ -8,7 +8,7 @@
 ![[Diagfragma 1|700]]B?:: Pars lumbalis
 <!--SR:!2026-12-17,12,270-->
 ![[Diagfragma 1|700]]C?:: Pars sternalis
-<!--SR:!2026-12-06,4,270-->
+<!--SR:!2026-12-22,15,290-->
 ![[Diagfragma 1|700]]D?:: Foramen venae cavae inf.
 <!--SR:!2026-12-22,15,290-->
 ![[Diagfragma 1|700]]E?:: Pars costalis

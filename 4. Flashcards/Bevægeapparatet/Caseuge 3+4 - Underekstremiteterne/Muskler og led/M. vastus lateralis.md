@@ -17,7 +17,7 @@
 <!--SR:!2027-01-19,54,310-->
 #### Insertion
 - Hvor har m. vastus lateralis insertion?:: Tuberositas tibia (sammen med resten af [[M. quadriceps femoris]])
-<!--SR:!2026-12-07,14,290-->
+<!--SR:!2027-01-31,55,310-->
 
 ### Funktion
 - Hvilke bevægelser udfører m. vastus lateralis?

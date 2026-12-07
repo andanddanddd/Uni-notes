@@ -7,7 +7,7 @@
 <!--SR:!2026-12-09,16,290-->
 ### Ledtype
 - Hvilken ledtype er knæledet?:: Sammensat [[Hængselsled]]
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-22,15,290-->
 
 ### Ledflader
 - Hvilke 3 knogler indgår i knæledet?:: [[Femoris]], [[Tibia]] og [[Patella]]
@@ -21,7 +21,7 @@
 - Hvad kaldes de intraarticulære ligamenter i knæet?:: Korsbånd
 <!--SR:!2026-12-23,16,290-->
 - Hvad hedder korsbåndene på latin?:: [[Ligamenta cruciata]]
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-23,16,290-->
 - Hvad hedder ligamenterne på siderne af knæet?:: [[Lig. collaterale fibulare]] og [[Lig. collaterlae tibiale]]
 <!--SR:!2027-02-06,65,310-->
 - Hvad hedder ligamentet der forstærker knæets kapsel?:: [[Lig. coronaria]]
