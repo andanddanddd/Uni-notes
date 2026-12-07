@@ -33,3 +33,6 @@
 [[Anatomisal - Fod 1]]
 [[Anatomisal - Underekstremitet muskler 1]]
 [[Anatomisal - Underekstremiteternes muskler 2]]
+[[Anatomisal - Underekstremiteternes muskler 3]]
+[[Anatomisal - Underekstremiteternes muskler 4]]
+[[Anatomisal - Underekstremiteternes muskler 5]]

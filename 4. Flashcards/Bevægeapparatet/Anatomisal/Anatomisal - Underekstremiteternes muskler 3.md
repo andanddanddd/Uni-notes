@@ -1,0 +1,11 @@
+#flashcards/5/Bevægeapparatet 
+
+![[Pasted image 20261207141317.png]]
+
+![[Pasted image 20261207141426.png]]1?:: N. peroneus communis
+![[Pasted image 20261207141426.png]]2?:: [[M. gastrocnemius]] (caput lat.)
+![[Pasted image 20261207141426.png]]3?:: N. cutaneus surae medialis
+![[Pasted image 20261207141426.png]]4?:: [[M. gracilis]]
+![[Pasted image 20261207141426.png]]5?:: [[M. semitendinosus]]
+![[Pasted image 20261207141426.png]]6?:: [[M. semimembranosus]]
+![[Pasted image 20261207141426.png]]7?:: [[M. gastrocnemius]] (caput med.)

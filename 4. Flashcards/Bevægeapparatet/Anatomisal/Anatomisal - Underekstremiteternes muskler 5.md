@@ -1,0 +1,10 @@
+#flashcards/5/Bevægeapparatet 
+
+![[Pasted image 20261207141748.png]]
+
+![[Fodens muskler 5|650]]1?:: [[M. tibialis anterior]]
+![[Fodens muskler 5|650]]2?:: [[M. extensor digitorum longus]]
+![[Fodens muskler 5|650]]3?:: Nedre extensorretinkel
+![[Fodens muskler 5|650]]4?:: [[M. peroneus brevis]]
+![[Fodens muskler 5|650]]5?:: [[M. peroneus longus]]
+![[Fodens muskler 5|650]]6?:: N. cutaneus dorsalis intermedius

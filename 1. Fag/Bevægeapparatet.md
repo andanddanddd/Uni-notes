@@ -6,6 +6,7 @@
 [[Caseuge 5+6 - Collumna, thorax og hovedet]]
 [[Klinik - Bevægeapparatet]]
 [[Anatomisal - bevægeapparatet]]
+[[Røntgenbilleder - bevægeapparatet]]
 
 
 Rask er ikke normalt
