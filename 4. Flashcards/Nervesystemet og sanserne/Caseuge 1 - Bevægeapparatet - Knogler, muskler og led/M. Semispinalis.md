@@ -23,7 +23,7 @@
 <!--SR:!2026-12-05,3,250-->
 #### Insertion
 - Hvor har m. semispinalis insertion?:: [[Torntappe]] og dele af [[Os occipitale]]
-<!--SR:!2026-12-05,7,250-->
+<!--SR:!2027-01-01,25,270-->
 
 ### Funktion
 - Hvilke bevægelser udfører m. semispinalis?

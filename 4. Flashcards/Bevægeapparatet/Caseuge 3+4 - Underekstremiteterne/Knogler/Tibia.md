@@ -16,7 +16,7 @@
 - Hvilken form har corput tibia?:: Trekantet (prisme)
 <!--SR:!2027-02-01,67,310-->
 	- Hvad hedder de 3 kanter på corpus tibia?:: Margo anterior/lateralis/interosseus
-<!--SR:!2026-12-06,4,270-->
+<!--SR:!2026-12-21,14,290-->
 	- Hvad hedder fremspringet øverst på margo anterior?:: Tuberositas tibia
 <!--SR:!2026-12-24,28,270-->
 

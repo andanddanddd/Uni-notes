@@ -32,7 +32,7 @@
 - Hvilken form har skulderbladets forside?:: Concav
 <!--SR:!2026-12-19,43,290-->
 - Hvad hedder fremspringet på bagsiden af scapula?:: Spina scapulae
-<!--SR:!2026-12-07,28,270-->
+<!--SR:!2027-03-23,106,290-->
 	- Hvad hedder fremspringet på spina scapulae?:: Acromion
 <!--SR:!2027-01-12,61,310-->
 		- Hvad hedder ledfladen på acromion?:: [[Facies articularis clavicularis]]

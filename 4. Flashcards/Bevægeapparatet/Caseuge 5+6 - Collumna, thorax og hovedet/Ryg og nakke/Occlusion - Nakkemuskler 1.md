@@ -18,7 +18,7 @@
 ![[Nakkemuskler 1|700]]G?:: [[M. obliquus capitis superior]]
 <!--SR:!2026-12-13,7,250-->
 ![[Nakkemuskler 1|700]]H?:: [[M. obliquus capitis inferior]]
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-22,15,290-->
 ![[Nakkemuskler 1|700]]I?:: [[N. occipitalis major]]
 <!--SR:!2026-12-12,15,290-->
 ![[Nakkemuskler 1|700]]J?:: [[M. Semispinalis]] (cervicis)

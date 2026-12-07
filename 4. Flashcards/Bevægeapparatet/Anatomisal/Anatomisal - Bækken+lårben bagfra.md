@@ -19,7 +19,7 @@
 ![[Pasted image 20261112112938.png]]8?:: Ileum
 <!--SR:!2027-01-14,41,290-->
 ![[Pasted image 20261112112938.png]]9?:: Spina iliaca posterior superior
-<!--SR:!2026-12-05,8,250-->
+<!--SR:!2026-12-27,20,250-->
 ![[Pasted image 20261112112938.png]]10?:: Foramen ischiadicum majus
 <!--SR:!2026-12-14,16,290-->
 ![[Pasted image 20261112112938.png]]11?:: Trochanter major

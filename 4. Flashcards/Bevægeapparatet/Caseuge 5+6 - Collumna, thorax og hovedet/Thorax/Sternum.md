@@ -34,7 +34,7 @@
 		- Hvor er de 5 incisurae costales?:: Ved hver af de horizontale linjer på corpus sterni samt en ekstra på hhv det øvertse og nederste udsnit
 <!--SR:!2026-12-18,16,290-->
 - Hvad kaldes den nederste del af sternum?:: Processus xipoideus
-<!--SR:!2026-12-07,11,270-->
+<!--SR:!2027-01-18,42,290-->
 	- Hvilken form har proccesus zipoideus?:: Flad og trekantet
 <!--SR:!2026-12-07,4,270-->
 
@@ -53,7 +53,7 @@
 - Hvilken knogletype er sternum?:: Flad knogle
 <!--SR:!2026-12-07,4,270-->
 - Er sternum parret eller uparret?:: Uparret
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-23,16,290-->
 - Hvilken struktur har sternum?:: [[Spongiøst knoglevæv]]
 <!--SR:!2026-12-13,16,290-->
 - Hvilken type knoglemarv findes i sternum?:: [[Rød knoglemarv]] gennem hele livet

@@ -6,7 +6,7 @@
 <!--SR:!2026-12-21,16,290-->
 
 - Hvor sker den cerviakel rotation?:: mellem [[Atlas]] og [[Axis]]
-<!--SR:!2026-12-05,12,270-->
+<!--SR:!2027-01-19,43,290-->
 - Hvad er foramen transversarium?:: Et hul i tværtapperne til [[A. vertabralis]]
 <!--SR:!2026-12-17,15,290-->
 

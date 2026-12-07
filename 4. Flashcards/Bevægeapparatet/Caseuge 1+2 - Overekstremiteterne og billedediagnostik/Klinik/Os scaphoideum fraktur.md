@@ -9,4 +9,4 @@
 - Hvad findes ofte ved inspektion af en hånd med os scaphoideum-fraktur?:: Ingen tydelig deformitet (fejlstilling)
 <!--SR:!2026-12-23,16,290-->
 - Hvilken arterie kan gå i stykker ved os scaphoideum-fraktur?:: [[A. radialis]]
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-23,16,290-->

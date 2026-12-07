@@ -19,7 +19,7 @@
 ![[Pasted image 20261112113647.png]]8?:: Spina scapulae
 <!--SR:!2026-12-09,16,290-->
 ![[Pasted image 20261112113647.png]]9?:: Margo medialis
-<!--SR:!2026-12-06,16,290-->
+<!--SR:!2027-02-12,67,310-->
 ![[Pasted image 20261112113647.png]]10?:: Fossa infraspinata
 <!--SR:!2026-12-19,12,270-->
 ![[Pasted image 20261112113647.png]]11?:: Angulus inferior

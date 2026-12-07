@@ -13,7 +13,7 @@
 ### Forløb
 #### Udspring
 - Hvor udspringer m. scalenus post.?:: [[Tværtappe]] på C4-C5 (tuberculi post.)
-<!--SR:!2026-12-06,2,230-->
+<!--SR:!2026-12-12,5,230-->
 #### Insertion
 - Hvor har m. scalenus post. insertion?:: Øvre flade af costa II
 <!--SR:!2026-12-15,10,250-->

@@ -12,7 +12,7 @@
 ![[Buvæggens muskler 1|700]]D?:: Aponeusosis m. ombiliqui externi
 <!--SR:!2026-12-08,4,270-->
 ![[Buvæggens muskler 1|700]]E?:: Anulus inguinalis sup.
-<!--SR:!2026-12-07,3,250-->
+<!--SR:!2026-12-09,2,230-->
 ![[Buvæggens muskler 1|700]]F?:: [[M. pyramidalis]]
 <!--SR:!2026-12-08,4,270-->
 ![[Buvæggens muskler 1|700]]G?:: [[M. rectus abdominis]]

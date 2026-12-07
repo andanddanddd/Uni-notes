@@ -7,7 +7,7 @@
 
 #### Placering og orientering
 - Hvor er os cuboideum overordnet?:: Fodroden
-<!--SR:!2026-12-05,4,270-->
+<!--SR:!2026-12-22,15,290-->
 - Hvor i fodroden er os cuboideum?:: Distal række
 <!--SR:!2027-01-20,55,310-->
 - Hvilken underbensknogle tilhører os cuboideum?:: [[Fibula]]
