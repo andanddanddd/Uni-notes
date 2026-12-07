@@ -3,7 +3,7 @@
 
 ### Lokation
 - Hvilken muskelgruppe tilhøre m. intercostales intimus?:: Ribbenenes muskler
-<!--SR:!2026-12-05,4,270-->
+<!--SR:!2026-12-23,16,290-->
 - Hvor dybt ligger m. intercostales intimus?:: Dybt
 <!--SR:!2026-12-18,16,290-->
 

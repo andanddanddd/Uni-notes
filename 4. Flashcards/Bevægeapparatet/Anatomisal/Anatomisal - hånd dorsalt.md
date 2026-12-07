@@ -5,7 +5,7 @@
 ![[Pasted image 20261111095655.png]]2?:: Os scaphoideum
 <!--SR:!2026-12-08,15,290-->
 ![[Pasted image 20261111095655.png]]3?:: Os metacarpi l
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-22,15,290-->
 ![[Pasted image 20261111095655.png]]4?:: Phalanx proximalis l
 <!--SR:!2026-12-06,4,270-->
 ![[Pasted image 20261111095655.png]]5?:: Phalanx distalis I

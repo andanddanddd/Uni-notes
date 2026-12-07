@@ -21,7 +21,7 @@
 ![[Pasted image 20261111093203.png]]13?:: Condylus medialis tibiae
 <!--SR:!2026-12-07,10,270-->
 ![[Pasted image 20261111093203.png]]4?:: Meniscus lateralis
-<!--SR:!2026-12-05,3,250-->
+<!--SR:!2026-12-17,10,270-->
 ![[Pasted image 20261111093203.png]]9?:: Epicondylus medialis
 <!--SR:!2026-12-08,11,270-->
 ![[Pasted image 20261111093203.png]]14?:: [[Patella]]

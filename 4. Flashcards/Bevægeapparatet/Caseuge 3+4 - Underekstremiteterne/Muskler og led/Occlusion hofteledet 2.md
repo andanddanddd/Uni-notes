@@ -7,4 +7,4 @@
 ![[Hofteledet 2|600]]B?:: Pulvinar acetabuli
 <!--SR:!2026-12-09,3,210-->
 ![[Hofteledet 2|600]]C?:: [[Ligamentum transversus acetabuli]]
-<!--SR:!2026-12-05,7,250-->
+<!--SR:!2026-12-26,19,250-->

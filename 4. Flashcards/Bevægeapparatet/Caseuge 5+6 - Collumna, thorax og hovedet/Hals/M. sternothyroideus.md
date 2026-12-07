@@ -13,7 +13,7 @@
 ### Forløb
 #### Udspring
 - Hvor udspringer m. sternothyroideus?:: Manubrium sterni (se [[Sternum]])
-<!--SR:!2026-12-06,10,270-->
+<!--SR:!2027-01-13,37,290-->
 #### Insertion
 - Hvor har m. sternothyroideus insertion?:: Lateralsiden af skjoldbrusken (se [[Strubehovedet#Skjoldbrusken]])
 <!--SR:!2026-12-15,8,250-->

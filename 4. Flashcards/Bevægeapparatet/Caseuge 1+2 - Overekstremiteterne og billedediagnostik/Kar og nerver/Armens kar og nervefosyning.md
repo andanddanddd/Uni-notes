@@ -4,7 +4,7 @@
 - Hvad hedder den øverste "hovedaretrie" i armen?:: [[A. axillaris]]
 <!--SR:!2026-12-13,16,290-->
 - Hvordan er armens vener overordnet arrangeret?:: Et superficielt og et profund sæt
-<!--SR:!2026-12-05,4,270-->
+<!--SR:!2026-12-22,15,290-->
 - Hvad hedder de 2 store superficiele vener på armen?:: [[V. cephalica]] og [[V. basilica]]
 <!--SR:!2026-12-17,11,270-->
 - Hvad hedder den superficielle vener der løber imellem [[V. cephalica]] og [[V. basilica]]?:: [[V. mediane cubiti]]

@@ -26,5 +26,5 @@
 ![[Hofteligamenter 1|700]]L?:: [[Lig. ischiofemorale]]
 <!--SR:!2027-01-13,38,290-->
 ![[Hofteligamenter 1|700]]M?:: Zona orbicularis
-<!--SR:!2026-12-06,13,230-->
+<!--SR:!2027-01-18,42,250-->
 

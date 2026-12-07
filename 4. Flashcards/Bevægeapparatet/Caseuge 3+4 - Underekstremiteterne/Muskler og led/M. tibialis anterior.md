@@ -3,7 +3,7 @@
 
 ### Lokation
 - Hvor er m. tibialis ant. overordnet?:: Underbenets foreste muskelloge
-<!--SR:!2026-12-06,4,270-->
+<!--SR:!2026-12-21,14,290-->
 - Hvor dybt ligger m. tibialis ant.?
 
 ### Form

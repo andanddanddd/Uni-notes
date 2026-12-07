@@ -10,7 +10,7 @@
 ![[Ribben 1|800]]C?:: Angulus costae
 <!--SR:!2026-12-23,16,290-->
 ![[Ribben 1|800]]D?:: Caput costae
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-21,14,290-->
 ![[Ribben 1|800]]E?:: Collum costae
 <!--SR:!2026-12-15,12,270-->
 ![[Ribben 1|800]]F?:: Tuberculum costae

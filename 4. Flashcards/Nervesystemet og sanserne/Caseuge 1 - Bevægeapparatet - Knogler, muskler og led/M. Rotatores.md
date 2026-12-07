@@ -4,7 +4,7 @@
 - Hvilken muskelgruppe tilhøre m. rotatores?:: [[Mm. Transversospinalis]]
 <!--SR:!2027-01-05,30,270-->
 - Hvor dybt ligger m. rotatores?:: Dybest
-<!--SR:!2026-12-07,14,290-->
+<!--SR:!2027-01-31,55,310-->
 
 ### Form
 - Hvilken form har m. rotatores?

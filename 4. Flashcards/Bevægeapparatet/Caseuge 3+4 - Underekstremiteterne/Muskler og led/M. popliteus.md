@@ -3,7 +3,7 @@
 
 ### Lokation
 - Hvor er m. popliteus overordnet?:: Underbenets bagerste loge
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-23,16,290-->
 - Hvor dybt ligger m. popliteus?:: Dybt
 <!--SR:!2026-12-12,10,270-->
 
@@ -14,7 +14,7 @@
 ### Forløb
 #### Udspring
 - Hvor udspringer m. popliteus?:: Condylus lateralis af [[Femoris]]
-<!--SR:!2026-12-07,5,230-->
+<!--SR:!2026-12-24,17,250-->
 #### Insertion
 - Hvor har m. popliteus insertion?:: [[Tibia]]s bagflade (proximalt for [[M. soleus]] udspring)
 <!--SR:!2026-12-18,11,270-->

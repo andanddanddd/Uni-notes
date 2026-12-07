@@ -17,7 +17,7 @@
 - Hvilke trunki/grene kommer fasciculus latralis fra?:: De foreste grene fra truncus sup. og med.
 <!--SR:!2026-12-15,12,270-->
 - Hvilke trunki/grene kommer fasciculus medialis fra?:: Den foreste gren fra truncus inf.
-<!--SR:!2026-12-06,3,250-->
+<!--SR:!2026-12-18,11,270-->
 - Hvilke trunki/grene kommer fasciculus post. fra?:: De bagertse grene fra alle 3 trunki
 <!--SR:!2026-12-06,3,250-->
 

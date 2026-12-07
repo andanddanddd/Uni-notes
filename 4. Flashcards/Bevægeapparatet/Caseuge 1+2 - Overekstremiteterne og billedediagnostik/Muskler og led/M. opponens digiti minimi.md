@@ -5,7 +5,7 @@
 - Hvor er m. opponens digiti minimi overordnet?:: Hypothenar (lillefingerbaldens muskler)
 <!--SR:!2026-12-29,43,290-->
 - Hvor dybt ligger m. opponens digiti minimi?:: Profund
-<!--SR:!2026-12-07,14,290-->
+<!--SR:!2027-02-01,56,310-->
 
 ### Form
 - Hvilken form har m. opponens digiti minimi?
@@ -16,7 +16,7 @@
 
 ### Insertion
 - Hvor har m. opponens digiti minimi insertion?:: Skaftet af os metacarpale V
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-22,15,290-->
 
 ### Funktion
 - Hvilke bevægelser udfører m. opponens digiti minimi?:: Opponation af lillefingeren

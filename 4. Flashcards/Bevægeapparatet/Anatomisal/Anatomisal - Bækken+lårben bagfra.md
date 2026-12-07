@@ -11,7 +11,7 @@
 ![[Pasted image 20261112112938.png]]4?:: Tuber ischiadicum
 <!--SR:!2026-12-20,16,290-->
 ![[Pasted image 20261112112938.png]]5?:: Trochanter minor
-<!--SR:!2026-12-06,4,270-->
+<!--SR:!2026-12-22,15,290-->
 ![[Pasted image 20261112112938.png]]6?:: Linea pectinea
 <!--SR:!2026-12-11,16,290-->
 ![[Pasted image 20261112112938.png]]7?:: Crista iliaca
@@ -27,6 +27,6 @@
 ![[Pasted image 20261112112938.png]]12?:: Crista trochanterica
 <!--SR:!2026-12-21,15,290-->
 ![[Pasted image 20261112112938.png]]13?:: Tuberositas glutea
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-21,14,290-->
 ![[Pasted image 20261112112938.png]]14?:: Corpus femoris
 <!--SR:!2026-12-13,16,290-->

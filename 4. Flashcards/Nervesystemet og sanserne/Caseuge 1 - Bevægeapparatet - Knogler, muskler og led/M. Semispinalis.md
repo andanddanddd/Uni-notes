@@ -20,7 +20,7 @@
 <!--SR:!2026-12-23,16,290-->
 #### Udspring
 - Hvor udspringer m. semispinalis?:: [[Tværtappe]] (brysthvirvler og op)
-<!--SR:!2026-12-05,3,250-->
+<!--SR:!2026-12-17,10,270-->
 #### Insertion
 - Hvor har m. semispinalis insertion?:: [[Torntappe]] og dele af [[Os occipitale]]
 <!--SR:!2027-01-01,25,270-->

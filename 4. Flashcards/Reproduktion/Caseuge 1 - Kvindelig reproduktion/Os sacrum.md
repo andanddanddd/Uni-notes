@@ -7,7 +7,7 @@
 -  Hvad er os sacrum overordnet?:: En del af rygraden (S1-S5)
 <!--SR:!2027-01-24,62,310-->
 - Hvor mange bækkenhvirvler sækker os sacrum over?:: 5
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-22,15,290-->
 - Hvad kaldes spinalnerverne i os sacrumP:: Canalis sacri
 <!--SR:!2026-12-19,12,270-->
 #### Placering og orientering
@@ -29,7 +29,7 @@
 - Hvilken tap på os sacrum ser nærmest "normal" ud? (i forhold til resten af ryghvirvlerne):: De øverste [[Ledtappe]]
 <!--SR:!2026-12-18,16,290-->
 - Hvad hedder "vingeren" lateralt for basis ossos sacri?:: Ala ossis sacri
-<!--SR:!2026-12-06,4,270-->
+<!--SR:!2026-12-21,14,290-->
 - Hvilken kønsforksel er der i os sacrum?:: Kvinders er kortere bredere og mindre krum
 <!--SR:!2026-12-08,15,290-->
 

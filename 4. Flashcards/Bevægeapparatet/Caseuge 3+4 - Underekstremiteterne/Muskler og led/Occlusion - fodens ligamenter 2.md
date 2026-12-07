@@ -12,7 +12,7 @@
 ![[Fodens ligamenter 2|600]]D?:: [[Lig. tibiofibulare posterius]]
 <!--SR:!2027-02-10,66,310-->
 ![[Fodens ligamenter 2|600]]E?:: [[Lig. talofibulare posterius]]
-<!--SR:!2026-12-06,4,270-->
+<!--SR:!2026-12-22,15,290-->
 ![[Fodens ligamenter 2|600]]F?:: [[Lig. cancaneofibulare]]
 <!--SR:!2027-01-16,45,290-->
 

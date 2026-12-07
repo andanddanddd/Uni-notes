@@ -22,7 +22,7 @@
 ![[Dybe rygmuskler 1|700]]K?:: [[M. multifidus]]
 <!--SR:!2026-12-15,12,270-->
 ![[Dybe rygmuskler 1|700]]L(A)?:: [[M. Erektor spinae]] ([[M. Spinalis]])
-<!--SR:!2026-12-06,3,250-->
+<!--SR:!2026-12-16,9,250-->
 ![[Dybe rygmuskler 1|700]]L(B)?:: [[M. Erektor spinae]] ([[M. Longissimus]])
 <!--SR:!2027-01-17,41,290-->
 ![[Dybe rygmuskler 1|700]]L(C)?:: [[M. Erektor spinae]] ([[M. Iliocostalis]])

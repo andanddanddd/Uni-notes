@@ -7,7 +7,7 @@
 - Hvor findes m. rectus abdominalis?:: Medialt på maven (6-pack-musklerne)
 <!--SR:!2026-12-23,16,290-->
 - Hvor dybt ligger m. rectus abdominalis?:: Superficeilt
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-22,15,290-->
 
 ### Form
 - Hvilken form har m. rectus abdominalis?:: Bred båndformet

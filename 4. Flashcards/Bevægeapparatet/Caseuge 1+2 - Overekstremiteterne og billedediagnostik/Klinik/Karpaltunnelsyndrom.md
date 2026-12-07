@@ -9,7 +9,7 @@
 - Hvem får oftest karpaltunnelsyndrom?:: Folk der laver gentagende bevægelser herunder madlavning og computerarbejde (kvinder oftere end mænd)
 <!--SR:!2026-12-19,16,290-->
 - Hvilken nerve påvirkes under karpaltunnelsyndrom?:: [[N. medianus]]
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-21,14,290-->
 - Hvorfor påvirker n. ulnaris ikke ved karpaltunnelsyndrom?:: Den er ikke i karpaltunnelen
 <!--SR:!2026-12-22,16,290-->
 - Hvad sker overordnet i karpaltunnelsyndrom?:: [[N. medianus]] klemmes
