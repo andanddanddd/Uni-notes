@@ -16,7 +16,7 @@
 ![[Rygsøjlens ligamenter 1|850]]F?:: Foramen intervertebrale
 <!--SR:!2026-12-18,11,270-->
 ![[Rygsøjlens ligamenter 1|850]]G?:: [[Lig. intertransversale]]
-<!--SR:!2026-12-05,1,230-->
+<!--SR:!2026-12-10,3,250-->
 ![[Rygsøjlens ligamenter 1|850]]H?:: [[Lig. longitudinale posterius]]
 <!--SR:!2026-12-08,4,270-->
 ![[Rygsøjlens ligamenter 1|850]]I?:: [[Lig. flavum]]

@@ -5,6 +5,6 @@
 - Hvilken form har hvirvellegemet som udgangspunkt?:: Cylinderformet (afhænger dog lidt af hvilken hvirvel det er)
 <!--SR:!2026-12-07,10,270-->
 - Hvilken kant på hvirvellegemet er fremskudt?:: Den ventrale rand både over og under
-<!--SR:!2026-12-07,14,290-->
+<!--SR:!2027-01-30,54,310-->
 - Hvad kaldes kanten på hvirvellegemet som er fremskudt?:: Ambitus eminens
 <!--SR:!2026-12-06,3,210-->

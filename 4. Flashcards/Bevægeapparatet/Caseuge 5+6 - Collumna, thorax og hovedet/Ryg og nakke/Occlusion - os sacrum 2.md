@@ -8,7 +8,7 @@
 ![[Os sacrum 2|800]]B?:: Crista sacralis mediana
 <!--SR:!2026-12-22,15,290-->
 ![[Os sacrum 2|800]]C?:: Apex ossis sacri
-<!--SR:!2026-12-06,4,270-->
+<!--SR:!2026-12-23,16,290-->
 ![[Os sacrum 2|800]]D?:: Facies auricularis
 <!--SR:!2026-12-30,26,270-->
 ![[Os sacrum 2|800]]E?:: Crista sacralis lateralis

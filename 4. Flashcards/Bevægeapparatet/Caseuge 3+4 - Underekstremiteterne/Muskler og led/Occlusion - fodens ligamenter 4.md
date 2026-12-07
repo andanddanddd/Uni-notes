@@ -12,6 +12,6 @@
 ![[Fodens ligamenter 4|600]]D?:: [[M. tibialis anterior]]
 <!--SR:!2026-12-11,7,250-->
 ![[Fodens ligamenter 4|600]]E?:: [[M. tibialis posterior]]
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-23,16,290-->
 ![[Fodens ligamenter 4|600]]F?:: [[Lig. calcaneonaviculare plantare]]
 <!--SR:!2026-12-22,16,290-->

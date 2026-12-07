@@ -11,7 +11,7 @@
 ![[Pasted image 20261111094249.png]]4?:: Meniscus lateralis
 <!--SR:!2026-12-12,12,270-->
 ![[Pasted image 20261111094249.png]]5?:: Condylus lateralis tibiae
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-21,14,290-->
 ![[Pasted image 20261111094249.png]]6?:: Caput fibulae
 <!--SR:!2026-12-12,16,290-->
 ![[Pasted image 20261111094249.png]]7?:: [[Fibula]]

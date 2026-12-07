@@ -19,7 +19,7 @@
 
 ### Funktion
 - Hvilken funktion har m. infraspinatus?:: Udadrotation af armen
-<!--SR:!2026-12-06,19,270-->
+<!--SR:!2027-02-16,71,290-->
 
 ### Innerversion og reflekser
 Myotomer (hvilket niveu af rygmarven innervere musklen, ikke det præcise men mere den reneralle altså C,T,L,S)

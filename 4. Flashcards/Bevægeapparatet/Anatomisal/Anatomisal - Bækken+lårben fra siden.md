@@ -6,7 +6,7 @@
 ![[Pasted image 20261112112413.png]]2?:: Incisura ischiadica major
 <!--SR:!2026-12-28,21,250-->
 ![[Pasted image 20261112112413.png]]3?:: Lig. sacrotuberale
-<!--SR:!2026-12-07,11,270-->
+<!--SR:!2027-01-17,41,290-->
 ![[Pasted image 20261112112413.png]]4?:: Trochanter major
 <!--SR:!2026-12-08,15,290-->
 ![[Pasted image 20261112112413.png]]5?:: Femur

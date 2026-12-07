@@ -25,4 +25,4 @@
 ![[Pasted image 20261112112219.png]]11?:: Tuberculum pubicum
 <!--SR:!2026-12-25,28,270-->
 ![[Pasted image 20261112112219.png]]12?:: Trochanter minor
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-22,15,290-->

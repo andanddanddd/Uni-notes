@@ -3,7 +3,7 @@
 - Hvad er ossa tarsi overordnet?:: Fodrodknogler
 <!--SR:!2026-12-17,11,270-->
 - Hvor mange ossa tarsi har vi?:: 7
-<!--SR:!2026-12-07,10,270-->
+<!--SR:!2027-01-14,38,290-->
 - Hvordan er fodrodsknoglerne overordnet arrangeret?:: En proximal og distal række
 <!--SR:!2027-02-04,63,310-->
 - Hvor mange knogler er i den proximale række af fodroden?:: 2
