@@ -2,8 +2,8 @@
 
 ![[Pasted image 20261207142211.png]]
 
-1?:: Collum femoris
-2?:: Trochanter major
-3?:: Trochanter minor
-4?:: [[Acetabulum]]
-5?:: Fovea capitis femoris
+![[Pasted image 20261207142309.png]]1?:: Collum femoris
+![[Pasted image 20261207142309.png]]2?:: Trochanter major
+![[Pasted image 20261207142309.png]]3?:: Trochanter minor
+![[Pasted image 20261207142309.png]]4?:: [[Acetabulum]]
+![[Pasted image 20261207142309.png]]5?:: Fovea capitis femoris
