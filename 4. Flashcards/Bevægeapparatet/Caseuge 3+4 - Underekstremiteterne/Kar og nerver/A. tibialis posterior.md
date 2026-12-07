@@ -7,4 +7,4 @@
 - Hvilken sidegren afgiver a. tibialis post.?:: [[A. peronea]]
 <!--SR:!2026-12-09,2,210-->
 - Hvad hedder de 2 endegrene fra a. tibialis post?:: [[A. plantaris lateralis]] og [[A. plantaris medialis]]
-<!--SR:!2026-12-06,10,270-->
+<!--SR:!2027-01-15,39,290-->

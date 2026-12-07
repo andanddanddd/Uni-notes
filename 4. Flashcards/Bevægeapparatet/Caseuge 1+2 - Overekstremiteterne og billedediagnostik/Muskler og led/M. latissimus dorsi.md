@@ -20,7 +20,7 @@
 
 ### Insertion
 - Hvor har m. latissimus insersion?:: Crista tuberculi minoris humeri (se [[Humerus]])
-<!--SR:!2026-12-06,19,250-->
+<!--SR:!2026-12-16,9,230-->
 
 ### Funktion
 - Hvilke bevægelser kan m. latissimus dorsi udføre på armen?:: Adduction, extension og indadrotation
