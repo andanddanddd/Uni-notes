@@ -12,9 +12,9 @@
 ![[Sternum 1|600]]D?:: Incisura jugularis
 <!--SR:!2026-12-07,4,270-->
 ![[Sternum 1|600]]E?:: Incisura clavicularis
-<!--SR:!2026-12-06,3,250-->
+<!--SR:!2026-12-19,12,270-->
 ![[Sternum 1|600]]F?:: Angulus sterni
 <!--SR:!2026-12-06,3,250-->
 ![[Sternum 1|600]]G?:: Inscisurae costales
-<!--SR:!2026-12-05,4,270-->
+<!--SR:!2026-12-21,16,290-->
 

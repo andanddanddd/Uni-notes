@@ -21,7 +21,7 @@
 
 ### Insertion
 - Hvor har mm. lumbricales insertion?:: Radiale kanter af [[Ekstensoraponeurosen]] af de 4 ulanre fingre
-<!--SR:!2026-12-05,8,250-->
+<!--SR:!2026-12-28,21,250-->
 
 ### Funktion
 - Hvilken funktion har mm. lumbricales?:: Registrere proprioception særligt af de 2 yderste led
@@ -30,7 +30,7 @@
 
 ### Innerversion og reflekser
 - Hvilken nerve innervere mm. lumbricales?:: De 2 radiale fra [[N. medianus]] og de 2 ulnare fra [[N. ulnaris]]
-<!--SR:!2026-12-05,3,250-->
+<!--SR:!2026-12-17,12,270-->
 Myotomer (hvilket niveu af rygmarven innervere musklen, ikke det præcise men mere den reneralle altså C,T,L,S)
 Reflekser
 ### Klinik

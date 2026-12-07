@@ -5,7 +5,7 @@
 - Hvor er m. extensor digitorum overordnet?:: Dorsalt på underarmen (centralt)
 <!--SR:!2027-01-20,63,310-->
 - Hvor dybt ligger m. extensor digitorum?:: Superficielt
-<!--SR:!2026-12-06,3,250-->
+<!--SR:!2026-12-19,12,270-->
 
 ### Form
 - Hvilken form har m. extensor digitorum?

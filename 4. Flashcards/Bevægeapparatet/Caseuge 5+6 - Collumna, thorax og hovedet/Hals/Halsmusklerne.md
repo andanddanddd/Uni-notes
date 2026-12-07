@@ -5,7 +5,7 @@
 - Overfladiske halsmuskler
 - Dybe halsmuskler
 - Tungebensmuskler
-<!--SR:!2026-12-06,4,270-->
+<!--SR:!2026-12-22,16,290-->
 
 - Hvad hedder de 2 overfladiske ghlsmuskler?
 ?
@@ -19,7 +19,7 @@
 - [[M. stylohyoideus]]
 - [[M. mylohyoideus]]
 - [[M. geniohyoideus]]
-<!--SR:!2026-12-05,2,210-->
+<!--SR:!2026-12-13,6,230-->
 
 - Hvad hedder de 4 infrahyoide tungebensmuskler?
 ?
@@ -35,16 +35,16 @@
 - [[M. longus colli]]
 - [[M. rectus capitis anterior]]
 - [[M. rectus capitis lateralis]]
-<!--SR:!2026-12-06,3,250-->
+<!--SR:!2026-12-14,8,250-->
 
 - Hvor har scalendergruppen af de dybe halsmuskler fået sit navn fra?:: Scalender betyder skrå
-<!--SR:!2026-12-06,3,250-->
+<!--SR:!2026-12-17,11,270-->
 - Hvad hedder de 3 dybe halsmuskler i scalenergrupen?
 ?
 - [[M. scalenus anterior]]
 - [[M. scalenus medius]]
 - [[M. scalenus posterior]]
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-23,16,290-->
 
 [[Occlusion - halsmuskler 1]]
 [[Occlusion - halsmuskler 2]]

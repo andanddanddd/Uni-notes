@@ -4,7 +4,7 @@
 
 
 ![[Fodens ligamenter 4|600]]A?:: [[M. peroneus longus]]
-<!--SR:!2026-12-05,12,270-->
+<!--SR:!2027-01-06,31,270-->
 ![[Fodens ligamenter 4|600]]B?:: [[Lig. plantare breve]]
 <!--SR:!2026-12-12,16,290-->
 ![[Fodens ligamenter 4|600]]C?:: [[Lig. plantare longum]]
@@ -14,4 +14,4 @@
 ![[Fodens ligamenter 4|600]]E?:: [[M. tibialis posterior]]
 <!--SR:!2026-12-07,4,270-->
 ![[Fodens ligamenter 4|600]]F?:: [[Lig. calcaneonaviculare plantare]]
-<!--SR:!2026-12-06,4,270-->
+<!--SR:!2026-12-22,16,290-->

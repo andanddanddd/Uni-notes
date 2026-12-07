@@ -20,7 +20,7 @@
 
 ### Funktion
 - Hvilke bevægelser udfører m. tibialis post.?:: Plantarflektion og inversion
-<!--SR:!2026-12-06,3,250-->
+<!--SR:!2026-12-18,12,270-->
 
 ### Innerversion og reflekser
 - Hvilken nerve innervere m. tibialis post.?

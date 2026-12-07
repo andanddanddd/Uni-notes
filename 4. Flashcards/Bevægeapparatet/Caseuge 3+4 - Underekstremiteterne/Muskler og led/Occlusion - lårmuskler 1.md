@@ -5,13 +5,13 @@
 ![[Lårmuskler 1|600]]A?:: M. psoas major
 <!--SR:!2026-12-07,4,270-->
 ![[Lårmuskler 1|600]]B?:: M. iliacus
-<!--SR:!2026-12-05,3,250-->
+<!--SR:!2026-12-19,12,270-->
 ![[Lårmuskler 1|600]]C?:: Spina iliaca ant. sup.
 <!--SR:!2026-12-11,16,290-->
 ![[Lårmuskler 1|600]]D?:: [[M. tensor fasciae latae]]
 <!--SR:!2026-12-11,17,250-->
 ![[Lårmuskler 1|600]]E?:: [[Tractus iliotibialis]]
-<!--SR:!2026-12-06,4,270-->
+<!--SR:!2026-12-23,16,290-->
 ![[Lårmuskler 1|600]]F?:: [[M. rectus femoris]]
 <!--SR:!2027-01-08,38,250-->
 ![[Lårmuskler 1|600]]G?:: [[M. vastus lateralis]]
@@ -31,4 +31,4 @@
 ![[Lårmuskler 1|600]]N?:: [[M. vastus medialis]]
 <!--SR:!2026-12-06,4,270-->
 ![[Lårmuskler 1|600]]O?:: Pes anseinus
-<!--SR:!2026-12-05,1,210-->
+<!--SR:!2026-12-13,6,230-->

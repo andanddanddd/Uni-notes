@@ -3,7 +3,7 @@
 
 ### Lokation
 - Hvilken muskelgruppe tilhøre m. scalenus post.?:: Scalenergruppen af de dybe halsmuskler
-<!--SR:!2026-12-05,4,270-->
+<!--SR:!2026-12-21,15,290-->
 - Hvor dybt ligger m. scalenus post.?:: Dybt (overfladisk nedadtil)
 <!--SR:!2026-12-12,16,290-->
 
@@ -16,7 +16,7 @@
 <!--SR:!2026-12-06,2,230-->
 #### Insertion
 - Hvor har m. scalenus post. insertion?:: Øvre flade af costa II
-<!--SR:!2026-12-05,3,230-->
+<!--SR:!2026-12-15,10,250-->
 
 ### Funktion
 - Hvilke bevægelser udfører m. scalenus post.?

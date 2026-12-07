@@ -3,7 +3,7 @@
 
 ### Generalt
 - Hvad hedder os occipitale på dansk?:: Nakkebenet
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-23,16,290-->
 
 #### Placering og orientering
 #### Form og størrelse
@@ -12,7 +12,7 @@
 - Hvad hedder ledfladeren lateralt for foramen magnus?:: [[Condyli occipitales]]
 <!--SR:!2026-12-05,1,210-->
 - Hvad hedder der strækker sig vertikalt lige over foramen magna?:: Crista occipitalis externa
-<!--SR:!2026-12-05,1,170-->
+<!--SR:!2026-12-08,1,150-->
 	- Hvor ender crista occipitalis externa opadtil?:: Protuberantia occipitalis externa
 <!--SR:!2026-12-14,16,290-->
 

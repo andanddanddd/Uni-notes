@@ -9,4 +9,4 @@
 - [[Lig. tibiofibulare anterius]]
 - [[Lig. tibiofibulare interosseus]]
 - [[Lig. tibiofibulare posterius]]
-<!--SR:!2026-12-05,8,250-->
+<!--SR:!2026-12-27,21,250-->

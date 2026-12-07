@@ -1,9 +1,9 @@
 #flashcards/3/Nervesystemet #flashcards/5/Bevægeapparatet 
 
 - Hvad dækker vicerokraniet?:: Næsehulen og tænderne
-<!--SR:!2026-12-05,4,270-->
+<!--SR:!2026-12-21,16,290-->
 - Hvad kaldes den ossøse åbning ind til næsehulen?:: Aparatura nasalis ant.
-<!--SR:!2026-12-06,3,250-->
+<!--SR:!2026-12-18,12,270-->
 - Hvad hedder de 6 parrede knogler i vicerokraniet
 ?
 - [[Maxilla]]
@@ -19,4 +19,4 @@
 - [[Vomer]]
 - [[Mandibula]]
 - [[Os hyoideum]]
-<!--SR:!2026-12-05,4,270-->
+<!--SR:!2026-12-21,16,290-->

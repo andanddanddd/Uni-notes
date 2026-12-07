@@ -10,6 +10,6 @@
 ![[Hofteledet 1|600]]C?:: Zona orbicularis
 <!--SR:!2026-12-18,17,250-->
 ![[Hofteledet 1|600]]D?:: Epifyseskive
-<!--SR:!2026-12-06,16,290-->
+<!--SR:!2027-02-12,67,310-->
 ![[Hofteledet 1|600]]E?:: Memrbana fibrosa
 <!--SR:!2027-01-02,31,270-->

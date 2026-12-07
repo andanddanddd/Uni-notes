@@ -1,7 +1,7 @@
 #flashcards/5/Bevægeapparatet 
 
 - Hvilke rygmarvsniveuer afgver fibre til plexus sacralis?:: L4-S4
-<!--SR:!2026-12-05,3,250-->
+<!--SR:!2026-12-18,12,270-->
 - Hviklen "type" spinalnerver afgiver fibre til plexus sacralis?:: Rami ventralis
 <!--SR:!2026-12-10,16,290-->
 - Hvad hedder de 5 nerver der afgår fra plexus sacralis?
@@ -11,4 +11,4 @@
 - [[N. cutaneus femoris posteiror]]
 - [[N. pudendus]]
 - [[N. ischiadicus]]
-<!--SR:!2026-12-05,1,210-->
+<!--SR:!2026-12-09,2,210-->

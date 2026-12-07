@@ -3,7 +3,7 @@
 
 ### Lokation
 - Hvilken muskelgruppe tilhøre m. pyramidalis?:: Bugvægens muskler
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-23,16,290-->
 - Hvor dybt ligger m. pyramidalis?
 
 ### Form
@@ -13,7 +13,7 @@
 ### Forløb
 #### Udspring
 - Hvor udspringer m. pyramidalis?:: Crista pubica
-<!--SR:!2026-12-05,2,210-->
+<!--SR:!2026-12-11,4,210-->
 #### Insertion
 - Hvor har m. pyramidalis insertion?:: Linea alba
 <!--SR:!2026-12-06,3,250-->

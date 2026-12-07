@@ -13,11 +13,11 @@
 
 ### Insertion
 - Hvor har m. rhomboideus insersion?:: Medialkanten af [[Scapula]]
-<!--SR:!2026-12-07,14,290-->
+<!--SR:!2027-02-01,56,310-->
 
 ### Funktion
 - Hvilken funktion har m. rhomboideus?:: Løfte, indadrotere og adducere skulderen (scapula)
-<!--SR:!2026-12-06,13,250-->
+<!--SR:!2027-01-23,48,270-->
 
 ### Innerversion og reflekser
 Myotomer (hvilket niveu af rygmarven innervere musklen, ikke det præcise men mere den reneralle altså C,T,L,S)

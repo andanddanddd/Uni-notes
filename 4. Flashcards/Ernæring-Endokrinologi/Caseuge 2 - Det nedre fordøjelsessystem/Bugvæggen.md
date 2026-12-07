@@ -3,9 +3,9 @@
 - Hvad er den øvre og nedre grænse af bugvæggen?:: Ribben og øvre kant af hofteben
 <!--SR:!2026-12-07,4,270-->
 - Hvad hedder den stærke vertikale sene i midten af bugvæggen?:: Linea alba abdominalis
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-23,16,290-->
 	- Hvad binder linea alba abdominalis til?:: Processus xipoideus (se [[Sternum]])
-<!--SR:!2026-12-05,3,250-->
+<!--SR:!2026-12-08,2,230-->
 - Hvad hedder den dybe fascie i bugvæggen?:: [[Fascia transversis]]
 <!--SR:!2026-12-07,4,270-->
 - Hvad hedder den superficielle fascie i bugvæggen?:: [[Fascia abdominalis superficialis]]

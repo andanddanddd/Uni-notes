@@ -11,7 +11,7 @@
 - Hvor i fodroden er talus?:: Proximal række over [[Calcaneus]]
 <!--SR:!2027-02-02,67,310-->
 - Hvilken underbensknogle tilhører talus?:: [[Tibia]]
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-22,15,290-->
 #### Form og størrelse
 - Hvor stor er talus?:: Næststørste knogle i fodroden
 <!--SR:!2026-12-18,16,290-->

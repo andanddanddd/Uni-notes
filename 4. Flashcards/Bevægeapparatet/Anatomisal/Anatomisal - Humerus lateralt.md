@@ -3,9 +3,9 @@
 ![[Pasted image 20261111102928.png]]
 
 ![[Pasted image 20261111102941.png]]1?:: Epicondylus medialis
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-23,16,290-->
 ![[Pasted image 20261111102941.png]]2?:: Olecranon
-<!--SR:!2026-12-06,4,270-->
+<!--SR:!2026-12-22,16,290-->
 ![[Pasted image 20261111102941.png]]3?:: Trochlea humeri
 <!--SR:!2026-12-07,10,270-->
 ![[Pasted image 20261111102941.png]]4?:: Processus coronoideus
@@ -17,12 +17,12 @@
 ![[Pasted image 20261111102941.png]]7?:: Humerus
 <!--SR:!2027-01-28,57,310-->
 ![[Pasted image 20261111102941.png]]8?:: Capsula articularis
-<!--SR:!2026-12-07,10,270-->
+<!--SR:!2027-01-15,39,290-->
 ![[Pasted image 20261111102941.png]]9?:: Capitulum humeri
 <!--SR:!2026-12-06,3,250-->
 ![[Pasted image 20261111102941.png]]10?:: Lig?:: anulare radii
 <!--SR:!2026-12-16,14,290-->
 ![[Pasted image 20261111102941.png]]11?:: Tuberositas radii
-<!--SR:!2026-12-07,14,290-->
+<!--SR:!2027-01-31,55,310-->
 ![[Pasted image 20261111102941.png]]12?:: Radius
 <!--SR:!2026-12-10,16,290-->

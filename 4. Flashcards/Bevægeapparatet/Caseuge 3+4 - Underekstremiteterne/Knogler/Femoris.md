@@ -40,13 +40,13 @@
 - Hvor er fossa trochanterica?:: Medialfladen af trochanter major
 <!--SR:!2026-12-07,4,270-->
 - Hvad hedder kammen på bagsidet af skaftete af femoris?:: Linea aspera
-<!--SR:!2026-12-05,10,270-->
+<!--SR:!2027-01-03,27,270-->
 	- Hvad er funktionen af linea aspera?:: Forstækning af knoglen og muskeltilhæftning
 <!--SR:!2026-12-11,16,290-->
 	- Hvad kaldes overgangen fra trochanter minor til linea aspera?:: Linea pectinea
 <!--SR:!2026-12-08,15,290-->
 	- Hvad hedder de 2 dele af skaftet adskilt af linea aspera?:: Labium mediale/laterale
-<!--SR:!2026-12-05,4,270-->
+<!--SR:!2026-12-21,15,290-->
 		- Hvad hedder de ru felt i den proximale labium laterale?:: Tuberositas gluteus (oss9s femoris)
 <!--SR:!2026-12-07,11,270-->
 			- Hvad er formålet med tuberositas gluteus?:: Muskelhæftning
@@ -58,7 +58,7 @@
 	- Hvor er de 2 condylus sammenhængende?:: Fortil
 <!--SR:!2026-12-10,8,250-->
 	- Hvad hedder strukturen der adskiller de 2 condylus bagtil?:: Fossa intercondylaris
-<!--SR:!2026-12-05,2,230-->
+<!--SR:!2026-12-12,5,230-->
 	- Hvad hedder de 2 fremspring på condylus medialis/lateralis?:: Epicondylus medialis/lateralis
 <!--SR:!2027-02-03,67,310-->
 - Hvad kaldes ledfladen på den distale ekstremitet af femoris?:: [[Facies patellaris]]

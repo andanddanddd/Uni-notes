@@ -2,7 +2,7 @@
 
 
 - Hvad hedder musklen på fodryggen?:: [[M. extensor digitorum brevis]]
-<!--SR:!2026-12-05,4,270-->
+<!--SR:!2026-12-22,16,290-->
 - Hvad hedder fodsålen på latin?:: [[Planta pedis]]
 <!--SR:!2026-12-08,15,290-->
 - Hvilke 4 led (ledgrupper) er i foden

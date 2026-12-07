@@ -9,13 +9,13 @@
 - Hvilken form har diagfragma?:: Kuppelformet
 <!--SR:!2026-12-05,4,270-->
 - Hvad sker med formen på diagfragma når ned trækkes sammen?:: Den bliver flad
-<!--SR:!2026-12-06,4,270-->
+<!--SR:!2026-12-21,15,290-->
 - Hvad hedder de 3 huller i diagfragma?
 ?
 - Foramen venae cavae
 - Hiatus oesophagus
 - Hiatus aorticus
-<!--SR:!2026-12-06,3,250-->
+<!--SR:!2026-12-18,12,270-->
 
 ### Forløb
 #### Udspring
@@ -26,7 +26,7 @@
 - Hvor udspringer pars costalis af diagfragma?:: Nederste 6 ribben+ribbensbrusk
 <!--SR:!2026-12-09,7,250-->
 - Hvor udspringer pars lumbalis af diagfragma?:: [[Lig. arcuatum mediale]] og [[Lig. arcuatum laterale]]
-<!--SR:!2026-12-05,2,190-->
+<!--SR:!2026-12-10,4,190-->
 #### Insertion
 - Hvor har diagfragma insertion?:: Centrum tendineum
 <!--SR:!2026-12-12,9,250-->

@@ -33,7 +33,7 @@
 <!--SR:!2027-02-12,71,270-->
 
 - Hvilken muskel er i 4. lag af underarmens foreste loge?:: [[M. pronator quadratus]]
-<!--SR:!2026-12-07,14,290-->
+<!--SR:!2027-02-02,57,310-->
 
 #### Occlusion
 [[Occlusion - Underam foran superficiel]]

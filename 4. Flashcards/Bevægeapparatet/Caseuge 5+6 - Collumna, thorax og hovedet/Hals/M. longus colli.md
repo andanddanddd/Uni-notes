@@ -3,7 +3,7 @@
 
 ### Lokation
 - Hvilken muskelgruppe tilhøre m. longus coli?:: Prævertebrale dybe halsmuskler
-<!--SR:!2026-12-06,3,250-->
+<!--SR:!2026-12-15,9,250-->
 - Hvor dybt ligger m. longus coli?:: Dybt
 <!--SR:!2026-12-14,16,290-->
 
@@ -13,7 +13,7 @@
 ### Forløb
 #### Udspring
 - Hvor udspringer m. longus coli?:: [[Hvirvellegemet]] af T3 og opefter
-<!--SR:!2026-12-05,3,250-->
+<!--SR:!2026-12-13,8,250-->
 #### Insertion
 - Hvor har m. longus coli insertion?:: Tuberculum ant. atlantis (se [[Atlas]]) og [[Tværtappe]]
 <!--SR:!2026-12-09,5,230-->

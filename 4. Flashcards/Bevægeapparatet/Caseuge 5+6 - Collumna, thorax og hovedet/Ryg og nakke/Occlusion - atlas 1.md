@@ -5,13 +5,13 @@
 ![[Atlas 1|700]]A?:: Processus transversus
 <!--SR:!2026-12-14,16,290-->
 ![[Atlas 1|700]]B?:: Arcus ant.
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-22,15,290-->
 ![[Atlas 1|700]]C?:: Tuberculum ant.
 <!--SR:!2026-12-07,4,270-->
 ![[Atlas 1|700]]D?:: Facies articularis sup.
 <!--SR:!2026-12-13,16,290-->
 ![[Atlas 1|700]]E?:: Foramen transversarium
-<!--SR:!2026-12-06,4,270-->
+<!--SR:!2026-12-21,15,290-->
 ![[Atlas 1|700]]F?:: Sulcus arterie vertebralis
 <!--SR:!2026-12-11,7,250-->
 ![[Atlas 1|700]]G?:: Tuberculum post

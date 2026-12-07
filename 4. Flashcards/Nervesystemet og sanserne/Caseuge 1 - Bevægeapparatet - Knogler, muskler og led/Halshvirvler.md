@@ -3,7 +3,7 @@
 - Hvor mange halshvirvler har vi?:: 7
 <!--SR:!2026-12-09,16,290-->
 - Hvad hedder halshvirvler på latin?:: Vertebrae cervicales
-<!--SR:!2026-12-05,4,270-->
+<!--SR:!2026-12-21,16,290-->
 
 - Hvor sker den cerviakel rotation?:: mellem [[Atlas]] og [[Axis]]
 <!--SR:!2026-12-05,12,270-->
@@ -11,7 +11,7 @@
 <!--SR:!2026-12-17,15,290-->
 
 - Hvad er specielt ved halsvirvlernes torntap?:: Den er tvedelt (undtagen C7 og C1-C2) [[Torntappe]]
-<!--SR:!2026-12-05,3,250-->
+<!--SR:!2026-12-17,11,270-->
 - Hvad er specielt ved halsvirvlernes ledtap?:: Det er en flade [[Ledtappe]]
 <!--SR:!2026-12-05,4,270-->
 - Hvad er specielt ved [[Hvirvellegemet]] på halshvirvlerne?:: Det er rektangulært
@@ -24,7 +24,7 @@
 - Hvilket ekstra hul har halsvirvlerne?:: Foramen transversarium
 <!--SR:!2026-12-07,4,270-->
 - Hvad hedder C1?:: [[Atlas]]
-<!--SR:!2026-12-06,4,270-->
+<!--SR:!2026-12-22,16,290-->
 - Hvad hedder C2?:: [[Axis]]
 <!--SR:!2026-12-06,4,270-->
   

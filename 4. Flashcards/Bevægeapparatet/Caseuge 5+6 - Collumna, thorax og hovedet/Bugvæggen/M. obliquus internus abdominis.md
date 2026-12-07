@@ -3,9 +3,9 @@
 
 ### Lokation
 - Hvilken muskelgruppe tilhøre m. obliquus int. abdominalis?:: Bugmusklerne
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-22,15,290-->
 - Hvor dybt ligger m. obliquus int. abdominalis?:: Midten af de 3 laterale muskler
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-22,15,290-->
 
 ### Form
 - Hvilken form har m. obliquus int. abdominalis?
@@ -19,7 +19,7 @@
 - Nedderste del af [[Fascia thoracolumbalis]]
 - Foreste dele af crista iliaca (se [[Os ilium]])
 - Laterale dele af [[Lig. inguinale]]
-<!--SR:!2026-12-06,2,230-->
+<!--SR:!2026-12-11,5,230-->
 
 #### Insertion
 - Hvor har m. obliquus int. abdominalis insertion?
@@ -29,7 +29,7 @@
 <!--SR:!2026-12-11,7,250-->
 
 - Hvad bliver aponeurosen fra m. obliquus int. abdominalis?:: [[Falx inguinalis]]
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-21,14,290-->
 
 ### Funktion
 - Hvilke bevægelser udfører m. obliquus int. abdominalis?:: Dreje collumna (lidt lateralfleksion også, og hjælper minimalt til exspiration)

@@ -3,7 +3,7 @@
 
 ### Lokation
 - Hvilken muskelgruppe tilhøre m. stylohyoideus?:: Tungebenets muskler suprahyoide muskler
-<!--SR:!2026-12-06,4,270-->
+<!--SR:!2026-12-17,11,270-->
 - Hvor dybt ligger m. stylohyoideus?
 
 ### Form
@@ -12,7 +12,7 @@
 ### Forløb
 #### Udspring
 - Hvor udspringer m. stylohyoideus?:: Proccessus styloideus
-<!--SR:!2026-12-06,2,210-->
+<!--SR:!2026-12-11,4,210-->
 #### Insertion
 - Hvor har m. stylohyoideus insertion?:: Cornu minus (se [[Os hyoideum]])
 <!--SR:!2026-12-16,12,270-->

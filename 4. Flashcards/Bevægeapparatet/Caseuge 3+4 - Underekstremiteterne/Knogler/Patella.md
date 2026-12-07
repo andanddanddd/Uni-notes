@@ -27,4 +27,4 @@
 ### Inspektion og palpation
 ### Klinik
 - Hvilken funktion har patella?:: Øge kraftarmslængden af [[M. quadriceps femoris]]
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-22,15,290-->

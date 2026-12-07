@@ -14,7 +14,7 @@
 <!--SR:!2026-12-20,16,290-->
 
 - Hvad er corpus ossis ilii?:: Delen der binder til de nedre dele af [[Os coxae]] (acetabulum)
-<!--SR:!2026-12-06,4,270-->
+<!--SR:!2026-12-23,16,290-->
 - Hvad kaldes strukturen der adskiller corpus ossis ilii og ala ossis ili?:: [[Linea arcuata]]
 <!--SR:!2027-01-31,67,310-->
 
@@ -26,7 +26,7 @@
 ### Knogletype
 - Hvilken knogletype er os ilium?
 - Er os ilium parret eller uparret?:: Parret
-<!--SR:!2026-12-06,4,270-->
+<!--SR:!2026-12-22,16,290-->
 ### Ossifikation og heeling
 - Type af ossifikation
 - Ossifikationstidpunkt

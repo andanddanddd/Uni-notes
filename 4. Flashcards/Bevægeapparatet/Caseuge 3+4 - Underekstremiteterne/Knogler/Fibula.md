@@ -7,7 +7,7 @@
 
 #### Placering og orientering
 - Hvor i skinnebenet er fibula?:: Lateralt
-<!--SR:!2026-12-06,4,270-->
+<!--SR:!2026-12-22,16,290-->
 #### Form og størrelse
 - Hvad hedder ledhovdet på den proxiamle ekstremitet af fibula?:: [[Caput fibulae]]
 <!--SR:!2027-01-28,63,310-->

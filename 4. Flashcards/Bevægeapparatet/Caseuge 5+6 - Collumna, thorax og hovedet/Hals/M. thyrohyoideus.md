@@ -16,7 +16,7 @@
 <!--SR:!2026-12-19,17,250-->
 #### Insertion
 - Hvor har m. thyrohyoideus insertion?::
-<!--SR:!2026-12-05,12,270-->
+<!--SR:!2027-01-20,44,290-->
 
 ### Funktion
 - Hvilke bevægelser udfører m. thyrohyoideus?

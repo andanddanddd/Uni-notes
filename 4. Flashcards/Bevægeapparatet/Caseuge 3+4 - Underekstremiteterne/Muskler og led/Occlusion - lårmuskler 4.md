@@ -6,13 +6,13 @@
 ![[Lårmuskler 4|600]]A?:: [[M. gluteus maximus]]
 <!--SR:!2026-12-12,16,290-->
 ![[Lårmuskler 4|600]]B?:: [[M. gracilis]]
-<!--SR:!2026-12-05,3,250-->
+<!--SR:!2026-12-13,7,250-->
 ![[Lårmuskler 4|600]]C?:: [[M. semitendinosus]]
 <!--SR:!2026-12-15,21,250-->
 ![[Lårmuskler 4|600]]D?:: [[M. semimembranosus]]
 <!--SR:!2026-12-15,12,270-->
 ![[Lårmuskler 4|600]]E? (hvilket hoved?):: [[M. gastrocnemius]] caput mediale
-<!--SR:!2026-12-05,4,270-->
+<!--SR:!2026-12-21,16,290-->
 ![[Lårmuskler 4|600]]F?:: [[M. tensor fasciae latae]]
 <!--SR:!2026-12-11,8,250-->
 ![[Lårmuskler 4|600]]G?:: [[Tractus iliotibialis]]
@@ -20,7 +20,7 @@
 ![[Lårmuskler 4|600]]H?:: [[M. vastus lateralis]]
 <!--SR:!2026-12-11,7,250-->
 ![[Lårmuskler 4|600]]I? (hvilket hoved?):: [[M. biciptis]] caput longum
-<!--SR:!2026-12-05,11,270-->
+<!--SR:!2027-01-18,43,290-->
 ![[Lårmuskler 4|600]]J? (hvilket hoved?):: [[M. biciptis]] caput breve
 <!--SR:!2026-12-10,12,270-->
 ![[Lårmuskler 4|600]]K? (hvilket hoved?):: [[M. gastrocnemius]] caput lateale

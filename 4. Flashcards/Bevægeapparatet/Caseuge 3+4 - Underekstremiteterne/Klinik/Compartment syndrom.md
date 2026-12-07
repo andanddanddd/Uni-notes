@@ -3,7 +3,7 @@
 - Hvad hedder compartmentsyndrom på dansk?:: Logesyndrom
 <!--SR:!2026-12-07,4,270-->
 - Hvad sker overordnet i compartment syndrom?:: Trykket stiger i en loge (typisk i underbenet)
-<!--SR:!2026-12-06,4,270-->
+<!--SR:!2026-12-23,16,290-->
 - Hvad sker i compartmentsyndrom der fører til smerte
 ?
 1. Veneafløbet afsnøres hvilket fører til yderligere trykudligning
@@ -16,14 +16,14 @@
 - Tibiafraktur
 - For stram gips
 - Reperfusion efter knusningskade
-<!--SR:!2026-12-05,3,250-->
+<!--SR:!2026-12-15,8,250-->
 
 - Hvilke symptomer har compartment syndrom?
 ?
 - Voldsom smerte
 - Smerte ved passiv stræk
 - Paræstesi
-<!--SR:!2026-12-06,3,250-->
+<!--SR:!2026-12-19,12,270-->
 
 - Hvordan behandles compartment syndrom?:: Trykudligning ved at skære i fascien
 <!--SR:!2026-12-19,15,290-->

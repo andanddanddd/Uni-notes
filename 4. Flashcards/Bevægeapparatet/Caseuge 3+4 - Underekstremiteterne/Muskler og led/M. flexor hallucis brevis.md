@@ -3,7 +3,7 @@
 
 ### Lokation
 - Hvor er m. flexor hallucis brevis overordnet?:: Storetåens muskelloge
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-23,16,290-->
 - Hvor dybt ligger m. flexor hallucis brevis?
 
 ### Form

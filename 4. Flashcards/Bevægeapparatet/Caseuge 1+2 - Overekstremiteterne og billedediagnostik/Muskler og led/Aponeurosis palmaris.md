@@ -11,10 +11,10 @@
 	- Hvor mange snipper deler aponeurosis palmaris sig i?:: 4
 <!--SR:!2026-12-12,15,290-->
 - Hvad hedder ligamentet der holder de distale dele af aponeurosis palmaris sammen?:: [[Lig. metacarpale transversum superficiale]]
-<!--SR:!2026-12-07,4,210-->
+<!--SR:!2026-12-20,13,230-->
 - Hvad er formålet med de sagitale septa der afgår fra de tværgående strøg på aponeurosis palmaris?:: Danne kanaler til flexorsenerne
 <!--SR:!2027-01-19,54,310-->
 
 
 - Hvorfor er det smart at forankre huden til dybere væv i håndhen?:: Så den ikke forskydes for meget når vi griber fast om ting
-<!--SR:!2026-12-07,14,290-->
+<!--SR:!2027-02-02,57,310-->

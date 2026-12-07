@@ -1,7 +1,7 @@
 #flashcards/5/Bevægeapparatet 
 
 - Hvad er ossa tarsi overordnet?:: Fodrodknogler
-<!--SR:!2026-12-06,4,270-->
+<!--SR:!2026-12-17,11,270-->
 - Hvor mange ossa tarsi har vi?:: 7
 <!--SR:!2026-12-07,10,270-->
 - Hvordan er fodrodsknoglerne overordnet arrangeret?:: En proximal og distal række

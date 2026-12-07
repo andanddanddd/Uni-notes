@@ -21,6 +21,6 @@
 ![[Pasted image 20261111095655.png]]10?:: Art. interphalangealis proximalis V
 <!--SR:!2026-12-20,16,290-->
 ![[Pasted image 20261111095655.png]]11?:: Phalanx media V
-<!--SR:!2026-12-06,4,270-->
+<!--SR:!2026-12-21,14,290-->
 ![[Pasted image 20261111095655.png]]12?:: Art. interphalangealis proximalis IV
 <!--SR:!2027-01-10,43,290-->

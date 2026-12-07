@@ -6,7 +6,7 @@
 ![[Dybe rygmuskler 1|700]]A?:: [[Fascia thoracolumbalis]] (a = ventral blad, b= dorsal blad)
 <!--SR:!2026-12-19,15,290-->
 ![[Dybe rygmuskler 1|700]]B?:: [[M. transversus abdominalis]]
-<!--SR:!2026-12-05,12,270-->
+<!--SR:!2027-01-22,47,290-->
 ![[Dybe rygmuskler 1|700]]C?:: [[M. quadratus lumborium]]
 <!--SR:!2027-01-15,42,290-->
 ![[Dybe rygmuskler 1|700]]D?:: [[M. obliquus internus abdominis]]
@@ -14,7 +14,7 @@
 ![[Dybe rygmuskler 1|700]]F?:: [[M. psoas major]]
 <!--SR:!2026-12-15,12,270-->
 ![[Dybe rygmuskler 1|700]]G?:: [[N. obturatorius]]
-<!--SR:!2026-12-06,2,230-->
+<!--SR:!2026-12-12,5,230-->
 ![[Dybe rygmuskler 1|700]]H?:: [[N. genitofemoralis]]
 <!--SR:!2026-12-12,10,230-->
 ![[Dybe rygmuskler 1|700]]J?:: [[N. iliohypogastricus]]

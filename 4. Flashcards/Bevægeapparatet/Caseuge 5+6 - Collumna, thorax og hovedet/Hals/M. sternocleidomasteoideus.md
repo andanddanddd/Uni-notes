@@ -21,7 +21,7 @@
 - Mediale ende af [[Clavicula]] og manubrium sterni (se [[Sternum]])
 #### Insertion
 - Hvor har m. sternocleidomasteoideus insertion?:: Processus mastoideus (og laterale dele af linea nuchae sup.)
-<!--SR:!2026-12-06,3,250-->
+<!--SR:!2026-12-19,12,270-->
 
 ### Funktion
 - Hvilke bevægelser udfører m. sternocleidomasteoideus når hele 1 m. sternocleidomasteoideus kontrahere?::Hovedet flekteres mod siden der kontrahere, samtidig roteres hovedet den modsatte vej
@@ -33,7 +33,7 @@
 <!--SR:!2026-12-11,11,270-->
 
 - Hvad kaldes det når 1 m. sternocleidomasteoideus trækker sig sammen?:: Torticollis
-<!--SR:!2026-12-05,1,210-->
+<!--SR:!2026-12-08,1,170-->
 
 ### Innerversion og reflekser
 - Hvilken nerve innervere m. sternocleidomasteoideus?:: [[N. accesorius]] (og lidt fra [[Plexus cervicalis]])

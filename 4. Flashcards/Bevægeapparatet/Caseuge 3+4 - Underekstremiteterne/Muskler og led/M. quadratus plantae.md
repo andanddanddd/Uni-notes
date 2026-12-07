@@ -12,7 +12,7 @@
 ### Forløb
 #### Udspring
 - Hvor udspringer m. quaratus plantae?:: Tuber calcanei (2 hoveder, et medialt og et lateralt)
-<!--SR:!2026-12-05,2,210-->
+<!--SR:!2026-12-11,4,210-->
 #### Insertion
 - Hvor har m. quaratus plantae insertion?:: Senen fra [[M. flexor digitorum longus]]
 <!--SR:!2026-12-13,9,250-->

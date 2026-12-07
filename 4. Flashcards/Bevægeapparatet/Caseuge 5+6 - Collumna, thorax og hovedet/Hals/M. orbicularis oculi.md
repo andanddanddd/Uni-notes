@@ -5,11 +5,11 @@
 - Hvilken muskelgruppe tilhøre m. orbicularis oculi?:: Ansigtsmusklerne
 <!--SR:!2026-12-19,15,290-->
 - Hvor dybt ligger m. orbicularis oculi?:: Superficielt (hud)
-<!--SR:!2026-12-05,4,270-->
+<!--SR:!2026-12-22,16,290-->
 
 ### Form
 - Hvilken form har m. orbicularis oculi?:: Rungmuskel
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-22,15,290-->
 - Hvad hedder de 3 dele af . orbicularis oculi og hvor er det?
 ?
 - Pars orbitalis (tykke yderste del)
@@ -25,7 +25,7 @@
 
 ### Funktion
 - Hvilke bevægelser udfører m. orbicularis oculi?:: Lukker øjnene
-<!--SR:!2026-12-06,4,270-->
+<!--SR:!2026-12-22,16,290-->
 
 ### Innerversion og reflekser
 - Hvilken nerve innervere m. orbicularis oculi?

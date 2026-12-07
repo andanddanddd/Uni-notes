@@ -6,17 +6,17 @@
 ![[Knæets muskler 1|600]]A?:: [[M. semimembranosus]]
 <!--SR:!2026-12-05,12,270-->
 ![[Knæets muskler 1|600]]B?:: [[M. gracilis]]
-<!--SR:!2026-12-05,8,250-->
+<!--SR:!2027-01-04,29,270-->
 ![[Knæets muskler 1|600]]C?:: [[M. semitendinosus]]
-<!--SR:!2026-12-06,4,270-->
+<!--SR:!2026-12-22,16,290-->
 ![[Knæets muskler 1|600]]D?:: [[M. gastrocnemius]] (caput mediale/caput laterale)
-<!--SR:!2026-12-05,12,270-->
+<!--SR:!2027-01-20,45,290-->
 ![[Knæets muskler 1|600]]E?:: [[M. vastus lateralis]]
 <!--SR:!2026-12-06,3,250-->
 ![[Knæets muskler 1|600]]F?:: [[Tractus iliotibialis]]
 <!--SR:!2026-12-16,12,270-->
 ![[Knæets muskler 1|600]]G?:: [[M. biceps femoris]] (caput longum/breve)
-<!--SR:!2026-12-06,4,270-->
+<!--SR:!2026-12-22,15,290-->
 ![[Knæets muskler 1|600]]H?:: [[M. soleus]]
-<!--SR:!2026-12-06,4,270-->
+<!--SR:!2026-12-22,16,290-->
 

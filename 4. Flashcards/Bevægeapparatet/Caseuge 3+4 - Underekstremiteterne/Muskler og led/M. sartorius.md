@@ -19,7 +19,7 @@
 <!--SR:!2026-12-07,5,210-->
 #### Insertion
 - Hvor har m. sartorius insertion?:: Foreste øverste del af [[Tibia]]s medialflade
-<!--SR:!2026-12-06,8,230-->
+<!--SR:!2027-01-01,26,250-->
 
 ### Funktion
 - Hvordan kan bevægelserne af m. sartorius huskes?:: Kig under en sko mens man står på et ben

@@ -9,7 +9,7 @@
 
 ### Form
 - Hvilken form har m. gastrocnemius?:: Semipennat
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-19,12,270-->
 
 ### Forløb
 #### Udspring
@@ -19,11 +19,11 @@
 <!--SR:!2026-12-06,4,270-->
 #### Insertion
 - Hvor har m. gastrocnemius insertion?:: Tuber calcanei (se [[Calcaneus]])
-<!--SR:!2026-12-05,4,270-->
+<!--SR:!2026-12-22,16,290-->
 
 ### Funktion
 - Hvilke bevægelser udfører m. gastrocnemius?:: Plantarflektion
-<!--SR:!2026-12-06,4,270-->
+<!--SR:!2026-12-23,16,290-->
 
 ### Innerversion og reflekser
 - Hvilken nerve innervere m. gastrocnemius?

@@ -3,7 +3,7 @@
 
 ### Lokation
 - Hvor er m. felxor digitorum superficialis overordnet?:: Underarmens foreste loge lag 2
-<!--SR:!2026-12-06,4,270-->
+<!--SR:!2026-12-22,16,290-->
 - Hvor dybt ligger m. felxor digitorum superficialis?:: Temmelig superficielt (lag 2)
 <!--SR:!2026-12-23,43,290-->
 
@@ -19,7 +19,7 @@
 - Hvor har m. felxor digitorum superficialis insertion?:: Phalanx media på de 4 ulnare fingre
 <!--SR:!2027-01-21,56,310-->
 - Hvorfor deler senerne fra m. flexor digitorum superficialis i to på hver finger?:: For at senerne fra [[M. flexor digitorum profundus]] kan passere
-<!--SR:!2026-12-06,10,270-->
+<!--SR:!2027-01-14,39,290-->
 
 ### Funktion
 - Hvilke bevægelser udfører m. felxor digitorum superficialis?:: Fleksion i håndled og fingrenes grund og mellemled

@@ -17,7 +17,7 @@
 
 ### Forløb
 - Hvor mange hvirvler overspringer m. semispinalis før den har insersion?:: 4 eller mere
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-23,16,290-->
 #### Udspring
 - Hvor udspringer m. semispinalis?:: [[Tværtappe]] (brysthvirvler og op)
 <!--SR:!2026-12-05,3,250-->

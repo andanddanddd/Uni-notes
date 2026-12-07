@@ -25,7 +25,7 @@
 
 ### Insertion
 - Hvor har m. iliopsoas insertion?:: Trochanter minor (se [[Femoris]])
-<!--SR:!2026-12-06,3,250-->
+<!--SR:!2026-12-16,9,250-->
 
 ### Funktion
 - Hvilke bevægelser udfører m. iliopsoas?:: Flexion af hofteledet (vigtigste flexor)

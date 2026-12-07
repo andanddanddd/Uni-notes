@@ -17,7 +17,7 @@
 <!--SR:!2026-12-05,3,250-->
 #### Insertion
 - Hvor har m. peroneus longus insertion?:: Basis af os metatarsales I og [[Os cuneiforme mediale]]
-<!--SR:!2026-12-06,2,230-->
+<!--SR:!2026-12-10,3,230-->
 
 ### Funktion
 - Hvilke bevægelser udfører m. peroneus longus?:: Eversion og plantarflektion

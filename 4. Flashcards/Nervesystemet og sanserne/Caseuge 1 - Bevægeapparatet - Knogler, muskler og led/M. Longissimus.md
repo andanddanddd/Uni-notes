@@ -16,7 +16,7 @@
 - Hvor udspringer m. longissimus?
 #### Insertion
 - Hvor har m. longissimus insertion?:: [[Tværtappe]]ne i lænde og brystregionen og [[Torntappe]]n i cervicalregionen
-<!--SR:!2026-12-05,3,250-->
+<!--SR:!2026-12-16,9,250-->
 
 ### Funktion
 - Hvilke bevægelser udfører m. longissimus?

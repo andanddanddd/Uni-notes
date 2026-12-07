@@ -5,30 +5,30 @@
 - Hvad hedder ribbenene på latin?:: Costae
 <!--SR:!2026-12-10,16,290-->
 - Hvad kaldes et ribben på latin?:: Os costales
-<!--SR:!2026-12-05,4,270-->
+<!--SR:!2026-12-22,16,290-->
 - Hvor mange ribben har vi?:: 12 par
-<!--SR:!2026-12-06,4,270-->
+<!--SR:!2026-12-21,14,290-->
 - Hvad er ribbenenes funktion?
 ?
 - Beskyttelse
 - Muliggøre undertrykket nødvendigt for vejtræknin
-<!--SR:!2026-12-06,4,270-->
+<!--SR:!2026-12-22,16,290-->
 
 #### Placering og orientering
 - Hvilken del af ribbenen har et ledhoved?:: Den dorsale del
 <!--SR:!2026-12-11,14,290-->
 - Hvilken højde ligger det forste del af ribbenen i forhold til det bagerste?:: Ribenenes bagflade er superior for deres forflade
-<!--SR:!2026-12-05,3,250-->
+<!--SR:!2026-12-17,10,270-->
 
 #### Form og størrelse
 - Hvilket ribben er mest krumt?:: Costa I (aftager nedad)
-<!--SR:!2026-12-05,4,270-->
+<!--SR:!2026-12-21,16,290-->
 - Hvilke ribben ligner hinadne og hvilke gør ikke?:: Costa II-X er de "normale", Costa I,XI og XII er "unormale"
-<!--SR:!2026-12-05,4,270-->
+<!--SR:!2026-12-22,16,290-->
 - Hvilke 3 dele består et ribben overodnet af?:: Hoved, hals og skaft
-<!--SR:!2026-12-06,4,270-->
+<!--SR:!2026-12-22,16,290-->
 - Hvor findes ribbenhovedet?:: Ved ledet med [[Ryghvirvler]]ne
-<!--SR:!2026-12-06,4,270-->
+<!--SR:!2026-12-22,16,290-->
 - Hvor er halsen på ribbenen?:: Efter hovedet, dvs tæt ved ryghvirveler
 <!--SR:!2026-12-16,14,290-->
 - Hvad hedder strukturen der danner grænse mellem hals og skaft af et ribben?:: Tuberculum costae

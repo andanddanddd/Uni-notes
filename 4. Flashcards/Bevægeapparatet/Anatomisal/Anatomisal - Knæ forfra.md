@@ -5,7 +5,7 @@
 ![[Pasted image 20261111093203.png]]1?:: [[Femoris]]
 <!--SR:!2026-12-10,16,290-->
 ![[Pasted image 20261111093203.png]]6?:: [[Lig. patellae]]
-<!--SR:!2026-12-06,4,270-->
+<!--SR:!2026-12-22,16,290-->
 ![[Pasted image 20261111093203.png]]11?:: Lig. cruciatum anterius
 <!--SR:!2026-12-05,12,270-->
 ![[Pasted image 20261111093203.png]]2?:: Epicondylus lateralis
@@ -29,4 +29,4 @@
 ![[Pasted image 20261111093203.png]]5?:: Condylus lateralis tibiae
 <!--SR:!2026-12-17,15,290-->
 ![[Pasted image 20261111093203.png]]10?:: Condylus medialis femoris
-<!--SR:!2026-12-05,4,270-->
+<!--SR:!2026-12-19,12,270-->

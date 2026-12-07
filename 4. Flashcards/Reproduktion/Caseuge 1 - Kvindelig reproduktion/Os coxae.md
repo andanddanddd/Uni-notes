@@ -39,7 +39,7 @@
 ### Ossifikation og heeling
 - Type af ossifikation
 - Hvornår vokser de 3 dele af os coxae sammen?:: I slutningen af puberteten
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-23,16,290-->
 - Hvad hedder punktet hvor de 3 dele af os coxae vokser sammen?:: [[Acetabulum]]
 <!--SR:!2027-02-01,67,310-->
 ### Inspektion og palpation

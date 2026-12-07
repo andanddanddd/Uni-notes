@@ -4,7 +4,7 @@
 
 
 ![[Os sacrum 2|800]]A?:: Processus articularis sup.
-<!--SR:!2026-12-05,4,270-->
+<!--SR:!2026-12-21,14,290-->
 ![[Os sacrum 2|800]]B?:: Crista sacralis mediana
 <!--SR:!2026-12-07,4,270-->
 ![[Os sacrum 2|800]]C?:: Apex ossis sacri
@@ -14,9 +14,9 @@
 ![[Os sacrum 2|800]]E?:: Crista sacralis lateralis
 <!--SR:!2026-12-11,7,250-->
 ![[Os sacrum 2|800]]F?:: Foramen sacrale post.
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-21,14,290-->
 ![[Os sacrum 2|800]]G?:: Cornu sacrale
-<!--SR:!2026-12-06,8,250-->
+<!--SR:!2027-01-03,28,270-->
 ![[Os sacrum 2|800]]H?:: Hiatus sacralis
 <!--SR:!2026-12-09,16,290-->
 

@@ -1,10 +1,10 @@
 #flashcards/5/Bevægeapparatet 
 
 - Hvor kommer a. tibilais post fra?:: Endegren fra [[A. poplitea]]
-<!--SR:!2026-12-06,4,270-->
+<!--SR:!2026-12-23,16,290-->
 - Hvilken retinakel skal a. tibialis post igennem?:: Fleksorretinakelet (3. kulisse)
 <!--SR:!2026-12-07,3,250-->
 - Hvilken sidegren afgiver a. tibialis post.?:: [[A. peronea]]
-<!--SR:!2026-12-05,1,210-->
+<!--SR:!2026-12-09,2,210-->
 - Hvad hedder de 2 endegrene fra a. tibialis post?:: [[A. plantaris lateralis]] og [[A. plantaris medialis]]
 <!--SR:!2026-12-06,10,270-->

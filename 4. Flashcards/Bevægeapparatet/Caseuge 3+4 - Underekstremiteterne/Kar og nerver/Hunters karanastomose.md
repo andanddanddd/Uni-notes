@@ -8,4 +8,4 @@
 - [[A. circumflexa femoris medialis]]
 - [[A. circumflexa femoris lateralis]]
 - [[Aa. perforantes]] (den mest proximale)
-<!--SR:!2026-12-05,12,270-->
+<!--SR:!2027-01-19,44,290-->

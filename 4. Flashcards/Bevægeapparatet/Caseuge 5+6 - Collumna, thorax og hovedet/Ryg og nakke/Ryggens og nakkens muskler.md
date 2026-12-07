@@ -3,9 +3,9 @@
 - Hvad er særligt ved fedtet i ryggen?:: Der er meget brunt fedt
 <!--SR:!2026-12-19,16,290-->
 - Hvad hedder fascien der adskiller ryggens dybe og superficielle rygmuskler?:: [[Fascia thoracolumbalis]]
-<!--SR:!2026-12-05,4,270-->
+<!--SR:!2026-12-17,12,270-->
 - Hvad er særligt ved bevægesle af rygraden?:: Det er primært styret af at kontrolere tyngdekraften, dvs styret af excentriske bevægelser
-<!--SR:!2026-12-06,4,270-->
+<!--SR:!2026-12-22,16,290-->
 
 - Hvad hedder de 6 dybe rygmuskler?
 ?

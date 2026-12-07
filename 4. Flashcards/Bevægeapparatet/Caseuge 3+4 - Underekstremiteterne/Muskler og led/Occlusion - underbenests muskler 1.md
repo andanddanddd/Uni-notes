@@ -6,7 +6,7 @@
 ![[Underbenests muskler 1|600]]A?:: [[M. peroneus longus]]
 <!--SR:!2026-12-13,9,250-->
 ![[Underbenests muskler 1|600]]B?:: [[M. extensor digitorum longus]]
-<!--SR:!2026-12-06,10,270-->
+<!--SR:!2027-01-02,27,270-->
 ![[Underbenests muskler 1|600]]C?:: [[M. peroneus tertius]]
 <!--SR:!2026-12-12,15,290-->
 ![[Underbenests muskler 1|600]]D?:: [[M. gastrocnemius]]

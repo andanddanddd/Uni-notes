@@ -29,7 +29,7 @@
 ![[Hoftebenet 2|700]]M?:: Spina iliaca ant. inf.
 <!--SR:!2027-01-06,42,290-->
 ![[Hoftebenet 2|700]]N?:: Facies lunata
-<!--SR:!2026-12-07,21,250-->
+<!--SR:!2027-02-19,74,270-->
 ![[Hoftebenet 2|700]]O?:: Ramus sup. ossis pubis
 <!--SR:!2026-12-21,26,270-->
 ![[Hoftebenet 2|700]]P?:: Tuberculum pubicum

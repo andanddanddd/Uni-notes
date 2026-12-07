@@ -2,16 +2,16 @@
 
 
 - Hvad kaldes det øvre ankelled på latin?:: Art. talocruraris
-<!--SR:!2026-12-05,1,210-->
+<!--SR:!2026-12-08,1,190-->
 ### Ledtype
 - Hvilken ledtype er det øvre ankelled?:: Hængselsled (sammensat)
 <!--SR:!2026-12-12,16,290-->
 
 ### Ledflader
 - Hvad danner ledhoved i det øvre ankelled?:: Trocklea tali (se [[Talus]])
-<!--SR:!2026-12-07,10,270-->
+<!--SR:!2027-01-13,37,290-->
 - Hvad danner ledskål i det øvre ankelled?:: [[Fibula]] og [[Tibia]] (herunder de 2 malleuser + en central ledflade fra tibia)
-<!--SR:!2026-12-05,3,250-->
+<!--SR:!2026-12-18,12,270-->
 
 ### Ledets strukture
 - Hvilket falsk led er essensiont for stabiliteten af det øvre ankelled?:: [[Syndesmosis tibiofibularis]]
@@ -33,7 +33,7 @@
 - Hvilke bevægelser kan det øvre ankelled lave?:: Fleksion-ekstension (dorsalfelktion-plantarfleksion)
 <!--SR:!2026-12-10,16,290-->
 - Hvordan sikres at ddet øvre ankelled agere hængselsled?:: Føringskam (tibia) og føringsfure (talus)
-<!--SR:!2026-12-07,3,250-->
+<!--SR:!2026-12-19,12,270-->
 
 ### Klinik
 

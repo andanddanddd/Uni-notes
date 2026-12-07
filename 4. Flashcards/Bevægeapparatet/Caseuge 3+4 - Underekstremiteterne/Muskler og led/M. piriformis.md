@@ -8,7 +8,7 @@
 
 ### Form
 - Hvilken form har m. piriformis?:: Pæreformet
-<!--SR:!2026-12-06,4,270-->
+<!--SR:!2026-12-21,15,290-->
 
 ### Udspring
 - Hvor udspringer m. piriformis?:: Forfladen af [[Os sacrum]]
@@ -20,7 +20,7 @@
 
 ### Funktion
 - Hvilke bevægelser udfører m. piriformis?:: Udadrotation
-<!--SR:!2026-12-06,3,250-->
+<!--SR:!2026-12-18,12,270-->
 
 ### Innerversion og reflekser
 - Hvilken nerve innervere m. piriformis?

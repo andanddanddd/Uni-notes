@@ -8,7 +8,7 @@
 ![[Fodens knogler 1|600]]B?:: [[Os cuneiforme intermedium]]
 <!--SR:!2026-12-09,12,270-->
 ![[Fodens knogler 1|600]]C?:: [[Os cuneiforme mediale]]
-<!--SR:!2026-12-06,13,250-->
+<!--SR:!2027-01-22,47,270-->
 ![[Fodens knogler 1|600]]D?:: Calcaneus
 <!--SR:!2026-12-13,24,250-->
 ![[Fodens knogler 1|600]]E?:: Talus

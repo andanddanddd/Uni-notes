@@ -22,7 +22,7 @@
 - Hvor har mm. interossei palmaries insertion?:: Væk fra finger 3 (dvs siden mod finger 3)
 <!--SR:!2026-12-05,3,250-->
 - Hvor har mm. interossei dorsalis insertion?:: hen mod finger 3 (dvs siden væk fra finger 3)
-<!--SR:!2026-12-06,12,270-->
+<!--SR:!2027-01-23,47,290-->
 
 ### Funktion
 - Hvilke bevægelser udfører mm. interossei palmaries?:: Samle de ulnare fingre (samt precisionsgreb)

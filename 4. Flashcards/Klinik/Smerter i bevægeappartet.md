@@ -3,13 +3,13 @@
 - Hvad kaldes smerter der udgår fra muskler?:: Myalgier
 <!--SR:!2027-01-11,44,290-->
 - Hvad kaldes smerter der udgår fra led?:: Atralgier
-<!--SR:!2026-12-07,7,250-->
+<!--SR:!2026-12-31,24,270-->
 - Hvad kaldes smerter der udgår fra [[Periost]]?:: Frakture
 <!--SR:!2026-12-08,15,290-->
 
 - Hvordan beskriver patienter typisk smerter der kommer fra knogler?:: Borende
 <!--SR:!2027-01-23,60,310-->
 - Hvordan beskriver patienter typisk smerter fra frakture?:: Skarpe og jagende
-<!--SR:!2026-12-05,4,270-->
+<!--SR:!2026-12-23,16,290-->
 - Hvordan beskriver patienter typisk smerter fra muskler?:: Dybe og diffuse
 <!--SR:!2026-12-06,3,250-->

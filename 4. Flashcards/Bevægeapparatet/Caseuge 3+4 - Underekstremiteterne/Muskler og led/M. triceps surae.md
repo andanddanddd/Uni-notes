@@ -4,7 +4,7 @@
 ### Lokation
 - Hvor er m. triceps surae overordnet?
 - Hvor dybt ligger m. triceps surae?:: Superficielt
-<!--SR:!2026-12-06,4,270-->
+<!--SR:!2026-12-21,15,290-->
 
 ### Form
 - Hvilken form har m. triceps surae?

@@ -21,7 +21,7 @@
 
 ### Funktion
 - Hvilke bevægelser udfører m. opponens pollicis?:: Opposition af tommelfingeren (rotation + adduction agtigt)
-<!--SR:!2026-12-06,4,270-->
+<!--SR:!2026-12-22,16,290-->
 
 ### Innerversion og reflekser'
 - Hvilken nerve innervere m. opponens pollicis?:: [[N. medianus]]

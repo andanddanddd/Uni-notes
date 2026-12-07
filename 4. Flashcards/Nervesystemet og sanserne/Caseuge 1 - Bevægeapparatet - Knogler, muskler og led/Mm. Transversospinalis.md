@@ -9,7 +9,7 @@
 - [[M. Rotatores]]
 ### Lokation
 - Hvilken muskelgruppe tilhøre mm. transversospinalis?:: De dybe rygmuskler
-<!--SR:!2026-12-06,4,270-->
+<!--SR:!2026-12-21,15,290-->
 - Hvor dybt ligger mm. transversospinalis?:: Dybt
 <!--SR:!2026-12-07,4,270-->
 
@@ -18,10 +18,10 @@
 
 ### Forløb
 - Hvordan er det overordnede forløb (inkl udspring og insersion) af mm. transversospinalis og hvad er forskellen på de 3 dele?:: De går fra [[Tværtappe]] til overliggene [[Torntappe]], de forsskellige dele går forskellige længder op før de hæfter
-<!--SR:!2026-12-06,4,270-->
+<!--SR:!2026-12-21,14,290-->
 #### Udspring
 - Hvor udspringer mm. transversospinalis?:: [[Tværtappe]]
-<!--SR:!2026-12-06,4,270-->
+<!--SR:!2026-12-22,16,290-->
 #### Insertion
 - Hvor har mm. transversospinalis insertion?:: [[Torntappe]]
 <!--SR:!2026-12-09,16,290-->

@@ -18,4 +18,4 @@
 ![[Diagfragma 3|700]]G?:: Lig. arcuatum lat/med
 <!--SR:!2026-12-08,4,270-->
 ![[Diagfragma 3|700]]H?:: lig arcuatum medianum
-<!--SR:!2026-12-07,3,250-->
+<!--SR:!2026-12-18,11,270-->

@@ -8,7 +8,7 @@
 - Hvad hedder delen af maxilla der danner led med [[Os zygomaticum]]?:: Processus zygomaticus
 <!--SR:!2026-12-18,16,290-->
 - Hvad kaldes delen af maxilla der danner en del af [[Øjenhulen]]?:: Proccesus frontalis
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-21,14,290-->
 - Hvad kaldes delen af maxilla der danner dele af den hårde gane?:: Processus palatinus
 <!--SR:!2026-12-20,16,290-->
 - Hvad kaldes delen af maxilla hvor de øverte tænder er hæftede?:: Processus alveolaris
@@ -35,7 +35,7 @@
 ### Knogletype
 - Hvilken knogletype er maxilla?
 - Er maxilla parret eller uparret?:: Parret
-<!--SR:!2026-12-05,4,270-->
+<!--SR:!2026-12-23,16,290-->
 ### Ossifikation og heeling
 - Type af ossifikation
 - Ossifikationstidpunkt

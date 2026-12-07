@@ -2,7 +2,7 @@
 
 ### Ledtype
 - Hvilken ledtype er DIP?:: [[Hængselsled]]
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-23,16,290-->
 
 ### Ledflader
 - Hvilke 2 ledflader består DIP af?:: Caput af [[Phalinx media]] (ledhoved) og basis af [[Phalanx distalis]]

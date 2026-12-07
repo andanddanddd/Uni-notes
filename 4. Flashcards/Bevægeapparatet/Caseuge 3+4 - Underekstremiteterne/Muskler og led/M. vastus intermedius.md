@@ -5,7 +5,7 @@
 - Hvor er m. vastus intermedius overordnet?:: Låret foretse loge
 <!--SR:!2026-12-13,16,290-->
 - Hvor dybt ligger m. vastus intermedius?:: Meget dybt
-<!--SR:!2026-12-05,16,290-->
+<!--SR:!2027-02-11,67,310-->
 
 ### Form
 - Hvilken form har m. vastus intermedius?

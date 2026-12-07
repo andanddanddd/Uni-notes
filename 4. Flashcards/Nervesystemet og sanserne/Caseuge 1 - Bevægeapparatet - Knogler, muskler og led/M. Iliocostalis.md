@@ -10,7 +10,7 @@
 - Hvilken muskelgruppe tilhøre m. iliocostalis?:: [[M. Erektor spinae]] (de dybe rygmuskler)
 <!--SR:!2026-12-09,16,290-->
 - Hvor dybt ligger m. iliocostalis?:: Superficielt af de dybe rygmuskler
-<!--SR:!2026-12-06,4,270-->
+<!--SR:!2026-12-21,14,290-->
 - Hvor er m. iliocostalis i forhold til de andre dele af m. erektor spinae?:: Lateralt
 <!--SR:!2026-12-09,15,290-->
 
@@ -26,7 +26,7 @@
 - [[Tværtappe]]ne i cervikalregionen
 - Ribbenene
 -
-<!--SR:!2026-12-05,2,230--> 
+<!--SR:!2026-12-14,7,250--> 
 
 ### Funktion
 - Hvilke bevægelser udfører m. iliocostalis?

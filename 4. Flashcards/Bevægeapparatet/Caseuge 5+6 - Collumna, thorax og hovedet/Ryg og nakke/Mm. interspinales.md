@@ -3,7 +3,7 @@
 
 ### Lokation
 - Hvilken muskelgruppe tilhøre mm. interspinales?:: Dybe rygmuskler
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-23,16,290-->
 - Hvor dybt ligger mm. interspinales?:: Dybt
 <!--SR:!2026-12-20,16,290-->
 
@@ -15,7 +15,7 @@
 <!--SR:!2026-12-14,16,290-->
 #### Udspring
 - Hvor udspringer mm. interspinales?:: [[Torntappe]]
-<!--SR:!2026-12-05,4,270-->
+<!--SR:!2026-12-22,15,290-->
 #### Insertion
 - Hvor har mm. interspinales insertion?:: [[Torntappe]]
 <!--SR:!2026-12-12,16,290-->

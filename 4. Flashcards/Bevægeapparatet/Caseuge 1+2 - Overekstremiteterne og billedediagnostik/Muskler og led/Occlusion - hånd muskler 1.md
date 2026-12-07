@@ -24,4 +24,4 @@
 ![[Hånd muskler 1|800]]J?:: [[M. opponens pollicis]]
 <!--SR:!2027-01-25,61,310-->
 ![[Hånd muskler 1|800]]K?:: [[Retinaculum flexorum]]
-<!--SR:!2026-12-07,11,270-->
+<!--SR:!2027-01-17,41,290-->

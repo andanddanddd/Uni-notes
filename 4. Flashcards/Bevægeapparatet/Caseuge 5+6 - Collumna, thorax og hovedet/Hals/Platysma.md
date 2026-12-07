@@ -5,7 +5,7 @@
 - Hvilken muskelgruppe tilhøre platysma?:: Overfladiske halsmuskler
 <!--SR:!2026-12-05,12,270-->
 - Hvor dybt ligger platysma?:: Superficielt (hudmuskel)
-<!--SR:!2026-12-06,4,270-->
+<!--SR:!2026-12-21,15,290-->
 
 ### Form
 - Hvilken form har platysma?:: Tynd flad

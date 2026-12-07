@@ -16,11 +16,11 @@
 <!--SR:!2026-12-08,4,210-->
 #### Insertion
 - Hvor har m. plantaris insertion?:: Meget variererende men på hælen et sted
-<!--SR:!2026-12-06,12,270-->
+<!--SR:!2027-01-22,46,290-->
 
 ### Funktion
 - Hvilke bevægelser udfører m. plantaris?:: Plantarflektion og inversion af foden samt flektion af knæet
-<!--SR:!2026-12-06,3,250-->
+<!--SR:!2026-12-18,11,270-->
 
 ### Innerversion og reflekser
 - Hvilken nerve innervere m. plantaris?

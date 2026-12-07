@@ -5,10 +5,10 @@
 
 
 ![[Benets arterier 1]]A?:: [[A. profunda femoris]]
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-23,16,290-->
 ![[Benets arterier 1]]B?:: [[Aa. perforantes]]
 <!--SR:!2026-12-07,4,270-->
 ![[Benets arterier 1]]C?:: [[A. femoralis]]
 <!--SR:!2026-12-06,4,270-->
 ![[Benets arterier 1]]D?:: [[A. tibialis anterior]]
-<!--SR:!2026-12-06,3,250-->
+<!--SR:!2026-12-15,8,250-->

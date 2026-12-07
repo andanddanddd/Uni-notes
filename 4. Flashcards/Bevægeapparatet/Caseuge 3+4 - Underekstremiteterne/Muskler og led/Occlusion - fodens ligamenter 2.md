@@ -10,7 +10,7 @@
 ![[Fodens ligamenter 2|600]]C?:: [[Tendo calcaneus]]
 <!--SR:!2027-01-14,44,290-->
 ![[Fodens ligamenter 2|600]]D?:: [[Lig. tibiofibulare posterius]]
-<!--SR:!2026-12-05,16,290-->
+<!--SR:!2027-02-10,66,310-->
 ![[Fodens ligamenter 2|600]]E?:: [[Lig. talofibulare posterius]]
 <!--SR:!2026-12-06,4,270-->
 ![[Fodens ligamenter 2|600]]F?:: [[Lig. cancaneofibulare]]

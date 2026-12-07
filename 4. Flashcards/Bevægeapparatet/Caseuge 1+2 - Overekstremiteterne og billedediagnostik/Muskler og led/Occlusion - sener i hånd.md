@@ -17,7 +17,7 @@
 ![[Sener i hånd|650]]G?:: [[M. extensor carpi radialis brevis]]
 <!--SR:!2026-12-15,12,270-->
 ![[Sener i hånd|650]]H?:: [[M. extensor carpi radialis longus]]
-<!--SR:!2026-12-06,12,230-->
+<!--SR:!2027-01-15,40,250-->
 ![[Sener i hånd|650]]I?:: [[Retinaculum extensorum]]
 <!--SR:!2027-01-23,58,310-->
 ![[Sener i hånd|650]]J?:: [[M. extensor pollici longus]]

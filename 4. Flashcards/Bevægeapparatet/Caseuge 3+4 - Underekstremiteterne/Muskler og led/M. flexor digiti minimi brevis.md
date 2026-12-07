@@ -3,7 +3,7 @@
 
 ### Lokation
 - Hvor er m. flexor digiti minimi brevis overordnet?:: Lilletåens muskelgruppe
-<!--SR:!2026-12-05,4,270-->
+<!--SR:!2026-12-21,15,290-->
 - Hvor dybt ligger m. flexor digiti minimi brevis?::
 <!--SR:!2026-12-17,16,290-->
 
@@ -16,7 +16,7 @@
 <!--SR:!2026-12-20,17,250-->
 #### Insertion
 - Hvor har m.  flexor digiti minimi brevis insertion?:: Basis af phalanx proxiamle V
-<!--SR:!2026-12-05,4,270-->
+<!--SR:!2026-12-22,16,290-->
 
 ### Funktion
 - Hvilke bevægelser udfører m.  flexor digiti minimi brevis?

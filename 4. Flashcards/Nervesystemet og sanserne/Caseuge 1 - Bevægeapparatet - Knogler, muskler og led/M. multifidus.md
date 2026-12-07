@@ -5,7 +5,7 @@
 <!--SR:!2027-01-02,29,270-->
 ### Lokation
 - Hvilken muskelgruppe tilhøre m. multifidus?:: [[Mm. Transversospinalis]] (dybe rygmuskler)
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-23,16,290-->
 - Hvor dybt ligger m. multifidus?:: Dybt
 <!--SR:!2026-12-08,11,270-->
 
@@ -14,7 +14,7 @@
 
 ### Forløb
 - Hvormange hvirvler spinger m. multifidus over før den hæfter?:: 2-3
-<!--SR:!2026-12-06,3,250-->
+<!--SR:!2026-12-15,9,250-->
 #### Udspring
 - Hvor udspringer m. multifidus?
 ?
@@ -23,7 +23,7 @@
 - [[Tværtappe]]
 #### Insertion
 - Hvor har m. multifidus insertion?:: [[Torntappe]]
-<!--SR:!2026-12-06,11,270-->
+<!--SR:!2027-01-17,41,290-->
 
 ### Funktion
 - Hvilke bevægelser udfører m. multifidus?

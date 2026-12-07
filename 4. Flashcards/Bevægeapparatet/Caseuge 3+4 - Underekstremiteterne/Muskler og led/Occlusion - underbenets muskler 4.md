@@ -12,6 +12,6 @@
 ![[Underbenets muskler 4]]D?:: [[M. popliteus]]
 <!--SR:!2026-12-19,16,290-->
 ![[Underbenets muskler 4]]E?:: [[Lig. popliteofibulare]]
-<!--SR:!2026-12-05,12,270-->
+<!--SR:!2026-12-12,6,250-->
 ![[Underbenets muskler 4]]F?:: [[M. peroneus brevis]]
 <!--SR:!2026-12-11,9,250-->

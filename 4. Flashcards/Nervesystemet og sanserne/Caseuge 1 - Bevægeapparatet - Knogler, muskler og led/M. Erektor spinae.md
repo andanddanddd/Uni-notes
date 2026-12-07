@@ -38,7 +38,7 @@
 - Hvilke bevægelser udfører m. erektor spinae?:: Ekstension af ryggen
 <!--SR:!2026-12-10,16,290-->
 - Hvad gør m. erektor spinae?:: Holder os oprejst
-<!--SR:!2026-12-07,14,290-->
+<!--SR:!2027-02-02,57,310-->
 
 ### Innerversion og reflekser
 - Hvilken nerve innervere m. erektor spinae?

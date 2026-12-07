@@ -3,4 +3,4 @@
 - Hvilken knogle sidder facies patellaris på?:: [[Femoris]]
 <!--SR:!2026-12-07,4,270-->
 - Beskriv facies patellaris' form?:: Fure i midten med knuder (facetter) på begge sider
-<!--SR:!2026-12-06,4,270-->
+<!--SR:!2026-12-22,15,290-->

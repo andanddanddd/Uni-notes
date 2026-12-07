@@ -3,11 +3,11 @@
 
 ### Generalt
 - Hvad hedder os lacrimale på dansk?:: Tårebenet
-<!--SR:!2026-12-05,3,250-->
+<!--SR:!2026-12-16,10,270-->
 
 #### Placering og orientering
 - Hvor er os lacrimale?:: [[Øjenhulen]]s medialvæg
-<!--SR:!2026-12-06,4,270-->
+<!--SR:!2026-12-22,16,290-->
 #### Form og størrelse
 
 ### Relationer
@@ -18,7 +18,7 @@
 ### Knogletype
 - Hvilken knogletype er os lacrimale?
 - Er os lacrimale parret eller uparret?:: Parret
-<!--SR:!2026-12-06,4,270-->
+<!--SR:!2026-12-22,16,290-->
 ### Ossifikation og heeling
 - Type af ossifikation
 - Ossifikationstidpunkt

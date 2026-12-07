@@ -7,10 +7,10 @@
 
 #### Placering og orientering
 - Hvilken struktur danner os palatinum?:: Bagerte del af den hårde gane (se [[Ganen]]), (og næsehulens laterale væg)
-<!--SR:!2026-12-06,4,270-->
+<!--SR:!2026-12-23,16,290-->
 #### Form og størrelse
 - Hvad hedder delen af os palatinum der danner den hårde gane?:: Lamina horizontalis
-<!--SR:!2026-12-05,4,270-->
+<!--SR:!2026-12-21,16,290-->
 - Hvad hedder delen af os palatinum der danner bagsiden af næsehulen?:: Lamina perpendicularis
 <!--SR:!2026-12-14,12,270-->
 

@@ -8,7 +8,7 @@
 
 ### Form
 - Hvilken form har m. adductor magnus?:: Tyk trekant
-<!--SR:!2026-12-06,4,270-->
+<!--SR:!2026-12-22,16,290-->
 
 ### Forløb
 #### Udspring
@@ -16,11 +16,11 @@
 <!--SR:!2026-12-22,19,250-->
 #### Insertion
 - Hvor har m. adductor magnus insertion?:: Mediale længe af linea aspara og tuberculum adductorum (se [[Femoris]])
-<!--SR:!2026-12-06,13,230-->
+<!--SR:!2027-01-18,43,250-->
 
 ### Funktion
 - Hvilke bevægelser udfører m. adductor magnus?:: Adduction og ekstension af hoften
-<!--SR:!2026-12-06,11,270-->
+<!--SR:!2027-01-16,41,290-->
 
 ### Innerversion og reflekser
 - Hvilken nerve innervere m. adductor magnus?

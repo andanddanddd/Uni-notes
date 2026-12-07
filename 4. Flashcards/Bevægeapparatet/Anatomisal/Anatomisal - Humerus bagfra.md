@@ -5,7 +5,7 @@
 ![[Pasted image 20261111103321.png]]1?:: Epicondylus lateralis
 <!--SR:!2026-12-07,10,270-->
 ![[Pasted image 20261111103321.png]]2?:: Lig?:: anulare radii
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-21,14,290-->
 ![[Pasted image 20261111103321.png]]3?:: Membrana interossea
 <!--SR:!2026-12-16,14,290-->
 ![[Pasted image 20261111103321.png]]4?:: Radius
@@ -13,12 +13,12 @@
 ![[Pasted image 20261111103321.png]]5?:: Humerus
 <!--SR:!2027-01-16,46,290-->
 ![[Pasted image 20261111103321.png]]6?:: Fossa olecrani
-<!--SR:!2026-12-05,8,250-->
+<!--SR:!2026-12-28,21,250-->
 ![[Pasted image 20261111103321.png]]7?:: Epicondylus medialis
 <!--SR:!2026-12-12,16,290-->
 ![[Pasted image 20261111103321.png]]8?:: Capsula articularis
 <!--SR:!2026-12-06,11,270-->
 ![[Pasted image 20261111103321.png]]9?:: Olecranon
-<!--SR:!2026-12-06,3,250-->
+<!--SR:!2026-12-18,12,270-->
 ![[Pasted image 20261111103321.png]]10?:: Ulna
-<!--SR:!2026-12-07,14,290-->
+<!--SR:!2027-02-03,58,310-->

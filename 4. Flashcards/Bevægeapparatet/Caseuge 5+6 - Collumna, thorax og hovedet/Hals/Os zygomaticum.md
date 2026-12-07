@@ -6,9 +6,9 @@
 #### Placering og orientering
 #### Form og størrelse
 - Hvad kaldes delen af os zygomaticum der danner en del af [[Øjenhulen]]?:: Processus fromtalis
-<!--SR:!2026-12-06,4,270-->
+<!--SR:!2026-12-21,15,290-->
 - Hvad kaldes delen af os zygomaticum der danner kindbuen?:: Processys temporalis
-<!--SR:!2026-12-05,3,250-->
+<!--SR:!2026-12-16,10,270-->
 
 ### Relationer
 #### Led
@@ -17,9 +17,9 @@
 #### Kar- og nerveforsyning
 ### Knogletype
 - Hvilken knogletype er os zygomaticum?:: Uregelmæssig knogle
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-23,16,290-->
 - Er os zygomaticum parret eller uparret?:: Parret
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-23,16,290-->
 ### Ossifikation og heeling
 - Type af ossifikation
 - Ossifikationstidpunkt

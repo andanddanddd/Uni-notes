@@ -5,7 +5,7 @@
 - Hvor er m. extensor digitorum brevis overordnet?:: Fodryggen
 <!--SR:!2027-01-27,56,310-->
 - Hvor dybt ligger m. extensor digitorum brevis?:: Dybt (hviler direkte på knoglerne)
-<!--SR:!2026-12-06,10,270-->
+<!--SR:!2027-01-02,26,270-->
 
 ### Form
 - Hvilken form har m. extensor digitorum brevis?
@@ -15,7 +15,7 @@
 <!--SR:!2027-02-08,67,310-->
 #### Udspring
 - Hvor udspringer m. extensor digitorum brevis?:: Lateralt på [[Calcaneus]] dorsalflade
-<!--SR:!2026-12-06,3,250-->
+<!--SR:!2026-12-14,7,250-->
 #### Insertion
 - Hvor har m. extensor digitorum brevis insertion?:: De 4 mediale tær (phanlanx mediale på 3/4 og phalanx proximale på storetåen)
 <!--SR:!2027-01-03,31,270-->
@@ -26,7 +26,7 @@
 
 ### Innerversion og reflekser
 - Hvilken nerve innervere m. extensor digitorum brevis?:: [[N. fibularis]] (profundus)
-<!--SR:!2026-12-05,1,210-->
+<!--SR:!2026-12-08,2,210-->
 Myotomer (hvilket niveu af rygmarven innervere musklen, ikke det præcise men mere den reneralle altså C,T,L,S)
 Reflekser
 ### Klinik

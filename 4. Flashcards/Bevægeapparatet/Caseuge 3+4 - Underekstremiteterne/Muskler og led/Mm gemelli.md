@@ -4,7 +4,7 @@
 ### Lokation
 - Hvor er m. obturatus externus overordnet?
 - Hvor dybt ligger m. obturatus externus?:: Dybt
-<!--SR:!2026-12-06,4,270-->
+<!--SR:!2026-12-23,16,290-->
 
 ### Form
 - Hvilken form har m. obturatus externus?
@@ -15,7 +15,7 @@
 
 ### Insertion
 - Hvor har m. obturatus externus insertion?:: Medialsiden af trochanter major (se [[Femoris]])
-<!--SR:!2026-12-06,12,230-->
+<!--SR:!2027-01-14,39,250-->
 
 ### Funktion
 - Hvilke bevægelser udfører m. obturatus externus?

@@ -4,7 +4,7 @@
 ### Lokation
 - Hvor er m. quadratus femoris overordnet?
 - Hvor dybt ligger m. quadratus femoris?:: Dybt
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-23,16,290-->
 
 ### Form
 - Hvilken form har m. quadratus femoris?:: Tyk firkantet
@@ -12,7 +12,7 @@
 
 ### Udspring
 - Hvor udspringer m. quadratus femoris?:: Lateralkanten af tuber ischiadicum (se [[Os ischii]])
-<!--SR:!2026-12-06,3,170-->
+<!--SR:!2026-12-14,7,190-->
 
 ### Insertion
 - Hvor har m. quadratus femoris insertion?:: Crista intertrochanterica (se [[Femoris]])

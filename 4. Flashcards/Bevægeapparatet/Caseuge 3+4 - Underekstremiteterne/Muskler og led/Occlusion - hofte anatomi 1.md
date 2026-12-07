@@ -20,5 +20,5 @@
 ![[Hofte anatomi 1|700]]H?:: [[Lig. sacrotuberale]]
 <!--SR:!2026-12-06,4,270-->
 ![[Hofte anatomi 1|700]]I?:: [[M. gluteus maximus]]
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-22,15,290-->
 

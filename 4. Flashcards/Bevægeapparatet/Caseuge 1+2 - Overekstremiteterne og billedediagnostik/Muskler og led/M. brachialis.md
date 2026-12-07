@@ -16,7 +16,7 @@
 
 ### Insertion
 - Hvor har m. brachialis insertion?:: Tuberositas ulnae på processus coronoideus (se [[Ulna]])
-<!--SR:!2026-12-05,16,210-->
+<!--SR:!2027-01-08,33,210-->
 
 ### Funktion
 - Hvilken funktion har m. brachialis?:: Stabilisering af albueledet

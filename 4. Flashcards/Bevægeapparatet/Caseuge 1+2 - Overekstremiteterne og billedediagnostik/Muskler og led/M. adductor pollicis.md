@@ -8,7 +8,7 @@
 
 ### Form
 - Hvilken form har m. adductor pollicis?:: Vifteformet
-<!--SR:!2026-12-06,12,270-->
+<!--SR:!2027-01-21,46,290-->
 
 ### Udspring
 - Hvor udspringer caput transversum af m. adductor pollicis?:: Palmare del af os metacarpale III

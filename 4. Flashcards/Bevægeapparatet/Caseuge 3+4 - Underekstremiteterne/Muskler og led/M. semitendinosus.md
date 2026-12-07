@@ -10,13 +10,13 @@
 
 ### Forløb
 - Hvad kendetegner m. semitendinosus forløb ved knæet?:: Det løber medialt om knæet
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-22,15,290-->
 #### Udspring
 - Hvor udspringer m. semitendinosus?:: Tuber ischiadicum (se [[Os ischii]])
 <!--SR:!2027-01-16,43,290-->
 #### Insertion
 - Hvor har m. semitendinosus insertion?:: Pes anserinus (distalt for [[M. gracilis]]) (se [[Tibia]])
-<!--SR:!2026-12-05,3,250-->
+<!--SR:!2026-12-08,2,230-->
 
 ### Funktion
 - Hvilke bevægelser udfører m. semitendinosus??

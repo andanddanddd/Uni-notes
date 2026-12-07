@@ -11,13 +11,13 @@
 ![[Pasted image 20261112112219.png]]4?:: Caput femoris
 <!--SR:!2026-12-17,15,290-->
 ![[Pasted image 20261112112219.png]]5?:: Trochanter major
-<!--SR:!2026-12-06,4,270-->
+<!--SR:!2026-12-21,15,290-->
 ![[Pasted image 20261112112219.png]]6?:: Tuber ischiadicum
 <!--SR:!2026-12-19,26,270-->
 ![[Pasted image 20261112112219.png]]7?:: Corpus femoris
 <!--SR:!2026-12-12,16,290-->
 ![[Pasted image 20261112112219.png]]8?:: Os saccrum
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-23,16,290-->
 ![[Pasted image 20261112112219.png]]9?:: Os coccygis
 <!--SR:!2026-12-18,14,290-->
 ![[Pasted image 20261112112219.png]]10?:: Linea arcuata

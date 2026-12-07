@@ -20,7 +20,7 @@
 - Proximale dele af [[Fibula]]
 #### Insertion
 - Hvor har m. extensor digitorum longus insertion?:: "Ekstensoraponeurose" på de 4 laterale tær
-<!--SR:!2026-12-06,12,270-->
+<!--SR:!2027-01-07,32,270-->
 
 ### Funktion
 - Hvilke bevægelser udfører m. extensor digitorum longus?
@@ -28,7 +28,7 @@
 - Ekstension af de 4 laterale tær
 - Dorsiflektion
 - Evasion
-<!--SR:!2026-12-06,3,250-->
+<!--SR:!2026-12-18,11,270-->
 
 ### Innerversion og reflekser
 - Hvilken nerve innervere m. extensor digitorum longus?

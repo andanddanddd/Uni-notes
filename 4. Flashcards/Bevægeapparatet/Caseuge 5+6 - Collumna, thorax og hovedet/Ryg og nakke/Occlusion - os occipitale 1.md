@@ -4,7 +4,7 @@
 
 
 ![[Os Occiitale 1|750]]A?:: pars bassilaris
-<!--SR:!2026-12-05,1,230-->
+<!--SR:!2026-12-08,3,250-->
 ![[Os Occiitale 1|750]]B?:: Pars lateralis
 <!--SR:!2026-12-08,4,270-->
 ![[Os Occiitale 1|750]]C?:: Condylus occipitalis
@@ -14,8 +14,8 @@
 ![[Os Occiitale 1|750]]E?:: Squama occipitales
 <!--SR:!2026-12-08,4,270-->
 ![[Os Occiitale 1|750]]F?:: Crista occipitales externa
-<!--SR:!2026-12-05,1,230-->
+<!--SR:!2026-12-09,2,230-->
 ![[Os Occiitale 1|750]]G?:: LInea nuchalis sup.
-<!--SR:!2026-12-05,1,230-->
+<!--SR:!2026-12-09,3,250-->
 ![[Os Occiitale 1|750]]H?:: Protuberna occipitalis ext.
 <!--SR:!2026-12-08,4,270-->

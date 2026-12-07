@@ -22,13 +22,13 @@
 - Hvor har m. transversus abdominalis insertion?:: Aponeurose
 <!--SR:!2026-12-06,3,250-->
 - Hvad kaldes linjen der afgrænser kødede fibre i m. transversus abdominalis?:: linea semilunaris
-<!--SR:!2026-12-07,3,230-->
+<!--SR:!2026-12-16,9,250-->
 
 ### Funktion
 - Hvilke bevægelser udfører m. transversus abdominalis?:: Exspiration
 <!--SR:!2026-12-17,16,290-->
 - Hvorfor har m. transversus abdominalis stor betydning for stabiliteten af collumna?:: Den påvriker inrtaabdominalt tryk
-<!--SR:!2026-12-06,4,270-->
+<!--SR:!2026-12-21,15,290-->
 
 ### Innerversion og reflekser
 - Hvilken nerve innervere m. transversus abdominalis?

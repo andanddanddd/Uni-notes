@@ -9,4 +9,4 @@
 ![[Underarm bagved 1]]C?:: [[M. extensor digiti minimi]]
 <!--SR:!2027-01-13,41,250-->
 ![[Underarm bagved 1]]D?:: [[M. extensor digitorum]]
-<!--SR:!2026-12-06,10,270-->
+<!--SR:!2027-01-12,37,290-->

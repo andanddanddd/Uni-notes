@@ -6,16 +6,16 @@
 ![[Ribben 1|800]]A?:: Corpus costae
 <!--SR:!2026-12-08,11,270-->
 ![[Ribben 1|800]]B?:: Fascies articularis
-<!--SR:!2026-12-06,4,270-->
+<!--SR:!2026-12-23,16,290-->
 ![[Ribben 1|800]]C?:: Angulus costae
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-23,16,290-->
 ![[Ribben 1|800]]D?:: Caput costae
 <!--SR:!2026-12-07,4,270-->
 ![[Ribben 1|800]]E?:: Collum costae
 <!--SR:!2026-12-15,12,270-->
 ![[Ribben 1|800]]F?:: Tuberculum costae
-<!--SR:!2026-12-06,4,270-->
+<!--SR:!2026-12-22,16,290-->
 ![[Ribben 1|800]]G?:: Fascies articularis
-<!--SR:!2026-12-05,3,250-->
+<!--SR:!2026-12-17,11,270-->
 ![[Ribben 1|800]]H?:: Sulcus costae
 <!--SR:!2026-12-12,9,250-->

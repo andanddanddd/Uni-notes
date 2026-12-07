@@ -14,17 +14,17 @@
 
 ### Forløb
 - Hvilken retning går fibrenen i m. obliquus ext abdominalis?:: Nedad fremad (skråt)
-<!--SR:!2026-12-05,3,250-->
+<!--SR:!2026-12-17,12,270-->
 #### Udspring
 - Hvor udspringer m. obliquus ext. abdominalis?:: 8 nederste ribben
 <!--SR:!2026-12-16,12,270-->
 #### Insertion
 - Hvor har m. obliquus ext. abdominalis insertion?:: Aponeurosis m. obliquus externi
-<!--SR:!2026-12-05,3,250-->
+<!--SR:!2026-12-17,12,270-->
 	- Hvilken del af aponeurosis m. obliquua externi er forstærket og hvad hedder det?:: [[Lig. inguinale]]
 <!--SR:!2026-12-13,12,270-->
 - Hvor har fibrene i m. obliquus ext. abdominalis der udspringer fra det nederste ribben insersion?:: Crista iliaca (se [[Os ilium]])
-<!--SR:!2026-12-05,3,250-->
+<!--SR:!2026-12-18,11,270-->
 
 ### Funktion
 - Hvilke bevægelser udfører m. obliquus ext. abdominalis?:: Dreje collumna (lidt lateralfleksion også, og hjælper minimalt til exspiration)

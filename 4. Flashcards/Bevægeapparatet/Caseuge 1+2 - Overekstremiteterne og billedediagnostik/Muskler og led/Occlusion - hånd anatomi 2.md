@@ -10,4 +10,4 @@
 ![[Hånd - anatomi 2]]C?:: Bursa ulnaris
 <!--SR:!2027-01-29,66,310-->
 ![[Hånd - anatomi 2]]D?:: Bursa radialis
-<!--SR:!2026-12-06,3,250-->
+<!--SR:!2026-12-18,12,270-->

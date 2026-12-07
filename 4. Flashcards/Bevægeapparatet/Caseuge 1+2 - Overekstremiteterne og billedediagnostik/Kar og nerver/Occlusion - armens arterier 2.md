@@ -8,7 +8,7 @@
 ![[Armens arterier 2|600]]B?:: ramus palmaris superficialis
 <!--SR:!2026-12-12,12,270-->
 ![[Armens arterier 2|600]]C?:: [[Arcus palmaris profundus]]
-<!--SR:!2026-12-06,3,250-->
+<!--SR:!2026-12-17,10,270-->
 ![[Armens arterier 2|600]]D?:: [[A. brachialis]]
 <!--SR:!2026-12-10,16,290-->
 ![[Armens arterier 2|600]]E?:: [[A. ulnaris]]
@@ -20,4 +20,4 @@
 ![[Armens arterier 2|600]]H?:: [[Aa. digitales palmares communes]]
 <!--SR:!2026-12-06,8,250-->
 ![[Armens arterier 2|600]]I?:: [[Aa. digitales palmares propriae]]
-<!--SR:!2026-12-05,4,190-->
+<!--SR:!2026-12-14,9,190-->

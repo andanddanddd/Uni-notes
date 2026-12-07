@@ -7,7 +7,7 @@
 
 #### Placering og orientering
 - Hvor er sternum overordnet?:: Brystkassens forvæg
-<!--SR:!2026-12-06,4,270-->
+<!--SR:!2026-12-23,16,290-->
 #### Form og størrelse
 - Hvilken ende af sternum er tykkest?:: Den kranielle
 <!--SR:!2026-12-11,7,250-->
@@ -16,11 +16,11 @@
 	- Hvor er manubrium sterni bredest?:: Opadtil
 <!--SR:!2026-12-06,4,270-->
 	- Hvorfor er manubium sterni kraftig?:: Den skal tage imod "stød" fra skulderbæltet og dermed armen
-<!--SR:!2026-12-05,3,250-->
+<!--SR:!2026-12-18,12,270-->
 	- Hvad hedder ledfladen på sternum?:: [[Incisura clavicularis]]
-<!--SR:!2026-12-05,3,250-->
+<!--SR:!2026-12-17,11,270-->
 	- Hvad hedder fordybningen øverst medialt på manubrium sterni?:: Insicura jugulares
-<!--SR:!2026-12-06,11,270-->
+<!--SR:!2027-01-17,42,290-->
 	- Hvorfor er der en ru fordybning på hver side af sternum?:: der hæfter costa I
 <!--SR:!2026-12-15,11,270-->
 - Hvad kaldes den midterste del af sternum?:: Corpus
@@ -57,12 +57,12 @@
 - Hvilken struktur har sternum?:: [[Spongiøst knoglevæv]]
 <!--SR:!2026-12-13,16,290-->
 - Hvilken type knoglemarv findes i sternum?:: [[Rød knoglemarv]] gennem hele livet
-<!--SR:!2026-12-06,4,270-->
+<!--SR:!2026-12-21,15,290-->
 ### Ossifikation og heeling
 - Type af ossifikation
 - Ossifikationstidpunkt
 - Hvor mange kerner ossificeres sternum udfra?:: 6 (en i manubrium og proccessus xipoideus og 1 i hver del af corpus sterni)
-<!--SR:!2026-12-06,4,270-->
+<!--SR:!2026-12-21,14,290-->
 ### Inspektion og palpation
 ### Klinik
 

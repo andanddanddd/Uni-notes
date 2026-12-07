@@ -5,4 +5,4 @@
 - Hvilken motorisk innervation laver n. obturatorius?:: Musklerne i den mediale gruppe af [[Låret]]
 <!--SR:!2026-12-10,7,230-->
 - Hvilken sensorisk innervatoin laver n. obturatorius?:: Et lille område medialt på låret
-<!--SR:!2026-12-06,3,250-->
+<!--SR:!2026-12-14,8,250-->

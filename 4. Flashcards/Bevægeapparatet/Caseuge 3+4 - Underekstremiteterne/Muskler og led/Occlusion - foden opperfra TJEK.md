@@ -12,5 +12,5 @@
 ![[Foden oppefra|700]]D?::[[M. extensor digitorum brevis]]
 <!--SR:!2026-12-30,28,270-->
 ![[Foden oppefra|700]]E?:: [[M. interosseus dorsalis]]
-<!--SR:!2026-12-05,12,270-->
+<!--SR:!2027-01-19,43,290-->
 

@@ -3,9 +3,9 @@
 
 ### Lokation
 - Hvilken muskelgruppe tilhøre m. rectus abdominalis?:: Bugvægen muskler
-<!--SR:!2026-12-05,4,270-->
+<!--SR:!2026-12-21,16,290-->
 - Hvor findes m. rectus abdominalis?:: Medialt på maven (6-pack-musklerne)
-<!--SR:!2026-12-06,4,270-->
+<!--SR:!2026-12-23,16,290-->
 - Hvor dybt ligger m. rectus abdominalis?:: Superficeilt
 <!--SR:!2026-12-07,4,270-->
 
@@ -15,13 +15,13 @@
 
 ### Forløb
 - Hvad kaldes senerne der opdeler m. rectus abdominalis?:: INtersectio tendinea
-<!--SR:!2026-12-06,3,250-->
+<!--SR:!2026-12-17,10,270-->
 #### Udspring
 - Hvor udspringer m. rectus abdominalis?:: Kort krftig sene omkring [[Symphysis pubica]]
 <!--SR:!2026-12-09,12,270-->
 #### Insertion
 - Hvor har m. rectus abdominalis insertion?:: RIbbensbrusk af ribben V-VII
-<!--SR:!2026-12-05,3,250-->
+<!--SR:!2026-12-17,12,270-->
 
 ### Funktion
 - Hvilke bevægelser udfører m. rectus abdominalis?:: Enten løfter symfysen eller flektere rygsøjlen (afhængig af hvad der er fikseret)

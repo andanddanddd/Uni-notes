@@ -5,7 +5,7 @@
 - Hvilken muskelgruppe tilhøre m. sternothyroideus?:: Tungebenets infrahyoidale muskler
 <!--SR:!2026-12-07,4,270-->
 - Hvor dybt ligger m. sternothyroideus?:: Superficielt
-<!--SR:!2026-12-06,11,270-->
+<!--SR:!2027-01-06,30,270-->
 
 ### Form
 - Hvilken form har m. sternothyroideus?
@@ -16,7 +16,7 @@
 <!--SR:!2026-12-06,10,270-->
 #### Insertion
 - Hvor har m. sternothyroideus insertion?:: Lateralsiden af skjoldbrusken (se [[Strubehovedet#Skjoldbrusken]])
-<!--SR:!2026-12-06,3,250-->
+<!--SR:!2026-12-15,8,250-->
 
 ### Funktion
 - Hvilke bevægelser udfører m. sternothyroideus?

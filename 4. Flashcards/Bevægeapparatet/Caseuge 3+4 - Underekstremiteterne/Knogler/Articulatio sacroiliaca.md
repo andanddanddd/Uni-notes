@@ -17,7 +17,7 @@
 ?
 - [[Lig. sacroiliaca ventralia]]
 - [[Ligamentum sacroiliacum interosseum]]
-<!--SR:!2026-12-05,4,210-->
+<!--SR:!2026-12-19,13,230-->
 
 - Hvad hedder de 2 accesoriske ligamenter til art. sacroiliaca?
 ?

@@ -5,4 +5,4 @@
 - Hvilke probler man os naviculare give og hvorfor?:: Det kan give smerter hvis der er et ekstra forbeningscenter
 <!--SR:!2026-12-07,4,270-->
 - Hvad kaldes fladfodhed på latin?:: [[Pes planus]]
-<!--SR:!2026-12-05,3,250-->
+<!--SR:!2026-12-15,8,250-->

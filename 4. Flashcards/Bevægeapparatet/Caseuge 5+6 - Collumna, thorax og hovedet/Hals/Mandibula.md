@@ -14,17 +14,17 @@
 <!--SR:!2026-12-07,4,270-->
 
 - Hvad hedder den nederste mediale knude på mandibula?:: Protuberna mentalis
-<!--SR:!2026-12-05,1,190-->
+<!--SR:!2026-12-09,2,190-->
 	- Hvad hedder de laterale flader af protuberna mentalis?:: Tuberculum mentale
-<!--SR:!2026-12-05,3,250-->
+<!--SR:!2026-12-18,12,270-->
 - Hvad hedder hullerne i corpus mandibulare?:: [[Foramen mentale]]
 <!--SR:!2026-12-06,3,250-->
 - Hvad hedder den indvendige linje i midtlinje på corpus mandibula?:: Spina mentalis
-<!--SR:!2026-12-05,3,250-->
+<!--SR:!2026-12-18,12,270-->
 - Hvad hedder listen der strækker sig fra spina mentalis?:: Linea mylohyoidea
-<!--SR:!2026-12-06,2,170-->
+<!--SR:!2026-12-07,1,150-->
 - Hvad hedder de 2 strukture der skilles af linea mylohyoidea?:: Fovea sublingualis/submandibularis
-<!--SR:!2026-12-06,3,250-->
+<!--SR:!2026-12-16,10,270-->
 - Hvad hedder delen af corpus mandibulare som tænderne sidder i?:: Pars alveolaris
 <!--SR:!2026-12-05,2,230-->
 
@@ -33,11 +33,11 @@
 - Hvad hedder de 2 fremspring på ramus mandibulare?:: Processus condylaris og processus coronoideus
 <!--SR:!2026-12-07,3,250-->
 	- Hvad hedder indskærringen mellem de 2 fremspring på mandibula?:: Insicura mandibulare
-<!--SR:!2026-12-05,2,230-->
+<!--SR:!2026-12-12,7,250-->
 	- Hvor er processus condylaris?:: Bagerst øverst på ramus mandibulare
 <!--SR:!2026-12-07,4,270-->
 	- Hvor er processus coronoidus?:: Forste øverst på ramus mandibulare
-<!--SR:!2026-12-06,4,270-->
+<!--SR:!2026-12-21,15,290-->
 	- Hvilken funktion har processus condylaris?:: Danne kæbens primære led
 <!--SR:!2026-12-17,15,290-->
 	- Hvilken funktion har processus coronoidus?:: Muskeltilhæftning for [[M. temporalis]]
@@ -50,10 +50,10 @@
 #### Kar- og nerveforsyning
 ### Knogletype
 - Hvad kendetegner strukturen af mandibula?:: Den er en af de mest kompakte knogler i kroppen (derfor overlever den længst i naturen)
-<!--SR:!2026-12-05,4,270-->
+<!--SR:!2026-12-21,16,290-->
 - Hvilken knogletype er mandibula?
 - Er mandibula parret eller uparret?:: Uparret
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-23,16,290-->
 ### Ossifikation og heeling
 - Type af ossifikation
 - Ossifikationstidpunkt

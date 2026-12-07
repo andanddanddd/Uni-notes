@@ -3,7 +3,7 @@
 ![[fodens muskler 3.png]]
 
 ![[Fodens muskler 3|600]]A?:: [[Mm. lumbricales (fod)]]
-<!--SR:!2026-12-06,9,230-->
+<!--SR:!2027-01-05,29,250-->
 ![[Fodens muskler 3|600]]B?:: [[M. quadratus plantae]]
 <!--SR:!2026-12-12,10,270-->
 ![[Fodens muskler 3|600]]C?:: [[M. flexor hallucis longus]]

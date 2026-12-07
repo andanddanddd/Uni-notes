@@ -3,7 +3,7 @@
 
 ### Lokation
 - Hvor er m. soleus overordnet?:: Underbenets bagerste loge
-<!--SR:!2026-12-05,16,290-->
+<!--SR:!2027-02-11,67,310-->
 - Hvor dybt ligger m. soleus?:: Temmelig superficielt
 <!--SR:!2026-12-11,16,290-->
 

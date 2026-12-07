@@ -3,13 +3,13 @@
 
 ### Generalt
 - Hvad hedder os nasale på dansk?:: Næsebenet
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-23,16,290-->
 
 #### Placering og orientering
 - Hvor er os nasale?:: Foran [[Maxilla]] (processus frontalis)
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-23,16,290-->
 - Hvilken struktur danner os nasale?:: Næseryg
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-23,16,290-->
 #### Form og størrelse
 
 ### Relationer

@@ -4,7 +4,7 @@
 - Hvor mange mm. interossei plantaris har vi?:: 3
 <!--SR:!2026-12-14,16,290-->
 - Hvor mange mm. interossei dorsalis har vi i foden?:: 4
-<!--SR:!2026-12-07,14,290-->
+<!--SR:!2027-02-01,56,310-->
 ### Lokation
 - Hvor er mm. interossei (fod) overordnet?:: Mellem tærene
 <!--SR:!2026-12-07,4,270-->

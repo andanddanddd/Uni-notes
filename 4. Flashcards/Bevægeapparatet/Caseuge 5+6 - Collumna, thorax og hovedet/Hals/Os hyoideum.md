@@ -18,7 +18,7 @@
 ### Knogletype
 - Hvilken knogletype er os hypodeum?
 - Er os hypodeum parret eller uparret?:: Uparret
-<!--SR:!2026-12-06,4,270-->
+<!--SR:!2026-12-21,15,290-->
 ### Ossifikation og heeling
 - Type af ossifikation
 - Ossifikationstidpunkt

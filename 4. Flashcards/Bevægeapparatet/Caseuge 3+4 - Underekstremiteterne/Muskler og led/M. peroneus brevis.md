@@ -20,7 +20,7 @@
 
 ### Funktion
 - Hvilke bevægelser udfører m. peroneus brevis?:: Eversion og plantarflektion af foden
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-23,16,290-->
 
 ### Innerversion og reflekser
 - Hvilken nerve innervere m. peroneus brevis?

@@ -47,6 +47,6 @@
 ![[Ulna anatomi 1]]D?:: Tuberositas ulnae
 <!--SR:!2026-12-12,25,250-->
 ![[Ulna anatomi 1]]E?:: Circumferentia articularis
-<!--SR:!2026-12-05,26,270-->
+<!--SR:!2027-03-16,100,290-->
 ![[Ulna anatomi 1]]F?:: Caput ulnae
 <!--SR:!2027-01-07,57,310-->

@@ -6,7 +6,7 @@
 
 ### Ledflader
 - Hvilke 2 ledflader består PIP af?:: Caput af [[Phalinx proximalis]] (ledhoved) og basis af [[Phalinx media]]
-<!--SR:!2026-12-07,14,290-->
+<!--SR:!2027-02-03,58,310-->
 
 ### Ledets strukture
 

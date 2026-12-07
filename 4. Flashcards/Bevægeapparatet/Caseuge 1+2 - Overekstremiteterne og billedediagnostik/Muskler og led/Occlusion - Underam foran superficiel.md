@@ -14,5 +14,5 @@
 ![[Underarm foran 1]]E?:: [[M. palmaris longus]]
 <!--SR:!2027-01-12,54,310-->
 ![[Underarm foran 1]]F?:: [[M. flexor carpi ulnaris]]
-<!--SR:!2026-12-06,11,270-->
+<!--SR:!2027-01-17,42,290-->
 
