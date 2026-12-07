@@ -25,19 +25,9 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Røntgenbilleder - bevægeapparatet.md",
+                "file": "4. Flashcards/Bevægeapparatet/Røntgen/Røntgenbilleder - bevægeapparatet.md",
                 "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
+                "source": false
               },
               "icon": "lucide-file",
               "title": "Røntgenbilleder - bevægeapparatet"
@@ -317,25 +307,28 @@
       "obsidian-spaced-repetition:Review flashcards": false
     }
   },
-  "active": "9ac5b812778c3a51",
+  "active": "750616f935318b58",
   "lastOpenFiles": [
-    "Røntgen - Håndrod.md",
-    "Pasted image 20261207143248.png",
-    "Pasted image 20261207143158.png",
-    "Røntgenbilleder - bevægeapparatet.md",
-    "Røntgen - Underarm.md",
-    "Pasted image 20261207143050.png",
-    "Pasted image 20261207143010.png",
-    "Pasted image 20261207142935.png",
-    "Pasted image 20261207142853.png",
-    "Røntgen - Skulderled.md",
-    "Røntgen - Fod.md",
-    "Pasted image 20261207142721.png",
-    "Pasted image 20261207142624.png",
-    "Røntgen - Knæled.md",
-    "Pasted image 20261207142555.png",
-    "Pasted image 20261207142504.png",
-    "Røntgen - Hofteled.md",
+    "4. Flashcards/Bevægeapparatet/Røntgen",
+    "Billeder/Bevægeapparatet/Røntgen/Pasted image 20261207142211.png",
+    "4. Flashcards/Bevægeapparatet/Røntgen/Røntgen - Hånd.md",
+    "Billeder/Bevægeapparatet/Røntgen",
+    "Billeder/Bevægeapparatet/Røntgen/Pasted image 20261207143425.png",
+    "Billeder/Bevægeapparatet/Røntgen/Pasted image 20261207143334.png",
+    "4. Flashcards/Bevægeapparatet/Røntgen/Røntgenbilleder - bevægeapparatet.md",
+    "4. Flashcards/Bevægeapparatet/Røntgen/Røntgen - Håndrod.md",
+    "Billeder/Bevægeapparatet/Røntgen/Pasted image 20261207143248.png",
+    "Billeder/Bevægeapparatet/Røntgen/Pasted image 20261207143158.png",
+    "4. Flashcards/Bevægeapparatet/Røntgen/Røntgen - Underarm.md",
+    "Billeder/Bevægeapparatet/Røntgen/Pasted image 20261207143050.png",
+    "Billeder/Bevægeapparatet/Røntgen/Pasted image 20261207143010.png",
+    "Billeder/Bevægeapparatet/Røntgen/Pasted image 20261207142935.png",
+    "Billeder/Bevægeapparatet/Røntgen/Pasted image 20261207142853.png",
+    "4. Flashcards/Bevægeapparatet/Røntgen/Røntgen - Skulderled.md",
+    "4. Flashcards/Bevægeapparatet/Røntgen/Røntgen - Fod.md",
+    "Billeder/Bevægeapparatet/Røntgen/Pasted image 20261207142721.png",
+    "4. Flashcards/Bevægeapparatet/Røntgen/Røntgen - Knæled.md",
+    "4. Flashcards/Bevægeapparatet/Røntgen/Røntgen - Hofteled.md",
     "1. Fag/Bevægeapparatet.md",
     "4. Flashcards/Bevægeapparatet/Anatomisal/Anatomisal - Underekstremiteternes muskler 5.md",
     "3. Forelæsninger/Bevægeapparatet/Anatomisal - bevægeapparatet.md",
@@ -354,7 +347,6 @@
     "Excalidraw/Bevægeapparatet/Hoved og hals/Hoved og hals 3.md",
     "Excalidraw/Bevægeapparatet/Hoved og hals",
     "4. Flashcards/Ernæring-Endokrinologi/Caseuge 1 - Øvre fordøjelsessystem/Tungespytkirtlen.md",
-    "4. Flashcards/Bevægeapparatet/Anatomisal/Anatomisal - Hoved og hals 1.md",
     "4. Flashcards/Statistik/Kursusgang 2",
     "4. Flashcards/Statistik",
     "Billeder/Statistik/Kursusgang 2",
@@ -363,7 +355,6 @@
     "Externe dokumenter/Statistik/slides.pdf",
     "Externe dokumenter/Batchlorprojekt/Bachelor Project Catalogue 2027 - V1-1.pdf",
     "Externe dokumenter/Bachelor Project Catalogue 2027 - V1-1.pdf",
-    "Externe dokumenter/Statistik/Stata filer/Stata deskriptiv statistik 1.dta",
     "Untitled.canvas"
   ]
 }

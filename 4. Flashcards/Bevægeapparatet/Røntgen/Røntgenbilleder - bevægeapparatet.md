@@ -7,3 +7,4 @@
 [[Røntgen - Skulderled]]
 [[Røntgen - Underarm]]
 [[Røntgen - Håndrod]]
+[[Røntgen - Hånd]]
