@@ -1,0 +1,9 @@
+#flashcards/5/Bevægeapparatet 
+
+![[Pasted image 20261207140835.png]]
+
+![[Pasted image 20261207140927.png]]1?:: [[N. femoralis]]
+![[Pasted image 20261207140927.png]]2?:: [[A. femoralis]]
+![[Pasted image 20261207140927.png]]3?:: [[M. adductor longus]]
+![[Pasted image 20261207140927.png]]4?:: [[M. tensor fasciae latae]]
+![[Pasted image 20261207140927.png]]5?:: [[M. vastus intermedius]]

@@ -1,0 +1,15 @@
+#flashcards/5/Bevægeapparatet 
+
+![[Pasted image 20261207140404.png]]
+
+![[Fodens knogler 2|800]]1?:: Membrana interossea cruris 
+![[Fodens knogler 2|800]]2?:: Corpus tibiae
+![[Fodens knogler 2|800]]3?:: Corpu fibulae
+![[Fodens knogler 2|800]]4?:: [[Calcaneus]]
+![[Fodens knogler 2|800]]5?:: Art. tarsi transversa
+![[Fodens knogler 2|800]]6?:: Lig. bifucatum
+![[Fodens knogler 2|800]]7?:: Artt. tarsometatarsales
+![[Fodens knogler 2|800]]8?:: Ossa metatarsalia
+![[Fodens knogler 2|800]]9?:: Artt. metatasophalangeae
+![[Fodens knogler 2|800]]10?:: Phalanx proximale
+![[Fodens knogler 2|800]]11?:: Phalanx distalis

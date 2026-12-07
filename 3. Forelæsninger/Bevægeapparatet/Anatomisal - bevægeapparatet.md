@@ -30,4 +30,6 @@
 [[Anatomisal - Hoved og hals 2]]
 [[Anatomisal - Hoved og hals 3]]
 
-
+[[Anatomisal - Fod 1]]
+[[Anatomisal - Underekstremitet muskler 1]]
+[[Anatomisal - Underekstremiteternes muskler 2]]
