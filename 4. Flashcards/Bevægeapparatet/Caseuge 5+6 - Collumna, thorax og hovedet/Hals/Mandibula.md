@@ -3,7 +3,7 @@
 
 ### Generalt
 - Hvad hedder mandibula på dansk?:: Underkæbebenet
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-23,16,290-->
 
 #### Placering og orientering
 #### Form og størrelse

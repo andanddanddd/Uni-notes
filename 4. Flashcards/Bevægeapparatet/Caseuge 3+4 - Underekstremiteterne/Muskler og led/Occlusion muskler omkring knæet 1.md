@@ -4,7 +4,7 @@
 
 
 ![[Knæets muskler 1|600]]A?:: [[M. semimembranosus]]
-<!--SR:!2026-12-05,12,270-->
+<!--SR:!2027-01-21,45,290-->
 ![[Knæets muskler 1|600]]B?:: [[M. gracilis]]
 <!--SR:!2027-01-04,29,270-->
 ![[Knæets muskler 1|600]]C?:: [[M. semitendinosus]]

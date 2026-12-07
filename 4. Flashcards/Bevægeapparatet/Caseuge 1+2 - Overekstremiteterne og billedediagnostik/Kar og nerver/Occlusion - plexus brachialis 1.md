@@ -11,7 +11,7 @@
 ![[Plexus brachialis 1|700]]C?:: Grene
 <!--SR:!2026-12-07,4,270-->
 ![[Plexus brachialis 1|700]]D?:: Fasciculus lat.
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-22,15,290-->
 ![[Plexus brachialis 1|700]]E?:: [[N. axilaris]]
 <!--SR:!2027-01-15,44,290-->
 ![[Plexus brachialis 1|700]]F?:: [[N. musculocutaneus]]

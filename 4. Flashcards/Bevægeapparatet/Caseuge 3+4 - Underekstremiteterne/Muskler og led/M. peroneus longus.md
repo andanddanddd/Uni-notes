@@ -21,7 +21,7 @@
 
 ### Funktion
 - Hvilke bevægelser udfører m. peroneus longus?:: Eversion og plantarflektion
-<!--SR:!2026-12-07,11,270-->
+<!--SR:!2027-01-19,43,290-->
 
 ### Innerversion og reflekser
 - Hvilken nerve innervere m. peroneus longus?

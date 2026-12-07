@@ -6,7 +6,7 @@
 - Hvilken muskelgruppe tilhøre m. rectus capitis ant.?:: Prævertebrale dybe halsmuskler
 <!--SR:!2026-12-16,9,250-->
 - Hvor dybt ligger m. rectus capitis ant.?:: Dybt
-<!--SR:!2026-12-07,10,270-->
+<!--SR:!2027-01-15,39,290-->
 
 ### Form
 - Hvilken form har m. rectus capitis ant.?

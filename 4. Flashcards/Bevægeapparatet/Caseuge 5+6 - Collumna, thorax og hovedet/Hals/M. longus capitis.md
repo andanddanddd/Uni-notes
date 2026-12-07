@@ -3,7 +3,7 @@
 
 ### Lokation
 - Hvilken muskelgruppe tilhøre m. longus capitis?:: Prævertebrale dybe halsmuskler
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-22,15,290-->
 - Hvor dybt ligger m. longus capitis?:: Dybt
 <!--SR:!2026-12-07,4,270-->
 

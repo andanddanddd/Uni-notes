@@ -28,7 +28,7 @@
 - [[M. adductor brevis]]
 - [[M. adductor magnus]]
 - [[M. gracilis]]
-<!--SR:!2026-12-06,10,270-->
+<!--SR:!2027-01-14,38,290-->
 
 - Hvad kaldes lårets bagerste muskelgruppe også?:: Hasemuskler/hamstrings
 <!--SR:!2026-12-16,14,290-->

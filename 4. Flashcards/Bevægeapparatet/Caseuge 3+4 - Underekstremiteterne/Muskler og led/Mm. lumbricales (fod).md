@@ -4,7 +4,7 @@
 <!--SR:!2026-12-21,16,290-->
 ### Lokation
 - Hvor er Mm. lumbricales (fod) overordnet?:: Fodens centrale loge
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-22,15,290-->
 - Hvor dybt ligger Mm. lumbricales (fod)?
 
 ### Form
