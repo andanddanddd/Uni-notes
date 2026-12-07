@@ -18,5 +18,5 @@
 ![[Ryghvirvler 1|800]]G?:: Lamina arcus vertebrae
 <!--SR:!2026-12-10,16,290-->
 ![[Ryghvirvler 1|800]]H?:: Processus spinosus
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-22,15,290-->
 

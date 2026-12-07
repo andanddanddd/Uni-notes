@@ -11,7 +11,7 @@
 
 ### Ledflader
 - Hvilke 3 knogler indgår i knæledet?:: [[Femoris]], [[Tibia]] og [[Patella]]
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-23,16,290-->
 
 ### Ledets strukture
 - Hvad hedder bindevævsregionen på bagsiden af knæledet?:: [[Fossa poplitea]]

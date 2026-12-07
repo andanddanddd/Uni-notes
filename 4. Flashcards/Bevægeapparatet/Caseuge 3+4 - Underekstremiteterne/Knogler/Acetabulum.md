@@ -11,7 +11,7 @@
 - Hvad hedder kanten af acetabulum?:: Limbus acetabuli
 <!--SR:!2026-12-16,27,270-->
 - Hvad hedder den nedre kant af acetabulum hvor limbus acetabuli mangler?:: Incisura acetabuli
-<!--SR:!2026-12-06,4,270-->
+<!--SR:!2026-12-21,14,290-->
 - Hvor "dyb" er acetabulum?:: Der er plads til en halvkugle
 <!--SR:!2026-12-16,14,290-->
 - Hvad er facies lunata?:: Den bruskbeklædte den af acetabulum

@@ -1,7 +1,7 @@
 #flashcards/3/Nervesystemet #flashcards/5/Bevægeapparatet 
 
 - Hvor hæfter den? (niveuer):: Cerviaklvirvler og velvis
-<!--SR:!2026-12-05,3,250-->
+<!--SR:!2026-12-19,12,270-->
 - Hvor på rygvirvlerne hæfter den?:: Processus transversi [[Tværtappe]]
 <!--SR:!2026-12-08,11,270-->
 

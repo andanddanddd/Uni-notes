@@ -3,7 +3,7 @@
 
 ### Lokation
 - Hvor er m. opponens digiti minimi (fod) overordnet?:: Lilletåens muskelgruppe
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-21,14,290-->
 - Hvor dybt ligger m. opponens digiti minimi (fod)?
 
 ### Form

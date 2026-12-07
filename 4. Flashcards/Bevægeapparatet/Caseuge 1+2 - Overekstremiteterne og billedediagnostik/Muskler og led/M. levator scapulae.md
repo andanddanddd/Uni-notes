@@ -15,7 +15,7 @@
 
 ### Insertion
 - Hvor har m. levator scapulae insetion?:: Angulus superior (se [[Scapula]])
-<!--SR:!2026-12-07,26,270-->
+<!--SR:!2027-03-15,98,290-->
 
 ### Funktion
 - Hvilke funktioner har m. levator scapulae?:: Løfte og indadrotere skulderen

@@ -40,7 +40,7 @@ Myotomer (hvilket niveu af rygmarven innervere musklen, ikke det præcise men me
 Reflekser
 ### Klinik
 - Hvad hedder de 2 "svage" områder på diagfragma hvor brok kan opstp?:: Bockdals trekant og larreys spalte
-<!--SR:!2026-12-07,3,250-->
+<!--SR:!2026-12-17,10,270-->
 - Hvor er brochdals trekant?:: Mellem pars costalis og pars lumbalis
 <!--SR:!2026-12-05,3,250-->
 - Hvor er larreys spalte?:: Mellem pars sternalis og pars costalis

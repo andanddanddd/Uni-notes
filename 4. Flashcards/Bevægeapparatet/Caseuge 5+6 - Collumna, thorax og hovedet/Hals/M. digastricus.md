@@ -16,7 +16,7 @@
 <!--SR:!2026-12-08,1,170-->
 #### Insertion
 - Hvor har m. digastricus insertion?:: En bindevævsslynge der sidder på [[Os hyoideum]]
-<!--SR:!2026-12-07,5,230-->
+<!--SR:!2026-12-20,13,230-->
 
 ### Funktion
 - Hvilke bevægelser udfører m. digastricus ved fikseret kæbe?:: Trækker tungebenet opad

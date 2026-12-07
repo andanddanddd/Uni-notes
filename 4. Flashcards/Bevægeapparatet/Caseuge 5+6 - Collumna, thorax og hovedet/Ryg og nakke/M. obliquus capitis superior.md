@@ -12,7 +12,7 @@
 ### Forløb
 #### Udspring
 - Hvor udspringer mm. obliquus capitis superior?:: [[Tværtappe]]ne på [[Atlas]] (C1)
-<!--SR:!2026-12-06,2,230-->
+<!--SR:!2026-12-14,7,250-->
 #### Insertion
 - Hvor har mm. obliquus capitis superior insertion?:: Squarma occipitales (lateralt for [[M. rectus capitis posterior major]], se [[Os occipitale]])
 <!--SR:!2026-12-08,6,210-->

@@ -16,7 +16,7 @@
 <!--SR:!2026-12-15,13,230-->
 #### Insertion
 - Hvor har m. flexor digitorum brevis insertion?:: Phalanx media af de 4 laterale tær (2 snipper så senen fra [[M. flexor digitorum longus]] kan komme igennem)
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-17,10,270-->
 - 
 
 ### Funktion

@@ -41,7 +41,7 @@
 	- Hvilken funktion har processus condylaris?:: Danne kæbens primære led
 <!--SR:!2026-12-17,15,290-->
 	- Hvilken funktion har processus coronoidus?:: Muskeltilhæftning for [[M. temporalis]]
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-19,12,270-->
 
 ### Relationer
 #### Led

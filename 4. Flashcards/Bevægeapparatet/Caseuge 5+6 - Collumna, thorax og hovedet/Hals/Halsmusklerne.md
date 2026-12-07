@@ -11,7 +11,7 @@
 ?
 - [[Platysma]]
 - [[M. sternocleidomasteoideus]]
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-23,16,290-->
 
 - Hvad hedder de 4 suprahyoide tungebensmuskler?
 ?

@@ -12,7 +12,7 @@
 <!--SR:!2026-12-07,4,270-->
 
 - Hvilken struktur adskiller ryghvirvlerne?:: [[Rygsøjlens båndskiver]]
-<!--SR:!2026-12-07,11,270-->
+<!--SR:!2027-01-16,40,290-->
 
 ![[Rygsøjlens bøjninger]]
 

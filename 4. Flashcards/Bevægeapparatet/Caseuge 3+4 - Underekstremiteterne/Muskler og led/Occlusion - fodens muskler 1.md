@@ -4,7 +4,7 @@
 
 
 ![[Fodens muskler 1|600]]A?:: [[M. extensor hallucis brevis]]
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-22,15,290-->
 ![[Fodens muskler 1|600]]B?:: [[M. extensor digitorum brevis]]
 <!--SR:!2026-12-18,12,270-->
 ![[Fodens muskler 1|600]]C?:: [[M. interosseus dorsalis]]

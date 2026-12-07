@@ -7,7 +7,7 @@
 	- Hvad binder linea alba abdominalis til?:: Processus xipoideus (se [[Sternum]])
 <!--SR:!2026-12-08,2,230-->
 - Hvad hedder den dybe fascie i bugvæggen?:: [[Fascia transversis]]
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-23,16,290-->
 - Hvad hedder den superficielle fascie i bugvæggen?:: [[Fascia abdominalis superficialis]]
 <!--SR:!2026-12-15,12,270-->
 - Hvorfor er det smart at have let forøget intraabdominalt tryk?
