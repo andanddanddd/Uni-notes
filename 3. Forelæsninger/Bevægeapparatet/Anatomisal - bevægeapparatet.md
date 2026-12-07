@@ -16,7 +16,9 @@
 [[Anatomisal - Bøkken+lårben indefra]]
 [[Anatomisal - Bækken+lårben bagfra]]
 
-
 [[Anatomisal - scapula forfra]]
 [[Anatomisal - Scapula bagfra]]
 [[Anatomisal - Skulder bagfra]]
+
+[[Anatomisal - collumna vertebralis 1]]
+[[Anatomisal - collumna vertebralis 2]]

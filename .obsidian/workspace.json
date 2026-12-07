@@ -4,55 +4,8 @@
     "type": "split",
     "children": [
       {
-        "id": "15c23a5854216dd3",
-        "type": "tabs",
-        "dimension": 75.27127355796688,
-        "children": [
-          {
-            "id": "2b6a0bd90481e83b",
-            "type": "leaf",
-            "state": {
-              "type": "image",
-              "state": {
-                "file": "Billeder/Bevægeapparatet/Truncus/ribbensmuskler 2.png"
-              },
-              "icon": "lucide-image",
-              "title": "ribbensmuskler 2"
-            }
-          },
-          {
-            "id": "0b0642b24d907453",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "4. Flashcards/Hjerte. lunge, nyrer I/Caseuge 2 - Øvre respirationsystem/Strubehovedet.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Strubehovedet"
-            }
-          },
-          {
-            "id": "b74391519c7fb547",
-            "type": "leaf",
-            "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "Excalidraw/Bevægeapparatet/Truncus/Ribben 1.md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "Ribben 1"
-            }
-          }
-        ],
-        "currentTab": 2
-      },
-      {
         "id": "d6a845a27b882733",
         "type": "tabs",
-        "dimension": 24.728726442033125,
         "children": [
           {
             "id": "714fcb5e056f2a6d",
@@ -65,8 +18,33 @@
               "icon": "lucide-git-fork",
               "title": "Graph view"
             }
+          },
+          {
+            "id": "acd2036870056c8e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Anatomisal - collumna vertebralis 2.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Anatomisal - collumna vertebralis 2"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -100,7 +78,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "bugv",
+                "query": "anatomi",
                 "matchingCase": true,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -263,15 +241,30 @@
       "bases:Create new base": false,
       "obsidian-excalidraw-plugin:New drawing": false,
       "obsidian-git:Open Git source control": false,
-      "table-editor-obsidian:Advanced Tables Toolbar": false
+      "table-editor-obsidian:Advanced Tables Toolbar": false,
+      "obsidian-spaced-repetition:Review flashcards": false
     }
   },
-  "active": "0620d66ef0f3a4b2",
+  "active": "acd2036870056c8e",
   "lastOpenFiles": [
+    "Pasted image 20261207131938.png",
+    "Pasted image 20261207131936.png",
+    "Pasted image 20261207131932.png",
+    "Pasted image 20261207131930.png",
+    "Pasted image 20261207131928.png",
+    "Pasted image 20261207131927.png",
+    "Pasted image 20261207131922.png",
+    "Pasted image 20261207131920.png",
+    "Pasted image 20261207131916.png",
+    "Pasted image 20261207131721.png",
+    "3. Forelæsninger/Bevægeapparatet/Anatomisal - bevægeapparatet.md",
+    "Anatomisal - collumna vertebralis 2.md",
+    "Anatomisal - collumna vertebralis 1.md",
+    "Pasted image 20261207131642.png",
+    "4. Flashcards/Bevægeapparatet/Anatomisal/Anatomisal - Knæ forfra.md",
     "Excalidraw/Bevægeapparatet/Truncus/Ribben 1.md",
-    "4. Flashcards/Bevægeapparatet/Caseuge 5+6 - Collumna, thorax og hovedet/Thorax/Occlusion - Ribben 1.md",
     "4. Flashcards/Hjerte. lunge, nyrer I/Caseuge 2 - Øvre respirationsystem/Strubehovedet.md",
-    "Billeder/Bevægeapparatet/Truncus/ribbensmuskler 2.png",
+    "4. Flashcards/Bevægeapparatet/Caseuge 5+6 - Collumna, thorax og hovedet/Thorax/Occlusion - Ribben 1.md",
     "Excalidraw/Bevægeapparatet/Ryggen/Os Occiitale 1.md",
     "Excalidraw/Bevægeapparatet/Ryggen/Rygsøjlens ligamenter 1.md",
     "Excalidraw/Bevægeapparatet/Truncus/Ribbensmuskler 2.md",
@@ -280,11 +273,9 @@
     "4. Flashcards/Bevægeapparatet/Caseuge 5+6 - Collumna, thorax og hovedet/Bugvæggen/Occlusion - bugvæggens muskler 1.md",
     "4. Flashcards/Bevægeapparatet/Caseuge 5+6 - Collumna, thorax og hovedet/Bugvæggen/M. rectus abdominis.md",
     "Excalidraw/Bevægeapparatet/Truncus/Buvæggens muskler 1.md",
-    "Billeder/Bevægeapparatet/Truncus/bugvæggens muskler 1.png",
     "4. Flashcards/Bevægeapparatet/Caseuge 3+4 - Underekstremiteterne/Klinik/Bugvæggens muskler.md",
     "4. Flashcards/Ernæring-Endokrinologi/Caseuge 2 - Det nedre fordøjelsessystem/Bugvæggen.md",
     "4. Flashcards/Bevægeapparatet/Caseuge 5+6 - Collumna, thorax og hovedet/Bugvæggen/Occlusion - diagfragma 3.md",
-    "Billeder/Bevægeapparatet/Truncus/diagfragma 3.png",
     "4. Flashcards/Bevægeapparatet/Caseuge 5+6 - Collumna, thorax og hovedet/Thorax/Diagfragma.md",
     "4. Flashcards/Bevægeapparatet/Caseuge 5+6 - Collumna, thorax og hovedet/Thorax/Occlusion - diagfragma 2.md",
     "4. Flashcards/Bevægeapparatet/Caseuge 5+6 - Collumna, thorax og hovedet/Thorax/Occlusion - diagfragma 1.md",
@@ -292,21 +283,9 @@
     "3. Forelæsninger/Bevægeapparatet/Caseuge 5+6 - Collumna, thorax og hovedet/Forelæsning - Truncus anatomi.md",
     "4. Flashcards/Bevægeapparatet/Caseuge 5+6 - Collumna, thorax og hovedet/Thorax/Thorax.md",
     "4. Flashcards/Bevægeapparatet/Caseuge 5+6 - Collumna, thorax og hovedet/Ryg og nakke/Rygsøjlens ligamenter.md",
-    "4. Flashcards/Bevægeapparatet/Caseuge 5+6 - Collumna, thorax og hovedet/Ryg og nakke/Occlusion - rygsøjlens ligamenter 1.md",
-    "Billeder/Bevægeapparatet/Ryg, nakke og hals/rygsøjlens ligamenter 1.png",
-    "4. Flashcards/Nervesystemet og sanserne/Caseuge 1 - Bevægeapparatet - Knogler, muskler og led/Rygsøjlen.md",
-    "4. Flashcards/Bevægeapparatet/Caseuge 5+6 - Collumna, thorax og hovedet/Ryg og nakke/Occlusion - os occipitale 1.md",
-    "Billeder/Bevægeapparatet/Ryg, nakke og hals/os occipitale 1.png",
-    "4. Flashcards/Bevægeapparatet/Caseuge 5+6 - Collumna, thorax og hovedet/Ryg og nakke/Os occipitale.md",
-    "4. Flashcards/Bevægeapparatet/Caseuge 5+6 - Collumna, thorax og hovedet/Ryg og nakke/Condyli occipitales.md",
-    "Billeder/Statistik/Kursusgang 2/Pasted image 20261202141020.png",
     "4. Flashcards/Statistik/Kursusgang 2",
     "4. Flashcards/Statistik",
-    "Billeder/Statistik/Kursusgang 2/Pasted image 20261201141838.png",
     "Billeder/Statistik/Kursusgang 2",
-    "Billeder/Statistik/Kursusgang 2/Pasted image 20261202135923.png",
-    "Billeder/Statistik/Kursusgang 2/Pasted image 20261202140812.png",
-    "Billeder/Statistik/Kursusgang 2/Pasted image 20261201144149.png",
     "Externe dokumenter/Statistik/Slides/Slides - studiedesign.pdf",
     "Externe dokumenter/Statistik/Slides/slides.pdf",
     "Externe dokumenter/Statistik/slides.pdf",
