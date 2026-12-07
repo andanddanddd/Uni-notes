@@ -7,7 +7,7 @@
 - Hvad indeholder 1. kulisse af retinaculum musculorum extensorum inferius?:: [[M. tibialis anterior]]
 <!--SR:!2026-12-06,4,270-->
 - Hvad indeholder 2. kulisse af retinaculum musculorum extensorum inferius?:: [[M. extensor hallucis longus]]
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-21,14,290-->
 - Hvad indeholder 3. kulisse af retinaculum musculorum extensorum inferius?:: Kar og nerver
 <!--SR:!2026-12-23,16,290-->
 - Hvad indeholder 4. kulisse af retinaculum musculorum extensorum inferius?:: [[M. extensor digitorum longus]] of [[M. peroneus tertius]]

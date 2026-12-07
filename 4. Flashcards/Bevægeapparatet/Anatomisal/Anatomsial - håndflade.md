@@ -5,7 +5,7 @@
 ![[Pasted image 20261111100250.png]]1?:: Radius
 <!--SR:!2026-12-11,16,290-->
 ![[Pasted image 20261111100250.png]]2?:: Ulna
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-22,15,290-->
 ![[Pasted image 20261111100250.png]]3?:: Membrana interossea
 <!--SR:!2026-12-07,4,270-->
 ![[Pasted image 20261111100250.png]]4?:: Ossa metacarpi [metacarpalia]

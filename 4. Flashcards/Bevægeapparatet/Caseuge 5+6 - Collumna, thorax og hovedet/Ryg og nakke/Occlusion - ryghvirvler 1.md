@@ -8,7 +8,7 @@
 ![[Ryghvirvler 1|800]]B?:: Foramen vertebrale
 <!--SR:!2026-12-13,16,290-->
 ![[Ryghvirvler 1|800]]C?:: Processus articularis sup.
-<!--SR:!2026-12-05,4,270-->
+<!--SR:!2026-12-23,16,290-->
 ![[Ryghvirvler 1|800]]D?:: Corpus vertebrae
 <!--SR:!2026-12-23,16,290-->
 ![[Ryghvirvler 1|800]]E?:: Pedunculus arcus vertebrae

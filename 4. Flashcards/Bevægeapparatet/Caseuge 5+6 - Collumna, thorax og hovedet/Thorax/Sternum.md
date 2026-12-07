@@ -39,9 +39,9 @@
 <!--SR:!2026-12-07,4,270-->
 
 - Hvad hedder ledet mellem manubrium sterni og corpus sterni?:: Angulus sterni
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-23,16,290-->
 	- Hvilken ledtype er angulus sterni?:: Primær [[Synchondroser]]
-<!--SR:!2026-12-05,7,250-->
+<!--SR:!2026-12-25,18,250-->
 
 
 ### Relationer
@@ -51,7 +51,7 @@
 #### Kar- og nerveforsyning
 ### Knogletype
 - Hvilken knogletype er sternum?:: Flad knogle
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-22,15,290-->
 - Er sternum parret eller uparret?:: Uparret
 <!--SR:!2026-12-23,16,290-->
 - Hvilken struktur har sternum?:: [[Spongiøst knoglevæv]]

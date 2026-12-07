@@ -18,7 +18,7 @@
 ![[Hofte anatomi 1|700]]G?:: [[N. pudendus]]
 <!--SR:!2027-01-17,41,290-->
 ![[Hofte anatomi 1|700]]H?:: [[Lig. sacrotuberale]]
-<!--SR:!2026-12-06,4,270-->
+<!--SR:!2026-12-23,16,290-->
 ![[Hofte anatomi 1|700]]I?:: [[M. gluteus maximus]]
 <!--SR:!2026-12-22,15,290-->
 

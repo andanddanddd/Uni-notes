@@ -13,7 +13,7 @@
 ### Forløb
 #### Udspring
 - Hvor udspringer m. flexor hallucis longus?:: [[Fibula]]s bagflade
-<!--SR:!2026-12-05,3,250-->
+<!--SR:!2026-12-16,9,250-->
 #### Insertion
 - Hvor har m. flexor hallucis longus insertion?:: Undersiden af storetåens phalanx distalis
 <!--SR:!2027-01-04,32,270-->

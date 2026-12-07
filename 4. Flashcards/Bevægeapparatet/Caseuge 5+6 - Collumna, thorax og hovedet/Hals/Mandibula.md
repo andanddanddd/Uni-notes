@@ -11,7 +11,7 @@
 ?
 - Corpus mandibulare (den nederste store horizontale del)
 - 2 Ramus mandibulare (de horizontale dele i siderne)
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-23,16,290-->
 
 - Hvad hedder den nederste mediale knude på mandibula?:: Protuberna mentalis
 <!--SR:!2026-12-09,2,190-->

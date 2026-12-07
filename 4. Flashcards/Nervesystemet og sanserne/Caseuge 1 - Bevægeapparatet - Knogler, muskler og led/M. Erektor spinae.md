@@ -11,7 +11,7 @@
 - [[M. Iliocostalis]]
 - [[M. Longissimus]]
 - [[M. Spinalis]]
-<!--SR:!2026-12-05,3,250-->
+<!--SR:!2026-12-18,11,270-->
 
 ### Lokation
 - Hvor er m. erektor spinae overordnet?:: Temmelig dybt i ryggen

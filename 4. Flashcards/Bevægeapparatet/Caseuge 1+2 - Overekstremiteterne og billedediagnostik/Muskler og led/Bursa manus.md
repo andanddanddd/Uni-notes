@@ -3,7 +3,7 @@
 - Hvad er funktionen af bursa manus overordnet?:: Nedsætte friktionen mellem senerne
 <!--SR:!2027-01-22,56,310-->
 - Hvad kaldes forbindelserne mellem senerne og bursa manus?:: Senekrøs
-<!--SR:!2026-12-06,3,250-->
+<!--SR:!2026-12-16,9,250-->
 - Hvilken sene ligger i bursa radialis?:: Senen fra [[M. flexor pollicis longus]]
 <!--SR:!2027-01-26,63,310-->
 - Hvilke 8 sener ligger i bursa ulnaris?:: 4 sener fra [[M. flexor digitorum superficialis]] og 4 sener fra [[M. flexor digitorum profundus]]

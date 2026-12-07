@@ -38,7 +38,7 @@
 	- Hvad hedder den lille kam der forbinder trochanter minor/major?:: Linea intertrochanterica
 <!--SR:!2026-12-05,19,250-->
 - Hvor er fossa trochanterica?:: Medialfladen af trochanter major
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-21,14,290-->
 - Hvad hedder kammen på bagsidet af skaftete af femoris?:: Linea aspera
 <!--SR:!2027-01-03,27,270-->
 	- Hvad er funktionen af linea aspera?:: Forstækning af knoglen og muskeltilhæftning

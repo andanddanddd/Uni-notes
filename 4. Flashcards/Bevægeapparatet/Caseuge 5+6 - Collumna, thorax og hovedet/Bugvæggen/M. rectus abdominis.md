@@ -25,7 +25,7 @@
 
 ### Funktion
 - Hvilke bevægelser udfører m. rectus abdominalis?:: Enten løfter symfysen eller flektere rygsøjlen (afhængig af hvad der er fikseret)
-<!--SR:!2026-12-07,10,270-->
+<!--SR:!2027-01-13,37,290-->
 
 ### Innerversion og reflekser
 - Hvilken nerve innervere m. rectus?

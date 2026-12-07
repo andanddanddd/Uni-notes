@@ -7,4 +7,4 @@
 - Hvordan er ansa cervicalis overordnet opbygget?:: Øvre og nedre gren der fusionere
 <!--SR:!2026-12-16,14,290-->
 - Hvilken nerve løber ansa cervicalis sammen med kortvarrigt?:: [[N. hypoglossi]]
-<!--SR:!2026-12-05,3,250-->
+<!--SR:!2026-12-15,8,250-->

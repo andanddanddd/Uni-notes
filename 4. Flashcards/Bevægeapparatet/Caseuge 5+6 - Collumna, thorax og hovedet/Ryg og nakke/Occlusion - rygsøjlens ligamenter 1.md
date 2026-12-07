@@ -8,7 +8,7 @@
 ![[Rygsøjlens ligamenter 1|850]]B?:: Art. zygopophysialis
 <!--SR:!2026-12-09,2,230-->
 ![[Rygsøjlens ligamenter 1|850]]C?:: [[Lig. interspinale]]
-<!--SR:!2026-12-07,3,250-->
+<!--SR:!2026-12-17,10,270-->
 ![[Rygsøjlens ligamenter 1|850]]D?:: [[Lig. supraspinale]]
 <!--SR:!2026-12-08,3,250-->
 ![[Rygsøjlens ligamenter 1|850]]E?:: [[discus intervertebralis]]

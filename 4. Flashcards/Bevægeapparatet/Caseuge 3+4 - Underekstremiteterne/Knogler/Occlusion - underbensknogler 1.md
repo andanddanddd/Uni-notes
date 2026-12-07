@@ -21,7 +21,7 @@
 ![[Underbensknogler 1|600]]I?:: Margo anterior
 <!--SR:!2026-12-08,14,290-->
 ![[Underbensknogler 1|600]]J?:: Margo medialis
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-21,14,290-->
 ![[Underbensknogler 1|600]]K?:: Malleolus medialis
 <!--SR:!2027-02-07,66,310-->
 ![[Underbensknogler 1|600]]L?:: Eminentia intercondylaris

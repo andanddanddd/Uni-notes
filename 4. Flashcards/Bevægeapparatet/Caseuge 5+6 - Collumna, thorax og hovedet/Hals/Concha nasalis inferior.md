@@ -16,7 +16,7 @@
 ### Knogletype
 - Hvilken knogletype er concha nasalis inf.?
 - Er concha nasalis inf. parret eller uparret?:: Parret
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-22,15,290-->
 ### Ossifikation og heeling
 - Type af ossifikation
 - Ossifikationstidpunkt

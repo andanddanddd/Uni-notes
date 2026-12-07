@@ -12,10 +12,10 @@
 ![[Axis 1|700]]D?:: Processus transversum
 <!--SR:!2026-12-08,15,290-->
 ![[Axis 1|700]]E?:: Facies articularis post.
-<!--SR:!2026-12-06,12,270-->
+<!--SR:!2027-01-23,47,290-->
 ![[Axis 1|700]]F?:: Processus spinosus
 <!--SR:!2026-12-12,16,290-->
 ![[Axis 1|700]]G?:: Facies articularis ant.
 <!--SR:!2026-12-13,11,270-->
 ![[Axis 1|700]]H?:: Corpus vertebrae
-<!--SR:!2026-12-06,8,250-->
+<!--SR:!2027-01-03,27,270-->

@@ -7,4 +7,4 @@
 - Hvor omgives af lamina media af fascia cervicalis overrodnet?:: Omkranser de infrahyoide muskler
 <!--SR:!2026-12-22,16,290-->
 - Hvad omgives af lamina profunda af fascia cervicalis?:: De dybe halsmuskler (begge grupper)
-<!--SR:!2026-12-07,10,270-->
+<!--SR:!2027-01-15,39,290-->
