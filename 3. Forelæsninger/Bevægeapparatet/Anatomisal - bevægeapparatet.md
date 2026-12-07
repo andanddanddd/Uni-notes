@@ -42,4 +42,5 @@
 [[Anatomisal - Overekstreiternes muskler 3]]
 [[Anatomisal - Overekstreiternes muskler 4]]
 [[Anatomisal - Overekstreiternes muskler 5]]
-[[ana]]
+[[Anatomisal - Overekstreiternes muskler 6]]
+[[Anatomisal - Overekstreiternes muskler 7]]
