@@ -11,7 +11,7 @@
 
 ### Udspring
 - Hvor udspringer m. obturatus internus?:: Medialfladen af membrana obrutatum (se [[Foramen obturatum]])
-<!--SR:!2026-12-05,4,270-->
+<!--SR:!2026-12-21,16,290-->
 
 ### Insertion
 - Hvor har m. obturatus internus insertion?:: Medialsiden af trochanter major (se [[Femoris]])

@@ -3,7 +3,7 @@
 - Hvor mange menisker har knæet og hvrodan er de i forhold til hinanden?:: 2 (medial og lateral)
 <!--SR:!2026-12-07,4,270-->
 - Hvad hedder ligamentet der binder de 2 mensiker sammen?:: [[Lig. transversum genus]]
-<!--SR:!2026-12-05,9,250-->
+<!--SR:!2026-12-29,24,250-->
 - Hvad er knæets meniscus medialis fastbundet til?:: Kapslen, [[Tibia]] (areae intercondylares) og [[Lig. collaterlae tibiale]]
 <!--SR:!2026-12-07,11,270-->
 - Hvad er knæet meniscus lateralis fastbundet til?:: Kapslen, [[Tibia]] (emenentia intercondylares) og [[Lig. meniscofemorale posterius]]

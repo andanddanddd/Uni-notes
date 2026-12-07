@@ -21,7 +21,7 @@
 
 ### Funktion
 - Hvilke bevægelser udfører m. gluteus minimus?:: Inadrotation, og abduction
-<!--SR:!2026-12-05,3,250-->
+<!--SR:!2026-12-17,12,270-->
 
 ### Innerversion og reflekser
 - Hvilken nerve innervere m. gluteus minimus?
