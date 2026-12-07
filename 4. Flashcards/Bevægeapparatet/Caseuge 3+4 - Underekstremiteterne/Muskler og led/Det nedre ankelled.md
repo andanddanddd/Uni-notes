@@ -3,7 +3,7 @@
 - Hvad hedder det nedre ankelled på latin?:: Art. subtalaris
 <!--SR:!2026-12-08,1,130-->
 - Hvordan opdeles det nedre ankelled?:: Foreste og bagerste del
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-23,16,290-->
 
 ### Ledtype
 - Hvilken ledtype er det nedre ankelled?:: Drejeled, kombineret

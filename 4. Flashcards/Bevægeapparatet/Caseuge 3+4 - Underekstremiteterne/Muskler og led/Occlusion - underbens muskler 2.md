@@ -6,7 +6,7 @@
 ![[Underbenets muskler 2|550]]A?:: [[M. gastrocnemius]]
 <!--SR:!2026-12-16,10,270-->
 ![[Underbenets muskler 2|550]]B?:: [[M. peroneus longus]]
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-22,15,290-->
 ![[Underbenets muskler 2|550]]C?:: [[M. peroneus brevis]]
 <!--SR:!2026-12-14,7,250-->
 ![[Underbenets muskler 2|550]]D?:: [[M. soleus]]

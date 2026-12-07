@@ -5,4 +5,4 @@
 - Hvad er durkans test overordnet?:: Tryk over [[Canalis carpi (carpaltunnelen)]]
 <!--SR:!2026-12-14,9,250-->
 - Hvorfor kan durkans test give paræstaser?:: Det klemmer [[N. medianus]]
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-23,16,290-->

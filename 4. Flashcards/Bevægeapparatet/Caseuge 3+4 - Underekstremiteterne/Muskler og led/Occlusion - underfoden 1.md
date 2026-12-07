@@ -10,7 +10,7 @@
 ![[Underfoden 1|700]]C?:: [[M. peroneus longus]]
 <!--SR:!2026-12-09,12,210-->
 ![[Underfoden 1|700]]D?:: [[Lig. plantare breve]]
-<!--SR:!2026-12-06,11,270-->
+<!--SR:!2027-01-19,43,290-->
 ![[Underfoden 1|700]]E?:: [[M. tibialis posterior]]
 <!--SR:!2026-12-14,13,230-->
 ![[Underfoden 1|700]]F?:: [[Lig. calcaneonaviculare plantare]]

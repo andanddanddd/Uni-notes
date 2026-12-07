@@ -30,7 +30,7 @@
 ![[Femoris 1|600]]M?:: Tuberculum adductorium
 <!--SR:!2026-12-13,25,270-->
 ![[Femoris 1|600]]N?:: Fossa trochanterica
-<!--SR:!2026-12-07,26,270-->
+<!--SR:!2027-02-15,70,270-->
 ![[Femoris 1|600]]O?::Crista intertrochanterica
 <!--SR:!2026-12-12,18,250-->
 ![[Femoris 1|600]]P?:: Tuberosiras glutea

@@ -18,6 +18,6 @@
 <!--SR:!2026-12-15,12,270-->
 
 - Hvor mange snipper deler aponeurosis plantaris sig i?:: 5
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-21,14,290-->
 - Hvad hedder ligamentet der afgrænser "ruderne" mellem snipperne af aponeurosis plantaris?:: [[Lig. metatarsale transversum superficiele]]
 <!--SR:!2027-01-02,28,270-->

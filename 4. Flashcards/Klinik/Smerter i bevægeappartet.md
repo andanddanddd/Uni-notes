@@ -12,4 +12,4 @@
 - Hvordan beskriver patienter typisk smerter fra frakture?:: Skarpe og jagende
 <!--SR:!2026-12-23,16,290-->
 - Hvordan beskriver patienter typisk smerter fra muskler?:: Dybe og diffuse
-<!--SR:!2026-12-06,3,250-->
+<!--SR:!2026-12-17,10,270-->

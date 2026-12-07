@@ -7,7 +7,7 @@
 <!--SR:!2027-02-01,56,310-->
 ### Lokation
 - Hvor er mm. interossei (fod) overordnet?:: Mellem tærene
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-23,16,290-->
 - Hvor dybt ligger mm. interossei (fod)?:: Dybt
 <!--SR:!2026-12-19,15,290-->
 

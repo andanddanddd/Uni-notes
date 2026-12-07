@@ -3,7 +3,7 @@
 
 ### Lokation
 - Hvilken muskelgruppe tilhøre m. zygomaticus?:: Ansigtsmusklerne
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-21,14,290-->
 - Hvor dybt ligger m. zygomaticus?:: Superficielt (hud)
 <!--SR:!2026-12-21,14,290-->
 

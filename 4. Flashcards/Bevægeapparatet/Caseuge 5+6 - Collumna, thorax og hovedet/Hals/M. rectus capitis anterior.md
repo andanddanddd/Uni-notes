@@ -14,7 +14,7 @@
 ### Forløb
 #### Udspring
 - Hvor udspringer m. rectus capitis ant.?:: Massa lateralis atlantis (se [[Atlas]])
-<!--SR:!2026-12-06,2,190-->
+<!--SR:!2026-12-11,4,190-->
 #### Insertion
 - Hvor har m. rectus capitis ant. insertion?:: Pars basilaris [[Os occipitale]]
 <!--SR:!2026-12-06,2,230-->

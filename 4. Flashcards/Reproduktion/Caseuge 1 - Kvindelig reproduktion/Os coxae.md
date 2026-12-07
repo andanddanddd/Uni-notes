@@ -28,7 +28,7 @@
 - Hvad kaldes ledet mellem os sacrum og os coxae?:: [[Articulatio sacroiliaca]]
 <!--SR:!2026-12-29,33,270-->
 - Hvilken type led er lettet mellem os sacrum og os coxae?:: Synovialled [[Glideled]]
-<!--SR:!2026-12-06,3,250-->
+<!--SR:!2026-12-17,10,270-->
 #### Muskler
 #### Kar- og nerveforsyning
 ### Knogletype

@@ -10,7 +10,7 @@
 ![[Sternum 1|600]]C?:: Processus xipoideus
 <!--SR:!2026-12-22,15,290-->
 ![[Sternum 1|600]]D?:: Incisura jugularis
-<!--SR:!2026-12-07,4,270-->
+<!--SR:!2026-12-21,14,290-->
 ![[Sternum 1|600]]E?:: Incisura clavicularis
 <!--SR:!2026-12-19,12,270-->
 ![[Sternum 1|600]]F?:: Angulus sterni

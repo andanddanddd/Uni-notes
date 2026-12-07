@@ -3,7 +3,7 @@
 
 ### Lokation
 - Hvilken muskelgruppe tilhøre m. scalenus ant.?:: Scalendergruppen af de dybe halsmuskler
-<!--SR:!2026-12-06,4,270-->
+<!--SR:!2026-12-23,16,290-->
 - Hvor dybt ligger m. scalenus ant:: Dybt (overfladisk nedadtil)
 <!--SR:!2026-12-08,14,290-->
 
@@ -13,7 +13,7 @@
 ### Forløb
 #### Udspring
 - Hvor udspringer m. scalenus ant.?:: [[Tværtappe]] på 3-6 halvhvirvel (tubercula ant.)
-<!--SR:!2026-12-06,2,230-->
+<!--SR:!2026-12-14,7,250-->
 #### Insertion
 - Hvor har m. scalenus ant. insertion?:: Costa 1
 <!--SR:!2026-12-16,12,270-->

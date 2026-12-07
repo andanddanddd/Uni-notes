@@ -8,7 +8,7 @@
 
 ### Ledflader
 - Hvilke 2 ledflader består articulatio sternoclavicularis af?:: [[Facies articularis sternalis]] og [[Incisura clavicularis]]
-<!--SR:!2026-12-07,26,270-->
+<!--SR:!2027-03-14,97,290-->
 
 ### Ledets struktur og dele
 - Hvilke strukture binder [[Clavicula]] til 1. ribben?:: En leddisk (discus artikularis) samt [[Ligamentum costoclavicularis]]
