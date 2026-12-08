@@ -1,4 +1,4 @@
-#flashcards/5/Statistik 
+#flashcards/5/Statistik [[Forelæsning - Normalfordeling og konfidensintervaller]]
 
 ## Del A begreber
 
