@@ -39,16 +39,26 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "0. De allervigtigste/Statistik/Stata kommandoer.md",
+                "file": "0. De allervigtigste/Statistik/Stata formelsamling.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
               },
               "icon": "lucide-file",
-              "title": "Stata kommandoer"
+              "title": "Stata formelsamling"
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -227,12 +237,11 @@
             }
           }
         ],
-        "currentTab": 5
+        "currentTab": 7
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -249,18 +258,19 @@
       "obsidian-spaced-repetition:Review flashcards": false
     }
   },
-  "active": "74ce687752022b26",
+  "active": "8b24ca9fccde86cc",
   "lastOpenFiles": [
+    "1. Fag/Statistik.md",
+    "0. De allervigtigste/Statistik/Stata formelsamling.md",
+    "0. De allervigtigste/Statistik/Stata kommandoer.md",
+    "Statistik - Opgaver 3.md",
     "Pasted image 20261208105100.png",
     "Pasted image 20261208104720.png",
     "Pasted image 20261208104536.png",
-    "0. De allervigtigste/Statistik/Stata kommandoer.md",
-    "Statistik - Opgaver 3.md",
     "0. De allervigtigste/Sygdomme.md",
     "Externe dokumenter/Statistik/Stata filer/polyps_ed.dta",
     "Externe dokumenter/Statistik/polyps_ed.dta",
     "3. Forelæsninger/Statistik/Forelæsning - Normalfordeling og konfidensintervaller.md",
-    "1. Fag/Statistik.md",
     "4. Flashcards/Bevægeapparatet/Anatomisal/Anatomisal - Overekstreiternes muskler 7.md",
     "4. Flashcards/Bevægeapparatet/Anatomisal/Anatomisal - Truncus 1.md",
     "Excalidraw/Bevægeapparatet/Hoved og hals/Hoved og hals 3.md",
@@ -279,7 +289,6 @@
     "Billeder/Bevægeapparatet/Anatomisal/Pasted image 20261207150223.png",
     "4. Flashcards/Bevægeapparatet/Anatomisal/Anatomisal - Overekstreiternes muskler 4.md",
     "Billeder/Bevægeapparatet/Anatomisal/Pasted image 20261207150153.png",
-    "Billeder/Bevægeapparatet/Anatomisal/Pasted image 20261207150005.png",
     "4. Flashcards/Bevægeapparatet/Anatomisal/Anatomisal - Overekstreiternes muskler 3.md",
     "4. Flashcards/Bevægeapparatet/Anatomisal/Anatomisal - Overekstreiternes muskler 2.md",
     "1. Fag/Bevægeapparatet.md",

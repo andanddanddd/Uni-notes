@@ -9,13 +9,15 @@
 | Median              | summarize "variabel", detail                                            |
 | Modus               |                                                                         |
 | Standart deviastion | summarize "variabel"<br>summarize "variabel", detail                    |
+| Standart error      | mean "variabel"                                                         |
+| Konfidensinterval   | mean "variabel"                                                         |
 ## Plots
 
-| Plot        | Kommando                              |
-| ----------- | ------------------------------------- |
-| Histogram   | histogram "variabel"                  |
-| Boxplot     | graph box "variabel"                  |
-| Scatterplot | graph matrix "variabel 1" "variabel 2 |
+| Plot        | Kommando                              | Ydderligere kommentare                        |
+| ----------- | ------------------------------------- | --------------------------------------------- |
+| Histogram   | histogram "variabel"                  | Tilføj "normal" for at tilføje en normalkurve |
+| Boxplot     | graph box "variabel"                  |                                               |
+| Scatterplot | graph matrix "variabel 1" "variabel 2 |                                               |
 ## Indsæt data
 
 ## Tilfældige kommandoer
