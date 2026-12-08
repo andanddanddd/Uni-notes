@@ -3,6 +3,8 @@
 ## Del A begreber
 
 - **A1**  Hvis man firedobler stikprøvestørrelsen, bliver 95%-konfidensintervallet for middelværdien cirka halvt så bredt.
+	- Sandt
+	- SD ændres ikke men SE gør, og jo lavere SE jo lavere ci
 - **A2**  Hvis man firedobler stikprøvestørrelsen, bliver standardafvigelsen cirka halvt så stor.
 - **A3**  I en stor stikprøve ligger ca. 95 % af observationerne inden for x̄ ± 1,96·SE.
 - **A4**  Et 95%-CI for gennemsnitlig fødselsvægt på 2840–3049 g betyder, at 95 % af de nyfødte vejer mellem 2840 og 3049 g.
