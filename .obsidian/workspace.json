@@ -6,6 +6,7 @@
       {
         "id": "d6a845a27b882733",
         "type": "tabs",
+        "dimension": 54.88292404340377,
         "children": [
           {
             "id": "714fcb5e056f2a6d",
@@ -84,11 +85,12 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 1
       },
       {
         "id": "89f56745304b3f97",
         "type": "tabs",
+        "dimension": 45.11707595659623,
         "children": [
           {
             "id": "bbadbf77bc1119b0",
@@ -164,7 +166,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 308.05348205566406
+    "width": 308.05348205566406,
+    "collapsed": true
   },
   "right": {
     "id": "7b58e3336d696721",
@@ -303,11 +306,13 @@
       "obsidian-spaced-repetition:Review flashcards": false
     }
   },
-  "active": "2c7066ced5184667",
+  "active": "74ce687752022b26",
   "lastOpenFiles": [
-    "0. De allervigtigste/Statistik/Stata formelsamling.md",
-    "3. Forelæsninger/Statistik/Forelæsning - Normalfordeling og konfidensintervaller.md",
+    "Pasted image 20261208130525.png",
     "0. De allervigtigste/Statistik/Stata kommandoer.md",
+    "3. Forelæsninger/Statistik/Forelæsning - Normalfordeling og konfidensintervaller.md",
+    "Shapiro-Wilk-test.md",
+    "0. De allervigtigste/Statistik/Stata formelsamling.md",
     "Externe dokumenter/Statistik/Slides/Slides - statistik_intro E26.pdf",
     "3. Forelæsninger/Statistik/Forelæsning - Kursusintro, Stata-intro, deskriptiv beskrivelse, visua-lisering.md",
     "Externe dokumenter/Statistik/Slides/Slidea - Dag3_Normalfordeling_CI_E26_uden_noter.pdf",
@@ -344,7 +349,6 @@
     "4. Flashcards/Bevægeapparatet/Anatomisal/Anatomisal - Overekstreiternes muskler 2.md",
     "1. Fag/Bevægeapparatet.md",
     "4. Flashcards/Bevægeapparatet/Røntgen/Røntgenbilleder - bevægeapparatet.md",
-    "4. Flashcards/Bevægeapparatet/Røntgen/Røntgen - Hånd.md",
     "4. Flashcards/Bevægeapparatet/Røntgen",
     "Billeder/Bevægeapparatet/Røntgen",
     "Excalidraw/Bevægeapparatet/Hoved og hals",

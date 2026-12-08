@@ -10,22 +10,23 @@
 | Modus               |                                                                         |
 ## Normalfordeling og konfidensintervaller
 
-| Værdi                        | Kommando                                             | **Yderligere kommentare** |
-| ---------------------------- | ---------------------------------------------------- | ------------------------- |
-| Standart deviation           | summarize "variabel"<br>summarize "variabel", detail |                           |
-| Referenceinterval            |                                                      |                           |
-| Standart error               | mean "variabel"                                      |                           |
-| Konfidensinterval            | mean "variabel"                                      |                           |
-| Andel prøver under afvigelse | display normal(z)                                    | Tabelværdi                |
-| Shapiro-Wilk-test            | tabulate "variabel"                                  |                           |
+| Værdi                        | Kommando                                                                           | **Yderligere kommentare**                                    |
+| ---------------------------- | ---------------------------------------------------------------------------------- | ------------------------------------------------------------ |
+| Standart deviation           | summarize "variabel"<br>summarize "variabel", detail                               |                                                              |
+| Referenceinterval            | centile "variabel"<br>display r(mean) - 1.96*r(sd) og display r(mean) + 1.96*r(sd) | Man skal lave en summarize før  man hører en display r(mean) |
+| Standart error               | mean "variabel"                                                                    |                                                              |
+| Konfidensinterval            | mean "variabel"                                                                    |                                                              |
+| Andel prøver under afvigelse | display normal(z)                                                                  | Tabelværdi                                                   |
+| [[Shapiro-Wilk-test]]        | tabulate "variabel"                                                                |                                                              |
+|                              |                                                                                    |                                                              |
 ## Plots
 
-| Plot        | Kommando                              | Ydderligere kommentare                        |
-| ----------- | ------------------------------------- | --------------------------------------------- |
-| Histogram   | histogram "variabel"                  | Tilføj "normal" for at tilføje en normalkurve |
-| Boxplot     | graph box "variabel"                  |                                               |
-| Scatterplot | graph matrix "variabel 1" "variabel 2 |                                               |
-|             | qnorm "variabel"                      |                                               |
+| Plot        | Kommando                              | Ydderligere kommentare                                                                  |
+| ----------- | ------------------------------------- | --------------------------------------------------------------------------------------- |
+| Histogram   | histogram "variabel"                  | Tilføj "normal" for at tilføje en normalkurve                                           |
+| Boxplot     | graph box "variabel"                  |                                                                                         |
+| Scatterplot | graph matrix "variabel 1" "variabel 2 |                                                                                         |
+| Normalplot  | qnorm "variabel"                      | Bøjningsretning bedømmer skævhed, opadbøjning = højreskæv<br>Nedadbøjning = venstreskæv |
 ## Indsæt data
 
 ## Tilfældige kommandoer
