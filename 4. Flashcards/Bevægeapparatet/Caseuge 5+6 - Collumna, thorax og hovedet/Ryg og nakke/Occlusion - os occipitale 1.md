@@ -4,7 +4,7 @@
 
 
 ![[Os Occiitale 1|750]]A?:: pars bassilaris
-<!--SR:!2026-12-08,3,250-->
+<!--SR:!2026-12-20,12,270-->
 ![[Os Occiitale 1|750]]B?:: Pars lateralis
 <!--SR:!2026-12-08,4,270-->
 ![[Os Occiitale 1|750]]C?:: Condylus occipitalis

@@ -5,7 +5,7 @@
 - Hvad kaldes smerter der udgår fra led?:: Atralgier
 <!--SR:!2026-12-31,24,270-->
 - Hvad kaldes smerter der udgår fra [[Periost]]?:: Frakture
-<!--SR:!2026-12-08,15,290-->
+<!--SR:!2027-02-09,63,310-->
 
 - Hvordan beskriver patienter typisk smerter der kommer fra knogler?:: Borende
 <!--SR:!2027-01-23,60,310-->

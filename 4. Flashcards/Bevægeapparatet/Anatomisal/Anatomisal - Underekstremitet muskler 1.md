@@ -6,5 +6,7 @@
 ![[Pasted image 20261207140927.png]]2?:: [[A. femoralis]]
 <!--SR:!2026-12-11,3,250-->
 ![[Pasted image 20261207140927.png]]3?:: [[M. adductor longus]]
+<!--SR:!2026-12-12,4,270-->
 ![[Pasted image 20261207140927.png]]4?:: [[M. tensor fasciae latae]]
+<!--SR:!2026-12-12,4,270-->
 ![[Pasted image 20261207140927.png]]5?:: [[M. vastus intermedius]]

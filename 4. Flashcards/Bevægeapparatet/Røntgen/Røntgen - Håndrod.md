@@ -4,8 +4,11 @@
 ![[Pasted image 20261207143248.png]]1?:: [[Os lunatum]]
 ![[Pasted image 20261207143248.png]]2?:: [[Os pisiforme]]
 ![[Pasted image 20261207143248.png]]3?:: [[Os triquetrum]]
+<!--SR:!2026-12-11,3,250-->
 ![[Pasted image 20261207143248.png]]4?:: [[Os hamatum]]
 ![[Pasted image 20261207143248.png]]5?:: [[Os capitatum]]
 ![[Pasted image 20261207143248.png]]6?:: [[Os trapezoideum]]
 ![[Pasted image 20261207143248.png]]7?:: [[Os scaphodeum]]
+<!--SR:!2026-12-11,3,250-->
 ![[Pasted image 20261207143248.png]]8?:: [[Os trapezium]]
+<!--SR:!2026-12-12,4,270-->

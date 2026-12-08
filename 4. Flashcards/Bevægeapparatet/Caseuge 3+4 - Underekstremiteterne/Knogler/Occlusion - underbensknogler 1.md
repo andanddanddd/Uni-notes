@@ -19,7 +19,7 @@
 ![[Underbensknogler 1|600]]H?:: Facies medialis
 <!--SR:!2026-12-29,33,270-->
 ![[Underbensknogler 1|600]]I?:: Margo anterior
-<!--SR:!2026-12-08,14,290-->
+<!--SR:!2027-02-04,58,310-->
 ![[Underbensknogler 1|600]]J?:: Margo medialis
 <!--SR:!2026-12-21,14,290-->
 ![[Underbensknogler 1|600]]K?:: Malleolus medialis

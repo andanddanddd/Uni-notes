@@ -21,5 +21,5 @@
 ![[Hofte anatomi 2||650]]I?:: Foramen ischiadicum minus
 <!--SR:!2026-12-15,12,270-->
 ![[Hofte anatomi 2||650]]J?:: [[Lig. sacrotuberale]]
-<!--SR:!2026-12-08,15,290-->
+<!--SR:!2027-02-06,60,310-->
 

@@ -15,4 +15,4 @@
 ![[Ribbensmuskler 2|700]]E?:: [[M. intercostalis intimus]]
 <!--SR:!2026-12-08,4,270-->
 ![[Ribbensmuskler 2|700]]F?:: [[M. transversus thoracis]]
-<!--SR:!2026-12-08,4,270-->
+<!--SR:!2026-12-24,16,290-->

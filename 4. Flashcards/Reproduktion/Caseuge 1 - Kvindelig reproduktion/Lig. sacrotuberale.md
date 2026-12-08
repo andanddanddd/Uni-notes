@@ -6,4 +6,4 @@
 - Sideranden af [[Os sacrum]] (og øverste del af [[Os coccygix]])
 - Medialkanten af tuber ischiadicum (se [[Os ischii]])
 - Underkanten af ramus ossis ischii
-<!--SR:!2026-12-08,19,250-->
+<!--SR:!2027-01-24,47,250-->

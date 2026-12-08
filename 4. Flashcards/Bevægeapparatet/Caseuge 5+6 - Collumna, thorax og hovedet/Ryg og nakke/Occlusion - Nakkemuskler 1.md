@@ -6,7 +6,7 @@
 ![[Nakkemuskler 1|700]]A?:: [[M. rectus capitis posterior major]]
 <!--SR:!2026-12-21,14,290-->
 ![[Nakkemuskler 1|700]]B?:: [[M. rectus capitis posterior minor]]
-<!--SR:!2026-12-08,4,170-->
+<!--SR:!2026-12-15,7,170-->
 ![[Nakkemuskler 1|700]]C?:: [[M. Semispinalis]] (capitis)
 <!--SR:!2026-12-08,1,170-->
 ![[Nakkemuskler 1|700]]D?:: [[M. splenius]]

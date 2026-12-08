@@ -14,6 +14,6 @@
 ![[Armens vener 1|600]]F?:: Rete venosum dorsale manus
 <!--SR:!2026-12-08,1,210-->
 ![[Armens vener 1|600]]G?:: [[V. axillaris]]
-<!--SR:!2026-12-08,14,290-->
+<!--SR:!2027-02-04,58,310-->
 ![[Armens vener 1|600]]H?:: [[V. thoracoepigastrica]]
 <!--SR:!2026-12-23,16,290-->

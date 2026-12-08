@@ -31,7 +31,7 @@
 - Hvilke bevægelser udfører mm. interossei dorsalis (fod)?:: Abduction
 <!--SR:!2027-01-10,38,290-->
 - Hvilken mm. interossei er kraftogst i foden?:: de dorsale
-<!--SR:!2026-12-08,14,290-->
+<!--SR:!2027-02-04,58,310-->
 
 ### Innerversion og reflekser
 - Hvilken nerve innervere mm. interossei?

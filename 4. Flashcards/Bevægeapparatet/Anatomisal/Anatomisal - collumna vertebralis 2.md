@@ -10,4 +10,5 @@
 ![[Pasted image 20261207131916.png]]10?:: L2
 ![[Pasted image 20261207131916.png]]11?:: [[N. femoralis]]
 ![[Pasted image 20261207131916.png]]12?:: Gren fra plexus lumbosacralis
+<!--SR:!2026-12-11,3,250-->
 ![[Pasted image 20261207131916.png]]13?:: [[N. ischiadicus]]
