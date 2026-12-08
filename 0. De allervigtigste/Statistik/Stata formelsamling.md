@@ -1,6 +1,9 @@
 #flashcards/5/Statistik 
 
 
-| **Værdi**         | **Formel** | **Yderligere kommentare |
-| ----------------- | ---------- | ----------------------- |
-| Standartafvigelse |            |                         |
+| **Værdi**         | **Formel**                  | **Forkortelser**                                                           | **Yderligere kommentare** |
+| ----------------- | --------------------------- | -------------------------------------------------------------------------- | ------------------------- |
+| Sum om squares    | $SSQ=\Sigma(x_i-\bar{x})^2$ | SSQ = sum of squares<br>$x_i$ = Hver målte prøve<br>$\bar{x}$ = Gennemsnit | Stiger med antal prøver   |
+| Varians           | $$s^2=\frac{SSQ}{n-1}$$     | $s^2$ = varians<br>SSQ = sum of squares<br>n = Antal prøver                |                           |
+| Standartafvigelse | $s=\sqrt{x^2}$              |                                                                            | SD                        |
+| Standart error    |                             |                                                                            | SE                        |

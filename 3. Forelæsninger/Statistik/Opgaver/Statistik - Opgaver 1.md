@@ -1,4 +1,4 @@
-#flashcards/5/Statistik 
+#flashcards/5/Statistik [[Forelæsning - Kursusintro, Stata-intro, deskriptiv beskrivelse, visua-lisering]]
 
 ## Opgave 1 (3.3)
 
