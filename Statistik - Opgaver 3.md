@@ -14,8 +14,12 @@
 	- 95% af observationerne ligger indenfor  x̄ ± 1,96·SD
 	- SD ikke SE
 - **A4**  Et 95%-CI for gennemsnitlig fødselsvægt på 2840–3049 g betyder, at 95 % af de nyfødte vejer mellem 2840 og 3049 g.
+	- Falsk
 - **A5**  Med n = 200 kan vi beregne et 95%-CI for middelværdien med z' = 1,96, selvom data er lidt skæve.
+	- Sandt
+	- Stikprøven er stor nok til at 95% af dataen vil være normalfordelt, dvs der er en lang hale som alligevel
 - **A6**  Tallet 1,96 i et 95%-CI afhænger af, hvor mange personer der er i stikprøven.
+	- 
 - **A7**  Shapiro-Wilk giver p = 0,30. Det beviser, at data er normalfordelte.
 - **A8**  Når man sammenligner to grupper, skal alle observationerne samlet være normalfordelte. Ved to målinger på samme person (før/efter) skal begge målinger være normalfordelte.
 ## Del B Normalfordeling
