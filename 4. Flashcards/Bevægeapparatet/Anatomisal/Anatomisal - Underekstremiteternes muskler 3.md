@@ -8,4 +8,5 @@
 ![[Pasted image 20261207141426.png]]4?:: [[M. gracilis]]
 ![[Pasted image 20261207141426.png]]5?:: [[M. semitendinosus]]
 ![[Pasted image 20261207141426.png]]6?:: [[M. semimembranosus]]
+<!--SR:!2026-12-11,3,250-->
 ![[Pasted image 20261207141426.png]]7?:: [[M. gastrocnemius]] (caput med.)

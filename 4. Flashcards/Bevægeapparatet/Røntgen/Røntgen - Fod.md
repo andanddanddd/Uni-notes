@@ -5,6 +5,9 @@
 ![[Pasted image 20261207142721.png]]1?:: Os cuniformia lat.
 ![[Pasted image 20261207142721.png]]2?:: [[Os cuboideum]]
 ![[Pasted image 20261207142721.png]]3?:: [[Os naviculare]]
+<!--SR:!2026-12-12,4,270-->
 ![[Pasted image 20261207142721.png]]4?:: Os cuniforme med.
+<!--SR:!2026-12-12,4,270-->
 ![[Pasted image 20261207142721.png]]5?:: Os metatarsale I
 ![[Pasted image 20261207142721.png]]6?:: Semsamknogle
+<!--SR:!2026-12-12,4,270-->

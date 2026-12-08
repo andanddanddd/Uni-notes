@@ -7,7 +7,7 @@
 - Hvad hedder membranen/ligamentet der strækker sig mellem de 2 knogler i underbenet?:: Membrana interossea
 <!--SR:!2026-12-18,16,290-->
 - Hvilke 4 muskelloger inddeles udnerbenet i?:: Extensorloge, peroneerlogen, superficiel og profund extensorloge
-<!--SR:!2026-12-08,15,290-->
+<!--SR:!2027-02-09,63,310-->
 
 ![[Retinaculum musculorum extensorum superius]]
 

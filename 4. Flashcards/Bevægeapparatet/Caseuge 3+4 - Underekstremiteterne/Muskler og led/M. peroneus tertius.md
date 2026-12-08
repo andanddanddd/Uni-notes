@@ -15,10 +15,10 @@
 <!--SR:!2026-12-11,16,290-->
 #### Udspring
 - Hvor udspringer m. peroneus tertius?:: [[Fibula]] og membrana interossea
-<!--SR:!2026-12-08,7,250-->
+<!--SR:!2026-12-26,18,250-->
 #### Insertion
 - Hvor har m. peroneus tertius insertion?:: Dorsalfalden af corpus af ossis metatarsales V
-<!--SR:!2026-12-08,1,130-->
+<!--SR:!2026-12-09,1,130-->
 
 ### Funktion
 - Hvilke bevægelser udfører m. peroneus tertius?:: Dorsiflektion og eversion

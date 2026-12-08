@@ -12,4 +12,5 @@
 ![[Fodens knogler 2|800]]8?:: Ossa metatarsalia
 ![[Fodens knogler 2|800]]9?:: Artt. metatasophalangeae
 ![[Fodens knogler 2|800]]10?:: Phalanx proximale
+<!--SR:!2026-12-11,3,250-->
 ![[Fodens knogler 2|800]]11?:: Phalanx distalis

@@ -51,7 +51,7 @@
 ![[Hånd(knogler) anatomi 2]]C?:: Basis
 <!--SR:!2027-01-19,67,310-->
 ![[Hånd(knogler) anatomi 2]]D?:: Hamulus ossis hamati
-<!--SR:!2026-12-08,28,270-->
+<!--SR:!2027-03-24,106,290-->
 ![[Hånd(knogler) anatomi 2]]E?:: Tuberositas phalangis distais
 <!--SR:!2027-03-07,95,290-->
 ![[Hånd(knogler) anatomi 2]]F?:: Ossa sesamoidea

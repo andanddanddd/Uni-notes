@@ -9,4 +9,4 @@
 - Hvilken retning vender ledtappene?:: Nærmest vertikalt
 <!--SR:!2027-02-02,57,310-->
 - Hvor afgår ledtappene fra?:: Grænsen mellem pedunculi og lamina af [[Hvirvelbuen]]
-<!--SR:!2026-12-08,15,290-->
+<!--SR:!2027-02-08,62,310-->

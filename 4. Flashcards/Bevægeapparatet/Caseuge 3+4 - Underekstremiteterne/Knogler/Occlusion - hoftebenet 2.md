@@ -7,7 +7,7 @@
 ![[Hoftebenet 2|700]]B?:: Facies glutea
 <!--SR:!2027-01-20,57,310-->
 ![[Hoftebenet 2|700]]C?:: Spina iliaca post. sup
-<!--SR:!2026-12-08,15,290-->
+<!--SR:!2027-02-09,63,310-->
 ![[Hoftebenet 2|700]]D?:: Incisura ischiadica major
 <!--SR:!2027-01-24,59,310-->
 ![[Hoftebenet 2|700]]E?:: Fossa acetabuli

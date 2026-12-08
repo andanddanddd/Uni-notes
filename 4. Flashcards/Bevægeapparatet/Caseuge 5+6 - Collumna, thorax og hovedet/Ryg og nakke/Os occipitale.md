@@ -12,7 +12,7 @@
 - Hvad hedder ledfladeren lateralt for foramen magnus?:: [[Condyli occipitales]]
 <!--SR:!2026-12-09,2,210-->
 - Hvad hedder der strækker sig vertikalt lige over foramen magna?:: Crista occipitalis externa
-<!--SR:!2026-12-08,1,150-->
+<!--SR:!2026-12-10,2,150-->
 	- Hvor ender crista occipitalis externa opadtil?:: Protuberantia occipitalis externa
 <!--SR:!2026-12-14,16,290-->
 

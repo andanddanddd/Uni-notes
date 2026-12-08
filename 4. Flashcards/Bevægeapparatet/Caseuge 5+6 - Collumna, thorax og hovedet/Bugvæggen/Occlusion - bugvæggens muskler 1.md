@@ -20,6 +20,6 @@
 ![[Buvæggens muskler 1|700]]H?:: Rectuskedens rand
 <!--SR:!2026-12-08,4,270-->
 ![[Buvæggens muskler 1|700]]I?:: [[M. obliquus internus abdominis]]
-<!--SR:!2026-12-08,4,270-->
+<!--SR:!2026-12-24,16,290-->
 ![[Buvæggens muskler 1|700]]J?:: [[Lig. inguinale]]
-<!--SR:!2026-12-08,4,270-->
+<!--SR:!2026-12-24,16,290-->

@@ -3,8 +3,10 @@
 ![[Pasted image 20261207141004.png]]
 
 ![[Muskler i knæet bagfra|650]]1?:: N. peroneus communis
+<!--SR:!2026-12-11,3,250-->
 ![[Muskler i knæet bagfra|650]]2?:: [[N. tibialis]]
 ![[Muskler i knæet bagfra|650]]3?:: N. cutaneus surae lat.
 ![[Muskler i knæet bagfra|650]]4?:: [[M. plantaris]]
 ![[Muskler i knæet bagfra|650]]5?:: [[M. semitendinosus]] (sene)
 ![[Muskler i knæet bagfra|650]]6?:: [[M. semimembranosus]]
+<!--SR:!2026-12-12,4,270-->

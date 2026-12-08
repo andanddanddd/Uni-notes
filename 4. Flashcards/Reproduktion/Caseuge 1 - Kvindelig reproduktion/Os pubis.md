@@ -13,7 +13,7 @@
 - Corpus ossis pubis
 - Ramus inf. ossis pubis
 - Ramus sup ossis pubis
-<!--SR:!2026-12-08,15,290-->
+<!--SR:!2027-02-09,63,310-->
 
 - Hvad er corpus ossis pubis?:: Delen der stødeer op mod symfysen
 <!--SR:!2027-01-29,64,310-->

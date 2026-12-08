@@ -33,7 +33,7 @@
 
 ### Funktion
 - Hvilke bevægelser kan knæledet lave?:: Flektion-ekstension og rotation dog kun ved flektion
-<!--SR:!2026-12-08,14,290-->
+<!--SR:!2027-02-04,58,310-->
 - Hvad hedder de 3 led knæledet dækker over?
 ?
 - [[Pars femoropatellaris]]

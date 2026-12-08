@@ -4,7 +4,7 @@
 
 
 ![[Ribben 1|800]]A?:: Corpus costae
-<!--SR:!2026-12-08,11,270-->
+<!--SR:!2027-01-18,41,290-->
 ![[Ribben 1|800]]B?:: Fascies articularis
 <!--SR:!2026-12-23,16,290-->
 ![[Ribben 1|800]]C?:: Angulus costae
