@@ -19,9 +19,12 @@
 	- Sandt
 	- Stikprøven er stor nok til at 95% af dataen vil være normalfordelt, dvs der er en lang hale som alligevel
 - **A6**  Tallet 1,96 i et 95%-CI afhænger af, hvor mange personer der er i stikprøven.
-	- 
+	- Falsk
 - **A7**  Shapiro-Wilk giver p = 0,30. Det beviser, at data er normalfordelte.
+	- Falsk
 - **A8**  Når man sammenligner to grupper, skal alle observationerne samlet være normalfordelte. Ved to målinger på samme person (før/efter) skal begge målinger være normalfordelte.
+	- Falsk
+	- Grupperne skal være normalfordelte hver for sig
 ## Del B Normalfordeling
 ## Del C Konfidensintervaller
 ## Del D konfidensintervaller
