@@ -11,5 +11,6 @@ hvis qq plot siger at data er normalfordelt, så er det normaltfordelt selvom wi
 Man kan log-transformere ti tider for at få noget der ligner en normalfordeling så det er nemere at regne på
 	Man skal være ops på at resultaterne også skal tilbagetransforemres
 	Kan både være 10-talslogritmen eller naturlig logaritme
+"Store grupper" er ikke altid 50, det afhænger af 
 
 ![[Statistik - Opgaver 3]]
