@@ -10,15 +10,15 @@
 | Modus               |                                                                         |
 ## Normalfordeling og konfidensintervaller
 
-| Værdi                        | Kommando                                                                           | **Yderligere kommentare**                                    |
-| ---------------------------- | ---------------------------------------------------------------------------------- | ------------------------------------------------------------ |
-| Standart deviation           | summarize "variabel"<br>summarize "variabel", detail                               |                                                              |
-| Referenceinterval            | centile "variabel"<br>display r(mean) - 1.96*r(sd) og display r(mean) + 1.96*r(sd) | Man skal lave en summarize før  man hører en display r(mean) |
-| Standart error               | mean "variabel"                                                                    |                                                              |
-| Konfidensinterval            | mean "variabel"                                                                    |                                                              |
-| Andel prøver under afvigelse | display normal(z)                                                                  | Tabelværdi                                                   |
-| [[Shapiro-Wilk-test]]        | tabulate "variabel"                                                                |                                                              |
-|                              |                                                                                    |                                                              |
+| Værdi                        | Kommando                                                                               | **Yderligere kommentare**                                                                                                                                         |
+| ---------------------------- | -------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Standart deviation           | summarize "variabel"<br>summarize "variabel", detail                                   |                                                                                                                                                                   |
+| Referenceinterval            | centile "variabel"<br><br>display r(mean) - 1.96*r(sd) og display r(mean) + 1.96*r(sd) | tilføj ", centile(specfikke værdier)" for at vælge de specifikke værdier, de adskille saf ","<br><br>Man skal lave en summarize før  man hører en display r(mean) |
+| Standart error               | mean "variabel"                                                                        |                                                                                                                                                                   |
+| Konfidensinterval            | mean "variabel"                                                                        |                                                                                                                                                                   |
+| Andel prøver under afvigelse | display normal(z)                                                                      | Tabelværdi                                                                                                                                                        |
+| [[Shapiro-Wilk-test]]        | tabulate "variabel"                                                                    |                                                                                                                                                                   |
+|                              |                                                                                        |                                                                                                                                                                   |
 ## Plots
 
 | Plot        | Kommando                              | Ydderligere kommentare                                                                  |

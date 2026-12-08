@@ -6,6 +6,10 @@ hvis qq plot siger at data er normalfordelt, så er det normaltfordelt selvom wi
 ![[Pasted image 20261208130525.png]]
 	B har 2 toppe
 	A er venstreskæv
-	D er højreskæv
+	C er højreskæv
+	D afviger i begge ender
+Man kan log-transformere ti tider for at få noget der ligner en normalfordeling så det er nemere at regne på
+	Man skal være ops på at resultaterne også skal tilbagetransforemres
+	Kan både være 10-talslogritmen eller naturlig logaritme
 
 ![[Statistik - Opgaver 3]]
