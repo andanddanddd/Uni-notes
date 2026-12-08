@@ -10,3 +10,4 @@
 | 95% konfidensinterval     | $$CI(95)=1.96 \cdot SE$$      | CI(95) = 95% konfidensinterval<br>SE = Standart error                                      |                           |
 | Afvigelse fra middelværdi | $$z=\frac{x-\bar{x}}{SD}$$    | z = antal standardafvigelser fra middel<br>$\bar{x}$=middelværdi<br>SD = Standartafvigelse |                           |
 |                           |                               |                                                                                            |                           |
+|                           |                               |                                                                                            |                           |

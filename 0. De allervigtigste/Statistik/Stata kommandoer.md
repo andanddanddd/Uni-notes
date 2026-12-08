@@ -10,13 +10,14 @@
 | Modus               |                                                                         |
 ## Normalfordeling og konfidensintervaller
 
-| Værdi                        | Kommando                                             |
-| ---------------------------- | ---------------------------------------------------- |
-| Standart deviation           | summarize "variabel"<br>summarize "variabel", detail |
-| Standart error               | mean "variabel"                                      |
-| Konfidensinterval            | mean "variabel"                                      |
-| Andel prøver under afvigelse | display normal(z)                                    |
-| Shapiro-Wilk-test            | tabulate "variabel"                                  |
+| Værdi                        | Kommando                                             | **Yderligere kommentare** |
+| ---------------------------- | ---------------------------------------------------- | ------------------------- |
+| Standart deviation           | summarize "variabel"<br>summarize "variabel", detail |                           |
+| Referenceinterval            |                                                      |                           |
+| Standart error               | mean "variabel"                                      |                           |
+| Konfidensinterval            | mean "variabel"                                      |                           |
+| Andel prøver under afvigelse | display normal(z)                                    | Tabelværdi                |
+| Shapiro-Wilk-test            | tabulate "variabel"                                  |                           |
 ## Plots
 
 | Plot        | Kommando                              | Ydderligere kommentare                        |

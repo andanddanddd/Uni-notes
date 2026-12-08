@@ -84,7 +84,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       },
       {
         "id": "89f56745304b3f97",
@@ -303,11 +303,11 @@
       "obsidian-spaced-repetition:Review flashcards": false
     }
   },
-  "active": "8b24ca9fccde86cc",
+  "active": "2c7066ced5184667",
   "lastOpenFiles": [
-    "0. De allervigtigste/Statistik/Stata kommandoer.md",
-    "3. Forelæsninger/Statistik/Forelæsning - Normalfordeling og konfidensintervaller.md",
     "0. De allervigtigste/Statistik/Stata formelsamling.md",
+    "3. Forelæsninger/Statistik/Forelæsning - Normalfordeling og konfidensintervaller.md",
+    "0. De allervigtigste/Statistik/Stata kommandoer.md",
     "Externe dokumenter/Statistik/Slides/Slides - statistik_intro E26.pdf",
     "3. Forelæsninger/Statistik/Forelæsning - Kursusintro, Stata-intro, deskriptiv beskrivelse, visua-lisering.md",
     "Externe dokumenter/Statistik/Slides/Slidea - Dag3_Normalfordeling_CI_E26_uden_noter.pdf",
