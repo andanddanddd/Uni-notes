@@ -29,6 +29,7 @@
 **B1**  Vurdér, om fødselsvægt (bwt) kan antages at være normalfordelt. Brug histogram med normalfordelingskurve, normalfordelingsplot og Shapiro-Wilk, og skriv en samlet konklusion på 2–3 linjer.
 ![[Pasted image 20261208104536.png]]
 ![[Pasted image 20261208104720.png]]
+![[Pasted image 20261208105100.png]]
 **B2**  Antag, at fødselsvægten er normalfordelt med gennemsnit og SD fra summarize. Beregn i hånden z for 2500 g. Hvor stor en andel af de nyfødte forventer modellen vejer under 2500 g? Og hvor stor en andel mellem 2500 og 4000 g? (Find Φ(z) med display normal(z).)
 
 **B3**  Sammenlign med den observerede andel (tabulate low). Hvor godt passer modellen her, hvor det er halen af fordelingen, der tæller?
