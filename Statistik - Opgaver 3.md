@@ -79,10 +79,16 @@ Et nyt blodtrykssænkende middel afprøves. For hver patient måles ændringen i
 
 **D2a**  Kør ci means bwt. Beregn samme interval i hånden ud fra summarize med z' = 1,96. Hvorfor er Statas interval en anelse bredere?
 	![[Pasted image 20261209104835.png]]
+	![[Pasted image 20261209105225.png]]
+	$$CI=2944 \pm 1.96 \cdot SE=2944 \pm 1.96 \cdot 53=[2840;3048]$$
+	Stata bruger t i stedet for z, hvilket ikke burde gøre en forskel når der er så meget data
 
 **D2b**  Skriv én sætning, der fortolker intervallet, som I ville skrive den til eksamen.
+	Konfidensintervvalet er smalt så vi ved ret præcist hvad gennesnittet er
 
 **D2c**  Kør bysort smoke: ci means bwt. De to intervaller overlapper. Betyder det, at der ikke er forskel på fødselsvægten hos rygere og ikke-rygere?
+	![[Pasted image 20261209105619.png]]
+	Det kræver en seperat test for at finde ud af om der er forskel
 
 **D2d**  Beregn i hånden 95%-CI for forskellen (ikke-rygere − rygere) med SE'erne fra D2c. Hvad konkluderer I? (Test og kommandoen ztesti kommer på dag 4.)
 
