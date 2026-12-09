@@ -11,3 +11,4 @@
 | Afvigelse fra middelværdi | $$z=\frac{x-\bar{x}}{SD}$$    | z = antal standardafvigelser fra middel<br>$\bar{x}$=middelværdi<br>SD = Standartafvigelse |                           |
 |                           |                               |                                                                                            |                           |
 |                           |                               |                                                                                            |                           |
+	$$p(r)=\frac{n!}{x!(n-r)}\cdot \pi^r \cdot (1-\pi)^{n-r}$$
