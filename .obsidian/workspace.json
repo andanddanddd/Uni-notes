@@ -14,12 +14,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Central Limit therorem og bootstrapping.md",
+                "file": "Standart error og confidensintervaller.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Central Limit therorem og bootstrapping"
+              "title": "Standart error og confidensintervaller"
             }
           },
           {
@@ -307,10 +307,11 @@
   },
   "active": "74ce687752022b26",
   "lastOpenFiles": [
-    "3. Forelæsninger/Statistik/Forelæsning - Normalfordeling og konfidensintervaller.md",
-    "Central Limit therorem og bootstrapping.md",
-    "Shapiro-Wilk-test.md",
     "Externe dokumenter/Statistik/Slides/Slidea - Dag3_Normalfordeling_CI_E26_uden_noter.pdf",
+    "Standart error og confidensintervaller.md",
+    "3. Forelæsninger/Statistik/Forelæsning - Normalfordeling og konfidensintervaller.md",
+    "Central Limit theorem (CLT) og bootstrapping.md",
+    "Shapiro-Wilk-test.md",
     "0. De allervigtigste/Statistik/Statistik formelsamling.md",
     "Skævhed i data.md",
     "Referenceinterval og standartafvigelse.md",
@@ -346,8 +347,6 @@
     "Billeder/Bevægeapparatet/Anatomisal/Pasted image 20261207150319.png",
     "Billeder/Bevægeapparatet/Anatomisal/Pasted image 20261207150223.png",
     "4. Flashcards/Bevægeapparatet/Anatomisal/Anatomisal - Overekstreiternes muskler 4.md",
-    "4. Flashcards/Bevægeapparatet/Anatomisal/Anatomisal - Overekstreiternes muskler 3.md",
-    "4. Flashcards/Bevægeapparatet/Anatomisal/Anatomisal - Overekstreiternes muskler 2.md",
     "4. Flashcards/Bevægeapparatet/Røntgen",
     "Billeder/Bevægeapparatet/Røntgen",
     "Excalidraw/Bevægeapparatet/Hoved og hals",
