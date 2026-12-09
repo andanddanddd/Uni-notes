@@ -49,9 +49,49 @@
 **B4**  Beregn et 95%-referenceinterval for fødselsvægt – først i hånden, derefter i Stata med de gemte resultater r(mean) og r(sd) efter summarize (så slipper I for at taste tal af). Sammenlign med 2,5- og 97,5-percentilen (centile). Hvad beskriver et referenceinterval – og hvad gør det ikke?
 	$$RI=2944 \pm 1.96 \cdot 729= [1515;4372]$$
 	![[Pasted image 20261209101924.png]]
+	Vi førsøgte at regne referenceinterval men missede lidt eftersom det ikke var helt normaltfordelt, centile giver det sted hvor der faktisk er 95% der ligger
 
 **B5**  En dansk jordemoder vil bruge referenceintervallet fra B4 til at vurdere, om et nyfødt barn er usædvanligt lille. Hvad vil I sige til hende? (Tip: se på andelen med lav fødselsvægt og læs databoksen.)
+	Stikprøven er ikke representativ
 ## Del C Konfidensintervaller
 ## Del D konfidensintervaller
+### D1 · I hånden (eksamensformat)
+
+Et nyt blodtrykssænkende middel afprøves. For hver patient måles ændringen i systolisk blodtryk (efter − før) efter 8 uger. Et fald på mindst 5 mmHg regnes for klinisk relevant. I studiet deltager 120 patienter: gennemsnitlig ændring = −8,4 mmHg, SD = 11,0 mmHg.
+
+**D1a**  Beregn SE og 95%-CI for den gennemsnitlige ændring. Formlen skal fremgå. Hvilken variabel skal være (tilnærmelsesvis) normalfordelt, hvis n var lille?
+	$$SE=\frac{SD}{\sqrt{n}}=\frac{11.0mmhg}{\sqrt{120}}=1mmhg$$
+	$$95\% CL=-8.4mmHg \pm 1.96 \cdot 1mmHg=[-10.4mmHg;-6.4mmHg]$$
+	Ændringen skal være normalfordelt, hvorfor??
+**D1b**  Viser studiet en klinisk relevant effekt? Brug begge grænser i intervallet.
+	Det er klnisk
+
+**D1c**  Et pilotstudie med 15 patienter fandt præcis samme gennemsnit og SD. Beregn 95%-CI med t' = 2,14 (df = 14). Hvad kan man nu konkludere om klinisk relevans – og om, hvorvidt der overhovedet er et fald?
+
+**D1d**  Hvorfor skal man bruge t' og ikke z' ved n = 15? Hvor meget for smalt ville intervallet blive med z' = 1,96?
+
+**D1e**  Hvor mange patienter skal man have med, hvis intervallets halve bredde (1,96·SE) højst må være 2 mmHg? Tjek jeres svar med cii means.
+
+### D2 · Fødselsvægt i Stata
+
+**D2a**  Kør ci means bwt. Beregn samme interval i hånden ud fra summarize med z' = 1,96. Hvorfor er Statas interval en anelse bredere?
+
+**D2b**  Skriv én sætning, der fortolker intervallet, som I ville skrive den til eksamen.
+
+**D2c**  Kør bysort smoke: ci means bwt. De to intervaller overlapper. Betyder det, at der ikke er forskel på fødselsvægten hos rygere og ikke-rygere?
+
+**D2d**  Beregn i hånden 95%-CI for forskellen (ikke-rygere − rygere) med SE'erne fra D2c. Hvad konkluderer I? (Test og kommandoen ztesti kommer på dag 4.)
+
+**D2e**  En forskel i fødselsvægt på mindst 200 g regnes for klinisk relevant. Er der evidens for en klinisk relevant forskel mellem børn af rygere og ikke-rygere? Sammenlign med jeres konklusion i D2d.
+
+### D3 · Binomialfordelingen og andele
+
+**D3a**  Antag, at 31 % af børnene har lav fødselsvægt. Hvad er sandsynligheden for, at præcis 3 af 10 nyfødte har lav fødselsvægt? Og for, at mindst én har? Skriv formlen, og tjek med binomialp(n, k, p).
+
+**D3b**  Beregn i hånden 95%-CI for andelen med lav fødselsvægt (low). Tjek først, at np og n(1−p) begge er > 5. Sammenlign med ci proportions low, wald og med det eksakte interval (ci proportions low).
+
+**D3c**  ★ En lille afdeling har 3 børn med lav fødselsvægt ud af 20. Beregn Wald-intervallet i hånden. Hvad går galt? Sammenlign med cii proportions 20 3.
+
+**D3d**  ★ Beregn 95%-CI for forskellen i andelen med lav fødselsvægt mellem rygere og ikke-rygere ud fra tabulate smoke low, row. Fortolk.
 ## Del E Skæve data og polypper
 ## Del F eksempel på eksamensopgave
