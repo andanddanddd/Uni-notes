@@ -37,11 +37,18 @@
 
 
 **B2**  Antag, at fødselsvægten er normalfordelt med gennemsnit og SD fra summarize. Beregn i hånden z for 2500 g. Hvor stor en andel af de nyfødte forventer modellen vejer under 2500 g? Og hvor stor en andel mellem 2500 og 4000 g? (Find Φ(z) med display normal(z).)
-	
+	![[Pasted image 20261209101212.png]]
+	$$z=\frac{2500-2944}{727}=-0.61$$
+	![[Pasted image 20261209101441.png]]
+	Det betyder at vi forventer af 27% af nyfødte vejer under 2500g
 
 **B3**  Sammenlign med den observerede andel (tabulate low). Hvor godt passer modellen her, hvor det er halen af fordelingen, der tæller?
+	![[Pasted image 20261209101526.png]]
+	1 tilsvarer lav fødeslsvæg, dvs vi underestmierede det hvilket tyder på at dataen ikke var helt normalfordelt
 
 **B4**  Beregn et 95%-referenceinterval for fødselsvægt – først i hånden, derefter i Stata med de gemte resultater r(mean) og r(sd) efter summarize (så slipper I for at taste tal af). Sammenlign med 2,5- og 97,5-percentilen (centile). Hvad beskriver et referenceinterval – og hvad gør det ikke?
+	$$RI=2944 \pm 1.96 \cdot 729= [1515;4372]$$
+	![[Pasted image 20261209101924.png]]
 
 **B5**  En dansk jordemoder vil bruge referenceintervallet fra B4 til at vurdere, om et nyfødt barn er usædvanligt lille. Hvad vil I sige til hende? (Tip: se på andelen med lav fødselsvægt og læs databoksen.)
 ## Del C Konfidensintervaller
