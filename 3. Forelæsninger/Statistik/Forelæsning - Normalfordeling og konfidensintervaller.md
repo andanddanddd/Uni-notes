@@ -21,4 +21,6 @@ Bootstrap = inperisk (simuleret) konfidensinterval
 
 ![[Shapiro-Wilk-test]]
 
+![[Central Limit therorem og bootstrapping]]
+
 ![[Statistik - Opgaver 3]]
