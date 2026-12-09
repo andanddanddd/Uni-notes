@@ -6,7 +6,7 @@
       {
         "id": "d6a845a27b882733",
         "type": "tabs",
-        "dimension": 42.44779018941234,
+        "dimension": 51.51342090234152,
         "children": [
           {
             "id": "74ce687752022b26",
@@ -72,12 +72,13 @@
               "title": "Slides - statistik_intro E26"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       },
       {
         "id": "89f56745304b3f97",
         "type": "tabs",
-        "dimension": 57.55220981058766,
+        "dimension": 48.486579097658485,
         "children": [
           {
             "id": "bbadbf77bc1119b0",
@@ -316,16 +317,18 @@
       "obsidian-spaced-repetition:Review flashcards": false
     }
   },
-  "active": "750616f935318b58",
+  "active": "8b24ca9fccde86cc",
   "lastOpenFiles": [
+    "4. Flashcards/Statistik/Kursusgang 3/Statistik - Opgaver 3.md",
+    "0. De allervigtigste/Statistik/Stata kommandoer.md",
+    "Externe dokumenter/Statistik/Slides/Slides - statistik_intro E26.pdf",
+    "0. De allervigtigste/Statistik/Statistik formelsamling.md",
     "Externe dokumenter/Statistik/Stata filer/Stata NF og CI 1.dta",
     "Billeder/Statistik/Kursusgang 3/Pasted image 20261209113046.png",
     "4. Flashcards/Statistik/Kursusgang 3",
-    "4. Flashcards/Statistik/Kursusgang 3/Statistik - Opgaver 3.md",
     "Billeder/Statistik/Kursusgang 3/Pasted image 20261209112336.png",
     "Billeder/Statistik/Kursusgang 3/Pasted image 20261209111647.png",
     "Billeder/Statistik/Kursusgang 3/Pasted image 20261209111316.png",
-    "0. De allervigtigste/Statistik/Statistik formelsamling.md",
     "Billeder/Statistik/Kursusgang 3/Pasted image 20261209105619.png",
     "Billeder/Statistik/Kursusgang 3/Pasted image 20261209105225.png",
     "Billeder/Statistik/Kursusgang 3/Pasted image 20261209104835.png",
@@ -341,10 +344,8 @@
     "4. Flashcards/Statistik/Kursusgang 3/Fordeling af data.md",
     "4. Flashcards/Statistik/Kursusgang 3/Central Limit theorem (CLT) og bootstrapping.md",
     "4. Flashcards/Statistik/Kursusgang 3/Standart error og confidensintervaller.md",
-    "Externe dokumenter/Statistik/Slides/Slides - statistik_intro E26.pdf",
     "4. Flashcards/Statistik/Kursusgang 3/Shapiro-Wilk-test.md",
     "4. Flashcards/Statistik/Kursusgang 3/Referenceinterval og standartafvigelse.md",
-    "0. De allervigtigste/Statistik/Stata kommandoer.md",
     "3. Forelæsninger/Statistik/Forelæsning - Kursusintro, Stata-intro, deskriptiv beskrivelse, visua-lisering.md",
     "Externe dokumenter/Statistik/Slides/mso23E4.tmp",
     "3. Forelæsninger/Statistik/Opgaver/Statistik - Opgaver 1.md",
@@ -352,7 +353,6 @@
     "4. Flashcards/Statistik/Kursusgang 2/Opgaver statistik.md",
     "0. De allervigtigste/Sygdomme.md",
     "Externe dokumenter/Statistik/Stata filer/polyps_ed.dta",
-    "Externe dokumenter/Statistik/polyps_ed.dta",
     "4. Flashcards/Bevægeapparatet/Anatomisal/Anatomisal - Overekstreiternes muskler 7.md",
     "4. Flashcards/Bevægeapparatet/Anatomisal/Anatomisal - Truncus 1.md",
     "Excalidraw/Bevægeapparatet/Hoved og hals/Hoved og hals 3.md",

@@ -19,6 +19,14 @@
 | Andel prøver under afvigelse | display normal(z)                                                                      | Tabelværdi<br>Finder arealet under en del af kurven                                                                                                               |
 | [[Shapiro-Wilk-test]]        | tabulate "variabel"                                                                    |                                                                                                                                                                   |
 |                              |                                                                                        |                                                                                                                                                                   |
+|                              |                                                                                        |                                                                                                                                                                   |
+
+#### Binorminalfordelingen
+| Værdi                    | Kommando                        | **Yderligere kommentare**                                                                                                                                  |
+| ------------------------ | ------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Sandsynlighed for "træk" | display binorminal(n,x,p)       | n er total antal "træk"<br>x er antallet af det specifikke træk man går efter<br>p er sansynligheden for at lave det specifikke træk hver gang man trækker |
+| Wald-test                | ci proportinos "variabel", wald |                                                                                                                                                            |
+
 ## Plots
 
 | Plot        | Kommando                              | Ydderligere kommentare                                                                  |
