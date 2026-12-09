@@ -97,8 +97,14 @@ Et nyt blodtrykssænkende middel afprøves. For hver patient måles ændringen i
 ### D3 · Binomialfordelingen og andele
 
 **D3a**  Antag, at 31 % af børnene har lav fødselsvægt. Hvad er sandsynligheden for, at præcis 3 af 10 nyfødte har lav fødselsvægt? Og for, at mindst én har? Skriv formlen, og tjek med binomial p(n, k, p).
-	$$P(k)=\frac{n}{k}\cdot p^k \cdot (1-p)^{n-k}$$ Hvor n er antal data, k er det antal vi gerne vil finde ud af hvad sansynligheden er for (i dette tilfælde 3) og p er sansynligheden for udfaldet hver for sig i dette tilfælde 31%
-	$$P(3)=\frac{10}{3} \cdot 0.31^3 \cdot (1-0.31)^{10-3}$$
+	Præcist 3 børn
+		$$P(k)=\frac{n}{k}\cdot p^k \cdot (1-p)^{n-k}$$ Hvor n er antal data, k er det antal vi gerne vil finde ud af hvad sansynligheden er for (i dette tilfælde 3) og p er sansynligheden for udfaldet hver for sig i dette tilfælde 31%
+		$$P(3)=\binom {10}{3} \cdot 0.31^3 \cdot (1-0.31)^{10-3}=26\%$$
+		![[Pasted image 20261209111316.png]] 
+	Mindst 1 barn
+		Her findes sandsynligheden for at 0 børn trækkes og trækker det fra 1
+		$$1-P(0)=\binom{10}{0}\cdot 0.31^0 \cdot (1-0.31)^{10}=97.7\%$$
+		![[Pasted image 20261209111647.png]]
 
 **D3b**  Beregn i hånden 95%-CI for andelen med lav fødselsvægt (low). Tjek først, at np og n(1−p) begge er > 5. Sammenlign med ci proportions low, wald og med det eksakte interval (ci proportions low).
 
