@@ -6,6 +6,7 @@
 ![[Fodens muskler 5|650]]2?:: [[M. extensor digitorum longus]]
 ![[Fodens muskler 5|650]]3?:: Nedre extensorretinkel
 ![[Fodens muskler 5|650]]4?:: [[M. peroneus brevis]]
+<!--SR:!2026-12-13,4,270-->
 ![[Fodens muskler 5|650]]5?:: [[M. peroneus longus]]
 <!--SR:!2026-12-12,4,270-->
 ![[Fodens muskler 5|650]]6?:: N. cutaneus dorsalis intermedius

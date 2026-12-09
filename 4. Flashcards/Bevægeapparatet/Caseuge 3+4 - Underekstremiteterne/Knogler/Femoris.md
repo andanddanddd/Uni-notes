@@ -44,7 +44,7 @@
 	- Hvad er funktionen af linea aspera?:: Forstækning af knoglen og muskeltilhæftning
 <!--SR:!2026-12-11,16,290-->
 	- Hvad kaldes overgangen fra trochanter minor til linea aspera?:: Linea pectinea
-<!--SR:!2026-12-08,15,290-->
+<!--SR:!2027-02-08,61,310-->
 	- Hvad hedder de 2 dele af skaftet adskilt af linea aspera?:: Labium mediale/laterale
 <!--SR:!2026-12-21,15,290-->
 		- Hvad hedder de ru felt i den proximale labium laterale?:: Tuberositas gluteus (oss9s femoris)

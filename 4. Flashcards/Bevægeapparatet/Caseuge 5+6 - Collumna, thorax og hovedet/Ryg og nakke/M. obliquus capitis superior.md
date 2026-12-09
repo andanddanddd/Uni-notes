@@ -15,7 +15,7 @@
 <!--SR:!2026-12-14,7,250-->
 #### Insertion
 - Hvor har mm. obliquus capitis superior insertion?:: Squarma occipitales (lateralt for [[M. rectus capitis posterior major]], se [[Os occipitale]])
-<!--SR:!2026-12-08,6,210-->
+<!--SR:!2026-12-21,12,210-->
 
 ### Funktion
 - Hvilke bevægelser udfører mm. obliquus capitis superior?

@@ -6,7 +6,7 @@
 ![[Underbenets muskler 4]]A?:: [[M. flexor digitorum longus]]
 <!--SR:!2026-12-25,21,250-->
 ![[Underbenets muskler 4]]B?:: [[M. tibialis posterior]]
-<!--SR:!2026-12-09,16,290-->
+<!--SR:!2027-01-26,48,290-->
 ![[Underbenets muskler 4]]C?:: [[M. flexor hallucis longus]]
 <!--SR:!2026-12-10,7,210-->
 ![[Underbenets muskler 4]]D?:: [[M. popliteus]]

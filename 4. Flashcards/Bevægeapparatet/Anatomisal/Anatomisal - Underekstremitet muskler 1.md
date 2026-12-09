@@ -10,3 +10,4 @@
 ![[Pasted image 20261207140927.png]]4?:: [[M. tensor fasciae latae]]
 <!--SR:!2026-12-12,4,270-->
 ![[Pasted image 20261207140927.png]]5?:: [[M. vastus intermedius]]
+<!--SR:!2026-12-12,3,250-->

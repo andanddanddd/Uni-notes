@@ -3,7 +3,7 @@
 - Hvad er en kyfose?:: Foroverbøjning af rygsøjlen
 <!--SR:!2026-12-18,16,290-->
 - Hor ses kyfoser?:: Thoraxområdet
-<!--SR:!2026-12-09,16,290-->
+<!--SR:!2027-02-13,66,310-->
 - Hvad er en lordose?:: Bagudbøjning af ryggen
 <!--SR:!2026-12-20,16,290-->
 - Hvor ses lordoser?:: I lænden og nakken

@@ -5,11 +5,14 @@
 ![[Fodens knogler 2|800]]1?:: Membrana interossea cruris 
 ![[Fodens knogler 2|800]]2?:: Corpus tibiae
 ![[Fodens knogler 2|800]]3?:: Corpu fibulae
+<!--SR:!2026-12-13,4,270-->
 ![[Fodens knogler 2|800]]4?:: [[Calcaneus]]
 ![[Fodens knogler 2|800]]5?:: Art. tarsi transversa
 ![[Fodens knogler 2|800]]6?:: Lig. bifucatum
 ![[Fodens knogler 2|800]]7?:: Artt. tarsometatarsales
+<!--SR:!2026-12-13,4,270-->
 ![[Fodens knogler 2|800]]8?:: Ossa metatarsalia
+<!--SR:!2026-12-13,4,270-->
 ![[Fodens knogler 2|800]]9?:: Artt. metatasophalangeae
 ![[Fodens knogler 2|800]]10?:: Phalanx proximale
 <!--SR:!2026-12-11,3,250-->

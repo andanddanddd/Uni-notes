@@ -3,7 +3,7 @@
 
 ### Lokation
 - Hvilken muskelgruppe tilhøre m. **thyrohyoideus**?:: Tungebenets infrahyoide muskler
-<!--SR:!2026-12-09,15,290-->
+<!--SR:!2027-02-09,62,310-->
 - Hvor dybt ligger m. thyrohyoideus?:: Dybt
 <!--SR:!2026-12-18,11,270-->
 

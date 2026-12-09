@@ -4,6 +4,7 @@
 
 ![[Pasted image 20261207142309.png]]1?:: Collum femoris
 ![[Pasted image 20261207142309.png]]2?:: Trochanter major
+<!--SR:!2026-12-13,4,270-->
 ![[Pasted image 20261207142309.png]]3?:: Trochanter minor
 <!--SR:!2026-12-12,4,270-->
 ![[Pasted image 20261207142309.png]]4?:: [[Acetabulum]]

@@ -20,5 +20,5 @@
 ![[Armens arterier 1|700]]H?:: [[Truncus thyrocirvicalis]]
 <!--SR:!2026-12-09,2,230-->
 ![[Armens arterier 1|700]]I?:: [[A. thoracoacromialis]]
-<!--SR:!2026-12-08,5,230-->
+<!--SR:!2026-12-20,11,230-->
 

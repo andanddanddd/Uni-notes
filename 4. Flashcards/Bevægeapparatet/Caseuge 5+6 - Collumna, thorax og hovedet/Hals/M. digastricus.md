@@ -13,7 +13,7 @@
 - Hvor udspringer m. digastricus, venter post.?:: Medialsiden af processus mastoideus
 <!--SR:!2026-12-13,6,230-->
 - Hvor udspringer m. digastricus, venter ant.?:: Corpus mandibulare
-<!--SR:!2026-12-08,1,170-->
+<!--SR:!2026-12-11,2,190-->
 #### Insertion
 - Hvor har m. digastricus insertion?:: En bindevævsslynge der sidder på [[Os hyoideum]]
 <!--SR:!2026-12-20,13,230-->

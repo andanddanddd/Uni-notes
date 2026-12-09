@@ -2,7 +2,7 @@
 
 ### Ledtype
 - Hvilken ledtype er art. intercarpales?:: Ægte [[Glideled]]
-<!--SR:!2026-12-09,15,290-->
+<!--SR:!2027-02-07,60,310-->
 
 ### Ledflader
 Hvilke knogler danner ledflader i art. intercarpales?:: Alle [[Håndroden]]s knogler

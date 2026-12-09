@@ -3,7 +3,7 @@
 
 ### Lokation
 - Hvor dybt ligger m. subclavicus?:: Temmelig superficielt med under [[M. pectoralis major]]
-<!--SR:!2026-12-09,30,270-->
+<!--SR:!2027-04-01,113,290-->
 
 ### Form
 - Hvilken form har m. subclavicus?:: Lille tenformet

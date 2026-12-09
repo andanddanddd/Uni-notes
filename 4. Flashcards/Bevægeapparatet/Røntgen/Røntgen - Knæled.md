@@ -7,4 +7,6 @@
 ![[Pasted image 20261207142555.png]]3?:: Condylus lateralis tibiae
 <!--SR:!2026-12-12,4,270-->
 ![[Pasted image 20261207142555.png]]4?:: Caput fibulae
+<!--SR:!2026-12-13,4,270-->
 ![[Pasted image 20261207142555.png]]5?:: Condylus medialis feomris
+<!--SR:!2026-12-13,4,270-->

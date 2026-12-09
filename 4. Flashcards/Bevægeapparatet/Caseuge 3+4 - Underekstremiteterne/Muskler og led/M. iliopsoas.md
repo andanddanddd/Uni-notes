@@ -13,7 +13,7 @@
 - Hvilken form har m. iliacus?:: Vifteformet
 <!--SR:!2027-01-28,62,310-->
 - Hvilken form har m. psoas major?:: Aflang
-<!--SR:!2026-12-09,16,290-->
+<!--SR:!2027-02-11,64,310-->
 
 ### Udspring
 - Hvor udspringer m. iliacus?:: Fossa iliaca (se [[Os ilium]])

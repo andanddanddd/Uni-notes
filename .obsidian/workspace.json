@@ -103,8 +103,7 @@
               "title": "Graph view"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -306,15 +305,15 @@
       "obsidian-spaced-repetition:Review flashcards": false
     }
   },
-  "active": "714fcb5e056f2a6d",
+  "active": "74ce687752022b26",
   "lastOpenFiles": [
+    "Externe dokumenter/Statistik/Slides/Slidea - Dag3_Normalfordeling_CI_E26_uden_noter.pdf",
     "Central Limit theorem (CLT) og bootstrapping.md",
     "Fordeling af data.md",
     "3. Forelæsninger/Statistik/Forelæsning - Normalfordeling og konfidensintervaller.md",
     "Standart error og confidensintervaller.md",
     "Externe dokumenter/Statistik/Slides/Slides - statistik_intro E26.pdf",
     "0. De allervigtigste/Statistik/Statistik formelsamling.md",
-    "Externe dokumenter/Statistik/Slides/Slidea - Dag3_Normalfordeling_CI_E26_uden_noter.pdf",
     "Shapiro-Wilk-test.md",
     "Referenceinterval og standartafvigelse.md",
     "0. De allervigtigste/Statistik/Stata kommandoer.md",

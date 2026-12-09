@@ -9,7 +9,7 @@
 ![[Pasted image 20261112113647.png]]3?:: Ligg. glenohumeralia
 <!--SR:!2026-12-28,25,270-->
 ![[Pasted image 20261112113647.png]]4?:: Margo lateralis
-<!--SR:!2026-12-08,15,290-->
+<!--SR:!2027-02-08,61,310-->
 ![[Pasted image 20261112113647.png]]5?:: Humerus
 <!--SR:!2026-12-18,14,290-->
 ![[Pasted image 20261112113647.png]]6?:: Angulus superior

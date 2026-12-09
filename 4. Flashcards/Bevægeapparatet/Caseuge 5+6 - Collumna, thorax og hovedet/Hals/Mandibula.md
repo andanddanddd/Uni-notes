@@ -14,7 +14,7 @@
 <!--SR:!2026-12-23,16,290-->
 
 - Hvad hedder den nederste mediale knude på mandibula?:: Protuberna mentalis
-<!--SR:!2026-12-09,2,190-->
+<!--SR:!2026-12-13,4,190-->
 	- Hvad hedder de laterale flader af protuberna mentalis?:: Tuberculum mentale
 <!--SR:!2026-12-18,12,270-->
 - Hvad hedder hullerne i corpus mandibulare?:: [[Foramen mentale]]

@@ -6,7 +6,7 @@
 ![[Fodens knogler 1|600]]A?:: [[Os cuneiforme laterale]]
 <!--SR:!2026-12-10,16,290-->
 ![[Fodens knogler 1|600]]B?:: [[Os cuneiforme intermedium]]
-<!--SR:!2026-12-09,12,270-->
+<!--SR:!2027-01-25,47,290-->
 ![[Fodens knogler 1|600]]C?:: [[Os cuneiforme mediale]]
 <!--SR:!2027-01-22,47,270-->
 ![[Fodens knogler 1|600]]D?:: Calcaneus

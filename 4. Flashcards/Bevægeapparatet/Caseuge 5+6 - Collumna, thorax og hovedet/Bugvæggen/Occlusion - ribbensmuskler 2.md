@@ -5,7 +5,7 @@
 
 
 ![[Ribbensmuskler 2|700]]A?:: [[M. sternohyoideus]]
-<!--SR:!2026-12-08,4,270-->
+<!--SR:!2026-12-25,16,290-->
 ![[Ribbensmuskler 2|700]]B?:: [[M. sternothyroideus]]
 <!--SR:!2026-12-08,4,270-->
 ![[Ribbensmuskler 2|700]]C?:: [[Clavicula]]
