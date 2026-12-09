@@ -14,12 +14,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Central Limit theorem (CLT) og bootstrapping.md",
+                "file": "Statistik - Opgaver 3.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Central Limit theorem (CLT) og bootstrapping"
+              "title": "Statistik - Opgaver 3"
             }
           },
           {
@@ -307,10 +307,10 @@
   },
   "active": "74ce687752022b26",
   "lastOpenFiles": [
-    "Externe dokumenter/Statistik/Slides/Slidea - Dag3_Normalfordeling_CI_E26_uden_noter.pdf",
-    "Central Limit theorem (CLT) og bootstrapping.md",
-    "Fordeling af data.md",
     "3. Forelæsninger/Statistik/Forelæsning - Normalfordeling og konfidensintervaller.md",
+    "Fordeling af data.md",
+    "Central Limit theorem (CLT) og bootstrapping.md",
+    "Externe dokumenter/Statistik/Slides/Slidea - Dag3_Normalfordeling_CI_E26_uden_noter.pdf",
     "Standart error og confidensintervaller.md",
     "Externe dokumenter/Statistik/Slides/Slides - statistik_intro E26.pdf",
     "0. De allervigtigste/Statistik/Statistik formelsamling.md",
