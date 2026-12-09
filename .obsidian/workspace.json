@@ -6,7 +6,7 @@
       {
         "id": "d6a845a27b882733",
         "type": "tabs",
-        "dimension": 51.51342090234152,
+        "dimension": 40.019426906265174,
         "children": [
           {
             "id": "74ce687752022b26",
@@ -14,12 +14,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "4. Flashcards/Statistik/Kursusgang 3/Statistik - Opgaver 3.md",
+                "file": "3. Forelæsninger/Statistik/Forelæsning - Signifikanstests, store grupper.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Statistik - Opgaver 3"
+              "title": "Forelæsning - Signifikanstests, store grupper"
             }
           },
           {
@@ -72,24 +72,23 @@
               "title": "Slides - statistik_intro E26"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       },
       {
         "id": "89f56745304b3f97",
         "type": "tabs",
-        "dimension": 48.486579097658485,
+        "dimension": 59.980573093734826,
         "children": [
           {
-            "id": "bbadbf77bc1119b0",
+            "id": "86883d1f20edfc6b",
             "type": "leaf",
             "state": {
               "type": "pdf",
               "state": {
-                "file": "Externe dokumenter/Statistik/Slides/Slidea - Dag3_Normalfordeling_CI_E26_uden_noter.pdf"
+                "file": "Externe dokumenter/Statistik/Slides/Slides - dag 4 statistik.pdf"
               },
               "icon": "lucide-file-text",
-              "title": "Slidea - Dag3_Normalfordeling_CI_E26_uden_noter"
+              "title": "Slides - dag 4 statistik"
             }
           },
           {
@@ -178,7 +177,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 308.05348205566406
+    "width": 308.05348205566406,
+    "collapsed": true
   },
   "right": {
     "id": "7b58e3336d696721",
@@ -317,14 +317,20 @@
       "obsidian-spaced-repetition:Review flashcards": false
     }
   },
-  "active": "8b24ca9fccde86cc",
+  "active": "74ce687752022b26",
   "lastOpenFiles": [
+    "Externe dokumenter/Statistik/Slides/Slides - dag 4 statistik.pdf",
+    "3. Forelæsninger/Statistik/Forelæsning - Signifikanstests, store grupper.md",
+    "1. Fag/Statistik.md",
+    "3. Forelæsninger/Statistik/Forelæsning - Normalfordeling og konfidensintervaller.md",
     "4. Flashcards/Statistik/Kursusgang 3/Statistik - Opgaver 3.md",
+    "Billeder/Statistik/Kursusgang 3/Pasted image 20261209113046.png",
+    "0. De allervigtigste/Statistik/Statistik formelsamling.md",
+    "Externe dokumenter/Statistik/Slides/Slides.pdf",
+    "Externe dokumenter/Statistik/Slides.pdf",
     "0. De allervigtigste/Statistik/Stata kommandoer.md",
     "Externe dokumenter/Statistik/Slides/Slides - statistik_intro E26.pdf",
-    "0. De allervigtigste/Statistik/Statistik formelsamling.md",
     "Externe dokumenter/Statistik/Stata filer/Stata NF og CI 1.dta",
-    "Billeder/Statistik/Kursusgang 3/Pasted image 20261209113046.png",
     "4. Flashcards/Statistik/Kursusgang 3",
     "Billeder/Statistik/Kursusgang 3/Pasted image 20261209112336.png",
     "Billeder/Statistik/Kursusgang 3/Pasted image 20261209111647.png",
@@ -337,22 +343,17 @@
     "Billeder/Statistik/Kursusgang 3/Pasted image 20261209101924.png",
     "Billeder/Statistik/Kursusgang 3/Pasted image 20261209101526.png",
     "Billeder/Statistik/Kursusgang 3/Pasted image 20261209101441.png",
-    "3. Forelæsninger/Statistik/Forelæsning - Normalfordeling og konfidensintervaller.md",
     "Billeder/Statistik/Kursusgang 3",
     "Externe dokumenter/Statistik/Stata filer/Stata NF og CI 3.dta",
-    "Externe dokumenter/Statistik/Opgaver/mso49C1.tmp",
     "4. Flashcards/Statistik/Kursusgang 3/Fordeling af data.md",
     "4. Flashcards/Statistik/Kursusgang 3/Central Limit theorem (CLT) og bootstrapping.md",
     "4. Flashcards/Statistik/Kursusgang 3/Standart error og confidensintervaller.md",
     "4. Flashcards/Statistik/Kursusgang 3/Shapiro-Wilk-test.md",
     "4. Flashcards/Statistik/Kursusgang 3/Referenceinterval og standartafvigelse.md",
     "3. Forelæsninger/Statistik/Forelæsning - Kursusintro, Stata-intro, deskriptiv beskrivelse, visua-lisering.md",
-    "Externe dokumenter/Statistik/Slides/mso23E4.tmp",
     "3. Forelæsninger/Statistik/Opgaver/Statistik - Opgaver 1.md",
-    "1. Fag/Statistik.md",
     "4. Flashcards/Statistik/Kursusgang 2/Opgaver statistik.md",
     "0. De allervigtigste/Sygdomme.md",
-    "Externe dokumenter/Statistik/Stata filer/polyps_ed.dta",
     "4. Flashcards/Bevægeapparatet/Anatomisal/Anatomisal - Overekstreiternes muskler 7.md",
     "4. Flashcards/Bevægeapparatet/Anatomisal/Anatomisal - Truncus 1.md",
     "Excalidraw/Bevægeapparatet/Hoved og hals/Hoved og hals 3.md",
@@ -363,7 +364,6 @@
     "3. Forelæsninger/Bevægeapparatet/Anatomisal - bevægeapparatet.md",
     "4. Flashcards/Bevægeapparatet/Anatomisal/Anatomisal - Overekstreiternes muskler 6.md",
     "4. Flashcards/Bevægeapparatet/Anatomisal/Anatomisal - Overekstreiternes muskler 5.md",
-    "4. Flashcards/Bevægeapparatet/Anatomisal/Anatomisal - Overekstreiternes muskler 4.md",
     "Untitled.canvas"
   ]
 }
