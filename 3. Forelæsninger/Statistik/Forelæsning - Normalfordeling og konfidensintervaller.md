@@ -17,7 +17,7 @@ Bootstrap = inperisk (simuleret) konfidensinterval
 
 ![[Referenceinterval og standartafvigelse]]
 
-![[Skævhed i data]]
+![[Fordeling af data]]
 
 ![[Shapiro-Wilk-test]]
 

@@ -14,12 +14,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Standart error og confidensintervaller.md",
+                "file": "Central Limit theorem (CLT) og bootstrapping.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Standart error og confidensintervaller"
+              "title": "Central Limit theorem (CLT) og bootstrapping"
             }
           },
           {
@@ -103,7 +103,8 @@
               "title": "Graph view"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -305,19 +306,19 @@
       "obsidian-spaced-repetition:Review flashcards": false
     }
   },
-  "active": "74ce687752022b26",
+  "active": "714fcb5e056f2a6d",
   "lastOpenFiles": [
-    "Externe dokumenter/Statistik/Slides/Slidea - Dag3_Normalfordeling_CI_E26_uden_noter.pdf",
-    "Standart error og confidensintervaller.md",
-    "3. Forelæsninger/Statistik/Forelæsning - Normalfordeling og konfidensintervaller.md",
     "Central Limit theorem (CLT) og bootstrapping.md",
-    "Shapiro-Wilk-test.md",
+    "Fordeling af data.md",
+    "3. Forelæsninger/Statistik/Forelæsning - Normalfordeling og konfidensintervaller.md",
+    "Standart error og confidensintervaller.md",
+    "Externe dokumenter/Statistik/Slides/Slides - statistik_intro E26.pdf",
     "0. De allervigtigste/Statistik/Statistik formelsamling.md",
-    "Skævhed i data.md",
+    "Externe dokumenter/Statistik/Slides/Slidea - Dag3_Normalfordeling_CI_E26_uden_noter.pdf",
+    "Shapiro-Wilk-test.md",
     "Referenceinterval og standartafvigelse.md",
     "0. De allervigtigste/Statistik/Stata kommandoer.md",
     "Pasted image 20261208130525.png",
-    "Externe dokumenter/Statistik/Slides/Slides - statistik_intro E26.pdf",
     "3. Forelæsninger/Statistik/Forelæsning - Kursusintro, Stata-intro, deskriptiv beskrivelse, visua-lisering.md",
     "Statistik - Opgaver 3.md",
     "Externe dokumenter/Statistik/Slides/mso23E4.tmp",
