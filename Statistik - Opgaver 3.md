@@ -1,10 +1,10 @@
-#flashcards/5/Statistik [[Forelæsning - Normalfordeling og konfidensintervaller]]
+#flashcards/5/Statistik [[Forelæsning - Normalfordeling og konfidensintervaller]] [[Statistik - OPgaver kursusgang 3.pdf]]
 
 ## Del A begreber
 
 - **A1**  Hvis man firedobler stikprøvestørrelsen, bliver 95%-konfidensintervallet for middelværdien cirka halvt så bredt.
 	- Sandt
-	- SD ændres ikke men SE gør, og jo lavere SE jo lavere ci
+	- SD ændres ikke men SE gør, og jo lavere SE jo lavere CI
 	- $SE=\frac{SD}{\sqrt{n}}$ Hvis n ganges med 4 får vi $$SE=\frac{SD}{\sqrt{n*4}}=>\frac{SD}{\sqrt{n}*\sqrt{4}}=>0.5 * SD=\frac{SE}{\sqrt{n}}$$
 - **A2**  Hvis man firedobler stikprøvestørrelsen, bliver standardafvigelsen cirka halvt så stor.
 	- Falsk
@@ -15,6 +15,7 @@
 	- SD ikke SE
 - **A4**  Et 95%-CI for gennemsnitlig fødselsvægt på 2840–3049 g betyder, at 95 % af de nyfødte vejer mellem 2840 og 3049 g.
 	- Falsk
+	- 95% ligger indenfor 95% referenceinterval
 - **A5**  Med n = 200 kan vi beregne et 95%-CI for middelværdien med z' = 1,96, selvom data er lidt skæve.
 	- Sandt
 	- Stikprøven er stor nok til at 95% af dataen vil være normalfordelt, dvs der er en lang hale som alligevel
@@ -22,15 +23,21 @@
 	- Falsk
 - **A7**  Shapiro-Wilk giver p = 0,30. Det beviser, at data er normalfordelte.
 	- Falsk
+	- Det tyer på at de er normalfordelte men vi ved det ik, særligt hvis n er lav
 - **A8**  Når man sammenligner to grupper, skal alle observationerne samlet være normalfordelte. Ved to målinger på samme person (før/efter) skal begge målinger være normalfordelte.
 	- Falsk
 	- Grupperne skal være normalfordelte hver for sig
 ## Del B Normalfordeling
 **B1**  Vurdér, om fødselsvægt (bwt) kan antages at være normalfordelt. Brug histogram med normalfordelingskurve, normalfordelingsplot og Shapiro-Wilk, og skriv en samlet konklusion på 2–3 linjer.
-![[Pasted image 20261208104536.png]]
-![[Pasted image 20261208104720.png]]
-![[Pasted image 20261208105100.png]]
+	På begge plots ligner det at dataen er nomalfordelt, derudover har shapiro-wilk-testen en p-værdi på over 0.05 hvilket igentyder på at de er noamlfordelt
+	![[Pasted image 20261208104536.png]]
+	![[Pasted image 20261208104720.png]]
+	![[Pasted image 20261208105100.png]]
+
+
+
 **B2**  Antag, at fødselsvægten er normalfordelt med gennemsnit og SD fra summarize. Beregn i hånden z for 2500 g. Hvor stor en andel af de nyfødte forventer modellen vejer under 2500 g? Og hvor stor en andel mellem 2500 og 4000 g? (Find Φ(z) med display normal(z).)
+	
 
 **B3**  Sammenlign med den observerede andel (tabulate low). Hvor godt passer modellen her, hvor det er halen af fordelingen, der tæller?
 
