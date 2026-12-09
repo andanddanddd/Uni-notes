@@ -68,14 +68,17 @@ Et nyt blodtrykssænkende middel afprøves. For hver patient måles ændringen i
 
 **D1c**  Et pilotstudie med 15 patienter fandt præcis samme gennemsnit og SD. Beregn 95%-CI med t' = 2,14 (df = 14). Hvad kan man nu konkludere om klinisk relevans – og om, hvorvidt der overhovedet er et fald?
 	$$CI=\bar{x} \pm t' \cdot \frac{SD}{\sqrt{n}} =-8.4 \pm 2.14 \cdot \frac{11}{\sqrt{15}}=[-14.5;-2.3]$$
-	
+	Der er et fald da den ikke krydser 0 men det er ikke klinisk relevant da dele af kondufensintervallet er under 5
 **D1d**  Hvorfor skal man bruge t' og ikke z' ved n = 15? Hvor meget for smalt ville intervallet blive med z' = 1,96?
+	z' ville give et for smalt interval
 
 **D1e**  Hvor mange patienter skal man have med, hvis intervallets halve bredde (1,96·SE) højst må være 2 mmHg? Tjek jeres svar med cii means.
+	$$2>1.96 \cdot \frac{11}{\sqrt{x}},x>117$$
 
 ### D2 · Fødselsvægt i Stata
 
 **D2a**  Kør ci means bwt. Beregn samme interval i hånden ud fra summarize med z' = 1,96. Hvorfor er Statas interval en anelse bredere?
+	![[Pasted image 20261209104835.png]]
 
 **D2b**  Skriv én sætning, der fortolker intervallet, som I ville skrive den til eksamen.
 
