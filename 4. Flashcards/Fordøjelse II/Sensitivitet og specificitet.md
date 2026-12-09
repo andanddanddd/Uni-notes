@@ -1,4 +1,4 @@
-#flashcards/5/Fordøjelsessystemet-II 
+#flashcards/5/Fordøjelsessystemet-II #flashcards/5/Statistik 
 
 - Ved hvilken type test er begreberne sensitivitet og specificitet vigtigt?:: Kvalitative test
 <!--SR:!2026-11-06,15,290-->
