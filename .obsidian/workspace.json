@@ -14,7 +14,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Statistik - Opgaver 3.md",
+                "file": "4. Flashcards/Statistik/Kursusgang 3/Statistik - Opgaver 3.md",
                 "mode": "source",
                 "source": false
               },
@@ -177,8 +177,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 308.05348205566406,
-    "collapsed": true
+    "width": 308.05348205566406
   },
   "right": {
     "id": "7b58e3336d696721",
@@ -317,33 +316,34 @@
       "obsidian-spaced-repetition:Review flashcards": false
     }
   },
-  "active": "74ce687752022b26",
+  "active": "750616f935318b58",
   "lastOpenFiles": [
-    "Pasted image 20261209112336.png",
-    "Pasted image 20261209111647.png",
-    "Pasted image 20261209111316.png",
+    "Externe dokumenter/Statistik/Stata filer/Stata NF og CI 1.dta",
+    "Billeder/Statistik/Kursusgang 3/Pasted image 20261209113046.png",
+    "4. Flashcards/Statistik/Kursusgang 3",
+    "4. Flashcards/Statistik/Kursusgang 3/Statistik - Opgaver 3.md",
+    "Billeder/Statistik/Kursusgang 3/Pasted image 20261209112336.png",
+    "Billeder/Statistik/Kursusgang 3/Pasted image 20261209111647.png",
+    "Billeder/Statistik/Kursusgang 3/Pasted image 20261209111316.png",
     "0. De allervigtigste/Statistik/Statistik formelsamling.md",
-    "Statistik - Opgaver 3.md",
-    "Pasted image 20261209105619.png",
-    "Pasted image 20261209105225.png",
-    "Pasted image 20261209104835.png",
+    "Billeder/Statistik/Kursusgang 3/Pasted image 20261209105619.png",
+    "Billeder/Statistik/Kursusgang 3/Pasted image 20261209105225.png",
+    "Billeder/Statistik/Kursusgang 3/Pasted image 20261209104835.png",
     "Externe dokumenter/Statistik/Slides/Slidea - Dag3_Normalfordeling_CI_E26_uden_noter.pdf",
     "Externe dokumenter/Statistik/Opgaver/Statistik - OPgaver kursusgang 3.pdf",
-    "Pasted image 20261209101924.png",
-    "Pasted image 20261209101526.png",
-    "Pasted image 20261209101441.png",
+    "Billeder/Statistik/Kursusgang 3/Pasted image 20261209101924.png",
+    "Billeder/Statistik/Kursusgang 3/Pasted image 20261209101526.png",
+    "Billeder/Statistik/Kursusgang 3/Pasted image 20261209101441.png",
     "3. Forelæsninger/Statistik/Forelæsning - Normalfordeling og konfidensintervaller.md",
-    "Pasted image 20261209101212.png",
-    "Pasted image 20261208130525.png",
     "Billeder/Statistik/Kursusgang 3",
     "Externe dokumenter/Statistik/Stata filer/Stata NF og CI 3.dta",
     "Externe dokumenter/Statistik/Opgaver/mso49C1.tmp",
-    "Fordeling af data.md",
-    "Central Limit theorem (CLT) og bootstrapping.md",
-    "Standart error og confidensintervaller.md",
+    "4. Flashcards/Statistik/Kursusgang 3/Fordeling af data.md",
+    "4. Flashcards/Statistik/Kursusgang 3/Central Limit theorem (CLT) og bootstrapping.md",
+    "4. Flashcards/Statistik/Kursusgang 3/Standart error og confidensintervaller.md",
     "Externe dokumenter/Statistik/Slides/Slides - statistik_intro E26.pdf",
-    "Shapiro-Wilk-test.md",
-    "Referenceinterval og standartafvigelse.md",
+    "4. Flashcards/Statistik/Kursusgang 3/Shapiro-Wilk-test.md",
+    "4. Flashcards/Statistik/Kursusgang 3/Referenceinterval og standartafvigelse.md",
     "0. De allervigtigste/Statistik/Stata kommandoer.md",
     "3. Forelæsninger/Statistik/Forelæsning - Kursusintro, Stata-intro, deskriptiv beskrivelse, visua-lisering.md",
     "Externe dokumenter/Statistik/Slides/mso23E4.tmp",
@@ -364,7 +364,6 @@
     "4. Flashcards/Bevægeapparatet/Anatomisal/Anatomisal - Overekstreiternes muskler 6.md",
     "4. Flashcards/Bevægeapparatet/Anatomisal/Anatomisal - Overekstreiternes muskler 5.md",
     "4. Flashcards/Bevægeapparatet/Anatomisal/Anatomisal - Overekstreiternes muskler 4.md",
-    "4. Flashcards/Bevægeapparatet/Røntgen",
     "Untitled.canvas"
   ]
 }

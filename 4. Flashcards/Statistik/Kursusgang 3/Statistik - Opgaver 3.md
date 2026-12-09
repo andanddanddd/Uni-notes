@@ -108,7 +108,7 @@ Et nyt blodtrykssænkende middel afprøves. For hver patient måles ændringen i
 
 **D3b**  Beregn i hånden 95%-CI for andelen med lav fødselsvægt (low). Tjek først, at np og n(1−p) begge er > 5. Sammenlign med ci proportions low, wald og med det eksakte interval (ci proportions low).
 	![[Pasted image 20261209112336.png]]
-	
+	![[Pasted image 20261209113046.png]]
 	
 **D3c**  ★ En lille afdeling har 3 børn med lav fødselsvægt ud af 20. Beregn Wald-intervallet i hånden. Hvad går galt? Sammenlign med cii proportions 20 3.
 
