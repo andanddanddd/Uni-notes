@@ -64,10 +64,11 @@ Et nyt blodtrykssænkende middel afprøves. For hver patient måles ændringen i
 	$$95\% CL=-8.4mmHg \pm 1.96 \cdot 1mmHg=[-10.4mmHg;-6.4mmHg]$$
 	Ændringen skal være normalfordelt, hvorfor??
 **D1b**  Viser studiet en klinisk relevant effekt? Brug begge grænser i intervallet.
-	Det er klnisk
+	Det er klinisk relevant, selv hvis ved den laveste ende af vores konfidensinterval vil det være klinisk relevans
 
 **D1c**  Et pilotstudie med 15 patienter fandt præcis samme gennemsnit og SD. Beregn 95%-CI med t' = 2,14 (df = 14). Hvad kan man nu konkludere om klinisk relevans – og om, hvorvidt der overhovedet er et fald?
-
+	$$CI=\bar{x} \pm t' \cdot \frac{SD}{\sqrt{n}} =-8.4 \pm 2.14 \cdot \frac{11}{\sqrt{15}}=[-14.5;-2.3]$$
+	
 **D1d**  Hvorfor skal man bruge t' og ikke z' ved n = 15? Hvor meget for smalt ville intervallet blive med z' = 1,96?
 
 **D1e**  Hvor mange patienter skal man have med, hvis intervallets halve bredde (1,96·SE) højst må være 2 mmHg? Tjek jeres svar med cii means.
