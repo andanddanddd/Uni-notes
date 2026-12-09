@@ -8,5 +8,6 @@
 ![[Muskler i knæet bagfra|650]]3?:: N. cutaneus surae lat.
 ![[Muskler i knæet bagfra|650]]4?:: [[M. plantaris]]
 ![[Muskler i knæet bagfra|650]]5?:: [[M. semitendinosus]] (sene)
+<!--SR:!2026-12-10,1,230-->
 ![[Muskler i knæet bagfra|650]]6?:: [[M. semimembranosus]]
 <!--SR:!2026-12-12,4,270-->

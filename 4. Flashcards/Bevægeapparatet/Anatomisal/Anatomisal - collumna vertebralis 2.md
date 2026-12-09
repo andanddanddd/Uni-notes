@@ -6,9 +6,11 @@
 ![[Pasted image 20261207131916.png]]6?:: T1
 ![[Pasted image 20261207131916.png]]7?:: T11
 ![[Pasted image 20261207131916.png]]8?:: T12
+<!--SR:!2026-12-12,3,250-->
 ![[Pasted image 20261207131916.png]]9?:: L1
 ![[Pasted image 20261207131916.png]]10?:: L2
 ![[Pasted image 20261207131916.png]]11?:: [[N. femoralis]]
+<!--SR:!2026-12-10,1,230-->
 ![[Pasted image 20261207131916.png]]12?:: Gren fra plexus lumbosacralis
 <!--SR:!2026-12-11,3,250-->
 ![[Pasted image 20261207131916.png]]13?:: [[N. ischiadicus]]

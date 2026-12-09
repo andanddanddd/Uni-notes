@@ -12,7 +12,7 @@
 ![[Femoris 1|600]]D?:: Collum femoris
 <!--SR:!2027-01-30,58,310-->
 ![[Femoris 1|600]]E?:: Linea intertrochanterica
-<!--SR:!2026-12-08,15,290-->
+<!--SR:!2027-02-10,63,310-->
 ![[Femoris 1|600]]F?:: Facies patellaris
 <!--SR:!2026-12-15,12,270-->
 ![[Femoris 1|600]]G?:: Fovea capitis femoris

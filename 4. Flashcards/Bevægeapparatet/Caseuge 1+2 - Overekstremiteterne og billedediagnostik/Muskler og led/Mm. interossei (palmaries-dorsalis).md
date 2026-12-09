@@ -30,7 +30,7 @@
 - Hvilke bevægelser udfører mm. interossei dorsalis?:: sprede de ulnare fingre (samt precisionsgreb)
 <!--SR:!2027-01-07,45,290-->
 - Hvilken gruppe af mm. interossei er kraftigst?:: mm. interossei dorsalis
-<!--SR:!2026-12-09,15,290-->
+<!--SR:!2027-02-10,63,310-->
 
 ### Innerversion og reflekser
 - Hvilken nerve innervere mm. interossei palmaries/dorsalis?:: [[N. ulnaris]]

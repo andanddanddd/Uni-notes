@@ -3,7 +3,7 @@
 ![[Pasted image 20261207150354.png]]
 ![[Pasted image 20261207150512.png]]1?:: [[N. medianus]]
 ![[Pasted image 20261207150512.png]]2?:: N. digitalis palmaris proprius I
-<!--SR:!2026-12-09,1,230-->
+<!--SR:!2026-12-11,2,230-->
 ![[Pasted image 20261207150512.png]]3?:: [[A. ulnaris]]
 <!--SR:!2026-12-12,4,270-->
 ![[Pasted image 20261207150512.png]]4?:: [[Arcus palmaris superficialis]]

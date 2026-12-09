@@ -21,7 +21,7 @@
 ![[Plexus brachialis 1|700]]H?:: fasciulus post.
 <!--SR:!2026-12-16,10,270-->
 ![[Plexus brachialis 1|700]]I?:: Fasciculus med.
-<!--SR:!2026-12-09,16,290-->
+<!--SR:!2027-02-14,67,310-->
 ![[Plexus brachialis 1|700]]J?:: [[N. ulnaris]]
 <!--SR:!2026-12-17,11,270-->
 ![[Plexus brachialis 1|700]]K?:: [[N. medianus]]

@@ -16,7 +16,7 @@
 ![[Hånd muskler 1|800]]F?:: [[M. abductor pollicis brevis]]
 <!--SR:!2027-01-25,63,310-->
 ![[Hånd muskler 1|800]]G?:: [[Mm. interossei (palmaries-dorsalis)]] (palmaris)
-<!--SR:!2026-12-08,15,290-->
+<!--SR:!2027-02-07,60,310-->
 ![[Hånd muskler 1|800]]H?:: [[M. adductor pollicis]] (caput transversum)
 <!--SR:!2027-01-05,41,290-->
 ![[Hånd muskler 1|800]]I?:: [[M. adductor pollicis]] (caput obliquum)

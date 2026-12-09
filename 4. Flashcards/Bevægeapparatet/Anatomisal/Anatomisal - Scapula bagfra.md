@@ -13,11 +13,11 @@
 ![[Pasted image 20261112113647.png]]5?:: Humerus
 <!--SR:!2026-12-18,14,290-->
 ![[Pasted image 20261112113647.png]]6?:: Angulus superior
-<!--SR:!2026-12-09,16,290-->
+<!--SR:!2027-02-13,66,310-->
 ![[Pasted image 20261112113647.png]]7?:: Lig.Transversum scapulae superius
 <!--SR:!2026-12-14,7,250-->
 ![[Pasted image 20261112113647.png]]8?:: Spina scapulae
-<!--SR:!2026-12-09,16,290-->
+<!--SR:!2027-02-13,66,310-->
 ![[Pasted image 20261112113647.png]]9?:: Margo medialis
 <!--SR:!2027-02-12,67,310-->
 ![[Pasted image 20261112113647.png]]10?:: Fossa infraspinata

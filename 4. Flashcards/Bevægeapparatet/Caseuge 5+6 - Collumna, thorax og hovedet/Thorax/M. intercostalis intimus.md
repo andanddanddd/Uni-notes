@@ -12,7 +12,7 @@
 
 ### Forløb
 - Hvilken retning ender m. intercostlaes intimus?:: Skråt-bagud-nedad
-<!--SR:!2026-12-09,12,270-->
+<!--SR:!2027-01-24,46,290-->
 #### Udspring
 - Hvor udspringer m. intercostales intimus?
 #### Insertion

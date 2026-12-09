@@ -30,7 +30,7 @@
 - Hvilken funktion har m. multifidus?:: Stabilisere rygraden
 <!--SR:!2027-01-06,30,270-->
 - Hvor er m. multifidus stærkest?:: Lænderegionen (aftager i styrke opadtil)
-<!--SR:!2026-12-08,15,290-->
+<!--SR:!2027-02-10,63,310-->
 
 ### Innerversion og reflekser
 - Hvilken nerve innervere m. multifidus?

@@ -3,7 +3,7 @@
 ![[Pasted image 20261112112533.png]]
 
 ![[Pasted image 20261116101136.png]]1?:: Promontorium
-<!--SR:!2026-12-09,8,250-->
+<!--SR:!2027-01-05,27,270-->
 ![[Pasted image 20261116101136.png]]2?:: Crista iliaca
 <!--SR:!2026-12-22,16,290-->
 ![[Pasted image 20261116101136.png]]3?:: Linea arcuata

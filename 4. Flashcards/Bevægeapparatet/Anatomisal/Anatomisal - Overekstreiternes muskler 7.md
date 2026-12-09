@@ -3,8 +3,11 @@
 ![[Pasted image 20261207150550.png]]
 
 ![[Pasted image 20261207150710.png]]1?:: M. lumbricales III
+<!--SR:!2026-12-12,3,250-->
 ![[Pasted image 20261207150710.png]]2?:: M. lumbricales I
-![[Pasted image 20261207150710.png]]3?:: [[M. flexor pollicis brevis]] 
+<!--SR:!2026-12-13,4,270-->
+![[Pasted image 20261207150710.png]]3?:: [[M. flexor pollicis brevis]]
+<!--SR:!2026-12-12,3,250-->
 ![[Pasted image 20261207150710.png]]4?:: N. digitales palmaris proprius
 ![[Pasted image 20261207150710.png]]5?:: Ramus. profundus [[N. ulnaris]]
 ![[Pasted image 20261207150710.png]]6?:: [[M. abductor digiti minimi]]

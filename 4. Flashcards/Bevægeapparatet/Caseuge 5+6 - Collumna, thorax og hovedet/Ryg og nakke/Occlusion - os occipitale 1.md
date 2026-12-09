@@ -8,7 +8,7 @@
 ![[Os Occiitale 1|750]]B?:: Pars lateralis
 <!--SR:!2026-12-08,4,270-->
 ![[Os Occiitale 1|750]]C?:: Condylus occipitalis
-<!--SR:!2026-12-08,4,270-->
+<!--SR:!2026-12-25,16,290-->
 ![[Os Occiitale 1|750]]D?:: Foramen magnum
 <!--SR:!2026-12-08,4,270-->
 ![[Os Occiitale 1|750]]E?:: Squama occipitales
@@ -18,4 +18,4 @@
 ![[Os Occiitale 1|750]]G?:: LInea nuchalis sup.
 <!--SR:!2026-12-09,3,250-->
 ![[Os Occiitale 1|750]]H?:: Protuberna occipitalis ext.
-<!--SR:!2026-12-08,4,270-->
+<!--SR:!2026-12-25,16,290-->

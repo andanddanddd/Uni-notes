@@ -5,7 +5,7 @@
 - Hvad hedder den stærke vertikale sene i midten af bugvæggen?:: Linea alba abdominalis
 <!--SR:!2026-12-23,16,290-->
 	- Hvad binder linea alba abdominalis til?:: Processus xipoideus (se [[Sternum]])
-<!--SR:!2026-12-08,2,230-->
+<!--SR:!2026-12-14,5,230-->
 - Hvad hedder den dybe fascie i bugvæggen?:: [[Fascia transversis]]
 <!--SR:!2026-12-23,16,290-->
 - Hvad hedder den superficielle fascie i bugvæggen?:: [[Fascia abdominalis superficialis]]

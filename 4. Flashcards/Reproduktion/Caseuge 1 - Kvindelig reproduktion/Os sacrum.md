@@ -31,7 +31,7 @@
 - Hvad hedder "vingeren" lateralt for basis ossos sacri?:: Ala ossis sacri
 <!--SR:!2026-12-21,14,290-->
 - Hvilken kønsforksel er der i os sacrum?:: Kvinders er kortere bredere og mindre krum
-<!--SR:!2026-12-08,15,290-->
+<!--SR:!2027-02-10,63,310-->
 
 ### Relationer
 #### Led

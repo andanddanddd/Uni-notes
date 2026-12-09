@@ -6,5 +6,6 @@
 ![[Pasted image 20261207142935.png]]2?:: Caput humeri
 ![[Pasted image 20261207142935.png]]3?:: [[Clavicula]]
 ![[Pasted image 20261207142935.png]]4?:: Processus coracoideus
+<!--SR:!2026-12-12,3,250-->
 ![[Pasted image 20261207142935.png]]5?:: Cavitas glenoidalis
 <!--SR:!2026-12-12,4,270-->

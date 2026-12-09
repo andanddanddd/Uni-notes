@@ -13,7 +13,7 @@
 ### Forløb
 #### Udspring
 - Hvor udspringer m. plantaris?:: Femur (liger over caput lateralis af [[M. gastrocnemius]])
-<!--SR:!2026-12-08,4,210-->
+<!--SR:!2026-12-16,7,210-->
 #### Insertion
 - Hvor har m. plantaris insertion?:: Meget variererende men på hælen et sted
 <!--SR:!2027-01-22,46,290-->

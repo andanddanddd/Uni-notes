@@ -18,7 +18,7 @@
 ![[Hofteligamenter 1|700]]H?:: [[Lig. pubofemorale]]
 <!--SR:!2026-12-21,14,290-->
 ![[Hofteligamenter 1|700]]I?:: [[Lig. sacrotuberale]]
-<!--SR:!2026-12-08,15,290-->
+<!--SR:!2027-02-10,63,310-->
 ![[Hofteligamenter 1|700]]J?:: [[Lig. sacrospinale]]
 <!--SR:!2026-12-11,16,290-->
 ![[Hofteligamenter 1|700]]K?:: [[Lig. iliofemorale]]

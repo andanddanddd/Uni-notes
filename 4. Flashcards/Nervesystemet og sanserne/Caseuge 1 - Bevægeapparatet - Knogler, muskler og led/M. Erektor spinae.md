@@ -32,7 +32,7 @@
 - Crista iliaca
 #### Insertion
 - Hvor har m. erektor spinae insertion?
-<!--SR:!2026-12-08,5,230-->
+<!--SR:!2026-12-25,16,250-->
 
 ### Funktion
 - Hvilke bevægelser udfører m. erektor spinae?:: Ekstension af ryggen

@@ -22,7 +22,7 @@
 - Hvad hedder den indvendige linje i midtlinje på corpus mandibula?:: Spina mentalis
 <!--SR:!2026-12-18,12,270-->
 - Hvad hedder listen der strækker sig fra spina mentalis?:: Linea mylohyoidea
-<!--SR:!2026-12-09,2,170-->
+<!--SR:!2026-12-12,3,170-->
 - Hvad hedder de 2 strukture der skilles af linea mylohyoidea?:: Fovea sublingualis/submandibularis
 <!--SR:!2026-12-16,10,270-->
 - Hvad hedder delen af corpus mandibulare som tænderne sidder i?:: Pars alveolaris
