@@ -19,4 +19,6 @@ Bootstrap = inperisk (simuleret) konfidensinterval
 
 ![[Skævhed i data]]
 
+![[Shapiro-Wilk-test]]
+
 ![[Statistik - Opgaver 3]]
