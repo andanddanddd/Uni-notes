@@ -27,10 +27,10 @@
 | Sandsynlighed for "træk" | display binorminal(n,x,p)       | n er total antal "træk"<br>x er antallet af det specifikke træk man går efter<br>p er sansynligheden for at lave det specifikke træk hver gang man trækker |
 | Wald-test                | ci proportinos "variabel", wald |                                                                                                                                                            |
 ## Significanstest
-| Værdi                | Kommando                                                 | **Yderligere kommentare**  |
-| -------------------- | -------------------------------------------------------- | -------------------------- |
-| z-test udfra værdier | ztesti $\bar{x_1}$ $n_1$ $SD_1$ $\bar{x_2}$ $n_2$ $SD_2$ | INGEN PARANTES ELLER KOMMA |
-| z-test fra datasæt   | ztest "variabel 1", by("variabel 2") SD1 SD2             |                            |
+| Værdi                | Kommando                                                 | **Yderligere kommentare**                                                        |
+| -------------------- | -------------------------------------------------------- | -------------------------------------------------------------------------------- |
+| z-test udfra værdier | ztesti $\bar{x_1}$ $n_1$ $SD_1$ $\bar{x_2}$ $n_2$ $SD_2$ | INGEN PARANTES ELLER KOMMA                                                       |
+| z-test fra datasæt   | ztest "variabel 1", by("variabel 2") sd1(SD1) sd2(SD2)   | Man kan skrive standartdeviatonerne direkte ind eller man kan definere dem først |
 
 ## Plots
 
@@ -44,7 +44,8 @@
 
 ## Tilfældige kommandoer
 
-| Funktion        | Kommando                                        | Ydderligere kommentage |
-| --------------- | ----------------------------------------------- | ---------------------- |
-| Ændring af data | replace "variabel" = "variabel" regneopperation | Regneopperation eks +2 |
-|                 |                                                 |                        |
+| Funktion        | Kommando                                        | Ydderligere kommentage                                       |
+| --------------- | ----------------------------------------------- | ------------------------------------------------------------ |
+| Ændring af data | replace "variabel" = "variabel" regneopperation | Regneopperation eks +2                                       |
+| Definer værdi   | local "navn" = værdi                            | Værdi kan eks være r(mean) eller lignedne taget fra en tabel |
+|                 |                                                 |                                                              |
