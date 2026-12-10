@@ -76,14 +76,19 @@ Definer H0, og HA for testen.
 
 #### c)       
 Udfør testen i hånden.
+	Først findes standart error for begge grupper
 $$SE_E=\frac{SD_E}{\sqrt{n_E}}=\frac{5.1\frac{mL}{min \cdot kg}}{\sqrt{35}}=0.86 \frac{mL}{min \cdot kg}$$
 $$SE_K=\frac{SD_K}{\sqrt{n_K}}=\frac{4.0\frac{mL}{min \cdot kg}}{\sqrt{32}}=0.71\frac{mL}{min \cdot kg}$$
-$$SE_{diff}=\sqrt{SE_1^2+SE_2^2}=\sqrt{0.86\frac{mL}{min \cdot kg}^2+0.71\frac{mL}{min \cdot kg}^2}=1.12\frac{mL}{min \cdot kg}$$
-$$95\%CI=(\bar{x_1}-\bar{x_2})\pm 1.96 \cdot SE_{diff}=(18.4-13.2)\pm 1.96 \cdot 1.12=[3.00;7.40]$$
-$$z=\frac{(\bar{x_1}-\bar{x_2})$$
+	Herefter findes standartfejl for forskellen
+$$SE_{diff}=\sqrt{SE_E^2+SE_K^2}=\sqrt{0.86\frac{mL}{min \cdot kg}^2+0.71\frac{mL}{min \cdot kg}^2}=1.12\frac{mL}{min \cdot kg}$$
+	Herefter findes konfidensinterval
+$$95\%CI=(\bar{x_E}-\bar{x_K})\pm 1.96 \cdot SE_{diff}=(18.4-13.2)\pm 1.96 \cdot 1.12=[3.00;7.40]$$
+	Til sidst regnes z-værdien
+$$z=\frac{(\bar{x_E}-\bar{x_K})}{SE_{diff}}=\frac{18.4-13.2}{1.12}=4.64$$
 
 #### d)     
 I opgave 2, 3. kursusgang fik du et 95% CI for gennemsnitlige forskel for ![](data:image/png;base64,R0lGODlhNgAUAHcAMSH+GlNvZnR3YXJlOiBNaWNyb3NvZnQgT2ZmaWNlACH5BAEAAAAALAIABAA0AA0AhQAAAAAAAAAAOgAAZgA6ZgA6kABmtjoAADo6kDpmtjqQ22YAAGY6AGaQ22a2/5A6AJC2ZpC225DbtpDb/7ZmALZmOrZmZraQOrbbkLb//9uQOtuQZtu2ZtvbkNv///+2Zv/bkP/btv//tv//2wECAwECAwECAwECAwECAwECAwECAwECAwECAwECAwECAwECAwECAwECAwECAwECAwECAwECAwECAwECAwECAwECAwECAwECAwECAwECAwECAwECAwawQNEiQCwGFICkcslsKoXGItJJrVqv2Kx2qxUxAgmAJuDgWr1gMdlqkSwGkIBgYq623/E5lhIg0LEjD1FEekx8flpjU0khQ0QFHnVJiksfRAogBwFJIxdEBktCoCBhdZ2fS4GQGgQRagJuBR0NSZkKH7R1Y7ALsrlCChUJkQAUehUBkEmWRGV1xnTIygDMa3sDGRt/klQaAxgH01WBowjE3EyqHtBXHEaL6EvuqwEGHkEAOw==) på ![](data:image/png;base64,R0lGODlhdwAcAHcAMSH+GlNvZnR3YXJlOiBNaWNyb3NvZnQgT2ZmaWNlACH5BAEAAAAALAAAAgB3ABgAhQAAAAAAAAAAOgAAZgA6OgA6ZgA6kABmtjoAADoAOjoAZjo6Zjo6kDpmkDpmtjqQtjqQ22YAAGYAOmYAZmY6AGZmOmaQkGaQ22a222a2/5A6AJA6OpA6ZpBmOpC225Db25Db/7ZmALZmOraQOraQkLbbkLbbtrbb/7b//9uQOtuQZtu2Ztu2kNvbkNvbttv/29v///+2Zv/bkP/btv//tv//2wECAwECAwECAwECAwECAwECAwECAwECAwECAwECAwb/QIBwSCwaj8ikcsksxgIBSHNKrVqv2GFNY4Blv+DwlUY5yBCFEmJwAtAiUrF8TgfUSCPB5wmJCUAAfoB1hIVXIV0pAygpXQCKKIaSk0lvEFsHmCQvGgcAKw6SMx0IUA5eRyulAhdhW1Cwf0kpUUdnGWeXIQIZqrAZSimebwGLTVtsr3FOAZ4htUVnnkyvsAGOtqXLhFvAgc1TW3HP20KvwE/Y5s/eSzQTkXYa7UU1HBXQhTHYtOVNqqeMvJF1xpgQYlCMyaAApUC8I41QGRGRgZykEMvYEZsGYGEAARYkDHoSoICHbAQRyBpSMN4ZAydiIOBYxBKSGAxgWCwkQ0G8/zeLtvASIpNNSyIzIgSgJ+RMypVEwclb2hGBOiKQbCUARC7GMmtgw4YtIoylVRcdCrSZCkyaEVo0D0ZIaVDITqCRnsSVu1cIrbD+wNTYMOgRrLpH+7mB41cqkXPf1Akd9NLLTrJQk1yms08iOXZD9LJd7BDyrSFwAYAegldFhjddWFiVaFbd6SLP+obByHouCL0tWumtMULlIBYMAxA4WZWeilUYJn584EWmKdqhqZplSlL7nJ4PK5MJ0MBLjQ4lTUS4Sqk9mLJMYixYq9i9/UqMkdAQSU2DMdmZ3SfgFJ014REU8w04CRlmoKEGG3gxuJBDClYYDh568CHIIwa8gDPhHgFaKOIRiMAASUTi2NVFiSO2eIQlmGjSAgLAwKjBAyRg5+KIt+RSwy64qITBLZPVEQQAOw==)**.**  . På baggrund af signifikanstestens resultat og 95% CI hvad kan så konkluderes?
+	Der er en statistisk signifikant forskel mellem de 2 grupper men konfidensintervallet går under den klinisk relevant grænse dermed er der ikke klinisk relevans
 
 #### e)      
 Udfør beregningen i Stata. Sammenlign med signifikanstest samt 95% CI beregnet i hånden. Hvordan vil du rapportere p-værdien?
