@@ -19,3 +19,5 @@
 
 
 $$p(r)=\frac{n!}{x!(n-r)}\cdot \pi^r \cdot (1-\pi)^{n-r}$$
+
+![[Pasted image 20261210094208.png]]
