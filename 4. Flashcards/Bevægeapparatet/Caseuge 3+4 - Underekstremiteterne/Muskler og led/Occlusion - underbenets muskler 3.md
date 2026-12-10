@@ -6,7 +6,7 @@
 ![[Underbenets muskler 3|600]]A?:: [[M. semimembranosus]]
 <!--SR:!2027-01-07,37,290-->
 ![[Underbenets muskler 3|600]]B?:: [[M. semitendinosus]]
-<!--SR:!2026-12-08,15,290-->
+<!--SR:!2027-02-11,63,310-->
 ![[Underbenets muskler 3|600]]C?:: [[M. flexor digitorum longus]]
 <!--SR:!2026-12-14,9,250-->
 ![[Underbenets muskler 3|600]]D?:: [[M. biceps femoris]]

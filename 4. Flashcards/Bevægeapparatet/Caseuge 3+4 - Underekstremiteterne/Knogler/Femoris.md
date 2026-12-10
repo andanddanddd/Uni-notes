@@ -50,7 +50,7 @@
 		- Hvad hedder de ru felt i den proximale labium laterale?:: Tuberositas gluteus (oss9s femoris)
 <!--SR:!2027-01-16,40,290-->
 			- Hvad er formålet med tuberositas gluteus?:: Muskelhæftning
-<!--SR:!2026-12-10,16,290-->
+<!--SR:!2027-02-15,67,310-->
 - Hvordan er den distale ekstremitet af femoris overordnet opbygget?:: Af 2 fremspring
 <!--SR:!2026-12-10,16,290-->
 - Hvad hedder de 2 fremspring på den distale ekstremitet af femoris?:: Condylus medialis/lateralis

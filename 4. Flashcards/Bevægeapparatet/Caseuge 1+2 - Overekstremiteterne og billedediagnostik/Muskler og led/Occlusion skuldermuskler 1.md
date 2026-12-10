@@ -6,7 +6,7 @@
 ![[Skuldermuskler 1]]A?:: [[M. supraspinatus]]
 <!--SR:!2027-01-25,63,310-->
 ![[Skuldermuskler 1]]B?:: [[M. infraspinatus]]
-<!--SR:!2026-12-09,16,290-->
+<!--SR:!2027-02-15,67,310-->
 ![[Skuldermuskler 1]]C?:: [[M. teres minor]]
 <!--SR:!2027-01-27,65,310-->
 ![[Skuldermuskler 1]]D?:: [[M. teres major]]

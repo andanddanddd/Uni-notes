@@ -5,4 +5,5 @@
 ![[Pasted image 20261207132631.png]]1?:: N. thoracus longus
 <!--SR:!2026-12-09,1,230-->
 ![[Pasted image 20261207132631.png]]2?:: N. intercostalis VI (R. ventrails, n. cutaneus lat.)
+<!--SR:!2026-12-11,1,230-->
 ![[Pasted image 20261207132631.png]]3?:: [[M. serratus ant]]

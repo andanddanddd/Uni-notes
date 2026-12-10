@@ -9,7 +9,7 @@
 ![[Pasted image 20261111095300.png]]4?:: Meniscus medialis
 <!--SR:!2026-12-10,7,250-->
 ![[Pasted image 20261111095300.png]]5?:: Condylus medialis tibiae
-<!--SR:!2026-12-10,16,290-->
+<!--SR:!2027-02-15,67,310-->
 ![[Pasted image 20261111095300.png]]6?:: [[Tibia]]
 <!--SR:!2026-12-21,14,290-->
 ![[Pasted image 20261111095300.png]]7?:: Facies poplitea femoris

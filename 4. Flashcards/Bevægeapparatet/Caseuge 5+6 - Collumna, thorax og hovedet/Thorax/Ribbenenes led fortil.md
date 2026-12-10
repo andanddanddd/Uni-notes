@@ -2,7 +2,7 @@
 
 
 - Hvilken ledtype forbinder costa I med sternum?:: Primær [[Synchondroser]]
-<!--SR:!2026-12-08,14,290-->
+<!--SR:!2027-01-21,42,290-->
 - Hvilket ribben hæfter på den øvertse incisurae costales?:: Costa II
 <!--SR:!2026-12-20,16,290-->
 - Hvilket ribben hæfter på den nederste incisurae costales?:: Costa VI

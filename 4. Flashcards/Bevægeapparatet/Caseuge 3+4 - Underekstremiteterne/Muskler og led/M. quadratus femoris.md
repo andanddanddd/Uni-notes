@@ -16,7 +16,7 @@
 
 ### Insertion
 - Hvor har m. quadratus femoris insertion?:: Crista intertrochanterica (se [[Femoris]])
-<!--SR:!2026-12-10,8,190-->
+<!--SR:!2026-12-26,16,190-->
 
 ### Funktion
 - Hvilke bevægelser udfører m. quadratus femoris?

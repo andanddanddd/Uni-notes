@@ -6,6 +6,7 @@
 <!--SR:!2026-12-11,3,250-->
 ![[Muskler i knæet bagfra|650]]2?:: [[N. tibialis]]
 ![[Muskler i knæet bagfra|650]]3?:: N. cutaneus surae lat.
+<!--SR:!2026-12-11,1,230-->
 ![[Muskler i knæet bagfra|650]]4?:: [[M. plantaris]]
 ![[Muskler i knæet bagfra|650]]5?:: [[M. semitendinosus]] (sene)
 <!--SR:!2026-12-10,1,230-->

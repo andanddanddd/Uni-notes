@@ -8,7 +8,7 @@
 ![[Halsmuskler 3|600]]C:: Tuberculum ant atlantis
 <!--SR:!2026-12-21,14,290-->
 ![[Halsmuskler 3|600]]B?:: [[M. rectus capitis anterior]]
-<!--SR:!2026-12-09,5,230-->
+<!--SR:!2026-12-22,12,230-->
 ![[Halsmuskler 3|600]]D?:: [[M. longus capitis]]
 <!--SR:!2026-12-14,8,250-->
 ![[Halsmuskler 3|600]]E?:: [[M. scalenus medius]]

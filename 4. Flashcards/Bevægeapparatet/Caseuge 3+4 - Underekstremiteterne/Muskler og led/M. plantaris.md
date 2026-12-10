@@ -5,7 +5,7 @@
 - Hvor er m. plantaris overordnet?:: Underbenets bagerste muskelloge
 <!--SR:!2027-02-09,67,310-->
 - Hvor dybt ligger m. plantaris?:: Superficielt
-<!--SR:!2026-12-10,16,290-->
+<!--SR:!2027-02-15,67,310-->
 
 ### Form
 - Hvilken form har m. plantaris?

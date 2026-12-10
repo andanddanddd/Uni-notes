@@ -21,7 +21,7 @@
 ![[Pasted image 20261112112219.png]]9?:: Os coccygis
 <!--SR:!2026-12-18,14,290-->
 ![[Pasted image 20261112112219.png]]10?:: Linea arcuata
-<!--SR:!2026-12-10,12,270-->
+<!--SR:!2027-01-26,47,290-->
 ![[Pasted image 20261112112219.png]]11?:: Tuberculum pubicum
 <!--SR:!2026-12-25,28,270-->
 ![[Pasted image 20261112112219.png]]12?:: Trochanter minor

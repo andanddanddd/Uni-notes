@@ -9,7 +9,7 @@
 ![[Pasted image 20261111100437.png]]3?:: Humerus
 <!--SR:!2026-12-10,16,290-->
 ![[Pasted image 20261111100437.png]]4?:: Capitulum humeri
-<!--SR:!2026-12-08,11,270-->
+<!--SR:!2027-01-22,43,290-->
 ![[Pasted image 20261111100437.png]]5?:: Trochlea humeri
 <!--SR:!2026-12-11,8,250-->
 ![[Pasted image 20261111100437.png]]6?:: Lig. collaterale radiale

@@ -12,7 +12,7 @@
 ![[Os Occiitale 1|750]]D?:: Foramen magnum
 <!--SR:!2026-12-08,4,270-->
 ![[Os Occiitale 1|750]]E?:: Squama occipitales
-<!--SR:!2026-12-08,4,270-->
+<!--SR:!2026-12-26,16,290-->
 ![[Os Occiitale 1|750]]F?:: Crista occipitales externa
 <!--SR:!2026-12-09,2,230-->
 ![[Os Occiitale 1|750]]G?:: LInea nuchalis sup.
