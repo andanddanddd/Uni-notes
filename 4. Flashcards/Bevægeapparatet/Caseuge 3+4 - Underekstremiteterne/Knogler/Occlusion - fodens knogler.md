@@ -34,7 +34,7 @@
 ![[Fodens knogler 1|600]]O?:: Caput tali
 <!--SR:!2026-12-13,13,230-->
 ![[Fodens knogler 1|600]]P?:: Tuberositas ossis navicularis
-<!--SR:!2026-12-09,20,250-->
+<!--SR:!2027-01-29,50,250-->
 ![[Fodens knogler 1|600]]Q?:: Os naviculare
 <!--SR:!2027-02-04,64,310-->
 ![[Fodens knogler 1|600]]R?:: Ossa metatarsi (I-V)

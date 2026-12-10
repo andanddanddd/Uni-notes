@@ -20,7 +20,7 @@
 ![[Underbenets muskler 2|550]]H?:: [[M. extensor digitorum longus]]
 <!--SR:!2026-12-15,12,270-->
 ![[Underbenets muskler 2|550]]I?:: Øvre extensorretinakkel
-<!--SR:!2026-12-10,16,290-->
+<!--SR:!2027-02-13,65,310-->
 ![[Underbenets muskler 2|550]]J?:: Nedre extensorretinakel
 <!--SR:!2027-02-01,56,310-->
 

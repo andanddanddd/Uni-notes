@@ -13,7 +13,7 @@
 
 ### Udspring
 - Hvor udspringer m. abductor pollicis brevis?:: [[Retinaculum flexorum]] samt radiale mellemhåndsknogler ([[Os trapezium]] samt [[Os scaphodeum]])
-<!--SR:!2026-12-10,16,290-->
+<!--SR:!2027-01-27,48,290-->
 
 ### Insertion
 - Hvor har m. abductor pollicis brevis insertion?:: Tommelfingerens radiale sesamknogle samt basis af phalinx proximale
