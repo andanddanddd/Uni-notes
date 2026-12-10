@@ -314,15 +314,14 @@
       "bases:Create new base": false,
       "obsidian-excalidraw-plugin:New drawing": false,
       "obsidian-git:Open Git source control": false,
-      "table-editor-obsidian:Advanced Tables Toolbar": false,
-      "obsidian-spaced-repetition:Review flashcards": false
+      "table-editor-obsidian:Advanced Tables Toolbar": false
     }
   },
-  "active": "86883d1f20edfc6b",
+  "active": "0620d66ef0f3a4b2",
   "lastOpenFiles": [
+    "Externe dokumenter/Statistik/Slides/Slides - dag 4 statistik.pdf",
     "Externe dokumenter/Statistik/Opgaver/Statistik - OPgaver kursusgang 3.pdf",
     "0. De allervigtigste/Statistik/Statistik formelsamling.md",
-    "Externe dokumenter/Statistik/Slides/Slides - dag 4 statistik.pdf",
     "3. Forelæsninger/Statistik/Forelæsning - Signifikanstests, store grupper.md",
     "4. Flashcards/Fordøjelse II/Sensitivitet og specificitet.md",
     "1. Fag/Statistik.md",
