@@ -2,7 +2,7 @@
 
 
 - Hvad hedder knæet på latin?:: Genu
-<!--SR:!2026-12-10,16,290-->
+<!--SR:!2027-02-14,66,310-->
 - Hvad hedder knæledet på latin?:: Articulatio genus
 <!--SR:!2026-12-09,16,290-->
 ### Ledtype

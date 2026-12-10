@@ -1,7 +1,7 @@
 #flashcards/3/Nervesystemet #flashcards/5/Bevægeapparatet 
 
 - Hvor mange halshvirvler har vi?:: 7
-<!--SR:!2026-12-09,16,290-->
+<!--SR:!2027-02-15,67,310-->
 - Hvad hedder halshvirvler på latin?:: Vertebrae cervicales
 <!--SR:!2026-12-21,16,290-->
 

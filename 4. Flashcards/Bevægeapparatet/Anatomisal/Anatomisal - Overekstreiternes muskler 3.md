@@ -4,7 +4,7 @@
 ![[Pasted image 20261207145931.png]]1?:: [[A. radialis]]
 <!--SR:!2026-12-12,3,250-->
 ![[Pasted image 20261207145931.png]]2?:: N. cutaneus antebrachii lat.
-<!--SR:!2026-12-10,1,230-->
+<!--SR:!2026-12-11,1,210-->
 ![[Pasted image 20261207145931.png]]3?:: [[V. mediane cubiti]]
 ![[Pasted image 20261207145931.png]]4?:: [[Ramus superficialis a. radialis]]
 ![[Pasted image 20261207145931.png]]5?:: Superficiel vene (enten basilica eller cephalica)

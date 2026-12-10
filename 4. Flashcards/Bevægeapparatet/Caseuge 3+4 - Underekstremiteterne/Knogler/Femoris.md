@@ -26,7 +26,7 @@
 	- Hvad sker med inklinationsvinklen med alderen?:: Den mindskes
 <!--SR:!2026-12-11,16,290-->
 	- Hvad kaldes tilstanden med for lille inklinationsvinkel?:: Coxa vara
-<!--SR:!2026-12-09,5,230-->
+<!--SR:!2026-12-23,13,230-->
 	- Hvad kaldes tilstanden med en for stor inklinationsvinkel?:: Coxa valga
 <!--SR:!2026-12-14,13,190-->
 - Hvad hedder de 2 knuder på den proximale ekstremitet af femoris?:: Trochanter major/minor

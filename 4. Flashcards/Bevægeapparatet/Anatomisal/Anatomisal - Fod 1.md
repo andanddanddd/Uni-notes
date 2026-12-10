@@ -8,7 +8,9 @@
 <!--SR:!2026-12-13,4,270-->
 ![[Fodens knogler 2|800]]4?:: [[Calcaneus]]
 ![[Fodens knogler 2|800]]5?:: Art. tarsi transversa
+<!--SR:!2026-12-13,3,250-->
 ![[Fodens knogler 2|800]]6?:: Lig. bifucatum
+<!--SR:!2026-12-14,4,270-->
 ![[Fodens knogler 2|800]]7?:: Artt. tarsometatarsales
 <!--SR:!2026-12-13,4,270-->
 ![[Fodens knogler 2|800]]8?:: Ossa metatarsalia

@@ -7,6 +7,7 @@
 ![[Pasted image 20261207143425.png]]3?:: Os metacarpale I
 <!--SR:!2026-12-12,4,270-->
 ![[Pasted image 20261207143425.png]]4?:: Phalanx proximale I
+<!--SR:!2026-12-14,4,270-->
 ![[Pasted image 20261207143425.png]]5?:: Phalanc distalis I
 ![[Pasted image 20261207143425.png]]6?:: Phalanx proxiamles II
 ![[Pasted image 20261207143425.png]]7?:: Phalanc media II

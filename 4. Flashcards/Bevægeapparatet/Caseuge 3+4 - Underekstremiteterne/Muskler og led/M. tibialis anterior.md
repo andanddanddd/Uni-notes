@@ -11,7 +11,7 @@
 
 ### Forløb
 - Hvilken kulisse løber m. tibilias ant. igennem?:: 1. kulisse (se [[Retinaculum musculorum extensorum inferius]])
-<!--SR:!2026-12-10,16,290-->
+<!--SR:!2027-02-12,64,310-->
 #### Udspring
 - Hvor udspringer m. tibialis ant.?
 ?

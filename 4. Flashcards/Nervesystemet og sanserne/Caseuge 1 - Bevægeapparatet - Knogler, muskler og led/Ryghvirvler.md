@@ -3,7 +3,7 @@
 - Hvilken type knogle er ryghvirvlerne?:: Uregelmæssige knogler
 <!--SR:!2026-12-11,16,290-->
 - Hvilken struktur har ryghvirvlernes knoglemasse?:: [[Spongiøst knoglevæv]]
-<!--SR:!2026-12-09,16,290-->
+<!--SR:!2027-02-13,65,310-->
 	- Hvilken retning vender trabeklerne i ryghvirvler?:: Vertikalt primært
 <!--SR:!2026-12-23,16,290-->
 
