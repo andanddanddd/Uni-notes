@@ -10,7 +10,7 @@
 ![[Nakkemuskler 1|700]]C?:: [[M. Semispinalis]] (capitis)
 <!--SR:!2026-12-12,2,150-->
 ![[Nakkemuskler 1|700]]D?:: [[M. splenius]]
-<!--SR:!2026-12-09,5,190-->
+<!--SR:!2026-12-13,3,170-->
 ![[Nakkemuskler 1|700]]E?:: [[M. Longissimus]] (capitis)
 <!--SR:!2026-12-11,5,230-->
 ![[Nakkemuskler 1|700]]F?:: Processus mastoideus

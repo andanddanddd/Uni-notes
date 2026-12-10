@@ -15,7 +15,7 @@
 ![[Lårmuskler 1|600]]F?:: [[M. rectus femoris]]
 <!--SR:!2027-01-08,38,250-->
 ![[Lårmuskler 1|600]]G?:: [[M. vastus lateralis]]
-<!--SR:!2026-12-10,9,250-->
+<!--SR:!2027-01-11,32,270-->
 ![[Lårmuskler 1|600]]H?:: [[Lig. patellae]]
 <!--SR:!2026-12-19,15,290-->
 ![[Lårmuskler 1|600]]I?:: Tuberositas tibiae

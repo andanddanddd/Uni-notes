@@ -2,7 +2,7 @@
 
 ### Lokation
 - Hvilken muskelgruppe tilhøre m. spinalis?:: [[M. Erektor spinae]] (de dybe rygmuskler)
-<!--SR:!2026-12-08,11,270-->
+<!--SR:!2027-01-22,43,290-->
 - Hvor dybt ligger m. spinalis?
 - Hvor er m. spinalis i forhold til de andre dele af erektor spinae?:: Medialt
 <!--SR:!2026-12-18,16,290-->

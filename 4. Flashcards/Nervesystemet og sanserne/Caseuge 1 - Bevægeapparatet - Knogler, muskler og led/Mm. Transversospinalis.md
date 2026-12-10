@@ -24,7 +24,7 @@
 <!--SR:!2026-12-22,16,290-->
 #### Insertion
 - Hvor har mm. transversospinalis insertion?:: [[Torntappe]]
-<!--SR:!2026-12-09,16,290-->
+<!--SR:!2027-02-12,64,310-->
 
 ### Funktion
 - Hvilke bevægelser udfører mm. transversospinalis?

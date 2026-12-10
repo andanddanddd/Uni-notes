@@ -12,7 +12,7 @@
 
 ### Forløb
 - Hvilken retning går m. intercostales externus?:: Skråt fremad nedad (som hvid du stikker dine fingre i en buskelomme)
-<!--SR:!2026-12-08,11,270-->
+<!--SR:!2027-01-18,39,290-->
 #### Udspring
 - Hvor udspringer m. intercostales ext.?
 #### Insertion

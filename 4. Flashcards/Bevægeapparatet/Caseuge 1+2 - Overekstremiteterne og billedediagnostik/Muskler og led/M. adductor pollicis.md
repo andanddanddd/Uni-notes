@@ -12,7 +12,7 @@
 
 ### Udspring
 - Hvor udspringer caput transversum af m. adductor pollicis?:: Palmare del af os metacarpale III
-<!--SR:!2026-12-09,16,290-->
+<!--SR:!2027-02-13,65,310-->
 - Hvor udspringer caput obliquum af m. adductor pollicis?:: Ligamenter og knogler i [[sulcus carpi]]
 <!--SR:!2027-01-10,44,290-->
 

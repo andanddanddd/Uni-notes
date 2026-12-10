@@ -17,7 +17,7 @@
 
 ### Ledets strukture
 - Hvilken struktur opdeler den foreste og bagerste del af det nedre ankelled?:: Sinus tarsi
-<!--SR:!2026-12-09,2,170-->
+<!--SR:!2026-12-11,1,150-->
 - Hvilket ligamenter stabilsere det nedre ankelled?:: [[Lig. calcaneonaviculare plantare]]
 <!--SR:!2026-12-17,11,270-->
 

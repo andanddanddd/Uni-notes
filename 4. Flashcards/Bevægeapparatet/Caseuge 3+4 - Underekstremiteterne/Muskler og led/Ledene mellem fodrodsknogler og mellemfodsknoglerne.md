@@ -1,6 +1,6 @@
 #flashcards/5/Bevægeapparatet 
 
 - Hvad hedder ledene mellem fodrodsknogler og mellemfodsknoglerne på latin?:: Art. tarsometatarsales
-<!--SR:!2026-12-08,1,190-->
+<!--SR:!2026-12-13,3,210-->
 - Hvilken ledtype er ledene mellem fodrodsknogler og mellemfodsknoglerne?:: Glideled
 <!--SR:!2027-02-07,61,310-->

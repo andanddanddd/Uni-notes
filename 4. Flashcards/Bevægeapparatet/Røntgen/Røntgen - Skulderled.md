@@ -3,6 +3,7 @@
 ![[Pasted image 20261207142853.png]]
 
 ![[Pasted image 20261207142935.png]]1?:: Acromion
+<!--SR:!2026-12-14,4,270-->
 ![[Pasted image 20261207142935.png]]2?:: Caput humeri
 ![[Pasted image 20261207142935.png]]3?:: [[Clavicula]]
 ![[Pasted image 20261207142935.png]]4?:: Processus coracoideus

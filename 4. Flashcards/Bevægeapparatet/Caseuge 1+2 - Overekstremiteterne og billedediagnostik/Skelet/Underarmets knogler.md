@@ -35,7 +35,7 @@
 ![[Underarmsknogler anatomi 2|600]]D?:: Crista musculi supinatoris
 <!--SR:!2026-12-12,16,190-->
 ![[Underarmsknogler anatomi 2|600]]F?:: Tuberculum dorsale radii
-<!--SR:!2026-12-10,3,150-->
+<!--SR:!2026-12-15,5,150-->
 ![[Underarmsknogler anatomi 2|600]]G?:: Incisura thochlearis
 <!--SR:!2027-01-12,61,310-->
 ![[Underarmsknogler anatomi 2|600]]H?:: Caput radii

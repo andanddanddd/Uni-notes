@@ -12,7 +12,7 @@
 
 ### Udspring
 - Hvor udspringer m. supinator?:: Et hoved fra epicondylus lateralis+[[Ligamentum collaterale radiale]] og et hoved fra proximale [[Ulna]]
-<!--SR:!2026-12-09,23,250-->
+<!--SR:!2027-02-06,58,250-->
 
 ### Insertion
 - Hvor har m. supinator insertion?:: [[Radius]] lateralflade

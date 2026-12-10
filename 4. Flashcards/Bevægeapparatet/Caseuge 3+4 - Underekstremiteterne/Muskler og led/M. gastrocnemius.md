@@ -14,7 +14,7 @@
 ### Forløb
 #### Udspring
 - Hvor udspringer m. gastrocnemius caput mediale?:: [[Femoris]] bag tuberculum adductorium
-<!--SR:!2026-12-10,9,250-->
+<!--SR:!2027-01-10,31,270-->
 - Hvor udspringer m. gastrocnemius caput laterale?:: Condulys laterale af [[Femoris]]
 <!--SR:!2026-12-23,16,290-->
 #### Insertion

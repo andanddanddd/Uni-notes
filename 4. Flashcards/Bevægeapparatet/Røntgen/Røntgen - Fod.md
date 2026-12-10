@@ -10,5 +10,6 @@
 ![[Pasted image 20261207142721.png]]4?:: Os cuniforme med.
 <!--SR:!2026-12-12,4,270-->
 ![[Pasted image 20261207142721.png]]5?:: Os metatarsale I
+<!--SR:!2026-12-14,4,270-->
 ![[Pasted image 20261207142721.png]]6?:: Semsamknogle
 <!--SR:!2026-12-12,4,270-->

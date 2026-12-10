@@ -4,7 +4,7 @@
 
 
 ![[Sener i foden 1|600]]A?:: [[M. extensor digitorum longus]] (sene)
-<!--SR:!2026-12-08,15,290-->
+<!--SR:!2027-02-07,59,310-->
 ![[Sener i foden 1|600]]B?:: [[M. peroneus tertius]] (sene)
 <!--SR:!2026-12-28,26,270-->
 ![[Sener i foden 1|600]]C?:: Øvre extensorretinakel

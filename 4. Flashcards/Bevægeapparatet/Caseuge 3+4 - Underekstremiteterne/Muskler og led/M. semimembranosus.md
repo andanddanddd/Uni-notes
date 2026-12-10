@@ -18,7 +18,7 @@
 - Medialt i knæets kapsel
 - Cpndylu smedialis af [[Tibia]]
 - [[Ligamentum popliteum obliquum]]
-<!--SR:!2026-12-09,2,150-->
+<!--SR:!2026-12-14,4,170-->
 
 ### Funktion
 - Hvilke bevægelser udfører m. semimembranosus?

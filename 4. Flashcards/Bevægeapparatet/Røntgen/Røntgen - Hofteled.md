@@ -9,4 +9,6 @@
 ![[Pasted image 20261207142309.png]]3?:: Trochanter minor
 <!--SR:!2026-12-12,4,270-->
 ![[Pasted image 20261207142309.png]]4?:: [[Acetabulum]]
+<!--SR:!2026-12-14,4,270-->
 ![[Pasted image 20261207142309.png]]5?:: Fovea capitis femoris
+<!--SR:!2026-12-13,3,250-->

@@ -2,7 +2,7 @@
 
 
 - Hvad kaldes det øvre ankelled på latin?:: Art. talocruraris
-<!--SR:!2026-12-08,1,190-->
+<!--SR:!2026-12-12,2,190-->
 ### Ledtype
 - Hvilken ledtype er det øvre ankelled?:: Hængselsled (sammensat)
 <!--SR:!2026-12-12,16,290-->
@@ -27,7 +27,7 @@
 - [[Lig. talofibulare anterius]]
 - [[Lig. talofibulare posterius]]
 - [[Lig. calcaneofibulare]]
-<!--SR:!2026-12-08,7,230-->
+<!--SR:!2026-12-14,4,210-->
 
 ### Funktion
 - Hvilke bevægelser kan det øvre ankelled lave?:: Fleksion-ekstension (dorsalfelktion-plantarfleksion)

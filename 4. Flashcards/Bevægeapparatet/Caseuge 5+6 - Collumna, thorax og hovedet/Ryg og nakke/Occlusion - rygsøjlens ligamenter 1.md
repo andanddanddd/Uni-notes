@@ -6,7 +6,7 @@
 ![[Rygsøjlens ligamenter 1|850]]A?:: [[Lig. lonitudinale anterius]]
 <!--SR:!2026-12-08,4,270-->
 ![[Rygsøjlens ligamenter 1|850]]B?:: Art. zygopophysialis
-<!--SR:!2026-12-09,2,230-->
+<!--SR:!2026-12-15,5,230-->
 ![[Rygsøjlens ligamenter 1|850]]C?:: [[Lig. interspinale]]
 <!--SR:!2026-12-17,10,270-->
 ![[Rygsøjlens ligamenter 1|850]]D?:: [[Lig. supraspinale]]
@@ -16,7 +16,7 @@
 ![[Rygsøjlens ligamenter 1|850]]F?:: Foramen intervertebrale
 <!--SR:!2026-12-18,11,270-->
 ![[Rygsøjlens ligamenter 1|850]]G?:: [[Lig. intertransversale]]
-<!--SR:!2026-12-10,3,250-->
+<!--SR:!2026-12-20,10,270-->
 ![[Rygsøjlens ligamenter 1|850]]H?:: [[Lig. longitudinale posterius]]
 <!--SR:!2026-12-20,11,270-->
 ![[Rygsøjlens ligamenter 1|850]]I?:: [[Lig. flavum]]

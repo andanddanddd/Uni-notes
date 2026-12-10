@@ -3,7 +3,7 @@
 
 ### Lokation
 - Hvor er m. brachialis overordnet?:: foran på overarmen
-<!--SR:!2026-12-10,16,290-->
+<!--SR:!2027-02-12,64,310-->
 - Hvor dybt ligger m. brachialis:: Det er den dybeste af de foreste oevrarmsmuskler
 <!--SR:!2026-12-19,39,290-->
 

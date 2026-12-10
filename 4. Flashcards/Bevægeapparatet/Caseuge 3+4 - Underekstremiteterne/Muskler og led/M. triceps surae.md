@@ -11,7 +11,7 @@
 
 ### Forløb
 - Hvad hedder de 2 dele af m. triceps surae?:: 2 [[M. gastrocnemius]] og en [[M. soleus]]
-<!--SR:!2026-12-10,16,290-->
+<!--SR:!2027-02-14,66,310-->
 #### Udspring
 - Hvor udspringer m. triceps surae?
 #### Insertion

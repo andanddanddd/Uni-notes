@@ -20,7 +20,7 @@
 
 ### Funktion
 - Hvilke bevægelser udfører m. omohyoideus?:: Trække [[Os hyoideum]] nedad
-<!--SR:!2026-12-10,9,250-->
+<!--SR:!2027-01-10,31,270-->
 
 ### Innerversion og reflekser
 - Hvilken nerve innervere m. omohyoideus?

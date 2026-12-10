@@ -9,9 +9,9 @@
 ![[Pasted image 20261111102941.png]]3?:: Trochlea humeri
 <!--SR:!2027-01-13,37,290-->
 ![[Pasted image 20261111102941.png]]4?:: Processus coronoideus
-<!--SR:!2026-12-10,16,290-->
+<!--SR:!2027-02-15,67,310-->
 ![[Pasted image 20261111102941.png]]5?:: Ulna
-<!--SR:!2026-12-09,16,290-->
+<!--SR:!2027-02-14,66,310-->
 ![[Pasted image 20261111102941.png]]6?:: Membrana interossea
 <!--SR:!2026-12-19,16,290-->
 ![[Pasted image 20261111102941.png]]7?:: Humerus

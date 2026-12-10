@@ -3,7 +3,9 @@
 ![[Pasted image 20261207141748.png]]
 
 ![[Fodens muskler 5|650]]1?:: [[M. tibialis anterior]]
+<!--SR:!2026-12-13,3,250-->
 ![[Fodens muskler 5|650]]2?:: [[M. extensor digitorum longus]]
+<!--SR:!2026-12-14,4,270-->
 ![[Fodens muskler 5|650]]3?:: Nedre extensorretinkel
 ![[Fodens muskler 5|650]]4?:: [[M. peroneus brevis]]
 <!--SR:!2026-12-13,4,270-->

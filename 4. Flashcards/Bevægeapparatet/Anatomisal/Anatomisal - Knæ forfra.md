@@ -3,7 +3,7 @@
 ![[anatomisal - knæ forfra.png]]
 
 ![[Pasted image 20261111093203.png]]1?:: [[Femoris]]
-<!--SR:!2026-12-10,16,290-->
+<!--SR:!2027-02-14,66,310-->
 ![[Pasted image 20261111093203.png]]6?:: [[Lig. patellae]]
 <!--SR:!2026-12-22,16,290-->
 ![[Pasted image 20261111093203.png]]11?:: Lig. cruciatum anterius
@@ -17,7 +17,7 @@
 ![[Pasted image 20261111093203.png]]3?:: Lig. collaterale fibulare
 <!--SR:!2027-01-02,29,270-->
 ![[Pasted image 20261111093203.png]]8?:: [[Tibia]]
-<!--SR:!2026-12-09,16,290-->
+<!--SR:!2027-02-15,67,310-->
 ![[Pasted image 20261111093203.png]]13?:: Condylus medialis tibiae
 <!--SR:!2027-01-15,39,290-->
 ![[Pasted image 20261111093203.png]]4?:: Meniscus lateralis

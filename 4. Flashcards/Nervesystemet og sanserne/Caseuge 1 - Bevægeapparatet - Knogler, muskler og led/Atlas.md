@@ -3,7 +3,7 @@
 - Hvad hedder atlas på dansk?:: Ringhvirvlen
 <!--SR:!2026-12-12,5,230-->
 - Hvilken del af en normal ryghvivrvel mangler atlas og hvad er det erstatet med?:: Hvirvellegemet, i stdet er der en ekstra hvirvelbue
-<!--SR:!2026-12-09,16,290-->
+<!--SR:!2027-02-15,67,310-->
 - Hvad hedder knuden foreste på atlas?:: Tuberculum ant.
 <!--SR:!2026-12-20,16,290-->
 - Hvad hedder knuden bagerst på atlas?:: Tuberculum post.

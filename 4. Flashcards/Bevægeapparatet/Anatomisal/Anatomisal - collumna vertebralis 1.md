@@ -3,6 +3,7 @@
 ![[anatomisal - collumna vertebralis 1.png]]
 
 ![[Pasted image 20261207131642.png]]1?:: Discus intervertebralis L4/L5
+<!--SR:!2026-12-14,4,270-->
 ![[Pasted image 20261207131642.png]]2?:: Corpus vertebrae L5
 <!--SR:!2026-12-12,4,270-->
 ![[Pasted image 20261207131642.png]]3?:: N. spinlais L5

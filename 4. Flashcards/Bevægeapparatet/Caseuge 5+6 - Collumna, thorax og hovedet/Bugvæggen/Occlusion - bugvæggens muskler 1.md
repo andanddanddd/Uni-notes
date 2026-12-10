@@ -6,9 +6,9 @@
 ![[Buvæggens muskler 1|700]]A?:: [[M. obliquus ext (abdominalis)]]
 <!--SR:!2026-12-08,4,270-->
 ![[Buvæggens muskler 1|700]]B?:: Linea alba
-<!--SR:!2026-12-08,4,270-->
+<!--SR:!2026-12-26,16,290-->
 ![[Buvæggens muskler 1|700]]C?:: Umbilicus
-<!--SR:!2026-12-08,4,270-->
+<!--SR:!2026-12-20,10,270-->
 ![[Buvæggens muskler 1|700]]D?:: Aponeusosis m. ombiliqui externi
 <!--SR:!2026-12-26,16,290-->
 ![[Buvæggens muskler 1|700]]E?:: Anulus inguinalis sup.

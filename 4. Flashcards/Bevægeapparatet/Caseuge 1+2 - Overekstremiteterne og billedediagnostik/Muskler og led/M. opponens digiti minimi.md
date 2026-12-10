@@ -20,7 +20,7 @@
 
 ### Funktion
 - Hvilke bevægelser udfører m. opponens digiti minimi?:: Opponation af lillefingeren
-<!--SR:!2026-12-10,16,290-->
+<!--SR:!2027-02-14,66,310-->
 
 ### Innerversion og reflekser
 - Hvilken nerve innervere m. opponens digiti minimi?:: [[N. ulnaris]]

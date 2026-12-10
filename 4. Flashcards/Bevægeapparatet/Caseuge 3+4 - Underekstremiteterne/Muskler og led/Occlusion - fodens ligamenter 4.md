@@ -8,7 +8,7 @@
 ![[Fodens ligamenter 4|600]]B?:: [[Lig. plantare breve]]
 <!--SR:!2026-12-12,16,290-->
 ![[Fodens ligamenter 4|600]]C?:: [[Lig. plantare longum]]
-<!--SR:!2026-12-10,16,290-->
+<!--SR:!2027-02-12,64,310-->
 ![[Fodens ligamenter 4|600]]D?:: [[M. tibialis anterior]]
 <!--SR:!2026-12-11,7,250-->
 ![[Fodens ligamenter 4|600]]E?:: [[M. tibialis posterior]]

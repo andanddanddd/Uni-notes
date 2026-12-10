@@ -27,7 +27,7 @@
 ![[Pasted image 20261111094249.png]]12?:: Lig transversum genus
 <!--SR:!2027-01-16,41,290-->
 ![[Pasted image 20261111094249.png]]13?:: Codylus medialis tibiae
-<!--SR:!2026-12-09,12,270-->
+<!--SR:!2027-01-24,45,290-->
 ![[Pasted image 20261111094249.png]]14?:: [[Lig. patellae]]
 <!--SR:!2027-02-01,56,310-->
 ![[Pasted image 20261111094249.png]]15?:: [[Patella]]

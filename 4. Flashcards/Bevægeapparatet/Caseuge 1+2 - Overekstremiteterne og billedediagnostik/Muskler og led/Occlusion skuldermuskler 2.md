@@ -12,5 +12,5 @@
 ![[Skuldermuskler 2]]D?:: [[M. infraspinatus]]
 <!--SR:!2026-12-31,45,290-->
 ![[Skuldermuskler 2]]E?:: [[M. teres minor]]
-<!--SR:!2026-12-10,31,270-->
+<!--SR:!2027-04-06,117,290-->
 

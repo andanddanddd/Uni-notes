@@ -9,4 +9,4 @@
 - Hvilken struktur afgrænser v. femoralis nedadtil?:: Hiatus adductorium
 <!--SR:!2026-12-22,15,290-->
 - Hvilken større vener tømmes ud i v. femoralis?:: [[V. saphena magna]]
-<!--SR:!2026-12-09,7,250-->
+<!--SR:!2026-12-29,19,250-->

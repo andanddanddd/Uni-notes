@@ -14,6 +14,8 @@
 ![[Pasted image 20261207150710.png]]6?:: [[M. abductor digiti minimi]]
 <!--SR:!2026-12-11,3,250-->
 ![[Pasted image 20261207150710.png]]7?:: [[A. ulnaris]]
+<!--SR:!2026-12-13,3,250-->
 ![[Pasted image 20261207150710.png]]8?:: [[N. medianus]]
+<!--SR:!2026-12-13,3,250-->
 ![[Pasted image 20261207150710.png]]9?:: [[M. palmaris longus]] (sene)
 <!--SR:!2026-12-14,4,270-->

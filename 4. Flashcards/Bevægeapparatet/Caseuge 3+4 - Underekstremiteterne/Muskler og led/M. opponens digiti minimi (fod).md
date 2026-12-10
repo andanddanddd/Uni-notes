@@ -15,7 +15,7 @@
 <!--SR:!2026-12-17,13,230-->
 #### Insertion
 - Hvor har m. opponens digiti minimi (fod) insertion?:: Skaftet af os metatarsales V
-<!--SR:!2026-12-10,7,270-->
+<!--SR:!2027-01-05,26,290-->
 
 ### Funktion
 - Hvilke bevægelser udfører m. opponens digiti minimi (fod)?

@@ -4,6 +4,7 @@
 
 ![[Pasted image 20261207142555.png]]1?:: [[Patella]]
 ![[Pasted image 20261207142555.png]]2?:: Eminentia intercondularis
+<!--SR:!2026-12-14,4,270-->
 ![[Pasted image 20261207142555.png]]3?:: Condylus lateralis tibiae
 <!--SR:!2026-12-12,4,270-->
 ![[Pasted image 20261207142555.png]]4?:: Caput fibulae
