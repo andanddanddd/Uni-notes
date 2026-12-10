@@ -14,7 +14,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "3. Forelæsninger/Statistik/Forelæsning - Signifikanstests, store grupper.md",
+                "file": "Statistik - Opgaver 4.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -29,7 +29,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Forelæsning - Signifikanstests, store grupper"
+              "title": "Statistik - Opgaver 4"
             }
           },
           {
@@ -82,7 +82,8 @@
               "title": "Slides - statistik_intro E26"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       },
       {
         "id": "89f56745304b3f97",
@@ -339,21 +340,21 @@
       "obsidian-spaced-repetition:Review flashcards": false
     }
   },
-  "active": "74ce687752022b26",
+  "active": "8b24ca9fccde86cc",
   "lastOpenFiles": [
     "Statistik - Opgaver 4.md",
+    "0. De allervigtigste/Statistik/Statistik formelsamling.md",
+    "3. Forelæsninger/Statistik/Forelæsning - Signifikanstests, store grupper.md",
     "Pasted image 20261210104553.png",
     "Pasted image 20261210103201.png",
     "Externe dokumenter/Statistik/Stata filer/laryngoscope.csv",
     "Pasted image 20261210101426.png",
     "Externe dokumenter/Statistik/Slides/Slides - dag 4 statistik.pdf",
-    "0. De allervigtigste/Statistik/Statistik formelsamling.md",
     "Pasted image 20261210094208.png",
     "Externe dokumenter/Statistik/Opgaver/Statistik - Opgaver kursusgang 4.pdf",
     "4. Flashcards/Statistik/Kursusgang 2/Opgaver statistik.md",
     "4. Flashcards/Statistik/Kursusgang 3/Statistik - Opgaver 3.md",
     "Externe dokumenter/Statistik/Opgaver/msoB893.tmp",
-    "3. Forelæsninger/Statistik/Forelæsning - Signifikanstests, store grupper.md",
     "Externe dokumenter/Statistik/Opgaver/Statistik - OPgaver kursusgang 3.pdf",
     "4. Flashcards/Fordøjelse II/Sensitivitet og specificitet.md",
     "1. Fag/Statistik.md",

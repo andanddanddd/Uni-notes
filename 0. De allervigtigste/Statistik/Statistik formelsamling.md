@@ -11,7 +11,8 @@
 | Afvigelse fra middelværdi                     | $$z=\frac{x-\bar{x}}{SD}$$            | z = antal standardafvigelser fra middel<br>$\bar{x}$=middelværdi<br>SD = Standartafvigelse |                                   |
 
 
-## Binorminalfordelingen
+## Binorminalfordelingen og regning med andele
+
 | **Værdi**                                     | **Formel**                            | **Forkortelser**                                                                     | **Yderligere kommentare**         |
 | --------------------------------------------- | ------------------------------------- | ------------------------------------------------------------------------------------ | --------------------------------- |
 | Standart error <br>(binorminalfordeling)      | $$SE=\sqrt{\frac{p \cdot (1-p)}{n}}$$ | SE = standart error<br>p = sansynligheden for det ønskede udflad<br>n = antal prøver | Resultat kommer ud i %/decimaltal |
@@ -19,5 +20,12 @@
 
 
 $$p(r)=\frac{n!}{x!(n-r)}\cdot \pi^r \cdot (1-\pi)^{n-r}$$
+
+## Signifikanstest
+| **Værdi**                            | **Formel**                                               | **Forkortelser**                                                                                                                      | **Yderligere kommentare** |
+| ------------------------------------ | -------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- | ------------------------- |
+| Standart error forskel               | $$SE_{diff}=\sqrt{{SE_1^2+SE_2^2}}$$                     | $SE_{diff}$ = standarterror for forskellen<br>SE = Standart error                                                                     | Bruges til Z-test         |
+| 95% konfidensinterval for forskellen | $$95\%CI=(\bar{x_E}-\bar{x_K})\pm 1.96 \cdot SE_{diff}$$ | 95%CI = 95% konfidensinterval<br>$\bar{x}$ = gennemsnittet for hver af de 2 grupper<br>$SE_{diff}$ = Standarterror for forskellen<br> |                           |
+| z-test                               | $$z=\frac{(\bar{x_E}-\bar{x_K})}{SE_{diff}}$$            | z = x-score<br>$\bar{x}$ = gennemsnittet for hver af de 2 grupper<br>$SE_{diff}$ = Standarterror for forskellen                       |                           |
 
 ![[Pasted image 20261210094208.png]]
