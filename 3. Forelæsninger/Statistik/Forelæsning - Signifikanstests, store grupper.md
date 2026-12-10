@@ -8,3 +8,5 @@ Laver typisk 2-halet-test (noget med at man tester på begge haler (begeg sider 
 HUSK at der er forskl på klinisk relevant og statistisk signifikant
 
 ![[Sensitivitet og specificitet]]
+
+![[Statistik - Opgaver 4]]
