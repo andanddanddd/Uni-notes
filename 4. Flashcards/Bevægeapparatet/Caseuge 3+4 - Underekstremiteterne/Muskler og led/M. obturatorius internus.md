@@ -15,7 +15,7 @@
 
 ### Insertion
 - Hvor har m. obturatus internus insertion?:: Medialsiden af trochanter major (se [[Femoris]])
-<!--SR:!2026-12-08,21,250-->
+<!--SR:!2027-02-02,54,250-->
 
 ### Funktion
 - Hvilke bevægelser udfører m. obturatus internus?

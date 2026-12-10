@@ -18,7 +18,7 @@
 <!--SR:!2026-12-17,10,270-->
 #### Udspring
 - Hvor udspringer m. rectus abdominalis?:: Kort krftig sene omkring [[Symphysis pubica]]
-<!--SR:!2026-12-09,12,270-->
+<!--SR:!2027-01-25,46,290-->
 #### Insertion
 - Hvor har m. rectus abdominalis insertion?:: RIbbensbrusk af ribben V-VII
 <!--SR:!2026-12-17,12,270-->

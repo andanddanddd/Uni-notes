@@ -21,7 +21,7 @@
 - Hvilke strukture sikre at det øvre ankelled ikke bevæger sig fra side til side?:: Malleoserne og de kollaterale ligamenter
 <!--SR:!2026-12-19,16,290-->
 - Hvad kaldes det mediale kollaterale ligament i det øvre ankelled?:: [[Lig. deltoideum]]
-<!--SR:!2026-12-10,12,270-->
+<!--SR:!2027-01-25,46,290-->
 - Hvad kaldes de 3 laterale kollaterale ligamenter i det øvre ankelled?
 ?
 - [[Lig. talofibulare anterius]]

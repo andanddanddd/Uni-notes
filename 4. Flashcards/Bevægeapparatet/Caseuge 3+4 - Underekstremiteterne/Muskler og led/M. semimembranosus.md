@@ -11,7 +11,7 @@
 ### Forløb
 #### Udspring
 - Hvor udspringer m. semimembranosus?:: Tuber ischiadicum (se [[Os ischii]])
-<!--SR:!2026-12-09,12,270-->
+<!--SR:!2026-12-16,6,250-->
 #### Insertion
 - Hvor har m. semimembranosus insertion?
 ?

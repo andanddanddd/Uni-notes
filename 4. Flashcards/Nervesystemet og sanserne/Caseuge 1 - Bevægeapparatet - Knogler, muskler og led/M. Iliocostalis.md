@@ -3,7 +3,7 @@
 - Hvor hæfter den? (niveuer):: Cerviaklvirvler og velvis
 <!--SR:!2026-12-19,12,270-->
 - Hvor på rygvirvlerne hæfter den?:: Processus transversi [[Tværtappe]]
-<!--SR:!2026-12-08,11,270-->
+<!--SR:!2027-01-20,41,290-->
 
 
 ### Lokation

@@ -16,7 +16,7 @@
 
 ### Insertion
 - Hvor har m. supinator insertion?:: [[Radius]] lateralflade
-<!--SR:!2026-12-10,29,270-->
+<!--SR:!2027-03-29,109,290-->
 
 ### Funktion
 - Hvilke bevægelser udfører m. supinator?:: Supination

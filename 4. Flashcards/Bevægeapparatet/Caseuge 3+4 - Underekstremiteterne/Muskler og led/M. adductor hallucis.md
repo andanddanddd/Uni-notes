@@ -4,7 +4,7 @@
 
 ### Lokation
 - Hvor er m. adductor hallucis overordnet?:: Storetåens muskelgruppe
-<!--SR:!2026-12-09,16,290-->
+<!--SR:!2027-02-13,65,310-->
 - Hvor dybt ligger m. adductor hallucis?
 
 ### Form

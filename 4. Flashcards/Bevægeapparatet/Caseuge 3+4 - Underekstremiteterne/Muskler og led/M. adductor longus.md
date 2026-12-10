@@ -20,7 +20,7 @@
 
 ### Funktion
 - Hvilke bevægelser udfører m. adductor longus?:: Adduction af hoften
-<!--SR:!2026-12-08,14,290-->
+<!--SR:!2027-02-05,57,310-->
 
 ### Innerversion og reflekser
 - Hvilken nerve innervere m. adductor longus?

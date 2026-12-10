@@ -3,10 +3,10 @@
 
 ### Lokation
 - Hvor er m.  abductor digiti minimi (fod) overordnet?:: Lilletåens muskelgruppe
-<!--SR:!2026-12-10,16,290-->
+<!--SR:!2027-02-15,67,310-->
 - Hvor dybt ligger m.  abductor digiti minimi (fod)?
 - Hvor kan m. abductor digiti minimi (fod) palperes henne?:: Den danner lateralkanten af foden
-<!--SR:!2026-12-08,15,290-->
+<!--SR:!2027-02-11,63,310-->
 
 ### Form
 - Hvilken form har m.  abductor digiti minimi (fod)?

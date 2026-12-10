@@ -14,7 +14,7 @@
 <!--SR:!2026-12-19,12,270-->
 #### Insertion
 - Hvor har m. rectus capitis lat. insertion?:: Proccesus jugulare [[Os occipitale]]
-<!--SR:!2026-12-08,2,170-->
+<!--SR:!2026-12-11,1,150-->
 
 ### Funktion
 - Hvilke bevægelser udfører m. rectus capitis lat.?:: Fleksion af halsen (halsrygsøjlen)

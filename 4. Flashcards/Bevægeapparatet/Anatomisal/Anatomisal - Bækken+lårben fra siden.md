@@ -8,7 +8,7 @@
 ![[Pasted image 20261112112413.png]]3?:: Lig. sacrotuberale
 <!--SR:!2027-01-17,41,290-->
 ![[Pasted image 20261112112413.png]]4?:: Trochanter major
-<!--SR:!2026-12-08,15,290-->
+<!--SR:!2027-02-11,63,310-->
 ![[Pasted image 20261112112413.png]]5?:: Femur
 <!--SR:!2026-12-12,16,290-->
 ![[Pasted image 20261112112413.png]]6?:: Crista iliaca

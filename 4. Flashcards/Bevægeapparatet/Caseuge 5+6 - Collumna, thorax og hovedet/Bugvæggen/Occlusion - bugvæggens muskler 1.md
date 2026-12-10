@@ -10,11 +10,11 @@
 ![[Buvæggens muskler 1|700]]C?:: Umbilicus
 <!--SR:!2026-12-08,4,270-->
 ![[Buvæggens muskler 1|700]]D?:: Aponeusosis m. ombiliqui externi
-<!--SR:!2026-12-08,4,270-->
+<!--SR:!2026-12-26,16,290-->
 ![[Buvæggens muskler 1|700]]E?:: Anulus inguinalis sup.
 <!--SR:!2026-12-09,2,230-->
 ![[Buvæggens muskler 1|700]]F?:: [[M. pyramidalis]]
-<!--SR:!2026-12-08,4,270-->
+<!--SR:!2026-12-26,16,290-->
 ![[Buvæggens muskler 1|700]]G?:: [[M. rectus abdominis]]
 <!--SR:!2026-12-24,15,290-->
 ![[Buvæggens muskler 1|700]]H?:: Rectuskedens rand

@@ -20,7 +20,7 @@
 ### Forløb
 #### Udspring
 - Hvad hedder de 3 dele af diagfragma?:: Pars sternalis, pars costalis og pars lumbalis
-<!--SR:!2026-12-10,12,270-->
+<!--SR:!2027-01-24,45,290-->
 - Hvor udspringer pars sternalis af diagfragma?:: Proccesus xipoideum (se [[Sternum]])
 <!--SR:!2026-12-23,16,290-->
 - Hvor udspringer pars costalis af diagfragma?:: Nederste 6 ribben+ribbensbrusk

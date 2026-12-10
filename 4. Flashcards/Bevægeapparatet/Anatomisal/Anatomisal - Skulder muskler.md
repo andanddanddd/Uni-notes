@@ -4,6 +4,8 @@
 
 ![[Pasted image 20261207132910.png]]1?:: [[M. infraspinatus]]
 ![[Pasted image 20261207132910.png]]2?:: [[M. rhomboideus]]
+<!--SR:!2026-12-13,3,250-->
 ![[Pasted image 20261207132910.png]]3?:: [[M. teres minor]]
 <!--SR:!2026-12-13,4,270-->
 ![[Pasted image 20261207132910.png]]4?:: [[M. teres major]]
+<!--SR:!2026-12-14,4,270-->

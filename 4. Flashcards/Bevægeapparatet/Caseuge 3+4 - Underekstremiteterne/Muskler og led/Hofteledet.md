@@ -16,7 +16,7 @@
 
 ### Ledets strukture
 - Hvad hedder hofteledets ledlæbe?:: Labrum acetabuli
-<!--SR:!2026-12-09,12,270-->
+<!--SR:!2027-01-26,47,290-->
 - Hvad hedder ligamentet der agere ldlæbe over inscisura acetabuli?:: [[Ligamentum transversus acetabuli]]
 <!--SR:!2027-02-03,63,310-->
 - Hvad kaldes fedtlegemet der agere støddæmper i hofteledet?:: Pulvinar acetabuli

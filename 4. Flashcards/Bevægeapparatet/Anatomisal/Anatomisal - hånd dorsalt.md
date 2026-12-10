@@ -11,7 +11,7 @@
 ![[Pasted image 20261111095655.png]]5?:: Phalanx distalis I
 <!--SR:!2026-12-09,16,290-->
 ![[Pasted image 20261111095655.png]]6?:: Membrana interossea antebrachii
-<!--SR:!2026-12-10,16,290-->
+<!--SR:!2027-02-15,67,310-->
 ![[Pasted image 20261111095655.png]]7?:: Ulna
 <!--SR:!2026-12-19,15,290-->
 ![[Pasted image 20261111095655.png]]8?:: Caput ulna

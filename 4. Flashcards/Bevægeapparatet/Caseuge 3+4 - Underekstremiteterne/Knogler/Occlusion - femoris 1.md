@@ -4,7 +4,7 @@
 
 
 ![[Femoris 1|600]]A?:: trochanter major
-<!--SR:!2026-12-08,15,290-->
+<!--SR:!2027-02-11,63,310-->
 ![[Femoris 1|600]]B?:: Epicondylus medialis
 <!--SR:!2027-01-30,67,310-->
 ![[Femoris 1|600]]C?:: [[Caput femoralis]]

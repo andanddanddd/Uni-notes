@@ -26,4 +26,4 @@
 ![[Lårmuskler 4|600]]K? (hvilket hoved?):: [[M. gastrocnemius]] caput lateale
 <!--SR:!2027-01-11,39,250-->
 ![[Lårmuskler 4|600]]L?:: [[M. soleus]]
-<!--SR:!2026-12-10,17,250-->
+<!--SR:!2027-02-09,61,270-->

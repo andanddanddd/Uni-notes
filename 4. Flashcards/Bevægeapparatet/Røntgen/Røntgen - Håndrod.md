@@ -6,6 +6,7 @@
 ![[Pasted image 20261207143248.png]]3?:: [[Os triquetrum]]
 <!--SR:!2026-12-11,3,250-->
 ![[Pasted image 20261207143248.png]]4?:: [[Os hamatum]]
+<!--SR:!2026-12-14,4,270-->
 ![[Pasted image 20261207143248.png]]5?:: [[Os capitatum]]
 ![[Pasted image 20261207143248.png]]6?:: [[Os trapezoideum]]
 ![[Pasted image 20261207143248.png]]7?:: [[Os scaphodeum]]

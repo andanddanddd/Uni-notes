@@ -16,7 +16,7 @@
 <!--SR:!2026-12-13,8,250-->
 #### Insertion
 - Hvor har m. longus coli insertion?:: Tuberculum ant. atlantis (se [[Atlas]]) og [[Tværtappe]]
-<!--SR:!2026-12-09,5,230-->
+<!--SR:!2026-12-21,11,230-->
 
 ### Funktion
 - Hvilke bevægelser udfører m. longus coli?

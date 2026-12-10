@@ -1,7 +1,7 @@
 #flashcards/3/Nervesystemet #flashcards/5/Bevægeapparatet 
 
 - Hvor mange thoraxhvirvler har vi?:: 12
-<!--SR:!2026-12-10,16,290-->
+<!--SR:!2027-02-12,64,310-->
 - Hvad hedder thoraxhvirvler på latin?:: Vertebrae thoracicae
 <!--SR:!2026-12-13,12,270-->
 

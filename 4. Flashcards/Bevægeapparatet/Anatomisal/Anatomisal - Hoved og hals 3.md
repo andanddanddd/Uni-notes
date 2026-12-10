@@ -2,15 +2,17 @@
 
 ![[Pasted image 20261207133047.png]]
 
-![[Hoved og hals 3|700]]1?:: [[Kæbespytkirtlen]]
-![[Hoved og hals 3|700]]2?:: [[M. sternohyoideus]]
+![[Hoved og hals 3|600]]1?:: [[Kæbespytkirtlen]]
+<!--SR:!2026-12-14,4,270-->
+![[Hoved og hals 3|600]]2?:: [[M. sternohyoideus]]
 <!--SR:!2026-12-11,3,250-->
-![[Hoved og hals 3|700]]3?:: [[M. omohyoideus]] (venter sup.)
+![[Hoved og hals 3|600]]3?:: [[M. omohyoideus]] (venter sup.)
 <!--SR:!2026-12-12,4,270-->
-![[Hoved og hals 3|700]]4?:: [[A. carotis communis]]
-![[Hoved og hals 3|700]]5?:: [[Ansa cervicalis]]
-![[Hoved og hals 3|700]]6?:: [[M. sternocleidomasteoideus]]
+![[Hoved og hals 3|600]]4?:: [[A. carotis communis]]
+![[Hoved og hals 3|600]]5?:: [[Ansa cervicalis]]
+![[Hoved og hals 3|600]]6?:: [[M. sternocleidomasteoideus]]
 <!--SR:!2026-12-12,4,270-->
-![[Hoved og hals 3|700]]7?:: Nn. supraclaviculares
+![[Hoved og hals 3|600]]7?:: Nn. supraclaviculares
 <!--SR:!2026-12-11,1,210-->
-![[Hoved og hals 3|700]]8?:: [[M. omohyoideus]] (venter inf.)
+![[Hoved og hals 3|600]]8?:: [[M. omohyoideus]] (venter inf.)
+<!--SR:!2026-12-14,4,270-->

@@ -23,7 +23,7 @@
 ![[Hoftebenet 2|700]]J?:: Incisura acerabuli
 <!--SR:!2027-01-22,58,310-->
 ![[Hoftebenet 2|700]]K?:: Tuberculum iliacum
-<!--SR:!2026-12-10,28,270-->
+<!--SR:!2027-03-25,105,290-->
 ![[Hoftebenet 2|700]]L?:: Spina iliaca ant. sup
 <!--SR:!2026-12-23,16,290-->
 ![[Hoftebenet 2|700]]M?:: Spina iliaca ant. inf.

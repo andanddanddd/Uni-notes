@@ -54,7 +54,7 @@
 - [[M. extensor digitorum]]
 - [[M. extensor digiti minimi]]
 - [[M. extensor carpi ulnaris]]
-<!--SR:!2026-12-10,8,250-->
+<!--SR:!2026-12-31,21,250-->
 
 - Hvilke muskler er der i den profunde extensergruppe?
 ?

@@ -4,6 +4,6 @@
 ![[Finger - anatomi 2]]A?:: [[Ekstensoraponeurosen]]
 <!--SR:!2027-01-16,47,290-->
 ![[Finger - anatomi 2]]B?:: [[Mm. interossei (palmaries-dorsalis)]] (dorsalis)
-<!--SR:!2026-12-08,26,270-->
+<!--SR:!2027-03-19,99,290-->
 ![[Finger - anatomi 2]]C?:: [[M. extensor digitorum]] (sene)
-<!--SR:!2026-12-10,16,290-->
+<!--SR:!2027-02-13,65,310-->

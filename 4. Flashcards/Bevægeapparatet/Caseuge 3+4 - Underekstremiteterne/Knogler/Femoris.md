@@ -52,7 +52,7 @@
 			- Hvad er formålet med tuberositas gluteus?:: Muskelhæftning
 <!--SR:!2027-02-15,67,310-->
 - Hvordan er den distale ekstremitet af femoris overordnet opbygget?:: Af 2 fremspring
-<!--SR:!2026-12-10,16,290-->
+<!--SR:!2027-02-14,66,310-->
 - Hvad hedder de 2 fremspring på den distale ekstremitet af femoris?:: Condylus medialis/lateralis
 <!--SR:!2026-12-20,16,290-->
 	- Hvor er de 2 condylus sammenhængende?:: Fortil

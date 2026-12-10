@@ -19,4 +19,4 @@
 - [[Os naviculare]]
 - [[Ossa cuniformia (media,intermedium,laterale)]]
 - [[Os cuboideum]]
-<!--SR:!2026-12-10,9,250-->
+<!--SR:!2027-01-10,31,270-->

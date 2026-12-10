@@ -12,3 +12,4 @@
 ![[Pasted image 20261207143425.png]]7?:: Phalanc media II
 <!--SR:!2026-12-13,4,270-->
 ![[Pasted image 20261207143425.png]]8?:: Phalanc distalis II
+<!--SR:!2026-12-14,4,270-->

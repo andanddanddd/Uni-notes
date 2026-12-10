@@ -3,7 +3,7 @@
 ![[Pasted image 20261112113639.png]]
 
 ![[Pasted image 20261112113647.png]]1?:: Incisura scapulae
-<!--SR:!2026-12-09,12,270-->
+<!--SR:!2027-01-24,45,290-->
 ![[Pasted image 20261112113647.png]]2?:: Acromion
 <!--SR:!2026-12-13,12,270-->
 ![[Pasted image 20261112113647.png]]3?:: Ligg. glenohumeralia

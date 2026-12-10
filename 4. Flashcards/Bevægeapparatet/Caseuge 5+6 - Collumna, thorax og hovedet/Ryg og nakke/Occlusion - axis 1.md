@@ -6,7 +6,7 @@
 ![[Axis 1|700]]A?:: Dens axis
 <!--SR:!2026-12-22,15,290-->
 ![[Axis 1|700]]B?:: Facies articularis sup.
-<!--SR:!2026-12-09,15,290-->
+<!--SR:!2027-02-11,63,310-->
 ![[Axis 1|700]]C?:: Foramen transversarium
 <!--SR:!2026-12-23,21,250-->
 ![[Axis 1|700]]D?:: Processus transversum
