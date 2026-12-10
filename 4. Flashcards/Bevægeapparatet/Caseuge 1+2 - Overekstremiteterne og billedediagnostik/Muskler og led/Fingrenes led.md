@@ -6,4 +6,4 @@
 - [[Articulatio interphalangialis proximalis (PIP)]]
 - [[Articulatio metacarpophalangealis (MCP)]]
 - [[Articulatio carpometacarpalis pollicis (CMP)]]
-<!--SR:!2026-12-10,21,250-->
+<!--SR:!2027-02-23,75,270-->

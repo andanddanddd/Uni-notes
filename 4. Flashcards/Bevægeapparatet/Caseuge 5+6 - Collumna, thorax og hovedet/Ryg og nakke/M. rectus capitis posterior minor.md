@@ -12,7 +12,7 @@
 ### Forløb
 #### Udspring
 - Hvor udspringer mm. rectus capitis posterior minor?:: Tuberculum post. (se [[Atlas]])
-<!--SR:!2026-12-10,7,250-->
+<!--SR:!2027-01-04,25,270-->
 #### Insertion
 - Hvor har mm. rectus capitis posterior minor insertion?:: Under linea nuchalis inf (se [[Os occipitale]])
 <!--SR:!2026-12-19,12,270-->

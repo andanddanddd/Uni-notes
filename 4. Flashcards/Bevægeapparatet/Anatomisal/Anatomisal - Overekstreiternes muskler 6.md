@@ -8,6 +8,7 @@
 ![[Pasted image 20261207150512.png]]3?:: [[A. ulnaris]]
 <!--SR:!2026-12-12,4,270-->
 ![[Pasted image 20261207150512.png]]4?:: [[Arcus palmaris superficialis]]
+<!--SR:!2026-12-14,4,270-->
 ![[Pasted image 20261207150512.png]]5?:: [[M. flexor digitorum superficialis]] (sene)
 <!--SR:!2026-12-14,4,270-->
 ![[Pasted image 20261207150512.png]]6?:: [[Aa. digitales palmares propriae]]

@@ -4,7 +4,7 @@
 
 
 ![[Dybe rygmuskler 2]]A?:: [[M. Semispinalis]] (capitis)
-<!--SR:!2026-12-10,3,150-->
+<!--SR:!2026-12-15,5,150-->
 ![[Dybe rygmuskler 2]]B?:: [[M. splenius]] (capitis)
 <!--SR:!2026-12-18,11,270-->
 ![[Dybe rygmuskler 2]]C?:: [[M. serratus posterior supperior]]

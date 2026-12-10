@@ -48,8 +48,9 @@
 
 ## Tilfældige kommandoer
 
-| Funktion                | Kommando                                           | Ydderligere kommentage                                                           |
-| ----------------------- | -------------------------------------------------- | -------------------------------------------------------------------------------- |
-| Ændring af data         | replace "variabel" = "variabel" regneopperation    | Regneopperation eks +2                                                           |
-| Definer værdi           | local "navn" = værdi                               | Værdi kan eks være r(mean) eller lignedne taget fra en tabel                     |
-| Tabel udfra 2 variabler | "tabeltype" "variabel 1 " if "variabel 2" == værdi | tabeltypen er fx summarize eller mean<br>værdien vil oftest være enten 0 eller 1 |
+| Funktion                | Kommando                                               | Ydderligere kommentage                                                           |
+| ----------------------- | ------------------------------------------------------ | -------------------------------------------------------------------------------- |
+| Ændring af data         | replace "variabel" = "variabel" regneopperation        | Regneopperation eks +2                                                           |
+| Definer værdi           | local "navn" = værdi                                   | Værdi kan eks være r(mean) eller lignedne taget fra en tabel                     |
+| Tabel udfra 2 variabler | "tabeltype" "variabel 1 " if "variabel 2" == værdi<br> | tabeltypen er fx summarize eller mean<br>værdien vil oftest være enten 0 eller 1 |
+| Tabel udfra 2 variabler | Bysort "variabel 1", sort: "tabeltype" "variabel 2"    |                                                                                  |

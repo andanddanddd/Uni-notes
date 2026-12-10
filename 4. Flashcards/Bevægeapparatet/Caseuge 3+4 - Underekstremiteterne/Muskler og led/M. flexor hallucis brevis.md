@@ -15,7 +15,7 @@
 <!--SR:!2026-12-11,4,210-->
 #### Insertion
 - Hvor har m. flexor hallucis brevis insertion?:: Basis af phalanx proximale I via storetåens sesamknogler (en på hver side)
-<!--SR:!2026-12-08,11,270-->
+<!--SR:!2027-01-19,40,290-->
 
 ### Funktion
 - Hvilke bevægelser udfører m. flexor hallucis brevis?:: Flektion af storetåen

@@ -1,7 +1,7 @@
 #flashcards/5/Bevægeapparatet 
 
 - Hvor kommer a. ulnaris fra?:: Endegren fra [[A. brachialis]]
-<!--SR:!2026-12-10,16,290-->
+<!--SR:!2027-02-11,63,310-->
 
 - Hvor ender a. ulnaris?:: I [[Arcus palmaris superficialis]]
 <!--SR:!2026-12-08,11,270-->

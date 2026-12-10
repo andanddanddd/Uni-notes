@@ -12,7 +12,7 @@
 	- Hvad hedder ledfladerne på condylus medialis/lateralis?:: [[Facies artikularis superior]]
 <!--SR:!2026-12-11,8,250-->
 	- Hvilken condyl artykulere med [[Fibula]]?:: Condylus lateralis
-<!--SR:!2026-12-10,16,290-->
+<!--SR:!2027-02-14,66,310-->
 - Hvilken form har corput tibia?:: Trekantet (prisme)
 <!--SR:!2027-02-01,67,310-->
 	- Hvad hedder de 3 kanter på corpus tibia?:: Margo anterior/lateralis/interosseus
