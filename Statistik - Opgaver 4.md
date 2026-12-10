@@ -100,6 +100,14 @@ Til denne opgave skal vi bruge datasættet laryngoscope.csv (eksempel gennemgåe
 
 #### a)     
 Under antagelse af at stikprøver er tilstrækkeligt store, anvend nu Stata til at udføre signifikanstest ved ![](data:image/png;base64,R0lGODlhOAAUAHcAMSH+GlNvZnR3YXJlOiBNaWNyb3NvZnQgT2ZmaWNlACH5BAEAAAAALAAAAwA3AAsAhQAAAAAAAAAAOgAAZgA6ZgA6kABmtjoAADoAOjoAZjpmkDqQ22YAAGY6AGZmAGZmZma222a2/5A6AJBmZpDb/7ZmALZmOrZmkLbb/7b//9uQOtuQZtuQkNu2Ztv/29v///+2Zv/bkP/btv//tv//2wECAwECAwECAwECAwECAwECAwECAwECAwECAwECAwECAwECAwECAwECAwECAwECAwECAwECAwECAwECAwECAwECAwECAwECAwECAwECAwECAwa9QIBwSCwaj8gk8vJROpObQ6DQLEanVU1gi316iSABhSQxFMPjslBD/bqJFTMADZfT2VViqDH1qN9CIwwLQiEHEUOChACGiHhFhhAAFg8JGURkXJpiRIKIAJ6JDJ+hHVwEFABkdgGfgKCjgbGypLNCJBUDGSEIqQCPr7CLjaLDh5C9IZbCRpmaW5xDq0IgutJ/1Zd6yb0iEw4RHBjBv2LTxBrmamSSuG0WAQof6ZLkk1vyjMf38U0kFlL6AQgCADs=), samt beregne 95% CI for den gennemsnitlige forskel i samlet tid til intubering i sekunder (total_intubation_time) mellem de to grupper, som var studiets primære outcome parameter. Husk at Randomization=0 for Macintosh gruppen og 1 for Pentax gruppen.
-
+![[Pasted image 20261210103201.png]]
 #### b)      
 Intuberingstid skal gerne være så kort som muligt. Antag at 5 s forskel eller mere er klinisk relevant. Hvad kan vi udlede af resultaterne med det for øje?
+	Ved konfidensintervallet for "diff" ses at der er minimum 7 sekunder i forskel
+
+## Opgave 4
+Vi fortsætter med laryngoscope datasættet. I studiet registrerede de også om det var muligt at anskue glottis (view = 1) eller ej (view=0) i hver patient.
+
+a)     Under antagelse af at stikprøver er tilstrækkeligt store, anvend nu Stata til at udføre signifikanstest ved ![](data:image/png;base64,R0lGODlhOAAUAHcAMSH+GlNvZnR3YXJlOiBNaWNyb3NvZnQgT2ZmaWNlACH5BAEAAAAALAAAAwA3AAsAhQAAAAAAAAAAOgAAZgA6ZgA6kABmtjoAADoAOjoAZjpmkDqQ22YAAGY6AGZmAGZmZma222a2/5A6AJBmZpDb/7ZmALZmOrZmkLbb/7b//9uQOtuQZtuQkNu2Ztv/29v///+2Zv/bkP/btv//tv//2wECAwECAwECAwECAwECAwECAwECAwECAwECAwECAwECAwECAwECAwECAwECAwECAwECAwECAwECAwECAwECAwECAwECAwECAwECAwECAwECAwa9QIBwSCwaj8gk8vJROpObQ6DQLEanVU1gi316iSABhSQxFMPjslBD/bqJFTMADZfT2VViqDH1qN9CIwwLQiEHEUOChACGiHhFhhAAFg8JGURkXJpiRIKIAJ6JDJ+hHVwEFABkdgGfgKCjgbGypLNCJBUDGSEIqQCPr7CLjaLDh5C9IZbCRpmaW5xDq0IgutJ/1Zd6yb0iEw4RHBjBv2LTxBrmamSSuG0WAQof6ZLkk1vyjMf38U0kFlL6AQgCADs=) samt beregne 95% CI for forskellen i andele mellem de to apparater hvor det var muligt at anskue glottis.
+
+b)      En forskel i andele på 10% ville ses som klinisk relevant. Hvad kan konkluderes ud fra resultatet?
