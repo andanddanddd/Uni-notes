@@ -92,7 +92,7 @@ I opgave 2, 3. kursusgang fik du et 95% CI for gennemsnitlige forskel for ![](da
 
 #### e)      
 Udfør beregningen i Stata. Sammenlign med signifikanstest samt 95% CI beregnet i hånden. Hvordan vil du rapportere p-værdien?
-	![[Pasted image 20261210101426.png]]
+	![[Pasted image 20261210121033.png]]
 	p< 0.0001
 
 ## Opgave 3

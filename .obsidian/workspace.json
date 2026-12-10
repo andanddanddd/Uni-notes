@@ -138,7 +138,8 @@
               "title": "Statistik - OPgaver kursusgang 3"
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -340,10 +341,12 @@
       "obsidian-spaced-repetition:Review flashcards": false
     }
   },
-  "active": "2c7066ced5184667",
+  "active": "697a2628be9acae8",
   "lastOpenFiles": [
-    "0. De allervigtigste/Statistik/Statistik formelsamling.md",
+    "0. De allervigtigste/Statistik/Stata kommandoer.md",
     "Statistik - Opgaver 4.md",
+    "Pasted image 20261210121033.png",
+    "0. De allervigtigste/Statistik/Statistik formelsamling.md",
     "3. Forelæsninger/Statistik/Forelæsning - Signifikanstests, store grupper.md",
     "Pasted image 20261210104553.png",
     "Pasted image 20261210103201.png",
@@ -362,7 +365,6 @@
     "Billeder/Statistik/Kursusgang 3/Pasted image 20261209113046.png",
     "Externe dokumenter/Statistik/Slides/Slides.pdf",
     "Externe dokumenter/Statistik/Slides.pdf",
-    "0. De allervigtigste/Statistik/Stata kommandoer.md",
     "Externe dokumenter/Statistik/Slides/Slides - statistik_intro E26.pdf",
     "Externe dokumenter/Statistik/Stata filer/Stata NF og CI 1.dta",
     "4. Flashcards/Statistik/Kursusgang 3",
@@ -370,7 +372,6 @@
     "Billeder/Statistik/Kursusgang 3/Pasted image 20261209111647.png",
     "Billeder/Statistik/Kursusgang 3/Pasted image 20261209111316.png",
     "Billeder/Statistik/Kursusgang 3/Pasted image 20261209105619.png",
-    "Billeder/Statistik/Kursusgang 3/Pasted image 20261209105225.png",
     "4. Flashcards/Statistik/Kursusgang 3/Fordeling af data.md",
     "4. Flashcards/Statistik/Kursusgang 3/Central Limit theorem (CLT) og bootstrapping.md",
     "4. Flashcards/Statistik/Kursusgang 3/Standart error og confidensintervaller.md",

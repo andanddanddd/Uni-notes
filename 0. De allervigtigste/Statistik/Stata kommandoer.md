@@ -3,11 +3,13 @@
 
 ## Deskriptiv statistik
 
-| Værdi               | Kommando                                                                |
-| ------------------- | ----------------------------------------------------------------------- |
-| Gennemsnit          | mean "variabel"<br>summarize "variabel"<br>summarize "variabel", detail |
-| Median              | summarize "variabel", detail                                            |
-| Modus               |                                                                         |
+| Værdi      | Kommando                                                                |
+| ---------- | ----------------------------------------------------------------------- |
+| Gennemsnit | mean "variabel"<br>summarize "variabel"<br>summarize "variabel", detail |
+| Median     | summarize "variabel", detail                                            |
+| Modus      |                                                                         |
+| Frekvens   | tabulate "variabel"                                                     |
+| Andel      | tabulate "variabel"                                                     |
 ## Normalfordeling og konfidensintervaller
 
 | Værdi                        | Kommando                                                                               | **Yderligere kommentare**                                                                                                                                         |
@@ -26,11 +28,13 @@
 | ------------------------ | ------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Sandsynlighed for "træk" | display binorminal(n,x,p)       | n er total antal "træk"<br>x er antallet af det specifikke træk man går efter<br>p er sansynligheden for at lave det specifikke træk hver gang man trækker |
 | Wald-test                | ci proportinos "variabel", wald |                                                                                                                                                            |
+|                          |                                 |                                                                                                                                                            |
 ## Significanstest
 | Værdi                | Kommando                                                 | **Yderligere kommentare**                                                        |
 | -------------------- | -------------------------------------------------------- | -------------------------------------------------------------------------------- |
 | z-test udfra værdier | ztesti $\bar{x_1}$ $n_1$ $SD_1$ $\bar{x_2}$ $n_2$ $SD_2$ | INGEN PARANTES ELLER KOMMA                                                       |
 | z-test fra datasæt   | ztest "variabel 1", by("variabel 2") sd1(SD1) sd2(SD2)   | Man kan skrive standartdeviatonerne direkte ind eller man kan definere dem først |
+| z-test andele        | prtest "variabel 1" by "variabel 2"                      |                                                                                  |
 
 ## Plots
 
@@ -44,8 +48,8 @@
 
 ## Tilfældige kommandoer
 
-| Funktion        | Kommando                                        | Ydderligere kommentage                                       |
-| --------------- | ----------------------------------------------- | ------------------------------------------------------------ |
-| Ændring af data | replace "variabel" = "variabel" regneopperation | Regneopperation eks +2                                       |
-| Definer værdi   | local "navn" = værdi                            | Værdi kan eks være r(mean) eller lignedne taget fra en tabel |
-|                 |                                                 |                                                              |
+| Funktion                | Kommando                                           | Ydderligere kommentage                                                           |
+| ----------------------- | -------------------------------------------------- | -------------------------------------------------------------------------------- |
+| Ændring af data         | replace "variabel" = "variabel" regneopperation    | Regneopperation eks +2                                                           |
+| Definer værdi           | local "navn" = værdi                               | Værdi kan eks være r(mean) eller lignedne taget fra en tabel                     |
+| Tabel udfra 2 variabler | "tabeltype" "variabel 1 " if "variabel 2" == værdi | tabeltypen er fx summarize eller mean<br>værdien vil oftest være enten 0 eller 1 |
