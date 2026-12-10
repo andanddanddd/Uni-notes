@@ -16,7 +16,7 @@
 <!--SR:!2026-12-19,21,250-->
 #### Insertion
 - Hvor har m. flexor digitorum longus insertion?:: Basis af phalanx distale på de 4 laterale tær
-<!--SR:!2026-12-10,12,270-->
+<!--SR:!2027-01-25,46,290-->
 
 ### Funktion
 - Hvilke bevægelser udfører m. flexor digitorum longus?:: Flektion af de 4 laterale tær, inversion og plantarflektion af foden

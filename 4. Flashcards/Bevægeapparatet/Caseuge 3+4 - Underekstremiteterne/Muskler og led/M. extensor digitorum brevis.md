@@ -22,7 +22,7 @@
 
 ### Funktion
 - Hvilke bevægelser udfører m. extensor digitorum brevis?:: Ekstension af de 4 mediale tær
-<!--SR:!2026-12-08,15,290-->
+<!--SR:!2027-02-08,60,310-->
 
 ### Innerversion og reflekser
 - Hvilken nerve innervere m. extensor digitorum brevis?:: [[N. fibularis]] (profundus)

@@ -3,7 +3,7 @@
 - Hvad hedder ledtapperne på latin?:: Processus articularis
 <!--SR:!2026-12-14,16,290-->
 - Hvor mange ledtapper har hver ryghvirvel?:: 4
-<!--SR:!2026-12-09,16,290-->
+<!--SR:!2027-02-12,64,310-->
 - Hvad er formålet med ledtapperne?:: Danne led med den overliggende og underliggende [[Ryghvirvler]]
 <!--SR:!2026-12-15,15,290-->
 - Hvilken retning vender ledtappene?:: Nærmest vertikalt

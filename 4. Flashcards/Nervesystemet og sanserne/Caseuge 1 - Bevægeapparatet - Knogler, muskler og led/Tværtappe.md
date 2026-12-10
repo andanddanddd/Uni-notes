@@ -7,4 +7,4 @@
 - Hvor mange tværtappe har hver ryghvivel?:: 2
 <!--SR:!2026-12-13,16,290-->
 - Hvilken retnng vender tværtappene?:: Lateralt (enten fremad eller bagud)
-<!--SR:!2026-12-08,14,290-->
+<!--SR:!2027-02-06,58,310-->

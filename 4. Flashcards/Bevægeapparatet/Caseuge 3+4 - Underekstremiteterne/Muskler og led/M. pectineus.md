@@ -14,7 +14,7 @@
 ### Forløb
 #### Udspring
 - Hvor udspringer m. pectinus?:: Pecten ossis pubis (se [[Os pubis]])
-<!--SR:!2026-12-10,12,250-->
+<!--SR:!2027-01-23,44,270-->
 #### Insertion
 - Hvor har m. pectinus insertion?:: Linea pectinea (forlængelse af linea asparta se [[Femoris]]])
 <!--SR:!2027-02-04,63,270-->

@@ -37,7 +37,7 @@
 ![[Hånd(knogle) anatomi 1]]6?:: Os trapezoideum
 <!--SR:!2027-01-05,55,310-->
 ![[Hånd(knogle) anatomi 1]]7?:: Os capitatum
-<!--SR:!2026-12-10,16,250-->
+<!--SR:!2027-02-05,57,270-->
 ![[Hånd(knogle) anatomi 1]]8?:: Os hamatum
 <!--SR:!2027-02-09,67,310-->
 

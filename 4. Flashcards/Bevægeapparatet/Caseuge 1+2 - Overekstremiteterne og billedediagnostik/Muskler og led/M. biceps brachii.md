@@ -18,7 +18,7 @@
 - Hvor udspringer caput breve?:: Processus corocoideus (se [[Scapula]])
 <!--SR:!2027-02-01,59,250-->
 - Hvor udspringer caput longum henne?:: Tuberculum supraglenoidale (se [[Scapula]])
-<!--SR:!2026-12-09,9,150-->
+<!--SR:!2026-12-15,5,130-->
 
 ### Insertion
 - Hvad hedder de 2 sener som biceps bruger til insertion?:: Bicepssenen og bicepsaponeurosen

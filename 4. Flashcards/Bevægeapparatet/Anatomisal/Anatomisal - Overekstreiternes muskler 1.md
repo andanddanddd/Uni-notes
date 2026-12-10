@@ -7,7 +7,7 @@
 <!--SR:!2026-12-13,4,270-->
 ![[Pasted image 20261207145602.png]]3?:: [[M. deltoideus]]
 ![[Pasted image 20261207145602.png]]4?:: [[V. basilica]]
-<!--SR:!2026-12-10,1,230-->
+<!--SR:!2026-12-13,3,250-->
 ![[Pasted image 20261207145602.png]]5?:: [[N. radialis]]
 <!--SR:!2026-12-13,3,250-->
 ![[Pasted image 20261207145602.png]]6?:: [[N. medianus]]

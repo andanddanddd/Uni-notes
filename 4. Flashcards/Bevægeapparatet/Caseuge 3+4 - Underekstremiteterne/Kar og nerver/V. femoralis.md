@@ -3,7 +3,7 @@
 - Hvor kommer v. femoralis fra?:: Direkte fortsættelse af [[V. poplitea]]
 <!--SR:!2027-01-14,41,290-->
 - Hvad bliver v. femoralis til?:: [[V. ilica externa]]
-<!--SR:!2026-12-09,16,290-->
+<!--SR:!2027-02-15,67,310-->
 - Hvilken struktur afgrænser v. femoralis opadtil?:: [[Lig. inguinale]]
 <!--SR:!2026-12-18,15,290-->
 - Hvilken struktur afgrænser v. femoralis nedadtil?:: Hiatus adductorium

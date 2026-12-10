@@ -5,6 +5,7 @@
 ![[Fodens knogler 2|800]]1?:: Membrana interossea cruris
 <!--SR:!2026-12-14,4,270-->
 ![[Fodens knogler 2|800]]2?:: Corpus tibiae
+<!--SR:!2026-12-14,4,270-->
 ![[Fodens knogler 2|800]]3?:: Corpu fibulae
 <!--SR:!2026-12-13,4,270-->
 ![[Fodens knogler 2|800]]4?:: [[Calcaneus]]
