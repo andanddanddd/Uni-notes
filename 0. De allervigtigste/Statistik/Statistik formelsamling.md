@@ -19,11 +19,11 @@
 | 95% konfidensinterval<br>(Binorminafordeling) | $$95\%CI=p \pm 1.96 \cdot SE$$                                               | CI = konfidensinterval<br>p = andelen vi laver CI over<br>SE = standart error        | Tænk det som andele               |
 | Fælles andel                                  | $$p=\frac{r_1+r_2}{n_1+n_2}$$                                                | p = fælles andel<br>r = antal af udfald<br>n = antal prøver                          |                                   |
 | Standart error forskel                        | $$SE_{diff}=\sqrt{p(1-p) \cdot \left( \frac{1}{n_1}+\frac{1}{n_2} \right)}$$ | $SE_{diff}$ = standarterror for forskellen<br>p = fælles andel<br>n = antal prøver   |                                   |
+| z test andele                                 | $$z = \frac{(p_1-p_2)}{SE_{diff}}$$                                          | z = z-score<br>p = andel<br>$SE_{diff}$ = standarterror for forskellen               |                                   |
 
 
 $$p(r)=\frac{n!}{x!(n-r)}\cdot \pi^r \cdot (1-\pi)^{n-r}$$
 
-$$SE_{diff}=\sqrt{\frac{p(1-p)}{n_1+n_2}}$$
 
 ## Signifikanstest
 | **Værdi**                            | **Formel**                                               | **Forkortelser**                                                                                                                      | **Yderligere kommentare** |
