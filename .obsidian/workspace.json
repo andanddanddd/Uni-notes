@@ -52,12 +52,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Statistik - Opgaver 5.md",
+                "file": "T-test.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Statistik - Opgaver 5"
+              "title": "T-test"
             }
           },
           {
@@ -286,7 +286,7 @@
             }
           }
         ],
-        "currentTab": 5
+        "currentTab": 7
       }
     ],
     "direction": "horizontal",
@@ -310,6 +310,11 @@
   },
   "active": "c4425c55e1057fab",
   "lastOpenFiles": [
+    "Pasted image 20261211095451.png",
+    "Frihedsgrader (statitsik).md",
+    "T-test.md",
+    "3. Forelæsninger/Statistik/Forelæsning - Signifikanstest, små grupper, ANOVA.md",
+    "Statistik - Opgaver 5.md",
     "Pasted image 20261211092128.png",
     "Pasted image 20261211092039.png",
     "Pasted image 20261211092018.png",
@@ -321,13 +326,10 @@
     "Pasted image 20261211085910.png",
     "Pasted image 20261211085852.png",
     "0. De allervigtigste/Statistik/Stata kommandoer.md",
-    "Statistik - Opgaver 5.md",
-    "Pasted image 20261211084934.png",
     "0. De allervigtigste/Statistik/Statistik formelsamling.md",
     "Billeder/Statistik/Kursusgang 4-5",
     "3. Forelæsninger/Statistik/Forelæsning - Normalfordeling og konfidensintervaller.md",
     "1. Fag/Statistik.md",
-    "3. Forelæsninger/Statistik/Forelæsning - Signifikanstest, små grupper, ANOVA.md",
     "Externe dokumenter/Statistik/Slides/Slides - dag 5 sttitsik.pdf",
     "Externe dokumenter/Statistik/Slides/Forelæsning 3 - Sammenligning af gennemsnit, små stikprøver.pdf",
     "Externe dokumenter/Statistik/Forelæsning 3 - Sammenligning af gennemsnit, små stikprøver.pdf",
@@ -354,8 +356,6 @@
     "4. Flashcards/Bevægeapparatet/Anatomisal/Anatomisal - Overekstreiternes muskler 7.md",
     "4. Flashcards/Bevægeapparatet/Anatomisal/Anatomisal - Truncus 1.md",
     "Excalidraw/Bevægeapparatet/Hoved og hals/Hoved og hals 3.md",
-    "Excalidraw/Bevægeapparatet/Underekstremiteterne/Knogler/Fodens knogler 2.md",
-    "Excalidraw/Bevægeapparatet/Underekstremiteterne/Muskler og led/Muskler i knæet bagfra.md",
     "Untitled.canvas"
   ]
 }
