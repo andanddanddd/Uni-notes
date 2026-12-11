@@ -39,7 +39,10 @@
 | Parret t-test                       | ttest "variabel før" == "variabel efter"                 | kan gøre smed et "="                                                             |
 | Uparret t-test (ens varians)        | ttest "variabel 1", by("variabel 2")                     |                                                                                  |
 | Uparret t-test (forskellig varians) | ttest "variabel 1", by("variabel 2") unequal             |                                                                                  |
-
+|                                     |                                                          |                                                                                  |
+## Non parametriske test
+| Værdi                               | Kommando                                                 | **Yderligere kommentare**                                                        |
+| ----------------------------------- | -------------------------------------------------------- | -------------------------------------------------------------------------------- |
 ## Plots
 
 | Plot        | Kommando                              | Ydderligere kommentare                                                                  |

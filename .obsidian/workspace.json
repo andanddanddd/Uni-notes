@@ -38,12 +38,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "0. De allervigtigste/Statistik/Stata kommandoer.md",
+                "file": "4. Flashcards/Statistik/Kursusgang 3/Central Limit theorem (CLT) og bootstrapping.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Stata kommandoer"
+              "title": "Central Limit theorem (CLT) og bootstrapping"
             }
           },
           {
@@ -141,7 +141,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "#flashcards/6",
+                "query": "parametr",
                 "matchingCase": true,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -165,7 +165,8 @@
               "title": "Bookmarks"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -311,26 +312,28 @@
   },
   "active": "c4425c55e1057fab",
   "lastOpenFiles": [
-    "Statistik - Opgaver 6.md",
+    "0. De allervigtigste/Statistik/Statistik formelsamling.md",
     "1. Fag/Statistik.md",
+    "3. Forelæsninger/Statistik/Forelæsning - Normalfordeling og konfidensintervaller.md",
+    "3. Forelæsninger/Statistik/Forelæsning - Kursusintro, Stata-intro, deskriptiv beskrivelse, visua-lisering.md",
+    "4. Flashcards/Statistik/Kursusgang 3/Central Limit theorem (CLT) og bootstrapping.md",
+    "0. De allervigtigste/Statistik/Stata kommandoer.md",
+    "3. Forelæsninger/Statistik/Forelæsning - Non-parametriske tests.md",
+    "Statistik - Opgaver 6.md",
     "Externe dokumenter/Statistik/Opgaver/NonParaOpgave.pdf",
     "Externe dokumenter/Statistik/Opgaver/eksamensopgave.pdf",
     "Externe dokumenter/Statistik/eksamensopgave.pdf",
     "Externe dokumenter/Statistik/Opgaver/Non-parametrisk analyse E26.pdf",
     "Externe dokumenter/Statistik/NonParaOpgave.pdf",
-    "3. Forelæsninger/Statistik/Forelæsning - Non-parametriske tests.md",
     "Externe dokumenter/Statistik/Slides/Slides - dag 6 statistik.pdf",
     "Externe dokumenter/Statistik/Slides/Non-parametrisk analyse E26.pdf",
     "Externe dokumenter/Statistik/Non-parametrisk analyse E26.pdf",
     "3. Forelæsninger/Statistik/Forelæsning - Signifikanstest, små grupper, ANOVA.md",
     "4. Flashcards/Statistik/Kursusgang 5/T-test.md",
-    "0. De allervigtigste/Statistik/Statistik formelsamling.md",
-    "0. De allervigtigste/Statistik/Stata kommandoer.md",
     "Billeder/Statistik/Kursusgang 4-5/Pasted image 20261211095451.png",
     "4. Flashcards/Statistik/Kursusgang 6",
     "4. Flashcards/Statistik/Kursusgang 5",
     "4. Flashcards/Statistik/Kursusgang 5/Frihedsgrader (statitsik).md",
-    "3. Forelæsninger/Statistik/Forelæsning - Normalfordeling og konfidensintervaller.md",
     "4. Flashcards/Statistik/Kursusgang 5/Statistik - Opgaver 5.md",
     "Billeder/Statistik/Kursusgang 4-5/Pasted image 20261211092128.png",
     "Billeder/Statistik/Kursusgang 4-5/Pasted image 20261211092039.png",
@@ -348,11 +351,9 @@
     "4. Flashcards/Statistik/Kursusgang 3/Statistik - Opgaver 3.md",
     "4. Flashcards/Fordøjelse II/Sensitivitet og specificitet.md",
     "4. Flashcards/Statistik/Kursusgang 3/Fordeling af data.md",
-    "4. Flashcards/Statistik/Kursusgang 3/Central Limit theorem (CLT) og bootstrapping.md",
     "4. Flashcards/Statistik/Kursusgang 3/Standart error og confidensintervaller.md",
     "4. Flashcards/Statistik/Kursusgang 3/Shapiro-Wilk-test.md",
     "4. Flashcards/Statistik/Kursusgang 3/Referenceinterval og standartafvigelse.md",
-    "3. Forelæsninger/Statistik/Forelæsning - Kursusintro, Stata-intro, deskriptiv beskrivelse, visua-lisering.md",
     "3. Forelæsninger/Statistik/Opgaver/Statistik - Opgaver 1.md",
     "0. De allervigtigste/Sygdomme.md",
     "4. Flashcards/Bevægeapparatet/Anatomisal/Anatomisal - Overekstreiternes muskler 7.md",
