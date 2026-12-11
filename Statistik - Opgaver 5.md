@@ -20,7 +20,7 @@ Udvælg en hensigtsmæssig statistisk test, der kan teste om den gennemsnitlige 
 	Det tyder på at begge grupper er normalfordelt
 		![[Pasted image 20261211083301.png]]
 		![[Pasted image 20261211083327.png]]
-
+	![[Pasted image 20261211083846.png]]
 #### b)      
 Hvad er H0 og HA for testen
 	$$H0=\bar{x_0}=\bar{x_1}$$$$H1=\bar{x_0} \neq \bar{x_1}$$
