@@ -68,5 +68,22 @@ Som en del af et randomiseret kontrolleret studie (et RCT) vil forskerne gerne u
 Er one-way ANOVA efterfulgt af post-hoc korrekt at anvende? Udfør de nødvendige analyser til at støtte argumenter for dit svar.
 	Variansen er ens mellem grupper
 		![[Pasted image 20261211090825.png]]
+	De er normalfordelte
+		![[Pasted image 20261211091603.png]]
+		![[Pasted image 20261211091618.png]]
+		![[Pasted image 20261211091633.png]]
 
 b)      Udfør testen og fortolk testens resultat, herunder om eventuelle forskelle er relevante.
+	![[Pasted image 20261211092039.png]]
+	![[Pasted image 20261211092018.png]]
+
+## Opgave 4
+![[Pasted image 20261211092128.png]]
+
+Forfatterne konkluderede ud fra ovenstående tabel at ’Conventional semen analysis may be too insensitive an indicator of high fertility’
+
+Angiv ud for hver påstand om den er sand eller falsk. Argumenter gerne:
+
+1. Tabellen ville være mere informativ hvis de beregnede P-værdier blev rapporteret.
+2. T-testen er vigtig for forfatternes konklusion.
+3. Det er sandsynligt at antal sædceller følgeren normalfordeling.
