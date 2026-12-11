@@ -52,12 +52,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Wilcoxon matched pairs signed rank test.md",
+                "file": "3. Forelæsninger/Statistik/Forelæsning - Non-parametriske tests.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Wilcoxon matched pairs signed rank test"
+              "title": "Forelæsning - Non-parametriske tests"
             }
           },
           {
@@ -312,8 +312,8 @@
   },
   "active": "c4425c55e1057fab",
   "lastOpenFiles": [
-    "3. Forelæsninger/Statistik/Forelæsning - Non-parametriske tests.md",
     "Wilcoxon matched pairs signed rank test.md",
+    "3. Forelæsninger/Statistik/Forelæsning - Non-parametriske tests.md",
     "0. De allervigtigste/Statistik/Statistik formelsamling.md",
     "1. Fag/Statistik.md",
     "3. Forelæsninger/Statistik/Forelæsning - Normalfordeling og konfidensintervaller.md",
