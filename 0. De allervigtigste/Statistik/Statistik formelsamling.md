@@ -33,7 +33,7 @@ $$p(r)=\frac{n!}{x!(n-r)}\cdot \pi^r \cdot (1-\pi)^{n-r}$$
 | z-score                              | $$z=\frac{(\bar{x_E}-\bar{x_K})}{SE_{diff}}$$            | z = x-score<br>$\bar{x}$ = gennemsnittet for hver af de 2 grupper<br>$SE_{diff}$ = Standarterror for forskellen                       |                           |
 | t-score                              | $$t=\frac{forskel}{SE}$$                                 | t = t-score<br>SE = stadanrt error                                                                                                    |                           |
 | Forskel one sample t-test            | $$Forskel = \bar{x}-\mu_{forventet}$$                    |                                                                                                                                       |                           |
-| Forksel Parret t-test                | Forskel pr par                                           |                                                                                                                                       |                           |
-|                                      |                                                          |                                                                                                                                       |                           |
+| Forskel Parret t-test<br>            | $$d_i=d_{i-1}-d_{i-2}$$                                  |                                                                                                                                       | Forskel indenfor hver par |
+| Forskel uparret t-test               | $$Forskel = \bar{x_1}-\bar{x_2}$$                        | $\bar{x}$= Gennemsnit for hver gruppe                                                                                                 |                           |
 
 ![[Pasted image 20261210094208.png]]
