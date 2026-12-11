@@ -30,13 +30,15 @@
 | Wald-test                | ci proportinos "variabel", wald |                                                                                                                                                            |
 |                          |                                 |                                                                                                                                                            |
 ## Significanstest
-| Værdi                | Kommando                                                 | **Yderligere kommentare**                                                        |
-| -------------------- | -------------------------------------------------------- | -------------------------------------------------------------------------------- |
-| z-test udfra værdier | ztesti $\bar{x_1}$ $n_1$ $SD_1$ $\bar{x_2}$ $n_2$ $SD_2$ | INGEN PARANTES ELLER KOMMA                                                       |
-| z-test fra datasæt   | ztest "variabel 1", by("variabel 2") sd1(SD1) sd2(SD2)   | Man kan skrive standartdeviatonerne direkte ind eller man kan definere dem først |
-| z-test andele        | prtest "variabel 1" by "variabel 2"                      |                                                                                  |
-| one way t-test       | ttesti n $\bar{x}$ SD $\mu_{forventet}$                  |                                                                                  |
-| Parret t-test        | ttest "variabel før" == "variabel efter"                 | kan gøre smed et "="                                                             |
+| Værdi                               | Kommando                                                 | **Yderligere kommentare**                                                        |
+| ----------------------------------- | -------------------------------------------------------- | -------------------------------------------------------------------------------- |
+| z-test udfra værdier                | ztesti $\bar{x_1}$ $n_1$ $SD_1$ $\bar{x_2}$ $n_2$ $SD_2$ | INGEN PARANTES ELLER KOMMA                                                       |
+| z-test fra datasæt                  | ztest "variabel 1", by("variabel 2") sd1(SD1) sd2(SD2)   | Man kan skrive standartdeviatonerne direkte ind eller man kan definere dem først |
+| z-test andele                       | prtest "variabel 1" by "variabel 2"                      |                                                                                  |
+| one way t-test                      | ttesti n $\bar{x}$ SD $\mu_{forventet}$                  |                                                                                  |
+| Parret t-test                       | ttest "variabel før" == "variabel efter"                 | kan gøre smed et "="                                                             |
+| Uparret t-test (ens varians)        | ttest "variabel 1", by("variabel 2")                     |                                                                                  |
+| Uparret t-test (forskellig varians) | ttest "variabel 1", by("variabel 2") unequal             |                                                                                  |
 
 ## Plots
 

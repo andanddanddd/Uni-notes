@@ -75,7 +75,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       },
       {
         "id": "89f56745304b3f97",
@@ -309,11 +309,11 @@
       "obsidian-spaced-repetition:Review flashcards": false
     }
   },
-  "active": "c4425c55e1057fab",
+  "active": "2c7066ced5184667",
   "lastOpenFiles": [
-    "0. De allervigtigste/Statistik/Stata kommandoer.md",
-    "T-test.md",
     "0. De allervigtigste/Statistik/Statistik formelsamling.md",
+    "T-test.md",
+    "0. De allervigtigste/Statistik/Stata kommandoer.md",
     "Externe dokumenter/Statistik/Slides/Slides - dag 5 sttitsik.pdf",
     "Frihedsgrader (statitsik).md",
     "1. Fag/Statistik.md",

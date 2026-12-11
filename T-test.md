@@ -4,6 +4,7 @@
 - Hvad viser t-fordelingen overordnet?:: Sammenhøngen mellem t-score og p-værdi ved forskellige frihedsgrader
 - Hvad skal til at t-fordelingen er = normalfordelingen?:: Uendelig frihedsgrader
 - Hvad sker med den kritiske t-score når DF stiger?:: Kritisk t-score falder
+- Hvorfor er det vigtigt at varians er det samme ved t-test?:: HVis ikek øges risikoen for falsk positive (type I fejl)
 - ![[Pasted image 20261211095451.png]]
 ## One sample t-test 
 - Hvad bruges one sample t-test?:: Sammenligne et datasæt med en forventet værdi
@@ -21,6 +22,11 @@
 - Numerisk variabel
 ## Uparret t-test
 - Hvad er uparret t-test overordnet?:: 2 uafhøngige grupper der sammenlignes
+- Hvad er forudsætningerne for uparret t-test?
+?
+- Uafhængige stikprøver
+- Begge grupper er normalfordelte hver for sig
+- Samme varians i begge grupper
 
 
 
