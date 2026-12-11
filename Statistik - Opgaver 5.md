@@ -41,12 +41,21 @@ Datasæt tilgængeligt på Moodle: prepost_menstr diet.dta
 
 a)       Udvælg en hensigtsmæssig statistisk test, der kan teste om den gennemsnitlige ernæringsindtag var forskellige mellem præ- og post-menstruelle registreringer. Forklar hvorfor den valgte statistiske test er den mest hensigtsmæssige.
 	Parret t-test da vi har samme enheder 2 gange
+	Forskellen sker normalfordelt ud
+		![[Pasted image 20261211085852.png]]
+		![[Pasted image 20261211085910.png]]
+	
 
 b)      Definer hypotesen for testen samt specificer et passende signifikansniveau.
-	$$H0=\mu_{før-efter}=0$$$$H1=\mu_0 \neq \mu_1$$
+	$$H0=\mu_{før-efter}=0$$$$H0=\mu_{før-efter} \neq 0$$
 	$\alpha =0.05$
 	
 
 **_c)_**       Udfør testen i Stata, angiv resultatet af testen og fortolk testens resultat.
+	![[Pasted image 20261211090110.png]]
+	Meget lav p-værdi
 
 **_d)_**      Hvad er niveauet af evidens mod H0? Er P-værdien i sig selv tilstrækkelig til at vurdere studiets resultat?
+	Man skal også kigge på konfidensintervallet for at se om resultatet e rrelevant men med så lav en p-værdi kan vi i det mindste se at der er en forskel
+
+## Opgave 3
