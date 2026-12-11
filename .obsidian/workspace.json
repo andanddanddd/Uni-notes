@@ -52,12 +52,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "3. Forelæsninger/Statistik/Forelæsning - Non-parametriske tests.md",
+                "file": "Wilcoxon matched pairs signed rank test.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Forelæsning - Non-parametriske tests"
+              "title": "Wilcoxon matched pairs signed rank test"
             }
           },
           {
@@ -312,13 +312,14 @@
   },
   "active": "c4425c55e1057fab",
   "lastOpenFiles": [
+    "3. Forelæsninger/Statistik/Forelæsning - Non-parametriske tests.md",
+    "Wilcoxon matched pairs signed rank test.md",
     "0. De allervigtigste/Statistik/Statistik formelsamling.md",
     "1. Fag/Statistik.md",
     "3. Forelæsninger/Statistik/Forelæsning - Normalfordeling og konfidensintervaller.md",
     "3. Forelæsninger/Statistik/Forelæsning - Kursusintro, Stata-intro, deskriptiv beskrivelse, visua-lisering.md",
     "4. Flashcards/Statistik/Kursusgang 3/Central Limit theorem (CLT) og bootstrapping.md",
     "0. De allervigtigste/Statistik/Stata kommandoer.md",
-    "3. Forelæsninger/Statistik/Forelæsning - Non-parametriske tests.md",
     "Statistik - Opgaver 6.md",
     "Externe dokumenter/Statistik/Opgaver/NonParaOpgave.pdf",
     "Externe dokumenter/Statistik/Opgaver/eksamensopgave.pdf",
