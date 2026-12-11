@@ -30,7 +30,8 @@ Hvad er H0 og HA for testen
 	$$H0=\mu_0=\mu_1$$$$H1=\mu_0 \neq \mu_1$$
 
 
-c)       Udfør testen i Stata, angiv resultatet af testen og fortolk testens resultat.
+#### c)      
+Udfør testen i Stata, angiv resultatet af testen og fortolk testens resultat.
 	![[Pasted image 20261211083846.png]]
 	P=4.3 og h0 kan derfor ikke afvises
 
@@ -39,23 +40,33 @@ c)       Udfør testen i Stata, angiv resultatet af testen og fortolk test
 
 Datasæt tilgængeligt på Moodle: prepost_menstr diet.dta
 
-a)       Udvælg en hensigtsmæssig statistisk test, der kan teste om den gennemsnitlige ernæringsindtag var forskellige mellem præ- og post-menstruelle registreringer. Forklar hvorfor den valgte statistiske test er den mest hensigtsmæssige.
+#### a)       
+Udvælg en hensigtsmæssig statistisk test, der kan teste om den gennemsnitlige ernæringsindtag var forskellige mellem præ- og post-menstruelle registreringer. Forklar hvorfor den valgte statistiske test er den mest hensigtsmæssige.
 	Parret t-test da vi har samme enheder 2 gange
 	Forskellen sker normalfordelt ud
 		![[Pasted image 20261211085852.png]]
 		![[Pasted image 20261211085910.png]]
 	
 
-b)      Definer hypotesen for testen samt specificer et passende signifikansniveau.
+#### b)      Definer hypotesen for testen samt specificer et passende signifikansniveau.
 	$$H0=\mu_{før-efter}=0$$$$H0=\mu_{før-efter} \neq 0$$
 	$\alpha =0.05$
 	
 
-**_c)_**       Udfør testen i Stata, angiv resultatet af testen og fortolk testens resultat.
+#### **_c)_**       Udfør testen i Stata, angiv resultatet af testen og fortolk testens resultat.
 	![[Pasted image 20261211090110.png]]
 	Meget lav p-værdi
 
-**_d)_**      Hvad er niveauet af evidens mod H0? Er P-værdien i sig selv tilstrækkelig til at vurdere studiets resultat?
+#### **_d)_**      
+Hvad er niveauet af evidens mod H0? Er P-værdien i sig selv tilstrækkelig til at vurdere studiets resultat?
 	Man skal også kigge på konfidensintervallet for at se om resultatet e rrelevant men med så lav en p-værdi kan vi i det mindste se at der er en forskel
 
 ## Opgave 3
+Som en del af et randomiseret kontrolleret studie (et RCT) vil forskerne gerne undersøge om den gennemsnitlige iltmætning er forskellig imellem studiets tre grupper af patienter. De tre grupper patienter er blevet randomiseret til at modtage en af to behandlinger med henblik på at øge deres lungestatus målt ved iltmætning i procent (grupper: Treatment1 eller Treatment2) eller en placebobehandling som kontrolgruppe (gruppe: Placebo). En gennemsnitlig forskel på 5 % forventes af have klinisk relevans. Derfor vil undersøgerne gerne have udført en one-way ANOVA og post-hoc test til at sammenligne gennemsnitlig iltmætning imellem grupperne. Undersøgerne ville anvende et signifikansniveau på α = 0.05.
+
+#### a)       
+Er one-way ANOVA efterfulgt af post-hoc korrekt at anvende? Udfør de nødvendige analyser til at støtte argumenter for dit svar.
+	Variansen er ens mellem grupper
+		![[Pasted image 20261211090825.png]]
+
+b)      Udfør testen og fortolk testens resultat, herunder om eventuelle forskelle er relevante.
