@@ -17,6 +17,9 @@ Testresultater:
 #### a)       
 Udvælg en hensigtsmæssig statistisk test, der kan teste om den gennemsnitlige alder i de to grupper er ens. Testens signifikansniveau, α, skal være 0.05. Forklar hvorfor den valgte statistiske test er den mest hensigtsmæssige.
 	Uparret T-test da grupperne er små men uafhængige
+	Det tyder på at begge grupper er normalfordelt
+		![[Pasted image 20261211083301.png]]
+		![[Pasted image 20261211083327.png]]
 
 #### b)      
 Hvad er H0 og HA for testen
