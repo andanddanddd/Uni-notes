@@ -14,6 +14,11 @@
 - Numerisk variabel
 ## Parret t-test
 - Hvad er parret t-test overordnet?:: Samme gruppe der måles på 2 gange
+- Hvad er forudsætningerne for en one sample t-test?
+?
+- Forskellen på de parrede målinger er normalfordelte
+- Forskellene på de parrede målinger er uafhøngige (altså forskellen mellem par)
+- Numerisk variabel
 ## Uparret t-test
 - Hvad er uparret t-test overordnet?:: 2 uafhøngige grupper der sammenlignes
 
