@@ -52,12 +52,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "T-test.md",
+                "file": "Frihedsgrader (statitsik).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "T-test"
+              "title": "Frihedsgrader (statitsik)"
             }
           },
           {
@@ -74,8 +74,7 @@
               "title": "Forelæsning - Normalfordeling og konfidensintervaller"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       },
       {
         "id": "89f56745304b3f97",
@@ -308,11 +307,12 @@
       "obsidian-spaced-repetition:Review flashcards": false
     }
   },
-  "active": "c4425c55e1057fab",
+  "active": "8b24ca9fccde86cc",
   "lastOpenFiles": [
-    "Pasted image 20261211095451.png",
     "Frihedsgrader (statitsik).md",
     "T-test.md",
+    "0. De allervigtigste/Statistik/Statistik formelsamling.md",
+    "Pasted image 20261211095451.png",
     "3. Forelæsninger/Statistik/Forelæsning - Signifikanstest, små grupper, ANOVA.md",
     "Statistik - Opgaver 5.md",
     "Pasted image 20261211092128.png",
@@ -324,9 +324,7 @@
     "Pasted image 20261211090825.png",
     "Pasted image 20261211090110.png",
     "Pasted image 20261211085910.png",
-    "Pasted image 20261211085852.png",
     "0. De allervigtigste/Statistik/Stata kommandoer.md",
-    "0. De allervigtigste/Statistik/Statistik formelsamling.md",
     "Billeder/Statistik/Kursusgang 4-5",
     "3. Forelæsninger/Statistik/Forelæsning - Normalfordeling og konfidensintervaller.md",
     "1. Fag/Statistik.md",
