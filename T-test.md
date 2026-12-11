@@ -5,7 +5,13 @@
 - Hvad skal til at t-fordelingen er = normalfordelingen?:: Uendelig frihedsgrader
 - Hvad sker med den kritiske t-score når DF stiger?:: Kritisk t-score falder
 - ![[Pasted image 20261211095451.png]]
-## One samle t-test
+## One sample t-test 
+- Hvad bruges one sample t-test?:: Sammenligne et datasæt med en forventet værdi
+- Hvad er forudsætningerne for en one-sample t-test?
+?
+- Variabel er normalfordelt
+- Observationrene er uafhængige
+- Numerisk variabel
 ## Parret t-test
 - Hvad er parret t-test overordnet?:: Samme gruppe der måles på 2 gange
 ## Uparret t-test
