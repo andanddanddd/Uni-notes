@@ -20,7 +20,7 @@
 | Konfidensinterval            | mean "variabel"                                                                        |                                                                                                                                                                   |
 | Andel prøver under afvigelse | display normal(z)                                                                      | Tabelværdi<br>Finder arealet under en del af kurven                                                                                                               |
 | [[Shapiro-Wilk-test]]        | swilk "variabel"                                                                       |                                                                                                                                                                   |
-| sktest                       | sktest "variabel"                                                                      | Bruges til test af normalfordeling                                                                                                                                |
+| sktest                       | sktest "variabel"                                                                      | Bruges til test af normalfordeling (prob>chi2 = p-værdi, ligesom ved shapiro wilk test)                                                                           |
 | Levenes test                 | robvar "variabel 1", by("variabel 2")                                                  | Bruegs til at teste for varians                                                                                                                                   |
 
 #### Binorminalfordelingen

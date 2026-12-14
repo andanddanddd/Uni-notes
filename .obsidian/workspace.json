@@ -75,7 +75,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       },
       {
         "id": "89f56745304b3f97",
@@ -290,7 +290,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 200,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -307,13 +308,14 @@
       "obsidian-spaced-repetition:Review flashcards": false
     }
   },
-  "active": "32c16cc1da2f95f8",
+  "active": "c4425c55e1057fab",
   "lastOpenFiles": [
+    "Pasted image 20261214093135.png",
     "0. De allervigtigste/Statistik/Stata kommandoer.md",
+    "Externe dokumenter/Statistik/Slides/Slides - dag 6 statistik.pdf",
     "Normalfordeling og dens betydning i statistiske test.md",
     "3. Forelæsninger/Statistik/Forelæsning - Non-parametriske tests.md",
     "0. De allervigtigste/Statistik/Statistik formelsamling.md",
-    "Externe dokumenter/Statistik/Slides/Slides - dag 6 statistik.pdf",
     "4. Flashcards/Statistik/Kursusgang 3/Central Limit theorem (CLT) og bootstrapping.md",
     "Wilcoxon matched pairs signed rank test.md",
     "1. Fag/Statistik.md",
@@ -354,7 +356,6 @@
     "4. Flashcards/Statistik/Kursusgang 3/Shapiro-Wilk-test.md",
     "4. Flashcards/Statistik/Kursusgang 3/Referenceinterval og standartafvigelse.md",
     "3. Forelæsninger/Statistik/Opgaver/Statistik - Opgaver 1.md",
-    "0. De allervigtigste/Sygdomme.md",
     "Untitled.canvas"
   ]
 }
