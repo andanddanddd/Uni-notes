@@ -1,7 +1,7 @@
 #flashcards/5/Bevægeapparatet 
 
 - Hvor kommer a. poplitea fra?:: [[A. femoralis]]
-<!--SR:!2026-12-11,14,290-->
+<!--SR:!2027-02-08,56,310-->
 - Hvad hedder de 2 endegrene af a. poplitea?:: [[A. tibialis anterior]] og [[A. tibialis posterior]]
 <!--SR:!2027-01-12,37,290-->
 

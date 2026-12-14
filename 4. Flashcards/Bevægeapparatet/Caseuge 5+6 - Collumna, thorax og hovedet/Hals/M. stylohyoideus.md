@@ -12,7 +12,7 @@
 ### Forløb
 #### Udspring
 - Hvor udspringer m. stylohyoideus?:: Proccessus styloideus
-<!--SR:!2026-12-11,4,210-->
+<!--SR:!2026-12-27,13,230-->
 #### Insertion
 - Hvor har m. stylohyoideus insertion?:: Cornu minus (se [[Os hyoideum]])
 <!--SR:!2026-12-16,12,270-->
