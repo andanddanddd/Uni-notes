@@ -39,6 +39,7 @@
 | Parret t-test                       | ttest "variabel før" == "variabel efter"                 | kan gøre smed "=" i stedet for "=="                                              |
 | Uparret t-test (ens varians)        | ttest "variabel 1", by("variabel 2")                     |                                                                                  |
 | Uparret t-test (forskellig varians) | ttest "variabel 1", by("variabel 2") unequal             |                                                                                  |
+| One way ANOVA                       | oneway "variabel 1", "variabel 2"                        |                                                                                  |
 |                                     |                                                          |                                                                                  |
 ## Non parametriske test
 | Test                     | Kommando                               | **Yderligere kommentare**                                                        |
