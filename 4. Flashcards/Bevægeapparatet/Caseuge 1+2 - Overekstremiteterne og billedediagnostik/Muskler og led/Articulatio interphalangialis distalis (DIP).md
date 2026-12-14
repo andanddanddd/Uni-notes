@@ -12,7 +12,7 @@
 
 ### Funktion
 - Hvilken bevægelser kan DIP lave?:: Fleksion-ekstension
-<!--SR:!2026-12-11,16,290-->
+<!--SR:!2027-02-17,65,310-->
 
 ### Klinik
 

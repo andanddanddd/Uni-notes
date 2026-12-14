@@ -14,7 +14,7 @@
 ![[Underbenests muskler 1|600]]E?:: [[M. tibialis anterior]]
 <!--SR:!2027-01-12,39,290-->
 ![[Underbenests muskler 1|600]]F?:: [[M. soleus]]
-<!--SR:!2026-12-14,12,270-->
+<!--SR:!2027-01-28,45,290-->
 ![[Underbenests muskler 1|600]]G?:: [[M. extensor hallucis longus]]
 <!--SR:!2026-12-13,16,290-->
 

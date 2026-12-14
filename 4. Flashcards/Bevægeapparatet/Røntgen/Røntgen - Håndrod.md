@@ -6,7 +6,7 @@
 ![[Pasted image 20261207143248.png]]2?:: [[Os pisiforme]]
 <!--SR:!2026-12-13,3,250-->
 ![[Pasted image 20261207143248.png]]3?:: [[Os triquetrum]]
-<!--SR:!2026-12-11,3,250-->
+<!--SR:!2026-12-25,11,270-->
 ![[Pasted image 20261207143248.png]]4?:: [[Os hamatum]]
 <!--SR:!2026-12-14,4,270-->
 ![[Pasted image 20261207143248.png]]5?:: [[Os capitatum]]

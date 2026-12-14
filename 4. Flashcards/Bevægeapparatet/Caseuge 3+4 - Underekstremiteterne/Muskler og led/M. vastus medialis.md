@@ -3,7 +3,7 @@
 
 ### Lokation
 - Hvor er m. vastus medialis overordnet?:: Foran (og lidt bagpå) låret
-<!--SR:!2026-12-14,16,290-->
+<!--SR:!2027-02-18,66,310-->
 - Hvor dybt ligger m. vastus medialis?:: Dybt
 <!--SR:!2027-02-01,67,310-->
 

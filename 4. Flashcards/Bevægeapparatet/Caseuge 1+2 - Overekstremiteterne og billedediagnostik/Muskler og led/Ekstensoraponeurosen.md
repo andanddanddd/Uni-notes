@@ -1,7 +1,7 @@
 #flashcards/5/Bevægeapparatet 
 
 - Hvad er ekstensoraponeurosen overordnet?:: En forlængelse af ekstensormusklernes sener
-<!--SR:!2026-12-12,16,290-->
+<!--SR:!2027-02-17,65,310-->
 - Hvor er ekstensoraponeurosen overordnet?:: Bagsiden af de 4 ulnare fingre
 <!--SR:!2026-12-11,14,290-->
 - Hvor hæfter ekstensoraponeurosen?:: Basis af alle 3 fingerknogler

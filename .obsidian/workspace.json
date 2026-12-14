@@ -38,12 +38,26 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "0. De allervigtigste/Statistik/Stata kommandoer.md",
+                "file": "4. Flashcards/Statistik/Kursusgang 6/Wilcoxon matched pairs signed rank test (wilcoxon signed rank sum).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Stata kommandoer"
+              "title": "Wilcoxon matched pairs signed rank test (wilcoxon signed rank sum)"
+            }
+          },
+          {
+            "id": "f87c9936fe8e780a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "4. Flashcards/Bevægeapparatet/Caseuge 3+4 - Underekstremiteterne/Muskler og led/Occlusion - underbenests muskler 1.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Occlusion - underbenests muskler 1"
             }
           },
           {
@@ -52,7 +66,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Kendel tau og sperman rho.md",
+                "file": "4. Flashcards/Statistik/Kursusgang 6/Kendel tau og sperman rho.md",
                 "mode": "source",
                 "source": false
               },
@@ -75,7 +89,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       },
       {
         "id": "89f56745304b3f97",
@@ -308,26 +322,27 @@
       "obsidian-spaced-repetition:Review flashcards": false
     }
   },
-  "active": "2c7066ced5184667",
+  "active": "f87c9936fe8e780a",
   "lastOpenFiles": [
-    "0. De allervigtigste/Statistik/Statistik formelsamling.md",
-    "Kendel tau og sperman rho.md",
-    "Pasted image 20261214100756.png",
-    "Pasted image 20261214100127.png",
-    "3. Forelæsninger/Statistik/Forelæsning - Non-parametriske tests.md",
-    "Krustal-Wallsog.md",
-    "Wilcoxon matched pairs signed rank test (wilcoxon signed rank sum).md",
+    "4. Flashcards/Statistik/Kursusgang 6/Wilcoxon matched pairs signed rank test (wilcoxon signed rank sum).md",
+    "Billeder/Statistik/Kursusgang 6/Pasted image 20261214093135.png",
+    "Billeder/Statistik/Kursusgang 6/Pasted image 20261214100756.png",
     "0. De allervigtigste/Statistik/Stata kommandoer.md",
+    "Billeder/Statistik/Kursusgang 6",
+    "0. De allervigtigste/Statistik/Statistik formelsamling.md",
+    "4. Flashcards/Statistik/Kursusgang 6/Kendel tau og sperman rho.md",
+    "Billeder/Statistik/Kursusgang 6/Pasted image 20261214100127.png",
+    "3. Forelæsninger/Statistik/Forelæsning - Non-parametriske tests.md",
+    "4. Flashcards/Statistik/Kursusgang 6/Krustal-Wallsog.md",
     "4. Flashcards/Statistik/Kursusgang 3/Central Limit theorem (CLT) og bootstrapping.md",
-    "Normalfordeling og dens betydning i statistiske test.md",
+    "4. Flashcards/Statistik/Kursusgang 6/Normalfordeling og dens betydning i statistiske test.md",
     "4. Flashcards/Projekt 4 sem/ANOVA.md",
-    "Mann-whitney (wilcoxon rank-sum).md",
+    "4. Flashcards/Statistik/Kursusgang 6/Mann-whitney (wilcoxon rank-sum).md",
     "Externe dokumenter/Statistik/Slides/Slides - dag 6 statistik.pdf",
-    "Pasted image 20261214093135.png",
     "1. Fag/Statistik.md",
     "3. Forelæsninger/Statistik/Forelæsning - Normalfordeling og konfidensintervaller.md",
     "3. Forelæsninger/Statistik/Forelæsning - Kursusintro, Stata-intro, deskriptiv beskrivelse, visua-lisering.md",
-    "Statistik - Opgaver 6.md",
+    "4. Flashcards/Statistik/Kursusgang 6/Statistik - Opgaver 6.md",
     "Externe dokumenter/Statistik/Opgaver/NonParaOpgave.pdf",
     "Externe dokumenter/Statistik/Opgaver/eksamensopgave.pdf",
     "Externe dokumenter/Statistik/eksamensopgave.pdf",
@@ -339,7 +354,6 @@
     "4. Flashcards/Statistik/Kursusgang 5/T-test.md",
     "Billeder/Statistik/Kursusgang 4-5/Pasted image 20261211095451.png",
     "4. Flashcards/Statistik/Kursusgang 6",
-    "4. Flashcards/Statistik/Kursusgang 5",
     "4. Flashcards/Statistik/Kursusgang 5/Frihedsgrader (statitsik).md",
     "4. Flashcards/Statistik/Kursusgang 5/Statistik - Opgaver 5.md",
     "Billeder/Statistik/Kursusgang 4-5/Pasted image 20261211092128.png",
