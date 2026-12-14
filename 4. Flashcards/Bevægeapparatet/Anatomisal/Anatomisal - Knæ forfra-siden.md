@@ -15,7 +15,7 @@
 ![[Pasted image 20261111094249.png]]6?:: Caput fibulae
 <!--SR:!2026-12-12,16,290-->
 ![[Pasted image 20261111094249.png]]7?:: [[Fibula]]
-<!--SR:!2026-12-11,16,290-->
+<!--SR:!2027-02-16,64,310-->
 ![[Pasted image 20261111094249.png]]8?:: Membrana interossea cruris
 <!--SR:!2026-12-23,16,290-->
 ![[Pasted image 20261111094249.png]]9?:: Epicondylus medialis

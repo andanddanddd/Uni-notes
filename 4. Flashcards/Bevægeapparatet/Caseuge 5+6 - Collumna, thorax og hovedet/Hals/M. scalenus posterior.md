@@ -5,7 +5,7 @@
 - Hvilken muskelgruppe tilhøre m. scalenus post.?:: Scalenergruppen af de dybe halsmuskler
 <!--SR:!2026-12-21,15,290-->
 - Hvor dybt ligger m. scalenus post.?:: Dybt (overfladisk nedadtil)
-<!--SR:!2026-12-12,16,290-->
+<!--SR:!2027-02-17,65,310-->
 
 ### Form
 - Hvilken form har m. scalenus post.?

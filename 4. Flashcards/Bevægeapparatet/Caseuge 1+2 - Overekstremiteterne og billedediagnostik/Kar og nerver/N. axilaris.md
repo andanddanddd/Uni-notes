@@ -7,4 +7,4 @@
 - Hvilken motorik funktion har n. axilaris?:: [[M. deltoideus]] og [[M. teres minor]]
 <!--SR:!2026-12-12,10,270-->
 - Hvilken sensorisk funktion har n. axilaris?:: Øverste laterale del af overarmen
-<!--SR:!2026-12-12,16,290-->
+<!--SR:!2027-02-19,67,310-->

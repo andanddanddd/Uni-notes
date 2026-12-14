@@ -17,7 +17,7 @@
 ![[Plexus brachialis 1|700]]F?:: [[N. musculocutaneus]]
 <!--SR:!2026-12-18,12,270-->
 ![[Plexus brachialis 1|700]]G?:: [[N. radialis]]
-<!--SR:!2026-12-11,16,290-->
+<!--SR:!2027-02-16,64,310-->
 ![[Plexus brachialis 1|700]]H?:: fasciulus post.
 <!--SR:!2026-12-16,10,270-->
 ![[Plexus brachialis 1|700]]I?:: Fasciculus med.

@@ -12,6 +12,7 @@
 ![[Pasted image 20261207143248.png]]5?:: [[Os capitatum]]
 <!--SR:!2026-12-11,1,230-->
 ![[Pasted image 20261207143248.png]]6?:: [[Os trapezoideum]]
+<!--SR:!2026-12-18,4,270-->
 ![[Pasted image 20261207143248.png]]7?:: [[Os scaphodeum]]
 <!--SR:!2026-12-11,3,250-->
 ![[Pasted image 20261207143248.png]]8?:: [[Os trapezium]]

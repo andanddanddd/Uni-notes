@@ -14,7 +14,7 @@
 - Hvad hedder der strækker sig vertikalt lige over foramen magna?:: Crista occipitalis externa
 <!--SR:!2026-12-10,2,150-->
 	- Hvor ender crista occipitalis externa opadtil?:: Protuberantia occipitalis externa
-<!--SR:!2026-12-14,16,290-->
+<!--SR:!2027-01-31,48,290-->
 
 ### Relationer
 #### Led

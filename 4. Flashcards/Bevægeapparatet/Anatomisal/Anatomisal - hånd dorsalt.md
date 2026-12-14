@@ -1,7 +1,7 @@
 #flashcards/5/Bevægeapparatet 
 ![[Pasted image 20261111095646.png]]
 ![[Pasted image 20261111095655.png]]1?:: Radius
-<!--SR:!2026-12-09,16,290-->
+<!--SR:!2027-02-16,64,310-->
 ![[Pasted image 20261111095655.png]]2?:: Os scaphoideum
 <!--SR:!2027-02-10,62,310-->
 ![[Pasted image 20261111095655.png]]3?:: Os metacarpi l

@@ -7,6 +7,6 @@
 ![[Skulderled 2|600]]B?:: Bursa subdeltoidea
 <!--SR:!2027-02-02,67,310-->
 ![[Skulderled 2|600]]C?:: [[M. deltoideus]]
-<!--SR:!2026-12-13,16,290-->
+<!--SR:!2027-02-17,65,310-->
 ![[Skulderled 2|600]]D?:: Labrum glenoidale
 <!--SR:!2027-01-31,55,310-->

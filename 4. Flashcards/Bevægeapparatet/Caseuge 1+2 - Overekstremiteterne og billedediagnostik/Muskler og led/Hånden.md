@@ -34,7 +34,7 @@
 - [[M. flexor digiti minimi]]
 - [[M. opponens digiti minimi]]
 - [[M. palmaris brevis]]
-<!--SR:!2026-12-14,27,270-->
+<!--SR:!2027-03-26,102,290-->
 
 - Hvad hedder de af musklener i spatia interossa?:: [[Mm. interossei (palmaries-dorsalis)]]
 <!--SR:!2027-01-18,54,310-->

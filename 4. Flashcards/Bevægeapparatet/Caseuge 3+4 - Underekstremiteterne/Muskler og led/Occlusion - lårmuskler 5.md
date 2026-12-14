@@ -11,7 +11,7 @@
 ![[Lårmuskler 5|600]]C?:: [[M. semimembranosus]]
 <!--SR:!2026-12-21,14,290-->
 ![[Lårmuskler 5|600]]D?:: [[M. semitendinosus]]
-<!--SR:!2026-12-12,16,290-->
+<!--SR:!2027-02-16,64,310-->
 ![[Lårmuskler 5|600]]E?:: [[M. gluteus medius]]
 <!--SR:!2027-02-02,67,310-->
 ![[Lårmuskler 5|600]]F?:: [[M. piriformis]]

@@ -10,4 +10,4 @@
 <!--SR:!2027-01-06,32,270-->
 
 - Hvordan præsentere en patient med skade på n. .medianus sig typisk?:: Kan ikke bøje finger 2+3 samt svært ved opponens og abduction af tommelfinger
-<!--SR:!2026-12-11,9,250-->
+<!--SR:!2027-01-15,32,270-->

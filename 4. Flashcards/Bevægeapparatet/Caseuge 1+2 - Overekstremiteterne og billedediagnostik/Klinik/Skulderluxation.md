@@ -3,7 +3,7 @@
 - Hvilket retninger sker skulderluxationer oftest?:: Forudtil
 <!--SR:!2026-12-14,16,290-->
 - Hvilket ligament overrives typisk ved skulderluxation? (forudtil):: [[Ligamenta glenohumeralia]]
-<!--SR:!2026-12-13,16,290-->
+<!--SR:!2027-02-18,66,310-->
 - Hvilken bevægelse giver oftest skulderluxation?:: Forceret udadrotation
 <!--SR:!2026-12-16,14,290-->
 	- Hvordan giver det mening af udadrotation kan give skulderluxation forudtil?:: Det river et ligament og evt ledlæbe løs forudtil så der ikke er meget til at stoppe armen fra at ryge derind

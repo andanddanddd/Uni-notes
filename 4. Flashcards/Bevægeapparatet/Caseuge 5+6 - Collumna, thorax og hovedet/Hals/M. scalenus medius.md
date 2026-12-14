@@ -13,7 +13,7 @@
 ### Forløb
 #### Udspring
 - Hvor udspringer m. scalenus med.?:: [[Tværtappe]]ne på C1-C7
-<!--SR:!2026-12-14,9,250-->
+<!--SR:!2027-01-16,33,270-->
 #### Insertion
 - Hvor har m. scalenus med. insertion?:: Øvre mediale del af costa 1
 <!--SR:!2026-12-24,17,250-->

@@ -15,7 +15,7 @@
 
 ### Ledets strukture
 - Hvilket falsk led er essensiont for stabiliteten af det øvre ankelled?:: [[Syndesmosis tibiofibularis]]
-<!--SR:!2026-12-14,16,290-->
+<!--SR:!2027-02-18,66,310-->
 - Hvilke 2 strukture danner ledlæber til det øvre ankelled?:: [[Lig. tibiofibulare anterius]] og [[Lig. tibiofibulare posterius]]
 <!--SR:!2026-12-31,33,270-->
 - Hvilke strukture sikre at det øvre ankelled ikke bevæger sig fra side til side?:: Malleoserne og de kollaterale ligamenter

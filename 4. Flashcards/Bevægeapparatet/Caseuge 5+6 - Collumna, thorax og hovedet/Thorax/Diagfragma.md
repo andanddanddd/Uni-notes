@@ -26,7 +26,7 @@
 - Hvor udspringer pars costalis af diagfragma?:: Nederste 6 ribben+ribbensbrusk
 <!--SR:!2026-12-09,7,250-->
 - Hvor udspringer pars lumbalis af diagfragma?:: [[Lig. arcuatum mediale]] og [[Lig. arcuatum laterale]]
-<!--SR:!2026-12-10,4,190-->
+<!--SR:!2026-12-21,7,190-->
 #### Insertion
 - Hvor har diagfragma insertion?:: Centrum tendineum
 <!--SR:!2026-12-12,9,250-->

@@ -7,7 +7,7 @@
 ![[Pasted image 20261112112938.png]]2?:: Lig. Sacrospinale
 <!--SR:!2026-12-21,14,290-->
 ![[Pasted image 20261112112938.png]]3?:: Lig. Sacrotuberale
-<!--SR:!2026-12-12,16,290-->
+<!--SR:!2027-02-19,67,310-->
 ![[Pasted image 20261112112938.png]]4?:: Tuber ischiadicum
 <!--SR:!2026-12-20,16,290-->
 ![[Pasted image 20261112112938.png]]5?:: Trochanter minor

@@ -13,7 +13,7 @@
 
 ### Udspring
 - Hvor udspringer m. gluteus medius?:: Stort felt mellem linea glutea minor/major
-<!--SR:!2026-12-11,7,250-->
+<!--SR:!2027-01-08,25,270-->
 
 ### Insertion
 - Hvor har m. gluteus medius insertion?:: Trochanter major (se [[Femoris]])

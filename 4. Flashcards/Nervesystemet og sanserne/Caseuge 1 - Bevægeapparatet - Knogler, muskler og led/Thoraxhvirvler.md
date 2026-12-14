@@ -3,7 +3,7 @@
 - Hvor mange thoraxhvirvler har vi?:: 12
 <!--SR:!2027-02-12,64,310-->
 - Hvad hedder thoraxhvirvler på latin?:: Vertebrae thoracicae
-<!--SR:!2026-12-13,12,270-->
+<!--SR:!2027-01-27,44,290-->
 
 - Hvordan kan corpus vertebrae indentiviferes på thorakale rygvirler?:: Den er hjerteformen
 <!--SR:!2026-12-19,15,290-->

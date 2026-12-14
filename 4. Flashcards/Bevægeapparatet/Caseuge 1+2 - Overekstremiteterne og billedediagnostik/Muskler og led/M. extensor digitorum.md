@@ -22,7 +22,7 @@
 - Hvilke bevægelser udfører m. extensor digitorum?:: Ekstension af de 4 ulanre fingre samt håndled
 <!--SR:!2027-01-18,62,310-->
 - Hvad hedder senerne der forbidner senerne fra m. extensor digitorum?:: [[Connexus intertendinei]]
-<!--SR:!2026-12-11,25,270-->
+<!--SR:!2027-03-20,96,290-->
 
 ### Innerversion og reflekser
 Myotomer (hvilket niveu af rygmarven innervere musklen, ikke det præcise men mere den reneralle altså C,T,L,S)

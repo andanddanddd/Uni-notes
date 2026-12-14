@@ -12,7 +12,7 @@
 
 ### Forløb
 - Hvilken kulisse går m. peroneus igennem?:: 4. kulisse (se [[Retinaculum musculorum extensorum inferius]])
-<!--SR:!2026-12-11,16,290-->
+<!--SR:!2027-02-17,65,310-->
 #### Udspring
 - Hvor udspringer m. peroneus tertius?:: [[Fibula]] og membrana interossea
 <!--SR:!2026-12-26,18,250-->

@@ -4,7 +4,7 @@
 - Hvor er m. vastus lateralis overordnet?:: Foran (og lidt bagpå) låret
 <!--SR:!2027-02-09,67,310-->
 - Hvor dybt ligger m. vastus lateralis?:: Dybt
-<!--SR:!2026-12-12,16,290-->
+<!--SR:!2027-02-19,67,310-->
 
 ### Form
 - Hvilken form har m. vastus lateralis?

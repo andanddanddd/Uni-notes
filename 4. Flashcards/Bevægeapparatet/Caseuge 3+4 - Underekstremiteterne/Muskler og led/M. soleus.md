@@ -17,13 +17,13 @@
 <!--SR:!2026-12-31,21,250-->
 #### Insertion
 - Hvor har m. soleus insertion?:: Tuber calcanei (se [[Calcaneus]])
-<!--SR:!2026-12-12,15,290-->
+<!--SR:!2027-02-10,58,310-->
 
 ### Funktion
 - Hvilke bevægelser udfører m. soleus?:: Plantarflektion
 <!--SR:!2026-12-14,16,290-->
 - Hvad kendetegner opbygningen af m. soleus muskelfibre?:: Primært type 1 fibre (røde fibre) så den er god til udholdenhed
-<!--SR:!2026-12-11,16,290-->
+<!--SR:!2027-02-18,66,310-->
 - Hvad kendetegner styrke og sammentrækningslængde af m. soleus?:: Fiberene er meget vinklet så de er korte men der er mange af dem (dermed stærk men giver ikke meget mobilitet)
 <!--SR:!2026-12-15,14,290-->
 
