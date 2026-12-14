@@ -20,8 +20,8 @@
 | Konfidensinterval            | mean "variabel"                                                                        |                                                                                                                                                                   |
 | Andel prøver under afvigelse | display normal(z)                                                                      | Tabelværdi<br>Finder arealet under en del af kurven                                                                                                               |
 | [[Shapiro-Wilk-test]]        | swilk "variabel"                                                                       |                                                                                                                                                                   |
+| sktest                       | sktest "variabel"                                                                      | Bruges til test af normalfordeling                                                                                                                                |
 | Levenes test                 | robvar "variabel 1", by("variabel 2")                                                  | Bruegs til at teste for varians                                                                                                                                   |
-|                              |                                                                                        |                                                                                                                                                                   |
 
 #### Binorminalfordelingen
 | Værdi                    | Kommando                        | **Yderligere kommentare**                                                                                                                                  |
@@ -36,7 +36,7 @@
 | z-test fra datasæt                  | ztest "variabel 1", by("variabel 2") sd1(SD1) sd2(SD2)   | Man kan skrive standartdeviatonerne direkte ind eller man kan definere dem først |
 | z-test andele                       | prtest "variabel 1" by "variabel 2"                      |                                                                                  |
 | one way t-test                      | ttesti n $\bar{x}$ SD $\mu_{forventet}$                  |                                                                                  |
-| Parret t-test                       | ttest "variabel før" == "variabel efter"                 | kan gøre smed et "="                                                             |
+| Parret t-test                       | ttest "variabel før" == "variabel efter"                 | kan gøre smed "=" i stedet for "=="                                              |
 | Uparret t-test (ens varians)        | ttest "variabel 1", by("variabel 2")                     |                                                                                  |
 | Uparret t-test (forskellig varians) | ttest "variabel 1", by("variabel 2") unequal             |                                                                                  |
 |                                     |                                                          |                                                                                  |

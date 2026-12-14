@@ -75,7 +75,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       },
       {
         "id": "89f56745304b3f97",
@@ -165,8 +165,7 @@
               "title": "Bookmarks"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -287,12 +286,11 @@
             }
           }
         ],
-        "currentTab": 5
+        "currentTab": 7
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -309,11 +307,11 @@
       "obsidian-spaced-repetition:Review flashcards": false
     }
   },
-  "active": "c4425c55e1057fab",
+  "active": "32c16cc1da2f95f8",
   "lastOpenFiles": [
-    "3. Forelæsninger/Statistik/Forelæsning - Non-parametriske tests.md",
-    "Normalfordeling og dens betydning i statistiske test.md",
     "0. De allervigtigste/Statistik/Stata kommandoer.md",
+    "Normalfordeling og dens betydning i statistiske test.md",
+    "3. Forelæsninger/Statistik/Forelæsning - Non-parametriske tests.md",
     "0. De allervigtigste/Statistik/Statistik formelsamling.md",
     "Externe dokumenter/Statistik/Slides/Slides - dag 6 statistik.pdf",
     "4. Flashcards/Statistik/Kursusgang 3/Central Limit theorem (CLT) og bootstrapping.md",
