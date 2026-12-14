@@ -2,7 +2,7 @@
 
 ![[Pasted image 20261207143334.png]]
 ![[Pasted image 20261207143425.png]]1?:: Os metacarpale V
-<!--SR:!2026-12-12,4,270-->
+<!--SR:!2026-12-30,16,290-->
 ![[Pasted image 20261207143425.png]]2?:: [[Os trapezoideum]]
 <!--SR:!2026-12-13,3,250-->
 ![[Pasted image 20261207143425.png]]3?:: Os metacarpale I

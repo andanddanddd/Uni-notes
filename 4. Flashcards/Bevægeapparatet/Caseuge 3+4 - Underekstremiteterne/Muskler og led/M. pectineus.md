@@ -3,7 +3,7 @@
 
 ### Lokation
 - Hvor er m. pectinus overordnet?:: Lårets mediale muskelgruppe
-<!--SR:!2026-12-10,12,270-->
+<!--SR:!2027-01-28,45,290-->
 - Hvor dybt ligger m. pectinus?:: Superficielt
 <!--SR:!2027-02-01,49,250-->
 

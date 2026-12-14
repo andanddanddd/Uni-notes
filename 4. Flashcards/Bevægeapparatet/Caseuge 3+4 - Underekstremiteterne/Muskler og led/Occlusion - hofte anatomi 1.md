@@ -10,7 +10,7 @@
 ![[Hofte anatomi 1|700]]C?:: [[M. piriformis]]
 <!--SR:!2026-12-19,16,290-->
 ![[Hofte anatomi 1|700]]D?:: [[Lig. sacrospinale]]
-<!--SR:!2026-12-11,16,290-->
+<!--SR:!2027-02-19,67,310-->
 ![[Hofte anatomi 1|700]]E?:: [[M. obturatorius internus]] og [[Mm gemelli]]
 <!--SR:!2026-12-15,18,250-->
 ![[Hofte anatomi 1|700]]F?:: Tuber ischiadicum

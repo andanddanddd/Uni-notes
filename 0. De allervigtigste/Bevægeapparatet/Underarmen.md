@@ -46,7 +46,7 @@
 - [[M. brachioradialis]]
 - [[M. extensor carpi radialis longus]]
 - [[M. extensor carpi radialis brevis]]
-<!--SR:!2026-12-09,28,270-->
+<!--SR:!2027-02-27,75,270-->
 
 - Hvilke muskler er der i "den øvrige superficielle extensorgruppe"?
 ?

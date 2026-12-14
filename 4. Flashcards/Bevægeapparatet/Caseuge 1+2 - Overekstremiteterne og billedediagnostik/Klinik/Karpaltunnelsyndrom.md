@@ -26,4 +26,4 @@
 <!--SR:!2026-12-13,7,250-->
 
 - Hvad er en paræstesi?:: Unormal sanseoplevelse (prikken, stkken eller snuren)
-<!--SR:!2026-12-13,16,290-->
+<!--SR:!2027-02-16,64,310-->
