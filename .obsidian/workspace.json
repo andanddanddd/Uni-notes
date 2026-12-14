@@ -288,7 +288,7 @@
             }
           }
         ],
-        "currentTab": 7
+        "currentTab": 5
       }
     ],
     "direction": "horizontal",
@@ -306,12 +306,12 @@
       "bases:Create new base": false,
       "obsidian-excalidraw-plugin:New drawing": false,
       "obsidian-git:Open Git source control": false,
-      "table-editor-obsidian:Advanced Tables Toolbar": false,
-      "obsidian-spaced-repetition:Review flashcards": false
+      "table-editor-obsidian:Advanced Tables Toolbar": false
     }
   },
-  "active": "32c16cc1da2f95f8",
+  "active": "0620d66ef0f3a4b2",
   "lastOpenFiles": [
+    "Externe dokumenter/Statistik/Slides/Slides - dag 6 statistik.pdf",
     "3. Forelæsninger/Statistik/Forelæsning - Non-parametriske tests.md",
     "Wilcoxon matched pairs signed rank test.md",
     "0. De allervigtigste/Statistik/Statistik formelsamling.md",
@@ -326,7 +326,6 @@
     "Externe dokumenter/Statistik/eksamensopgave.pdf",
     "Externe dokumenter/Statistik/Opgaver/Non-parametrisk analyse E26.pdf",
     "Externe dokumenter/Statistik/NonParaOpgave.pdf",
-    "Externe dokumenter/Statistik/Slides/Slides - dag 6 statistik.pdf",
     "Externe dokumenter/Statistik/Slides/Non-parametrisk analyse E26.pdf",
     "Externe dokumenter/Statistik/Non-parametrisk analyse E26.pdf",
     "3. Forelæsninger/Statistik/Forelæsning - Signifikanstest, små grupper, ANOVA.md",
@@ -357,7 +356,6 @@
     "4. Flashcards/Statistik/Kursusgang 3/Referenceinterval og standartafvigelse.md",
     "3. Forelæsninger/Statistik/Opgaver/Statistik - Opgaver 1.md",
     "0. De allervigtigste/Sygdomme.md",
-    "4. Flashcards/Bevægeapparatet/Anatomisal/Anatomisal - Overekstreiternes muskler 7.md",
     "Untitled.canvas"
   ]
 }
