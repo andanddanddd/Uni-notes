@@ -9,7 +9,7 @@
 - Hvordan er strukturen af aponeurosis palmaris overordner?:: Den har længdegående strøg til de 4 ulnare fingre samt tværgående strøg proxiamlt
 <!--SR:!2027-01-31,67,310-->
 	- Hvor mange snipper deler aponeurosis palmaris sig i?:: 4
-<!--SR:!2026-12-12,15,290-->
+<!--SR:!2027-02-14,62,310-->
 - Hvad hedder ligamentet der holder de distale dele af aponeurosis palmaris sammen?:: [[Lig. metacarpale transversum superficiale]]
 <!--SR:!2026-12-20,13,230-->
 - Hvad er formålet med de sagitale septa der afgår fra de tværgående strøg på aponeurosis palmaris?:: Danne kanaler til flexorsenerne

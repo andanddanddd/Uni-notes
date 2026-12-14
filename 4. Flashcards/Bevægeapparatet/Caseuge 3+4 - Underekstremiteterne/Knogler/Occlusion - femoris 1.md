@@ -20,7 +20,7 @@
 ![[Femoris 1|600]]H?:: Trochanter minor
 <!--SR:!2027-01-27,64,310-->
 ![[Femoris 1|600]]I?:: Linea pectinea
-<!--SR:!2026-12-11,16,290-->
+<!--SR:!2027-02-18,66,310-->
 ![[Femoris 1|600]]J?:: Caput ossis femoris
 <!--SR:!2026-12-19,24,250-->
 ![[Femoris 1|600]]K?:: Linea aspera

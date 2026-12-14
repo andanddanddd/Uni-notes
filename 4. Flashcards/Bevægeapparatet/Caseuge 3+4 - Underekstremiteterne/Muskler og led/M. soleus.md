@@ -5,7 +5,7 @@
 - Hvor er m. soleus overordnet?:: Underbenets bagerste loge
 <!--SR:!2027-02-11,67,310-->
 - Hvor dybt ligger m. soleus?:: Temmelig superficielt
-<!--SR:!2026-12-11,16,290-->
+<!--SR:!2027-02-18,66,310-->
 
 ### Form
 - Hvilken form har m. soleus?:: Multipennat

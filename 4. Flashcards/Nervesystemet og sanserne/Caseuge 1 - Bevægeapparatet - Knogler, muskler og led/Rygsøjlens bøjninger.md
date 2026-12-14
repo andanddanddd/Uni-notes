@@ -13,6 +13,6 @@
 <!--SR:!2026-12-17,15,290-->
 
 - Hvilken form har rygsøjlen set forfra?:: Lige
-<!--SR:!2026-12-14,16,290-->
+<!--SR:!2027-02-17,65,310-->
 - Hvad kaldes tilstanden når rygsølen krummer til en side?:: [[Skoliose]]
 <!--SR:!2027-02-11,63,310-->

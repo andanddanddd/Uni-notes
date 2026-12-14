@@ -3,7 +3,7 @@
 ![[Pasted image 20261207145646.png]]
 
 ![[Pasted image 20261207145731.png]]1?:: [[M. triceps brachii]] (caput laterale)
-<!--SR:!2026-12-13,3,250-->
+<!--SR:!2026-12-24,10,270-->
 ![[Pasted image 20261207145731.png]]2?::  [[M. triceps brachii]] (caput longum)
 <!--SR:!2026-12-14,4,270-->
 ![[Pasted image 20261207145731.png]]3?:: [[M. deltoideus]]

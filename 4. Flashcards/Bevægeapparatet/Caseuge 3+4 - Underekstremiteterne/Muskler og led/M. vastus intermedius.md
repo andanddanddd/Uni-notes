@@ -16,7 +16,7 @@
 <!--SR:!2026-12-15,13,230-->
 #### Insertion
 - Hvor har m. vastus intermedius insertion?:: Tuberositas tibia (sammen med resten af [[M. quadriceps femoris]])
-<!--SR:!2026-12-13,16,290-->
+<!--SR:!2027-02-19,67,310-->
 
 ### Funktion
 - Hvilke bevægelser udfører m. vastus intermedius?

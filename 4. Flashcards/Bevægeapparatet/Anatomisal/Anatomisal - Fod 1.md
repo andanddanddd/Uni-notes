@@ -7,7 +7,7 @@
 ![[Fodens knogler 2|800]]2?:: Corpus tibiae
 <!--SR:!2026-12-14,4,270-->
 ![[Fodens knogler 2|800]]3?:: Corpu fibulae
-<!--SR:!2026-12-13,4,270-->
+<!--SR:!2026-12-29,15,290-->
 ![[Fodens knogler 2|800]]4?:: [[Calcaneus]]
 ![[Fodens knogler 2|800]]5?:: Art. tarsi transversa
 <!--SR:!2026-12-13,3,250-->

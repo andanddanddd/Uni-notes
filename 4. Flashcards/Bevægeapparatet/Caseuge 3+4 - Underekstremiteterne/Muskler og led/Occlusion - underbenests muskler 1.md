@@ -8,7 +8,7 @@
 ![[Underbenests muskler 1|500]]B?:: [[M. extensor digitorum longus]]
 <!--SR:!2027-01-02,27,270-->
 ![[Underbenests muskler 1|500]]C?:: [[M. peroneus tertius]]
-<!--SR:!2026-12-12,15,290-->
+<!--SR:!2027-01-27,44,290-->
 ![[Underbenests muskler 1|500]]D?:: [[M. gastrocnemius]]
 <!--SR:!2027-01-16,45,290-->
 ![[Underbenests muskler 1|500]]E?:: [[M. tibialis anterior]]

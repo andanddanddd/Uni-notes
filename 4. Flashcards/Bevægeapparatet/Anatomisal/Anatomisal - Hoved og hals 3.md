@@ -10,7 +10,7 @@
 <!--SR:!2026-12-29,15,290-->
 ![[Hoved og hals 3|600]]4?:: [[A. carotis communis]]
 ![[Hoved og hals 3|600]]5?:: [[Ansa cervicalis]]
-<!--SR:!2026-12-11,1,230-->
+<!--SR:!2026-12-15,1,210-->
 ![[Hoved og hals 3|600]]6?:: [[M. sternocleidomasteoideus]]
 <!--SR:!2026-12-12,4,270-->
 ![[Hoved og hals 3|600]]7?:: Nn. supraclaviculares

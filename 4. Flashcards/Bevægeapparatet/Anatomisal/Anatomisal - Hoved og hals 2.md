@@ -9,6 +9,7 @@
 ![[Pasted image 20261207133724.png]]3?:: [[N. facialis]]
 <!--SR:!2026-12-14,4,270-->
 ![[Pasted image 20261207133724.png]]4?:: [[N. facialis]]
+<!--SR:!2026-12-18,4,270-->
 ![[Pasted image 20261207133724.png]]5?:: [[Kæbespytkirtlen]]
 <!--SR:!2026-12-14,4,270-->
 ![[Pasted image 20261207133724.png]]7?:: [[A. temporalis superficialis]]

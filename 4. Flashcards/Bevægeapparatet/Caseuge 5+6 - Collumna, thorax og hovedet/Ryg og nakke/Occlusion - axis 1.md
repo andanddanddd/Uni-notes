@@ -16,6 +16,6 @@
 ![[Axis 1|700]]F?:: Processus spinosus
 <!--SR:!2026-12-12,16,290-->
 ![[Axis 1|700]]G?:: Facies articularis ant.
-<!--SR:!2026-12-13,11,270-->
+<!--SR:!2027-01-24,41,290-->
 ![[Axis 1|700]]H?:: Corpus vertebrae
 <!--SR:!2027-01-03,27,270-->

@@ -17,7 +17,7 @@
 <!--SR:!2026-12-23,9,190-->
 #### Insertion
 - Hvor har m. rectus capitis ant. insertion?:: Pars basilaris [[Os occipitale]]
-<!--SR:!2026-12-14,7,250-->
+<!--SR:!2027-01-07,24,270-->
 
 ### Funktion
 - Hvilke bevægelser udfører m. rectus capitis ant.?:: Fleksion af halsen (halshvervelsøjlen)

@@ -9,7 +9,7 @@
 
 ### Form
 - Hvilken form har m. sartorius?:: Lang, remformet
-<!--SR:!2026-12-11,16,290-->
+<!--SR:!2027-02-16,64,310-->
 
 ### Forløb
 - Hvad er særligt ved forløbet af m. sartorius?:: Den krydser ind over låret

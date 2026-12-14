@@ -22,7 +22,7 @@
 - Hvilken funktion har mm. lumbricales i foden?:: Proprioception
 <!--SR:!2026-12-21,14,290-->
 - Hvilke bevægelser udfører Mm. lumbricales (fod)?:: De er for små til at bidrage til bevægelse
-<!--SR:!2026-12-14,12,270-->
+<!--SR:!2027-01-30,47,290-->
 
 ### Innerversion og reflekser
 - Hvilken nerve innervere Mm. lumbricales (fod)?

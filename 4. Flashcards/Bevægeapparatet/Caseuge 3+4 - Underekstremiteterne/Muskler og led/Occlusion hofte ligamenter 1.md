@@ -6,7 +6,7 @@
 ![[Hofteligamenter 1|700]]A?:: Lig. iliolumbale
 <!--SR:!2026-12-15,9,250-->
 ![[Hofteligamenter 1|700]]B?:: [[Lig. sacroiliaca ventralia]]
-<!--SR:!2026-12-10,12,270-->
+<!--SR:!2027-01-15,32,270-->
 ![[Hofteligamenter 1|700]]C?:: [[Lig. inguinale]]
 <!--SR:!2027-02-03,63,310-->
 ![[Hofteligamenter 1|700]]D?:: [[Lig. pubofemorale]]

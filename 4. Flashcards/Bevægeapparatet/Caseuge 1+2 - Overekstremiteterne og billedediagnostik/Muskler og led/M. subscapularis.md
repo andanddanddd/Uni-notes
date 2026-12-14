@@ -12,7 +12,7 @@
 
 ### Udspring
 - Hvor udspringer m. subscapularis?:: [[Scapula]]s forflade
-<!--SR:!2026-12-14,19,250-->
+<!--SR:!2027-02-21,69,270-->
 
 ### Insertion
 - Hvor har m. subscapularis insertion?:: Tuberculum minoris humeri (se [[Humerus]])

@@ -11,7 +11,7 @@
 - Hvor er femoris overordnet?:: Låret
 <!--SR:!2027-02-06,67,310-->
 - Hvor i benene er femoris tættest på hinanden?:: De konvergere mod knæene
-<!--SR:!2026-12-13,16,290-->
+<!--SR:!2027-02-18,66,310-->
 #### Form og størrelse
 - Hvad hedder ledfladen i den proximale ende af femoris?:: [[Caput femoris]]
 <!--SR:!2027-01-10,44,290-->
