@@ -16,7 +16,7 @@
 - Lilletåens muskelloge
 - Den centrale loge
 - Den interossøse loge
-<!--SR:!2026-12-12,15,290-->
+<!--SR:!2027-02-11,59,310-->
 
 - Hvilke muskler findes i storetående muskelloge?
 ?

@@ -26,7 +26,7 @@
 - Hvad hedder de 2 strukture der skilles af linea mylohyoidea?:: Fovea sublingualis/submandibularis
 <!--SR:!2026-12-16,10,270-->
 - Hvad hedder delen af corpus mandibulare som tænderne sidder i?:: Pars alveolaris
-<!--SR:!2026-12-12,5,230-->
+<!--SR:!2026-12-31,17,250-->
 
 - Hvad hedder hulet i ramus mandibulare?:: Foramen mandibulare (fortsætter i canalis mandibulare)
 <!--SR:!2026-12-23,16,290-->

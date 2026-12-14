@@ -21,7 +21,7 @@
 
 ### Funktion
 - Hvilke bevægelser udfører m. rotatores?:: Rotation af rygsøjlen
-<!--SR:!2026-12-11,14,290-->
+<!--SR:!2027-02-07,55,310-->
 
 ### Innerversion og reflekser
 - Hvilken nerve innervere m. rotatores?

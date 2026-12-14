@@ -18,7 +18,7 @@
 <!--SR:!2026-12-12,15,290-->
 #### Insertion
 - Hvor har mm. intertransversarii insertion?:: [[Tværtappe]]
-<!--SR:!2026-12-09,12,270-->
+<!--SR:!2027-01-29,46,290-->
 
 ### Funktion
 - Hvilke bevægelser udfører mm. intertransversarii?

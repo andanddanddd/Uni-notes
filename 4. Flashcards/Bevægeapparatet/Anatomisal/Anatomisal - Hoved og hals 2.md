@@ -5,6 +5,7 @@
 ![[Pasted image 20261207133724.png]]1?:: [[N. auriculotemporalis]]
 <!--SR:!2026-12-11,3,250-->
 ![[Pasted image 20261207133724.png]]2?:: [[A. temporalis superficialis]]
+<!--SR:!2026-12-18,4,270-->
 ![[Pasted image 20261207133724.png]]3?:: [[N. facialis]]
 <!--SR:!2026-12-14,4,270-->
 ![[Pasted image 20261207133724.png]]4?:: [[N. facialis]]

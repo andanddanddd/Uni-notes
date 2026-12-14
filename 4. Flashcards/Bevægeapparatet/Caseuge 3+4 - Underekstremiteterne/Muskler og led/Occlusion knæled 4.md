@@ -4,7 +4,7 @@
 
 
 ![[Knæled 4|600]]A?:: [[Lig. collaterlae tibiale]]
-<!--SR:!2026-12-14,16,290-->
+<!--SR:!2027-02-17,65,310-->
 ![[Knæled 4|600]]C?:: Lig cruciatum post.
 <!--SR:!2026-12-10,16,290-->
 ![[Knæled 4|600]]D?:: Lig. cruciatum ant.

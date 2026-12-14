@@ -20,7 +20,7 @@
 <!--SR:!2027-01-26,64,310-->
 
 - Hvor udspringer caput longum?:: Tuberculum infraglenoidale
-<!--SR:!2026-12-13,4,150-->
+<!--SR:!2026-12-20,6,150-->
 - Hvor udspringer caput laterale?:: [[Humerus]] bagflade superiort for sulcus n. radii
 <!--SR:!2026-12-12,26,270-->
 - Hvor udspringer caput mediale?:: [[Humerus]] bagflade inferiort for sulcus n. radii
@@ -34,7 +34,7 @@
 - Hvilken funktion har m. tricps brachii?:: Ekstension af albue og skulderled
 <!--SR:!2027-01-21,66,310-->
 - Hvilken fibertype er der særligt mange af i m. triceps brachii?:: Hvide fibre (se [[Fibertyper]])
-<!--SR:!2026-12-14,16,290-->
+<!--SR:!2027-02-16,64,310-->
 
 ### Innerversion og reflekser
 Myotomer (hvilket niveu af rygmarven innervere musklen, ikke det præcise men mere den reneralle altså C,T,L,S)

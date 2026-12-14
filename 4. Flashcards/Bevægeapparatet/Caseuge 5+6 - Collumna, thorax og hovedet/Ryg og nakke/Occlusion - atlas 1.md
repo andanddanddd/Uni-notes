@@ -9,7 +9,7 @@
 ![[Atlas 1|700]]C?:: Tuberculum ant.
 <!--SR:!2026-12-21,14,290-->
 ![[Atlas 1|700]]D?:: Facies articularis sup.
-<!--SR:!2026-12-13,16,290-->
+<!--SR:!2027-02-16,64,310-->
 ![[Atlas 1|700]]E?:: Foramen transversarium
 <!--SR:!2026-12-21,15,290-->
 ![[Atlas 1|700]]F?:: Sulcus arterie vertebralis

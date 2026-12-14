@@ -9,7 +9,7 @@
 ![[Pasted image 20261116101136.png]]3?:: Linea arcuata
 <!--SR:!2026-12-27,24,250-->
 ![[Pasted image 20261116101136.png]]4?:: Spina iliaca anterior superior
-<!--SR:!2026-12-12,9,250-->
+<!--SR:!2027-01-16,33,270-->
 ![[Pasted image 20261116101136.png]]5?:: Ligamentum inguinale
 <!--SR:!2027-01-01,31,270-->
 ![[Pasted image 20261116101136.png]]6?:: Membrana obturatoria

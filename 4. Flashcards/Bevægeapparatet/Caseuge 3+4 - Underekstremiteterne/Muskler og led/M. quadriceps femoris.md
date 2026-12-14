@@ -22,7 +22,7 @@
 - Hvor har m. quadriceps femoris insertion?:: Tuberositas tibiae
 <!--SR:!2026-12-19,16,290-->
 - Hvad hedder senen der binder til tuberositas tibia?:: Ligamentum patellae
-<!--SR:!2026-12-12,19,250-->
+<!--SR:!2027-02-20,68,270-->
 
 ### Funktion
 - Hvilke bevægelser udfører m. quadriceps femoris?:: Primært ekstension af knæledet (se de individulle dele)

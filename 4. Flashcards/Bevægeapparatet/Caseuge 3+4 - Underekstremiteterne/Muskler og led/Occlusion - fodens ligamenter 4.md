@@ -6,7 +6,7 @@
 ![[Fodens ligamenter 4|600]]A?:: [[M. peroneus longus]]
 <!--SR:!2027-01-06,31,270-->
 ![[Fodens ligamenter 4|600]]B?:: [[Lig. plantare breve]]
-<!--SR:!2026-12-12,16,290-->
+<!--SR:!2027-02-16,64,310-->
 ![[Fodens ligamenter 4|600]]C?:: [[Lig. plantare longum]]
 <!--SR:!2027-02-12,64,310-->
 ![[Fodens ligamenter 4|600]]D?:: [[M. tibialis anterior]]

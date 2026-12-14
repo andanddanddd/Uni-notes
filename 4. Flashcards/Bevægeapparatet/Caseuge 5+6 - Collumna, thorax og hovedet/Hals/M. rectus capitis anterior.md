@@ -14,14 +14,14 @@
 ### Forløb
 #### Udspring
 - Hvor udspringer m. rectus capitis ant.?:: Massa lateralis atlantis (se [[Atlas]])
-<!--SR:!2026-12-11,4,190-->
+<!--SR:!2026-12-23,9,190-->
 #### Insertion
 - Hvor har m. rectus capitis ant. insertion?:: Pars basilaris [[Os occipitale]]
 <!--SR:!2026-12-14,7,250-->
 
 ### Funktion
 - Hvilke bevægelser udfører m. rectus capitis ant.?:: Fleksion af halsen (halshvervelsøjlen)
-<!--SR:!2026-12-08,5,230-->
+<!--SR:!2026-12-31,17,250-->
 
 ### Innerversion og reflekser
 - Hvilken nerve innervere m. rectus capitis ant.?

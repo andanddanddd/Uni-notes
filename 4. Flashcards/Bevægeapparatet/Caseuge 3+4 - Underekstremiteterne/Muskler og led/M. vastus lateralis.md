@@ -11,7 +11,7 @@
 
 ### Forløb
 - Hvad kendetegner m. vastus lateralis' forløb lige efter udspringet?:: Den bevæger sig lateralt rundt om [[Femoris]]
-<!--SR:!2026-12-11,16,290-->
+<!--SR:!2027-02-18,66,310-->
 #### Udspring
 - Hvor udspringer m. vastus lateralis?:: Linea aspara (og dens forlængelser) (se [[Femoris]])
 <!--SR:!2027-01-19,54,310-->

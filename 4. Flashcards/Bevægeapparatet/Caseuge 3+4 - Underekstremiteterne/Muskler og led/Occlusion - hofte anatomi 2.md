@@ -13,7 +13,7 @@
 ![[Hofte anatomi 2||650]]E?:: [[M. piriformis]]
 <!--SR:!2026-12-22,15,290-->
 ![[Hofte anatomi 2||650]]F?:: Foramen inrapirifprme
-<!--SR:!2026-12-09,15,290-->
+<!--SR:!2027-02-12,60,310-->
 ![[Hofte anatomi 2||650]]G?:: [[Lig. sacrospinale]]
 <!--SR:!2026-12-11,16,290-->
 ![[Hofte anatomi 2||650]]H?:: Spina ischiadica

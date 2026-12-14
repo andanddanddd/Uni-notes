@@ -2,7 +2,7 @@
 
 
 - Hvor mange mm. interossei plantaris har vi?:: 3
-<!--SR:!2026-12-14,16,290-->
+<!--SR:!2027-02-19,67,310-->
 - Hvor mange mm. interossei dorsalis har vi i foden?:: 4
 <!--SR:!2027-02-01,56,310-->
 ### Lokation

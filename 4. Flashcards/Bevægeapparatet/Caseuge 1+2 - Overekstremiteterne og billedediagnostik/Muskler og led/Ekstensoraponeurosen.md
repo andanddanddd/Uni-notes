@@ -3,7 +3,7 @@
 - Hvad er ekstensoraponeurosen overordnet?:: En forlængelse af ekstensormusklernes sener
 <!--SR:!2027-02-17,65,310-->
 - Hvor er ekstensoraponeurosen overordnet?:: Bagsiden af de 4 ulnare fingre
-<!--SR:!2026-12-11,14,290-->
+<!--SR:!2027-02-09,57,310-->
 - Hvor hæfter ekstensoraponeurosen?:: Basis af alle 3 fingerknogler
 <!--SR:!2027-01-21,63,310-->
 - Hvordan er strukturen overordnet af ekstensoraponeurosen?:: En snip fra basis af phalanx proximalis -> basis af phalanx media samt 2 snipper fra basis af phalanx proximale -> basis af phalanx distale

@@ -19,7 +19,7 @@
 - [[Mm gemelli]]
 - [[M. quadratus femoris]]
 - [[M. obturatorius externus]]
-<!--SR:!2026-12-12,18,250-->
+<!--SR:!2027-01-28,45,250-->
 
 [[Occlusion længdemuskel 1]]
 [[Occlusion - hofte anatomi 1]]

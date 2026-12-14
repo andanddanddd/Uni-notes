@@ -25,7 +25,7 @@
 - Hvilken knogletype er fibula?:: Rørknogle
 <!--SR:!2026-12-14,16,290-->
 - Er fibula parret eller uparret?:: Parret
-<!--SR:!2026-12-12,16,290-->
+<!--SR:!2027-02-19,67,310-->
 ### Ossifikation og heeling
 - Type af ossifikation
 - Ossifikationstidpunkt

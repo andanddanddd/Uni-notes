@@ -6,7 +6,7 @@
 ![[Pasted image 20261207143425.png]]2?:: [[Os trapezoideum]]
 <!--SR:!2026-12-13,3,250-->
 ![[Pasted image 20261207143425.png]]3?:: Os metacarpale I
-<!--SR:!2026-12-12,4,270-->
+<!--SR:!2026-12-30,16,290-->
 ![[Pasted image 20261207143425.png]]4?:: Phalanx proximale I
 <!--SR:!2026-12-14,4,270-->
 ![[Pasted image 20261207143425.png]]5?:: Phalanc distalis I
@@ -15,4 +15,4 @@
 ![[Pasted image 20261207143425.png]]7?:: Phalanc media II
 <!--SR:!2026-12-13,4,270-->
 ![[Pasted image 20261207143425.png]]8?:: Phalanc distalis II
-<!--SR:!2026-12-14,4,270-->
+<!--SR:!2026-12-29,15,290-->

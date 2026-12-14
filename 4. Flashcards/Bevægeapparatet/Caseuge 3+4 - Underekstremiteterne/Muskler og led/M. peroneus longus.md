@@ -11,7 +11,7 @@
 
 ### Forløb
 - Hvordan er det overordnede forløb af m. peroneus longus?:: Det går fra lateralsiden af underbenet ned omkring hælen for at hæfte under foden
-<!--SR:!2026-12-11,17,250-->
+<!--SR:!2027-02-13,61,270-->
 #### Udspring
 - Hvor udspringer m. peroneus longus?:: Caput fibulae (se [[Fibula]]), proximale del af fibulas lateralflade samt fascia cruris
 <!--SR:!2026-12-15,8,250-->
