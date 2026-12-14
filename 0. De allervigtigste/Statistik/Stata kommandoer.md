@@ -41,8 +41,9 @@
 | Uparret t-test (forskellig varians) | ttest "variabel 1", by("variabel 2") unequal             |                                                                                  |
 |                                     |                                                          |                                                                                  |
 ## Non parametriske test
-| Test | Kommando | **Yderligere kommentare** |
-| ---- | -------- | ------------------------- |
+| Test                     | Kommando                | **Yderligere kommentare** |
+| ------------------------ | ----------------------- | ------------------------- |
+| Wilcoxon signed rank sum | signrank "variabel" = 0 |                           |
 ## Plots
 
 | Plot        | Kommando                              | Ydderligere kommentare                                                                  |

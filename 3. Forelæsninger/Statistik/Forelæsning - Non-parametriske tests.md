@@ -15,6 +15,10 @@
 
 ![[Normalfordeling og dens betydning i statistiske test]]
 
-![[Wilcoxon matched pairs signed rank test]]
+![[Wilcoxon matched pairs signed rank test (wilcoxon signed rank sum)]]
+
+![[Mann-whitney (wilcoxon rank-sum)]]
+
+![[Krustal-Walls]]
 
 ![[Statistik - Opgaver 6]]
