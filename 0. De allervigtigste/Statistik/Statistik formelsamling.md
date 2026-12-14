@@ -37,6 +37,6 @@ $$p(r)=\frac{n!}{x!(n-r)}\cdot \pi^r \cdot (1-\pi)^{n-r}$$
 | Forskel Parret t-test<br>            | $$d_i=d_{i-1}-d_{i-2}$$                                             |                                                                                                                                       | Forskel indenfor hver par |
 | T - score u-parret t-test            | $$t = \frac{\bar{x_1}-\bar{x_2}}{sp(\frac{1}{n_1}+\frac{1}{n_2})}$$ | $s_p$ = pooled standartafvigelse<br>$\bar{x}$= Gennemsnit for hver gruppe                                                             |                           |
 | Pooled varians                       | $$s_p^2= \frac{(n_1-1)SD_1^2+(n_2-1)SD_2^2} {n_1+n_2-2} $$          | $s_p^2$ = pooled varians<br>n = antal prøver <br>SD = standartafvigelse                                                               |                           |
-|                                      |                                                                     |                                                                                                                                       |                           |
+| kendal tau test                      | $$\tau=frac{S}{$$                                                   |                                                                                                                                       |                           |
 
 ![[Pasted image 20261210094208.png]]

@@ -19,6 +19,8 @@
 
 ![[Mann-whitney (wilcoxon rank-sum)]]
 
-![[Krustal-Walls]]
+![[Krustal-Wallsog]]
+
+![[Kendel tau og sperman rho]]
 
 ![[Statistik - Opgaver 6]]

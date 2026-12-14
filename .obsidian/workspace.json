@@ -52,12 +52,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Wilcoxon matched pairs signed rank test (wilcoxon signed rank sum).md",
+                "file": "Kendel tau og sperman rho.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Wilcoxon matched pairs signed rank test (wilcoxon signed rank sum)"
+              "title": "Kendel tau og sperman rho"
             }
           },
           {
@@ -74,8 +74,7 @@
               "title": "Statistik"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       },
       {
         "id": "89f56745304b3f97",
@@ -308,19 +307,21 @@
       "obsidian-spaced-repetition:Review flashcards": false
     }
   },
-  "active": "2c7066ced5184667",
+  "active": "8b24ca9fccde86cc",
   "lastOpenFiles": [
-    "Wilcoxon matched pairs signed rank test (wilcoxon signed rank sum).md",
+    "Kendel tau og sperman rho.md",
+    "Pasted image 20261214100127.png",
     "3. Forelæsninger/Statistik/Forelæsning - Non-parametriske tests.md",
+    "Krustal-Wallsog.md",
+    "Wilcoxon matched pairs signed rank test (wilcoxon signed rank sum).md",
+    "0. De allervigtigste/Statistik/Stata kommandoer.md",
+    "4. Flashcards/Statistik/Kursusgang 3/Central Limit theorem (CLT) og bootstrapping.md",
     "Normalfordeling og dens betydning i statistiske test.md",
-    "Krustal-Walls.md",
     "4. Flashcards/Projekt 4 sem/ANOVA.md",
     "Mann-whitney (wilcoxon rank-sum).md",
     "Externe dokumenter/Statistik/Slides/Slides - dag 6 statistik.pdf",
     "Pasted image 20261214093135.png",
-    "0. De allervigtigste/Statistik/Stata kommandoer.md",
     "0. De allervigtigste/Statistik/Statistik formelsamling.md",
-    "4. Flashcards/Statistik/Kursusgang 3/Central Limit theorem (CLT) og bootstrapping.md",
     "1. Fag/Statistik.md",
     "3. Forelæsninger/Statistik/Forelæsning - Normalfordeling og konfidensintervaller.md",
     "3. Forelæsninger/Statistik/Forelæsning - Kursusintro, Stata-intro, deskriptiv beskrivelse, visua-lisering.md",
@@ -346,7 +347,6 @@
     "Billeder/Statistik/Kursusgang 4-5/Pasted image 20261211091618.png",
     "Billeder/Statistik/Kursusgang 4-5/Pasted image 20261211091603.png",
     "Billeder/Statistik/Kursusgang 4-5/Pasted image 20261211090825.png",
-    "Billeder/Statistik/Kursusgang 4-5/Pasted image 20261211090110.png",
     "4. Flashcards/Bevægeapparatet/Anatomisal/Anatomisal - Hoved og hals 3.md",
     "4. Flashcards/Statistik/Kursusgang 4/Statistik - Opgaver 4.md",
     "3. Forelæsninger/Statistik/Forelæsning - Signifikanstests, store grupper.md",
@@ -354,8 +354,6 @@
     "4. Flashcards/Statistik/Kursusgang 3/Statistik - Opgaver 3.md",
     "4. Flashcards/Fordøjelse II/Sensitivitet og specificitet.md",
     "4. Flashcards/Statistik/Kursusgang 3/Fordeling af data.md",
-    "4. Flashcards/Statistik/Kursusgang 3/Standart error og confidensintervaller.md",
-    "4. Flashcards/Statistik/Kursusgang 3/Shapiro-Wilk-test.md",
     "Untitled.canvas"
   ]
 }
