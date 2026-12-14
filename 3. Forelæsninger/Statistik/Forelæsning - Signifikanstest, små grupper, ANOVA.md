@@ -3,5 +3,6 @@
 
 ![[T-test]]
 
+![[ANOVA]]
 
 ![[Statistik - Opgaver 5]]

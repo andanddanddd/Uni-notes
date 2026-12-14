@@ -1,6 +1,14 @@
 #Projekt4sem #flashcards/5/Statistik 
 
 
+- Hvad bruges en anova test til?:: At finde ud af om der er forskel på middelværdier i nogle af grupperne (bare omd er er en forskel ikek i hvilke grupper forskellen ligger)
+- Hvad er særligt ved SSQ i ANOVA?:: Man skal både bruge SSQ i forhold til det samlede gennemsnit og i forhold til den enkeltes gruppes gennemsnit
+- Hvilke forudsætninger har en one way anova?
+?
+- Uafhængige observationer
+- Normalfordelt i hver gruppe
+- Samme varians i hver gruppe
+
 
 
 
