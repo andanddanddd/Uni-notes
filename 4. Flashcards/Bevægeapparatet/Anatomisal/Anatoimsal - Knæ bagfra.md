@@ -3,7 +3,7 @@
 ![[Pasted image 20261111095300.png]]1?:: [[Femoris]]
 <!--SR:!2027-02-12,64,310-->
 ![[Pasted image 20261111095300.png]]2?:: Condylus medialis femoris
-<!--SR:!2026-12-11,16,290-->
+<!--SR:!2027-02-18,66,310-->
 ![[Pasted image 20261111095300.png]]3?:: Lig. cruciatum posterius
 <!--SR:!2026-12-31,30,270-->
 ![[Pasted image 20261111095300.png]]4?:: Meniscus medialis
@@ -23,6 +23,6 @@
 ![[Pasted image 20261111095300.png]]11?:: Caput fibulae
 <!--SR:!2026-12-22,15,290-->
 ![[Pasted image 20261111095300.png]]12?:: Collum fibulae
-<!--SR:!2026-12-12,16,290-->
+<!--SR:!2027-02-19,67,310-->
 ![[Pasted image 20261111095300.png]]13?:: [[Fibula]]
 <!--SR:!2026-12-22,15,290-->
