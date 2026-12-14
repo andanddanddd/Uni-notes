@@ -11,3 +11,6 @@
 - -1 = negativ korrelation (Q er høj)
 
 ![[Pasted image 20261214100127.png]]
+
+- Hvad gøres overordnet i en sperman rho test?:: Hvert datapunkt trækkes de 2 variabler fra hinanden og forskellen ganges med sig selv (disse værdier sættes i en fordem)
+- ![[Pasted image 20261214100756.png]]

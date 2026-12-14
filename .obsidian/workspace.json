@@ -74,7 +74,8 @@
               "title": "Statistik"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       },
       {
         "id": "89f56745304b3f97",
@@ -307,9 +308,11 @@
       "obsidian-spaced-repetition:Review flashcards": false
     }
   },
-  "active": "8b24ca9fccde86cc",
+  "active": "2c7066ced5184667",
   "lastOpenFiles": [
+    "0. De allervigtigste/Statistik/Statistik formelsamling.md",
     "Kendel tau og sperman rho.md",
+    "Pasted image 20261214100756.png",
     "Pasted image 20261214100127.png",
     "3. Forelæsninger/Statistik/Forelæsning - Non-parametriske tests.md",
     "Krustal-Wallsog.md",
@@ -321,7 +324,6 @@
     "Mann-whitney (wilcoxon rank-sum).md",
     "Externe dokumenter/Statistik/Slides/Slides - dag 6 statistik.pdf",
     "Pasted image 20261214093135.png",
-    "0. De allervigtigste/Statistik/Statistik formelsamling.md",
     "1. Fag/Statistik.md",
     "3. Forelæsninger/Statistik/Forelæsning - Normalfordeling og konfidensintervaller.md",
     "3. Forelæsninger/Statistik/Forelæsning - Kursusintro, Stata-intro, deskriptiv beskrivelse, visua-lisering.md",
@@ -346,7 +348,6 @@
     "Billeder/Statistik/Kursusgang 4-5/Pasted image 20261211091633.png",
     "Billeder/Statistik/Kursusgang 4-5/Pasted image 20261211091618.png",
     "Billeder/Statistik/Kursusgang 4-5/Pasted image 20261211091603.png",
-    "Billeder/Statistik/Kursusgang 4-5/Pasted image 20261211090825.png",
     "4. Flashcards/Bevægeapparatet/Anatomisal/Anatomisal - Hoved og hals 3.md",
     "4. Flashcards/Statistik/Kursusgang 4/Statistik - Opgaver 4.md",
     "3. Forelæsninger/Statistik/Forelæsning - Signifikanstests, store grupper.md",
