@@ -41,9 +41,11 @@
 | Uparret t-test (forskellig varians) | ttest "variabel 1", by("variabel 2") unequal             |                                                                                  |
 |                                     |                                                          |                                                                                  |
 ## Non parametriske test
-| Test                     | Kommando                | **Yderligere kommentare** |
-| ------------------------ | ----------------------- | ------------------------- |
-| Wilcoxon signed rank sum | signrank "variabel" = 0 |                           |
+| Test                     | Kommando                               | **Yderligere kommentare**                                                        |
+| ------------------------ | -------------------------------------- | -------------------------------------------------------------------------------- |
+| Wilcoxon signed rank sum | signrank "variabel" = 0                | Hvis den bruges som parret t-test skal de 2 variabelr trækkes fra hinanden først |
+| Mann-Whitney             | ranksom "variabel 1", by("variabel 2") |                                                                                  |
+| Kruskal-Wallis test      | kwallis "variabel 1", by("variabel 2") |                                                                                  |
 ## Plots
 
 | Plot        | Kommando                              | Ydderligere kommentare                                                                  |
