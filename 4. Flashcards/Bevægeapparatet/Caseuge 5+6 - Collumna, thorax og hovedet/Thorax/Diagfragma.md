@@ -29,7 +29,7 @@
 <!--SR:!2026-12-21,7,190-->
 #### Insertion
 - Hvor har diagfragma insertion?:: Centrum tendineum
-<!--SR:!2026-12-12,9,250-->
+<!--SR:!2027-01-14,31,270-->
 
 ### Funktion
 - Hvilke bevægelser udfører diagfragma?

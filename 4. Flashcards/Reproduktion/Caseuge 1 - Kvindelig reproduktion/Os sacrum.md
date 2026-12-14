@@ -15,7 +15,7 @@
 - Hvad hedder de 4 parrede huller foran på os sacrum?:: Foramina sacrale ant
 <!--SR:!2026-12-22,15,290-->
 	- Hvilke strukture går igennem foramina sacrale ant.?:: Ventrale rami af spinalnervere
-<!--SR:!2026-12-11,16,290-->
+<!--SR:!2027-02-19,67,310-->
 - Hvad hedder de 4 parrede huller bagpå os sacrum?:: Foramina sacrale post
 <!--SR:!2027-01-21,45,290-->
 	- Hvilke strukture går igennem foremian sacrale post.?:: Dorsale rami af spinalnerverne

@@ -15,7 +15,7 @@
 ![[Pasted image 20261112112219.png]]6?:: Tuber ischiadicum
 <!--SR:!2026-12-19,26,270-->
 ![[Pasted image 20261112112219.png]]7?:: Corpus femoris
-<!--SR:!2026-12-12,16,290-->
+<!--SR:!2027-02-19,67,310-->
 ![[Pasted image 20261112112219.png]]8?:: Os saccrum
 <!--SR:!2026-12-23,16,290-->
 ![[Pasted image 20261112112219.png]]9?:: Os coccygis

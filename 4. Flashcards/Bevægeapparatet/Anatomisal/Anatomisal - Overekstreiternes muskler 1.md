@@ -6,6 +6,7 @@
 ![[Pasted image 20261207145602.png]]2?:: [[M. biceps brachii]] (caput longum)
 <!--SR:!2026-12-30,16,290-->
 ![[Pasted image 20261207145602.png]]3?:: [[M. deltoideus]]
+<!--SR:!2026-12-18,4,270-->
 ![[Pasted image 20261207145602.png]]4?:: [[V. basilica]]
 <!--SR:!2026-12-13,3,250-->
 ![[Pasted image 20261207145602.png]]5?:: [[N. radialis]]

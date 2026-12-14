@@ -16,7 +16,7 @@
 
 ### Insertion
 - Hvor har m. flexor digiti minimi insertion?:: Basis af phalanx proximale V
-<!--SR:!2026-12-13,16,290-->
+<!--SR:!2027-02-15,63,310-->
 
 ### Funktion
 - Hvilke bevægelser udfører m. flexor digiti minimi?:: Flektion af lillefingeren

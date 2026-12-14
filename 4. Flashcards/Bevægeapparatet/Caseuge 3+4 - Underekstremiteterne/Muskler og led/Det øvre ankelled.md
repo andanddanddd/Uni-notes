@@ -27,7 +27,7 @@
 - [[Lig. talofibulare anterius]]
 - [[Lig. talofibulare posterius]]
 - [[Lig. calcaneofibulare]]
-<!--SR:!2026-12-14,4,210-->
+<!--SR:!2026-12-27,13,230-->
 
 ### Funktion
 - Hvilke bevægelser kan det øvre ankelled lave?:: Fleksion-ekstension (dorsalfelktion-plantarfleksion)

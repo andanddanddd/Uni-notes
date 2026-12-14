@@ -16,7 +16,7 @@
 ![[Armens arterier 1|700]]F?:: [[A. suprascapularis]]
 <!--SR:!2027-01-07,31,270-->
 ![[Armens arterier 1|700]]G?:: [[A. axillaris]]
-<!--SR:!2026-12-13,16,290-->
+<!--SR:!2027-02-16,64,310-->
 ![[Armens arterier 1|700]]H?:: [[Truncus thyrocirvicalis]]
 <!--SR:!2026-12-19,5,230-->
 ![[Armens arterier 1|700]]I?:: [[A. thoracoacromialis]]

@@ -9,7 +9,7 @@
 ![[Pasted image 20261111095655.png]]4?:: Phalanx proximalis l
 <!--SR:!2026-12-23,16,290-->
 ![[Pasted image 20261111095655.png]]5?:: Phalanx distalis I
-<!--SR:!2026-12-09,16,290-->
+<!--SR:!2027-02-15,63,310-->
 ![[Pasted image 20261111095655.png]]6?:: Membrana interossea antebrachii
 <!--SR:!2027-02-15,67,310-->
 ![[Pasted image 20261111095655.png]]7?:: Ulna

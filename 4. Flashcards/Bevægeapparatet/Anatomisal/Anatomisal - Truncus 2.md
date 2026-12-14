@@ -9,4 +9,4 @@
 ![[Pasted image 20261207132359.png]]3?:: [[M. obliquus internus abdominis]]
 <!--SR:!2026-12-12,3,250-->
 ![[Pasted image 20261207132359.png]]4?:: M. psoas major
-<!--SR:!2026-12-13,4,270-->
+<!--SR:!2026-12-29,15,290-->

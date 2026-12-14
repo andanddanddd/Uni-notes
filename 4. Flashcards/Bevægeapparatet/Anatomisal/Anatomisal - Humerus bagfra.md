@@ -15,7 +15,7 @@
 ![[Pasted image 20261111103321.png]]6?:: Fossa olecrani
 <!--SR:!2026-12-28,21,250-->
 ![[Pasted image 20261111103321.png]]7?:: Epicondylus medialis
-<!--SR:!2026-12-12,16,290-->
+<!--SR:!2027-02-14,62,310-->
 ![[Pasted image 20261111103321.png]]8?:: Capsula articularis
 <!--SR:!2027-01-16,40,290-->
 ![[Pasted image 20261111103321.png]]9?:: Olecranon

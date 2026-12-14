@@ -3,7 +3,7 @@
 - Hvad er det primære symptom ved karpaltunnelsyndrom?:: Sovende fingre og muskelsvaghed
 <!--SR:!2026-12-19,16,290-->
 - Hvornår er symptomerne i karpaltunnelsyndrom værst?:: Natten
-<!--SR:!2026-12-14,16,290-->
+<!--SR:!2027-02-17,65,310-->
 - Hvordan lindres symptomerne ved karpaltunnelsyndrom?:: Ryster hånden
 <!--SR:!2026-12-20,16,290-->
 - Hvem får oftest karpaltunnelsyndrom?:: Folk der laver gentagende bevægelser herunder madlavning og computerarbejde (kvinder oftere end mænd)

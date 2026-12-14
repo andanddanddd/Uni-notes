@@ -17,7 +17,7 @@
 - Hvad hedder bindevævsregionen på bagsiden af knæledet?:: [[Fossa poplitea]]
 <!--SR:!2026-12-23,16,290-->
 - Hvad er de 2 typer af stabiliserende ligamenter i knæet?:: Kolaterale ligamenter og intraarticulære ligamenter
-<!--SR:!2026-12-12,15,290-->
+<!--SR:!2027-02-09,57,310-->
 - Hvad kaldes de intraarticulære ligamenter i knæet?:: Korsbånd
 <!--SR:!2026-12-23,16,290-->
 - Hvad hedder korsbåndene på latin?:: [[Ligamenta cruciata]]

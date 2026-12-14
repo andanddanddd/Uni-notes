@@ -54,7 +54,7 @@
 - Hvilken knogletype er ribbenene?:: Flad knogle
 <!--SR:!2026-12-14,12,270-->
 - Er ribbenene parret eller uparret?:: Parret
-<!--SR:!2026-12-11,16,290-->
+<!--SR:!2027-02-18,66,310-->
 ### Ossifikation og heeling
 - Type af ossifikation
 - Ossifikationstidpunkt

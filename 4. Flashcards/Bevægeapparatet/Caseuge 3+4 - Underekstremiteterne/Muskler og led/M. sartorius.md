@@ -30,7 +30,7 @@
 - Udadrotation af hofte
 - Knæfleksion
 - Indadrotation af underbenet ved bøjet knæ
-<!--SR:!2026-12-09,16,290-->
+<!--SR:!2027-02-16,64,310-->
 
 ### Innerversion og reflekser
 - Hvilken nerve innervere m. sartorius?

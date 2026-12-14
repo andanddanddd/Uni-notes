@@ -13,7 +13,7 @@
 ![[Pasted image 20261112112938.png]]5?:: Trochanter minor
 <!--SR:!2026-12-22,15,290-->
 ![[Pasted image 20261112112938.png]]6?:: Linea pectinea
-<!--SR:!2026-12-11,16,290-->
+<!--SR:!2027-02-16,64,310-->
 ![[Pasted image 20261112112938.png]]7?:: Crista iliaca
 <!--SR:!2026-12-21,16,290-->
 ![[Pasted image 20261112112938.png]]8?:: Ileum

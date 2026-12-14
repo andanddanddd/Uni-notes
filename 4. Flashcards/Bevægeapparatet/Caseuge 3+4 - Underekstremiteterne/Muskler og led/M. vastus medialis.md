@@ -12,7 +12,7 @@
 
 ### Forløb
 - Hvad kendetegner m. vastus medialis' forløb lige efter udspringet?:: Den bevæger sig medialt rundt om [[Femoris]]
-<!--SR:!2026-12-11,16,290-->
+<!--SR:!2027-02-17,65,310-->
 #### Udspring
 - Hvor udspringer m. vastus medialis?:: Linea aspara (og dens forlængelser) (se [[Femoris]])
 <!--SR:!2026-12-21,14,290-->

@@ -8,7 +8,7 @@
 ![[Foden oppefra|700]]B?:: [[M. extensor digitorum longus]]
 <!--SR:!2027-02-02,57,310-->
 ![[Foden oppefra|700]]C?:: [[M. extensor hallucis brevis]]
-<!--SR:!2026-12-12,16,290-->
+<!--SR:!2027-02-18,66,310-->
 ![[Foden oppefra|700]]D?::[[M. extensor digitorum brevis]]
 <!--SR:!2026-12-30,28,270-->
 ![[Foden oppefra|700]]E?:: [[M. interosseus dorsalis]]
