@@ -13,6 +13,8 @@
 - [ ] Non-PMT bliver mindre påvirket af outliers end eks ttest
 - [ ] Non-PMT kan bruges til ordniale skalaer med mange grupper
 
+![[Normalfordeling og dens betydning i statistiske test]]
+
 ![[Wilcoxon matched pairs signed rank test]]
 
 ![[Statistik - Opgaver 6]]
