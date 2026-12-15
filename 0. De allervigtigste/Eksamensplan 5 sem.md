@@ -23,18 +23,19 @@
 	- [ ] 300 flashcards
 - [ ] **26/12-26** (Juleforkost)
 	- [ ] 300 flashcards
-- [ ] **27/12-26** (Parasitter)
+- [ ] **27/12-26** (Julefrokost + til Støvring)
+	- [ ] 100 flashcards
+- [ ] **28/12-26** (Parasitter)
 	- [ ] Parasitter slides
 	- [ ] Malaria
 	- [ ] Protozoer (fra listen)
 	- [ ] Helminter (fra listen)
 	- [ ] Herpesvirus
-- [ ] **28/12-26** (Julefrokost + til Støvring)
-	- [ ] 100 flashcards
-- [ ] **29/12-26** 
+- [ ] **29/12-26** (Svampe mm)
 	- [ ] Svampe slides
 	- [ ] Oppertunistiske svampe (fra listen)
 	- [ ] **Bacteroides fragilis**
+	- [ ] Helicobactor pylori
 	- [ ] 300 flashcards
 - [ ] **30/12-26** (Antibiotika)
 	- [ ] Antibiotika slides x2
@@ -53,7 +54,7 @@
 	- [ ] **E-coli**
 	- [ ] **Salmonella**
 	- [ ] **Campylobactor**
-- [ ] **3/1-27** (Resten af bakterierne og virus)
+- [ ] **3/1-27** (Virus)
 	- [ ] Tuberculose
 	- [ ] Proteus miribalis
 	- [ ] Pseudomonas aeruginosa
@@ -90,6 +91,7 @@
 	- [ ] 2 eksamenssæt 
 	- [ ] 400 flashcards
 	- [ ] Lab
+	- [ ] Alle bakteroer der ikke har passet andre steder
 - [ ] **8/1-27** 
 	- [ ] 2 Eksamenssæt
 	- [ ] 500 flashcards
