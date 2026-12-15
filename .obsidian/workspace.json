@@ -6,7 +6,7 @@
       {
         "id": "d6a845a27b882733",
         "type": "tabs",
-        "dimension": 41.962117532782905,
+        "dimension": 45.11898980087421,
         "children": [
           {
             "id": "8b24ca9fccde86cc",
@@ -52,12 +52,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "0. De allervigtigste/Eksamensplan 5 sem.md",
+                "file": "3. Forelæsninger/Statistik/Forelæsning - Regressionsanalyse.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Eksamensplan 5 sem"
+              "title": "Forelæsning - Regressionsanalyse"
             }
           }
         ],
@@ -66,7 +66,7 @@
       {
         "id": "89f56745304b3f97",
         "type": "tabs",
-        "dimension": 58.037882467217095,
+        "dimension": 54.88101019912579,
         "children": [
           {
             "id": "714fcb5e056f2a6d",
@@ -81,30 +81,6 @@
             }
           },
           {
-            "id": "4a28ec70090209fd",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "Externe dokumenter/Statistik/Slides/Slides - dag 5 sttitsik.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "Slides - dag 5 sttitsik"
-            }
-          },
-          {
-            "id": "32c16cc1da2f95f8",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "Externe dokumenter/Statistik/Slides/Slides - dag 6 statistik.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "Slides - dag 6 statistik"
-            }
-          },
-          {
             "id": "69ed54d6402a522d",
             "type": "leaf",
             "state": {
@@ -115,9 +91,21 @@
               "icon": "lucide-file-text",
               "title": "regression_opgave1 (kursusgang 7)"
             }
+          },
+          {
+            "id": "a6c64946ee3e110f",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "Externe dokumenter/Statistik/Slides/regression E26.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "regression E26"
+            }
           }
         ],
-        "currentTab": 3
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -179,7 +167,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 308.05348205566406
+    "width": 308.05348205566406,
+    "collapsed": true
   },
   "right": {
     "id": "7b58e3336d696721",
@@ -320,12 +309,14 @@
   },
   "active": "2daa2754f4555b92",
   "lastOpenFiles": [
+    "Externe dokumenter/Statistik/Slides/regression E26.pdf",
+    "3. Forelæsninger/Statistik/Forelæsning - Regressionsanalyse.md",
+    "1. Fag/Statistik.md",
+    "0. De allervigtigste/Eksamensplan 5 sem.md",
     "Statistik - Opgaver 7.md",
     "3. Forelæsninger/Statistik/Forelæsning - Kursusintro, Stata-intro, deskriptiv beskrivelse, visua-lisering.md",
     "Externe dokumenter/Statistik/Opgaver/regression_opgave1 (kursusgang 7).pdf",
     "Externe dokumenter/Statistik/Opgaver/regression_opgave1.pdf",
-    "3. Forelæsninger/Statistik/Forelæsning - Regressionsanalyse.md",
-    "1. Fag/Statistik.md",
     "3. Forelæsninger/Statistik/Forelæsning - Signifikanstest, små grupper, ANOVA.md",
     "4. Flashcards/Bevægeapparatet/Caseuge 3+4 - Underekstremiteterne/Muskler og led/Occlusion - underbenets muskler 4.md",
     "4. Flashcards/Bevægeapparatet/Caseuge 1+2 - Overekstremiteterne og billedediagnostik/Muskler og led/Occlusion humerus.md",
@@ -353,7 +344,6 @@
     "Externe dokumenter/Statistik/Opgaver/eksamensopgave.pdf",
     "Externe dokumenter/Statistik/eksamensopgave.pdf",
     "Externe dokumenter/Statistik/Opgaver/Non-parametrisk analyse E26.pdf",
-    "Externe dokumenter/Statistik/NonParaOpgave.pdf",
     "4. Flashcards/Statistik/Kursusgang 5/T-test.md",
     "Billeder/Statistik/Kursusgang 4-5/Pasted image 20261211095451.png",
     "4. Flashcards/Statistik/Kursusgang 5/Frihedsgrader (statitsik).md",
@@ -364,7 +354,6 @@
     "Billeder/Statistik/Kursusgang 4-5/Pasted image 20261211091633.png",
     "Billeder/Statistik/Kursusgang 4-5/Pasted image 20261211091618.png",
     "Billeder/Statistik/Kursusgang 4-5/Pasted image 20261211091603.png",
-    "4. Flashcards/Bevægeapparatet/Anatomisal/Anatomisal - Hoved og hals 3.md",
     "Untitled.canvas"
   ]
 }
