@@ -13,7 +13,7 @@
 ![[Pasted image 20261207131916.png]]9?:: L1
 <!--SR:!2026-12-13,4,270-->
 ![[Pasted image 20261207131916.png]]10?:: L2
-<!--SR:!2026-12-13,4,270-->
+<!--SR:!2026-12-31,16,290-->
 ![[Pasted image 20261207131916.png]]11?:: [[N. femoralis]]
 <!--SR:!2026-12-26,12,270-->
 ![[Pasted image 20261207131916.png]]12?:: Gren fra plexus lumbosacralis

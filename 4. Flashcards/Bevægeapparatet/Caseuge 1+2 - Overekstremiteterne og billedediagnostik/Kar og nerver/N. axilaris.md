@@ -5,6 +5,6 @@
 - Hvilke rygmarvssegmenter innervere n. axilaris?:: C5-C6
 <!--SR:!2027-01-20,45,290-->
 - Hvilken motorik funktion har n. axilaris?:: [[M. deltoideus]] og [[M. teres minor]]
-<!--SR:!2026-12-12,10,270-->
+<!--SR:!2027-01-11,27,270-->
 - Hvilken sensorisk funktion har n. axilaris?:: Øverste laterale del af overarmen
 <!--SR:!2027-02-19,67,310-->

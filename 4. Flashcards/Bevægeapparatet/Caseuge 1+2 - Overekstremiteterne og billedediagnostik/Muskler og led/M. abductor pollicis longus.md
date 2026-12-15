@@ -20,7 +20,7 @@
 
 ### Funktion
 - Hvilke bevægelser udfører m. abductor pollicis longus?:: Abduction af tommenfinger
-<!--SR:!2026-12-13,16,290-->
+<!--SR:!2027-02-20,67,310-->
 
 ### Innerversion og reflekser
 Myotomer (hvilket niveu af rygmarven innervere musklen, ikke det præcise men mere den reneralle altså C,T,L,S)

@@ -7,4 +7,4 @@
 - Hvilken struktur afgrænser v. poplitea opadtil?:: Hiatus adductorius
 <!--SR:!2026-12-10,12,270-->
 - Hvad bliver v. poplitea til?:: [[V. femoralis]]
-<!--SR:!2026-12-11,14,290-->
+<!--SR:!2027-02-07,54,310-->

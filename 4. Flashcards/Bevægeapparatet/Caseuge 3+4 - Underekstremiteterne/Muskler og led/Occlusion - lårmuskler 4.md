@@ -10,7 +10,7 @@
 ![[Lårmuskler 4|600]]C?:: [[M. semitendinosus]]
 <!--SR:!2027-02-06,53,250-->
 ![[Lårmuskler 4|600]]D?:: [[M. semimembranosus]]
-<!--SR:!2026-12-15,12,270-->
+<!--SR:!2027-01-17,33,270-->
 ![[Lårmuskler 4|600]]E? (hvilket hoved?):: [[M. gastrocnemius]] caput mediale
 <!--SR:!2026-12-21,16,290-->
 ![[Lårmuskler 4|600]]F?:: [[M. tensor fasciae latae]]

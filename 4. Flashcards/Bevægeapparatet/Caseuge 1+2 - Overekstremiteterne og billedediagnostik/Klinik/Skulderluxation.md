@@ -7,7 +7,7 @@
 - Hvilken bevægelse giver oftest skulderluxation?:: Forceret udadrotation
 <!--SR:!2026-12-16,14,290-->
 	- Hvordan giver det mening af udadrotation kan give skulderluxation forudtil?:: Det river et ligament og evt ledlæbe løs forudtil så der ikke er meget til at stoppe armen fra at ryge derind
-<!--SR:!2026-12-14,16,290-->
+<!--SR:!2027-02-20,67,310-->
 - Hvad menes med smertebue?:: At der er et stykke bevægelse der gør ondt omgivet at bevægelser der ikke gør ondt, eks smerte ved 60-120 grader men smertefri ved 0-60+120-180
 <!--SR:!2026-12-14,16,290-->
 - Hvad tyder en smertebue ved abduction på 60-120 grader på og hvorfor?:: Skade på bursa eller omkringliggende bindevæv, ved denne bue er tuberculum major inde i den ydre ledskål

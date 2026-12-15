@@ -8,7 +8,7 @@
 ![[Pasted image 20261207145931.png]]3?:: [[V. mediane cubiti]]
 <!--SR:!2026-12-14,4,270-->
 ![[Pasted image 20261207145931.png]]4?:: [[Ramus superficialis a. radialis]]
-<!--SR:!2026-12-15,1,210-->
+<!--SR:!2026-12-16,1,190-->
 ![[Pasted image 20261207145931.png]]5?:: Superficiel vene (enten basilica eller cephalica)
 <!--SR:!2026-12-12,4,270-->
 ![[Pasted image 20261207145931.png]]6?:: Epicondylus medialis

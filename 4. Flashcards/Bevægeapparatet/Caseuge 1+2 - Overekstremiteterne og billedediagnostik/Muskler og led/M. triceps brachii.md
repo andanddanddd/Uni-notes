@@ -28,7 +28,7 @@
 
 ### Insertion
 - Hvor har m. triceps brachii insertion?:: Olecranon (se [[Ulna]])
-<!--SR:!2026-12-09,7,230-->
+<!--SR:!2027-01-07,23,250-->
 
 ### Funktion
 - Hvilken funktion har m. tricps brachii?:: Ekstension af albue og skulderled

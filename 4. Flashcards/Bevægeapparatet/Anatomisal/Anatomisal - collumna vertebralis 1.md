@@ -9,4 +9,4 @@
 ![[Pasted image 20261207131642.png]]3?:: N. spinlais L5
 <!--SR:!2026-12-13,4,270-->
 ![[Pasted image 20261207131642.png]]4?:: [[Plexus sacralis JEG MANGLER NERVERNE]]
-<!--SR:!2026-12-11,3,250-->
+<!--SR:!2026-12-24,9,250-->

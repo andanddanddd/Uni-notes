@@ -10,7 +10,7 @@
 ![[Underbenets muskler 3|600]]C?:: [[M. flexor digitorum longus]]
 <!--SR:!2026-12-14,9,250-->
 ![[Underbenets muskler 3|600]]D?:: [[M. biceps femoris]]
-<!--SR:!2026-12-13,16,290-->
+<!--SR:!2027-02-20,67,310-->
 ![[Underbenets muskler 3|600]]E?:: [[M. plantaris]]
 <!--SR:!2027-01-10,27,270-->
 ![[Underbenets muskler 3|600]]F?:: [[M. gastrocnemius]]
@@ -18,4 +18,4 @@
 ![[Underbenets muskler 3|600]]G?:: [[M. soleus]]
 <!--SR:!2026-12-23,16,290-->
 ![[Underbenets muskler 3|600]]H?:: [[M. peroneus longus]]
-<!--SR:!2026-12-14,7,250-->
+<!--SR:!2027-01-01,17,250-->

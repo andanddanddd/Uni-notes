@@ -36,7 +36,7 @@
 
 ### Funktion
 - Hvilke bevægelser udfører m. erektor spinae?:: Ekstension af ryggen
-<!--SR:!2026-12-10,16,290-->
+<!--SR:!2027-02-20,67,310-->
 - Hvad gør m. erektor spinae?:: Holder os oprejst
 <!--SR:!2027-02-02,57,310-->
 

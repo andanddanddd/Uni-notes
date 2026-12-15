@@ -15,7 +15,7 @@
 - Beskytte den cenrtale loge (blødstrukture i foden)
 - Forankre huden
 - Holde foden den rigtige form
-<!--SR:!2026-12-15,12,270-->
+<!--SR:!2027-01-30,46,290-->
 
 - Hvor mange snipper deler aponeurosis plantaris sig i?:: 5
 <!--SR:!2026-12-21,14,290-->

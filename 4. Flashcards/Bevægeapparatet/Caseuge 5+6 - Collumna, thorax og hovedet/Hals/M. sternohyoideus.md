@@ -3,7 +3,7 @@
 
 ### Lokation
 - Hvilken muskelgruppe tilhøre m. sternohyoideus?:: Tungebenets infrahyoide muskler
-<!--SR:!2026-12-15,12,270-->
+<!--SR:!2027-01-31,47,290-->
 - Hvor dybt ligger m. sternohyoideus?:: Dybt
 <!--SR:!2026-12-14,8,250-->
 

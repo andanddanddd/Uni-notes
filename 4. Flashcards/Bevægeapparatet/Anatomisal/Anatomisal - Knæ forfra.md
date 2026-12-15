@@ -25,7 +25,7 @@
 ![[Pasted image 20261111093203.png]]9?:: Epicondylus medialis
 <!--SR:!2027-01-20,41,290-->
 ![[Pasted image 20261111093203.png]]14?:: [[Patella]]
-<!--SR:!2026-12-10,16,290-->
+<!--SR:!2027-02-20,67,310-->
 ![[Pasted image 20261111093203.png]]5?:: Condylus lateralis tibiae
 <!--SR:!2026-12-17,15,290-->
 ![[Pasted image 20261111093203.png]]10?:: Condylus medialis femoris

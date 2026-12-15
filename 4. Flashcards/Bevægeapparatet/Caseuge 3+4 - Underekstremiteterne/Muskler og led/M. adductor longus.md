@@ -5,7 +5,7 @@
 - Hvor er m. adductor longus overordnet?:: Lårets mediale muskelgruppe
 <!--SR:!2026-12-23,16,290-->
 - Hvor dybt ligger m. adductor longus?:: SUperficielt
-<!--SR:!2026-12-15,15,290-->
+<!--SR:!2027-01-27,43,290-->
 
 ### Form
 - Hvilken form har m. adductor longus?

@@ -16,7 +16,7 @@
 ### Occlusion
 ##### 1
 ![[Underarmsknogler anatomi 1]]A?:: Margo anterior
-<!--SR:!2026-12-14,16,290-->
+<!--SR:!2027-02-20,67,310-->
 ![[Underarmsknogler anatomi 1]]B?:: Margo interosseus
 <!--SR:!2027-01-21,63,310-->
 ![[Underarmsknogler anatomi 1]]C?:: Membrana interossea
