@@ -8,7 +8,7 @@
 ![[Lårmuskler 4|600]]B?:: [[M. gracilis]]
 <!--SR:!2026-12-13,7,250-->
 ![[Lårmuskler 4|600]]C?:: [[M. semitendinosus]]
-<!--SR:!2026-12-15,21,250-->
+<!--SR:!2027-02-06,53,250-->
 ![[Lårmuskler 4|600]]D?:: [[M. semimembranosus]]
 <!--SR:!2026-12-15,12,270-->
 ![[Lårmuskler 4|600]]E? (hvilket hoved?):: [[M. gastrocnemius]] caput mediale

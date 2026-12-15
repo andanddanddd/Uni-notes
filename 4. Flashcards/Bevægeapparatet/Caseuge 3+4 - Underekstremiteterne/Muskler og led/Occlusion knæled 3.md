@@ -4,7 +4,7 @@
 
 
 ![[Knæled 3|600]]A?:: Lig. cruciatum ant.
-<!--SR:!2026-12-15,12,270-->
+<!--SR:!2027-01-31,47,290-->
 ![[Knæled 3|600]]B?:: [[Lig. collaterale fibulare]]
 <!--SR:!2027-02-02,62,310-->
 ![[Knæled 3|600]]C?:: [[Lig. transversum genus]]

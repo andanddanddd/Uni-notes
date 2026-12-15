@@ -18,7 +18,7 @@
 
 ### Funktion
 - Hvilke bevægelser udfører m. rectus capitis lat.?:: Fleksion af halsen (halsrygsøjlen)
-<!--SR:!2026-12-15,8,250-->
+<!--SR:!2027-01-04,20,250-->
 
 ### Innerversion og reflekser
 - Hvilken nerve innervere m. rectus capitis lat.?

@@ -33,7 +33,7 @@
 ![[Underarmsknogler anatomi 2|600]]C?:: Processus styloideus ulnae
 <!--SR:!2026-12-25,30,230-->
 ![[Underarmsknogler anatomi 2|600]]D?:: Crista musculi supinatoris
-<!--SR:!2026-12-12,16,190-->
+<!--SR:!2027-01-13,29,190-->
 ![[Underarmsknogler anatomi 2|600]]F?:: Tuberculum dorsale radii
 <!--SR:!2026-12-15,5,150-->
 ![[Underarmsknogler anatomi 2|600]]G?:: Incisura thochlearis

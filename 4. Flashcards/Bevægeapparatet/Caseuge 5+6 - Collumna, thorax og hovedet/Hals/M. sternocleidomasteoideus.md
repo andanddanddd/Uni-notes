@@ -33,11 +33,11 @@
 <!--SR:!2026-12-11,11,270-->
 
 - Hvad kaldes det når 1 m. sternocleidomasteoideus trækker sig sammen?:: Torticollis
-<!--SR:!2026-12-13,3,170-->
+<!--SR:!2026-12-22,7,190-->
 
 ### Innerversion og reflekser
 - Hvilken nerve innervere m. sternocleidomasteoideus?:: [[N. accesorius]] (og lidt fra [[Plexus cervicalis]])
-<!--SR:!2026-12-15,11,270-->
+<!--SR:!2027-01-13,29,270-->
 Myotomer (hvilket niveu af rygmarven innervere musklen, ikke det præcise men mere den reneralle altså C,T,L,S)
 Reflekser
 ### Klinik

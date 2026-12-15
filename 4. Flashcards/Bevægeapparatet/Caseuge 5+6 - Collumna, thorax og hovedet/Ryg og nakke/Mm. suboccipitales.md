@@ -25,7 +25,7 @@
 ### Funktion
 - Hvilke bevægelser udfører mm. suboccipitales?
 - Hvilken ikke-bevægelsesmæssig funktion har mm. suboccipitales?:: Proprioception
-<!--SR:!2026-12-15,12,270-->
+<!--SR:!2027-01-31,47,290-->
 
 ### Innerversion og reflekser
 - Hvilken nerve innervere mm. suboccipitales?

@@ -20,4 +20,4 @@
 ![[Armens arterier 2|500]]H?:: [[Aa. digitales palmares communes]]
 <!--SR:!2026-12-28,21,250-->
 ![[Armens arterier 2|500]]I?:: [[Aa. digitales palmares propriae]]
-<!--SR:!2026-12-14,9,190-->
+<!--SR:!2027-01-02,18,190-->

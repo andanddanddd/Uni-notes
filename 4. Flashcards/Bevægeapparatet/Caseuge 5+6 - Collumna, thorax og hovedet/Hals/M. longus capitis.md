@@ -16,7 +16,7 @@
 <!--SR:!2026-12-15,8,250-->
 #### Insertion
 - Hvor har m. longus capitis insertion?:: Pars basilaris af [[Os occipitale]]
-<!--SR:!2026-12-09,2,190-->
+<!--SR:!2026-12-19,4,190-->
 
 ### Funktion
 - Hvilke bevægelser udfører m. longus capitis?

@@ -5,4 +5,4 @@
 - Hvad er formålet med vaginae synovialis?:: Mindske friktion
 <!--SR:!2026-12-21,14,290-->
 - På hvilken finger sidder vaginae synovialis ofte sammen ved bursa ulnae ([[Bursa manus]]?:: Lillefingeren
-<!--SR:!2026-12-13,16,290-->
+<!--SR:!2027-02-20,67,310-->

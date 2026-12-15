@@ -1,7 +1,7 @@
 #flashcards/5/Bevægeapparatet 
 
 - Hvor i ribbensmuskulaturen løber kar og nerver?:: Mellem lag 2 og 3 (mellem interni og intimi)
-<!--SR:!2026-12-08,11,270-->
+<!--SR:!2027-01-25,41,290-->
 - Hvad hedder de 5 ribbensmuskler(grupper)?
 ?
 - [[M. intercostales externus]]

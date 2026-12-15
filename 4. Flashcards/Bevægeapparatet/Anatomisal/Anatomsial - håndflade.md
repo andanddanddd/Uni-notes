@@ -21,7 +21,7 @@
 ![[Pasted image 20261111100250.png]]9?:: Phalanges mediae
 <!--SR:!2026-12-08,14,290-->
 ![[Pasted image 20261111100250.png]]10?:: Phalanges distales
-<!--SR:!2026-12-11,16,290-->
+<!--SR:!2027-02-20,67,310-->
 ![[Pasted image 20261111100250.png]]11?:: Os lunatum
 <!--SR:!2026-12-17,11,270-->
 

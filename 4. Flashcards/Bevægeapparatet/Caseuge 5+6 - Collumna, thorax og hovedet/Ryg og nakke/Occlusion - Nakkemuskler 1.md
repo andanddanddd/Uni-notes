@@ -26,4 +26,4 @@
 ![[Nakkemuskler 1|700]]K?:: [[A. vertabralis]]
 <!--SR:!2026-12-23,16,290-->
 ![[Nakkemuskler 1|700]]L?:: Processus spinosus axis
-<!--SR:!2026-12-10,12,270-->
+<!--SR:!2027-01-17,33,270-->

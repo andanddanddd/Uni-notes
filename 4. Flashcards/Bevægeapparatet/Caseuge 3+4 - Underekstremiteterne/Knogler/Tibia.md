@@ -27,7 +27,7 @@
 #### Kar- og nerveforsyning
 ### Knogletype
 - Hvilken knogletype er tibia?:: Rørknogle
-<!--SR:!2026-12-12,16,290-->
+<!--SR:!2027-02-20,67,310-->
 - Er tubia parret eller uparret?:: Paret
 <!--SR:!2027-02-17,65,310-->
 ### Ossifikation og heeling

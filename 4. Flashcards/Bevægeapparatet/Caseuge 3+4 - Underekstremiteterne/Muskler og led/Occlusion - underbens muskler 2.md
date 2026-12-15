@@ -18,7 +18,7 @@
 ![[Underbenets muskler 2|550]]G?:: [[M. tibialis anterior]]
 <!--SR:!2026-12-19,12,270-->
 ![[Underbenets muskler 2|550]]H?:: [[M. extensor digitorum longus]]
-<!--SR:!2026-12-15,12,270-->
+<!--SR:!2027-01-30,46,290-->
 ![[Underbenets muskler 2|550]]I?:: Øvre extensorretinakkel
 <!--SR:!2027-02-13,65,310-->
 ![[Underbenets muskler 2|550]]J?:: Nedre extensorretinakel

@@ -7,7 +7,7 @@
 ![[Pasted image 20261111095300.png]]3?:: Lig. cruciatum posterius
 <!--SR:!2026-12-31,30,270-->
 ![[Pasted image 20261111095300.png]]4?:: Meniscus medialis
-<!--SR:!2026-12-10,7,250-->
+<!--SR:!2027-01-09,25,270-->
 ![[Pasted image 20261111095300.png]]5?:: Condylus medialis tibiae
 <!--SR:!2027-02-15,67,310-->
 ![[Pasted image 20261111095300.png]]6?:: [[Tibia]]
