@@ -18,7 +18,7 @@
 <!--SR:!2026-12-26,18,250-->
 #### Insertion
 - Hvor har m. peroneus tertius insertion?:: Dorsalfalden af corpus af ossis metatarsales V
-<!--SR:!2026-12-11,2,150-->
+<!--SR:!2026-12-19,4,170-->
 
 ### Funktion
 - Hvilke bevægelser udfører m. peroneus tertius?:: Dorsiflektion og eversion

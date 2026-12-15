@@ -10,8 +10,8 @@
 ![[Pasted image 20261207150512.png]]4?:: [[Arcus palmaris superficialis]]
 <!--SR:!2026-12-14,4,270-->
 ![[Pasted image 20261207150512.png]]5?:: [[M. flexor digitorum superficialis]] (sene)
-<!--SR:!2026-12-14,4,270-->
+<!--SR:!2026-12-31,16,290-->
 ![[Pasted image 20261207150512.png]]6?:: [[Aa. digitales palmares propriae]]
-<!--SR:!2026-12-14,4,270-->
+<!--SR:!2026-12-29,14,290-->
 ![[Pasted image 20261207150512.png]]7?:: [[M. flexor digitorum profundus]] (sene)
 <!--SR:!2026-12-28,14,290-->

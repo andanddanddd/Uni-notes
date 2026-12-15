@@ -4,4 +4,4 @@
 ![[Pasted image 20261207133011.png]]1?:: N. transversus coli
 <!--SR:!2026-12-09,1,230-->
 ![[Pasted image 20261207133011.png]]2?:: [[M. sternocleidomasteoideus]]
-<!--SR:!2026-12-13,4,270-->
+<!--SR:!2026-12-30,15,290-->

@@ -10,7 +10,7 @@
 - Hvad hedder den store cylinderformede del af ryghvirvlerne? (dansk):: [[Hvirvellegemet]]
 <!--SR:!2027-02-03,58,310-->
 - Hvad hedder den tynde del af ryghvirvlerne? (dansk):: [[Hvirvelbuen]]
-<!--SR:!2026-12-13,16,290-->
+<!--SR:!2027-02-16,63,310-->
 - Hvad hedder hullet i midten af ryghvirvlerne? (dansk):: [[Hvirvelhullet]]
 <!--SR:!2026-12-19,16,290-->
 

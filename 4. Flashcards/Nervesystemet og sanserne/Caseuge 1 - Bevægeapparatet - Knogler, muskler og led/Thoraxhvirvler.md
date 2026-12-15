@@ -11,4 +11,4 @@
 <!--SR:!2026-12-20,16,290-->
 
 - Hvad kaldes de 2 ektsra ledflader thoraxhvirvlerne har?:: [[Fovea costalis (sup-inf)]]
-<!--SR:!2026-12-15,8,250-->
+<!--SR:!2027-01-03,19,250-->

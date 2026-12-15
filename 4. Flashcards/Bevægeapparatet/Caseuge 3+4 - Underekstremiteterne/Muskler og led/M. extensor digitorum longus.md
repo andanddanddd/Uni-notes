@@ -11,7 +11,7 @@
 
 ### Forløb
 - Hvilken kulisse går m. extensor digitorum longus igennem?:: 4. kulisse (se [[Retinaculum musculorum extensorum inferius]])
-<!--SR:!2026-12-12,16,290-->
+<!--SR:!2027-02-01,48,290-->
 #### Udspring
 - Hvor udspringer m. extensor digitorum longus?
 ?

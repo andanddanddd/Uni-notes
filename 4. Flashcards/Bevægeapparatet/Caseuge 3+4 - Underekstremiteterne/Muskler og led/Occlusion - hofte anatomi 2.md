@@ -19,7 +19,7 @@
 ![[Hofte anatomi 2||650]]H?:: Spina ischiadica
 <!--SR:!2027-01-18,46,290-->
 ![[Hofte anatomi 2||650]]I?:: Foramen ischiadicum minus
-<!--SR:!2026-12-15,12,270-->
+<!--SR:!2027-01-30,46,290-->
 ![[Hofte anatomi 2||650]]J?:: [[Lig. sacrotuberale]]
 <!--SR:!2027-02-06,60,310-->
 

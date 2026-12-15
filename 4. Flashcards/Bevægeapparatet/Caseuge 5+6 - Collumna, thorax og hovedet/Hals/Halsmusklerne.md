@@ -19,7 +19,7 @@
 - [[M. stylohyoideus]]
 - [[M. mylohyoideus]]
 - [[M. geniohyoideus]]
-<!--SR:!2026-12-13,6,230-->
+<!--SR:!2026-12-28,13,230-->
 
 - Hvad hedder de 4 infrahyoide tungebensmuskler?
 ?

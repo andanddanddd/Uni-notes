@@ -5,4 +5,4 @@
 - Hvilke rygmarvssegmenter kommer n. musculocutaneus fra?:: C5-C7
 <!--SR:!2026-12-24,9,190-->
 - Hvilken funktioner har n. musculocutaneus?:: Innervere muskler på overarmen (motorisk) og hus på underarmen (motorisk)
-<!--SR:!2026-12-12,16,290-->
+<!--SR:!2027-02-20,67,310-->

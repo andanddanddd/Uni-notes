@@ -17,7 +17,7 @@
 <!--SR:!2026-12-19,16,290-->
 #### Insertion
 - Hvor har m. rotatores insertion?:: [[Torntappe]]
-<!--SR:!2026-12-13,16,290-->
+<!--SR:!2027-02-20,67,310-->
 
 ### Funktion
 - Hvilke bevægelser udfører m. rotatores?:: Rotation af rygsøjlen

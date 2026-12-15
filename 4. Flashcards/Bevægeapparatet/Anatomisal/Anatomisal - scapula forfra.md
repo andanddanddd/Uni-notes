@@ -21,7 +21,7 @@
 ![[Pasted image 20261116114125.png]]9?:: Processus coracoideus
 <!--SR:!2026-12-09,7,250-->
 ![[Pasted image 20261116114125.png]]10?:: Caput humeri
-<!--SR:!2026-12-11,16,290-->
+<!--SR:!2027-02-18,65,310-->
 ![[Pasted image 20261116114125.png]]11?:: Lig.. glenohumeralia
 <!--SR:!2026-12-19,12,270-->
 ![[Pasted image 20261116114125.png]]12?:: HUmerus

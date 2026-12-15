@@ -40,7 +40,7 @@
 ![[Femoris 1|600]]R?:: Facies poplitea
 <!--SR:!2026-12-30,15,210-->
 ![[Femoris 1|600]]S?:: Epicondylus lateralis
-<!--SR:!2026-12-14,16,290-->
+<!--SR:!2027-02-16,63,310-->
 ![[Femoris 1|600]]T?:: Condylus lateralis
 <!--SR:!2026-12-26,43,290-->
 ![[Femoris 1|600]]U?:: Fossa inercondylaris

@@ -21,7 +21,7 @@
 
 ### Funktion
 - Hvilke bevægelser udfører m. rectus femoris?:: Ekstension af hofteledet og knæledet
-<!--SR:!2026-12-12,16,290-->
+<!--SR:!2027-02-19,66,310-->
 
 ### Innerversion og reflekser
 - Hvilken nerve innervere m. rectus femoris?

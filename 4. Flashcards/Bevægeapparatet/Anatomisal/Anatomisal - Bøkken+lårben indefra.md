@@ -23,7 +23,7 @@
 ![[Pasted image 20261116101136.png]]10?:: Foramen ischiadicum majus
 <!--SR:!2026-12-21,14,290-->
 ![[Pasted image 20261116101136.png]]11?:: Ligamentum sacrospinale
-<!--SR:!2026-12-11,16,290-->
+<!--SR:!2027-02-17,64,310-->
 ![[Pasted image 20261116101136.png]]12?:: Foramen ischiadicum minus
 <!--SR:!2026-12-20,16,290-->
 ![[Pasted image 20261116101136.png]]13?:: Ligamentum sacrotuberale

@@ -3,7 +3,7 @@
 
 ### Generalt
 - Hvad hedder sternum på dansk?:: Brystbenet
-<!--SR:!2026-12-12,16,290-->
+<!--SR:!2027-02-16,63,310-->
 
 #### Placering og orientering
 - Hvor er sternum overordnet?:: Brystkassens forvæg

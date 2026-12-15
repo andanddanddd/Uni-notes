@@ -25,4 +25,4 @@
 ![[Plexus brachialis 1|700]]J?:: [[N. ulnaris]]
 <!--SR:!2026-12-17,11,270-->
 ![[Plexus brachialis 1|700]]K?:: [[N. medianus]]
-<!--SR:!2026-12-11,14,290-->
+<!--SR:!2027-02-08,55,310-->

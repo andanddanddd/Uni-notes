@@ -22,7 +22,7 @@
 ?
 - Processus masteodeus
 - Linea nuchealis sup. (se [[Os occipitale]])
-<!--SR:!2026-12-15,8,250-->
+<!--SR:!2027-01-04,20,250-->
 
 - Hvor har m. splenius capitis cervicis insersion?:: [[Tværtappe]] af de 2-3 øvertse halvshvirvler
 <!--SR:!2026-12-15,5,250-->

@@ -32,9 +32,9 @@
 - Hvor er halsen på ribbenen?:: Efter hovedet, dvs tæt ved ryghvirveler
 <!--SR:!2026-12-16,14,290-->
 - Hvad hedder strukturen der danner grænse mellem hals og skaft af et ribben?:: Tuberculum costae
-<!--SR:!2026-12-13,16,290-->
+<!--SR:!2027-02-17,64,310-->
 	- Hvad articulere tuberculum costae med?:: [[Tværtappe]]
-<!--SR:!2026-12-13,16,290-->
+<!--SR:!2027-02-18,65,310-->
 - Hvor på skafetet af ribbenen findes sulcus costae?:: Indersiden
 <!--SR:!2026-12-14,16,290-->
 - Hvilken funktion har sulcus costae?:: Indeholde kar og nerver

@@ -9,7 +9,7 @@
 
 ### Form
 - Hvilken form har m. soleus?:: Multipennat
-<!--SR:!2026-12-14,11,270-->
+<!--SR:!2027-01-24,40,290-->
 
 ### Forløb
 #### Udspring

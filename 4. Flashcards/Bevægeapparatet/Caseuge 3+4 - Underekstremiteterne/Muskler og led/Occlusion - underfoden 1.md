@@ -12,6 +12,6 @@
 ![[Underfoden 1|700]]D?:: [[Lig. plantare breve]]
 <!--SR:!2027-01-19,43,290-->
 ![[Underfoden 1|700]]E?:: [[M. tibialis posterior]]
-<!--SR:!2026-12-14,13,230-->
+<!--SR:!2027-01-26,42,250-->
 ![[Underfoden 1|700]]F?:: [[Lig. calcaneonaviculare plantare]]
 <!--SR:!2027-01-31,47,290-->

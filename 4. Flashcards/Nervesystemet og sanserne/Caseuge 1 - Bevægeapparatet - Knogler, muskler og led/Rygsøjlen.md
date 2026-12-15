@@ -1,7 +1,7 @@
 #flashcards/3/Nervesystemet #flashcards/5/Bevægeapparatet 
 
 - Hvad hedder rygsøjlen på latin?:: Columna vertebralis
-<!--SR:!2026-12-15,15,290-->
+<!--SR:!2027-02-11,58,310-->
 - Hvad hedder de 5 dele af rygsøjlen?
 ?
 - Pars cervicalis

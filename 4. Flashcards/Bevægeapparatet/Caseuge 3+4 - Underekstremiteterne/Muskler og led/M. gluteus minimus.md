@@ -5,7 +5,7 @@
 - Hvor er m. gluteus minimus overordnet?:: Bagpå  hoften
 <!--SR:!2027-01-29,63,310-->
 - Hvor dybt ligger m. gluteus minimus?:: Dybt
-<!--SR:!2026-12-12,16,290-->
+<!--SR:!2027-02-19,66,310-->
 
 ### Form
 - Hvilken form har m. gluteus minimus?:: Flad, vifteformet

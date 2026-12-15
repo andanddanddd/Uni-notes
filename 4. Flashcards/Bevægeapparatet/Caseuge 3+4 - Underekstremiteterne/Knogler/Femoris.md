@@ -58,7 +58,7 @@
 	- Hvor er de 2 condylus sammenhængende?:: Fortil
 <!--SR:!2027-01-06,27,270-->
 	- Hvad hedder strukturen der adskiller de 2 condylus bagtil?:: Fossa intercondylaris
-<!--SR:!2026-12-12,5,230-->
+<!--SR:!2026-12-28,13,230-->
 	- Hvad hedder de 2 fremspring på condylus medialis/lateralis?:: Epicondylus medialis/lateralis
 <!--SR:!2027-02-03,67,310-->
 - Hvad kaldes ledfladen på den distale ekstremitet af femoris?:: [[Facies patellaris]]
