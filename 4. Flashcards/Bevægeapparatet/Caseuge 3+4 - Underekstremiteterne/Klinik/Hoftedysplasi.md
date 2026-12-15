@@ -1,7 +1,7 @@
 #flashcards/5/Bevægeapparatet 
 
 - Hvilken anatomisk forandring har nyfødte med hoftedysplasi?:: Mindre udviklet limbus acetabuli særligt opadtil (se [[Acetabulum]])
-<!--SR:!2026-12-15,12,270-->
+<!--SR:!2027-01-28,44,290-->
 - Hvor ender caput femoris naturligt ved hoftedysplasi og hvorfor?:: Over acetabulum eftersom [[M. gluteus medius]] trækker den derop
 <!--SR:!2026-12-19,15,290-->
 - Hvordan testes for hoftedysplasi?:: Benene abduceres hvorefter benene falder hørligt på plads

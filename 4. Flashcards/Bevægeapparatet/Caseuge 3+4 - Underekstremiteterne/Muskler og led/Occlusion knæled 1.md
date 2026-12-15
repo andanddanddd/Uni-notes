@@ -10,7 +10,7 @@
 ![[Knæled 1|600]]C?:: Recessus suprapatellaris
 <!--SR:!2027-01-01,26,250-->
 ![[Knæled 1|600]]D?:: Quadricepssene
-<!--SR:!2026-12-11,11,270-->
+<!--SR:!2027-01-15,31,270-->
 ![[Knæled 1|600]]E?:: [[Lig. patellae]]
 <!--SR:!2027-02-20,67,310-->
 

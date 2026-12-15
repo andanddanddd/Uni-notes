@@ -35,7 +35,7 @@
 - [[M. longus colli]]
 - [[M. rectus capitis anterior]]
 - [[M. rectus capitis lateralis]]
-<!--SR:!2026-12-14,8,250-->
+<!--SR:!2027-01-03,19,250-->
 
 - Hvor har scalendergruppen af de dybe halsmuskler fået sit navn fra?:: Scalender betyder skrå
 <!--SR:!2026-12-17,11,270-->

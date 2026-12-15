@@ -3,7 +3,7 @@
 
 ### Lokation
 - Hvor er m. abductor hallucis overordnet?:: Storetåens muskelloge
-<!--SR:!2026-12-12,16,290-->
+<!--SR:!2027-02-20,67,310-->
 - 
 - Hvor dybt ligger m. abductor hallucis?
 

@@ -11,7 +11,7 @@
 - Hvornår vokser epifyseskiverne i benet sammen?:: 17-års-alderen
 <!--SR:!2026-12-14,16,290-->
 	- Hvem får oftest skader i deres epifyseskiver?:: Fodboldspillere, særligt 14-16 årige da de kan lægge meget tryk på dem (når de bliver ældre end det forsvinder de)
-<!--SR:!2026-12-12,10,270-->
+<!--SR:!2027-01-23,39,290-->
 
 ![[ACL skade]]
 

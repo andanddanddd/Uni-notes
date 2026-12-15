@@ -12,7 +12,7 @@
 
 ### Udspring
 - Hvor udspringer m. piriformis?:: Forfladen af [[Os sacrum]]
-<!--SR:!2026-12-14,21,250-->
+<!--SR:!2027-02-26,73,270-->
 
 ### Insertion
 - Hvor har m. piriformis insertion?:: Fascia lata og [[Tractus iliotibialis]]

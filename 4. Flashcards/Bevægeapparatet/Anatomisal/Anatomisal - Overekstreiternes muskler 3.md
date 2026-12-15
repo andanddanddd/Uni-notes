@@ -12,4 +12,4 @@
 ![[Pasted image 20261207145931.png]]5?:: Superficiel vene (enten basilica eller cephalica)
 <!--SR:!2026-12-12,4,270-->
 ![[Pasted image 20261207145931.png]]6?:: Epicondylus medialis
-<!--SR:!2026-12-13,3,250-->
+<!--SR:!2026-12-24,9,250-->

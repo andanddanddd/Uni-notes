@@ -4,7 +4,7 @@
 
 
 ![[Buvæggens muskler 1|700]]A?:: [[M. obliquus ext (abdominalis)]]
-<!--SR:!2026-12-08,4,270-->
+<!--SR:!2026-12-31,16,290-->
 ![[Buvæggens muskler 1|700]]B?:: Linea alba
 <!--SR:!2026-12-26,16,290-->
 ![[Buvæggens muskler 1|700]]C?:: Umbilicus

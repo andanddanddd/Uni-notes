@@ -10,7 +10,7 @@
 - Hvad kaldes de 2 store dele af den proximale ekstremitet af tibia?:: Condylus medialis/lateralis
 <!--SR:!2026-12-19,16,290-->
 	- Hvad hedder ledfladerne på condylus medialis/lateralis?:: [[Facies artikularis superior]]
-<!--SR:!2026-12-11,8,250-->
+<!--SR:!2027-01-12,28,270-->
 	- Hvilken condyl artykulere med [[Fibula]]?:: Condylus lateralis
 <!--SR:!2027-02-14,66,310-->
 - Hvilken form har corput tibia?:: Trekantet (prisme)

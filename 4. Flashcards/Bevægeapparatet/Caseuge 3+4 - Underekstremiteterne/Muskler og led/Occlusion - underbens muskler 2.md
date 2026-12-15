@@ -12,7 +12,7 @@
 ![[Underbenets muskler 2|550]]D?:: [[M. soleus]]
 <!--SR:!2026-12-22,16,290-->
 ![[Underbenets muskler 2|550]]E?:: Øvre peroneeretinakel
-<!--SR:!2026-12-14,16,290-->
+<!--SR:!2027-02-16,63,310-->
 ![[Underbenets muskler 2|550]]F?:: Nedre peroneretinakel
 <!--SR:!2026-12-23,16,290-->
 ![[Underbenets muskler 2|550]]G?:: [[M. tibialis anterior]]

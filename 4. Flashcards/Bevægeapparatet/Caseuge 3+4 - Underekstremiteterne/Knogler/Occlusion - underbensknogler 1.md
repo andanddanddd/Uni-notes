@@ -27,6 +27,6 @@
 ![[Underbensknogler 1|600]]L?:: Eminentia intercondylaris
 <!--SR:!2027-01-30,51,250-->
 ![[Underbensknogler 1|600]]M?:: Apex capitis fibulae
-<!--SR:!2026-12-11,11,270-->
+<!--SR:!2027-01-14,30,270-->
 ![[Underbensknogler 1|600]]N?:: Margo interosseus
 <!--SR:!2026-12-24,38,290-->

@@ -20,7 +20,7 @@
 
 ### Funktion
 - Hvilke bevægelser udfører m. digastricus ved fikseret kæbe?:: Trækker tungebenet opad
-<!--SR:!2026-12-09,7,250-->
+<!--SR:!2027-01-08,24,270-->
 - Hvilke bevægelser udfører m. digastricus ved fikseret tungeben?:: Trækker underkææben nedad-bagud
 <!--SR:!2026-12-22,15,290-->
 

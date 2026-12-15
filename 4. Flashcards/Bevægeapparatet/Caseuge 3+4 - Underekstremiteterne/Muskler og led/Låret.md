@@ -7,7 +7,7 @@
 - Hvad hedder facien i låret?:: *Fascia lata*
 <!--SR:!2027-01-13,40,290-->
 - Hvor i låret binder bindevævssepta der opdeler låret?:: Linea aspera samt dens forlængelser (se [[Femoris]])
-<!--SR:!2026-12-14,12,270-->
+<!--SR:!2027-01-29,45,290-->
 - Hvor i låret er de store kar?:: Mellem extensorgruppen og adductorgruppen
 <!--SR:!2026-12-10,16,290-->
 
@@ -39,7 +39,7 @@
 - [[M. biceps femoris]]
 - [[M. semitendinosus]]
 - [[M. semimembranosus]]
-<!--SR:!2026-12-15,12,270-->
+<!--SR:!2027-01-30,46,290-->
 
 [[Occlusion - lårmuskler 1]]
 [[Occlusion - lårmuskler 2]]
