@@ -22,7 +22,7 @@
 ![[Lårmuskler 4|600]]I? (hvilket hoved?):: [[M. biciptis]] caput longum
 <!--SR:!2027-01-18,43,290-->
 ![[Lårmuskler 4|600]]J? (hvilket hoved?):: [[M. biciptis]] caput breve
-<!--SR:!2026-12-10,12,270-->
+<!--SR:!2027-01-31,47,290-->
 ![[Lårmuskler 4|600]]K? (hvilket hoved?):: [[M. gastrocnemius]] caput lateale
 <!--SR:!2027-01-11,39,250-->
 ![[Lårmuskler 4|600]]L?:: [[M. soleus]]

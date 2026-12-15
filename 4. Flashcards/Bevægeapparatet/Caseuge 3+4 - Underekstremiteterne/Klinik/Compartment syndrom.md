@@ -16,7 +16,7 @@
 - Tibiafraktur
 - For stram gips
 - Reperfusion efter knusningskade
-<!--SR:!2026-12-15,8,250-->
+<!--SR:!2027-01-12,28,270-->
 
 - Hvilke symptomer har compartment syndrom?
 ?

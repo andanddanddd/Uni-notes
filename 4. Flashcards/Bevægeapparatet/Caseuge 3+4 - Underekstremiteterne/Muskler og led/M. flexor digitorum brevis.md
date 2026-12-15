@@ -13,7 +13,7 @@
 ### Forløb
 #### Udspring
 - Hvor udspringer m. flexor digitorum brevis?:: Tuber calcanei (forsiden) og [[Aponeurosis plantaris]] (profund flade)
-<!--SR:!2026-12-15,13,230-->
+<!--SR:!2027-01-13,29,230-->
 #### Insertion
 - Hvor har m. flexor digitorum brevis insertion?:: Phalanx media af de 4 laterale tær (2 snipper så senen fra [[M. flexor digitorum longus]] kan komme igennem)
 <!--SR:!2026-12-17,10,270-->

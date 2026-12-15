@@ -7,6 +7,6 @@
 <!--SR:!2026-12-11,1,230-->
 ![[Pasted image 20261207141649.png]]3?:: [[M. tibialis anterior]] (sene)
 ![[Pasted image 20261207141649.png]]4?:: [[M. extensor hallucis longus]] (sene)
-<!--SR:!2026-12-14,4,270-->
+<!--SR:!2026-12-30,15,290-->
 ![[Pasted image 20261207141649.png]]5?:: M. cutaneus dorsalis medialis
 <!--SR:!2026-12-16,1,230-->

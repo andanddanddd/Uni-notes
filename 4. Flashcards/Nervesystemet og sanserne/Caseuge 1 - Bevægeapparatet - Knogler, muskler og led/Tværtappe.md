@@ -5,6 +5,6 @@
 - Hvad er formålet med tværtappene?:: Hæfte muskler (og agere vægtstang for dem)
 <!--SR:!2026-12-23,16,290-->
 - Hvor mange tværtappe har hver ryghvivel?:: 2
-<!--SR:!2026-12-13,16,290-->
+<!--SR:!2027-02-19,66,310-->
 - Hvilken retnng vender tværtappene?:: Lateralt (enten fremad eller bagud)
 <!--SR:!2027-02-06,58,310-->

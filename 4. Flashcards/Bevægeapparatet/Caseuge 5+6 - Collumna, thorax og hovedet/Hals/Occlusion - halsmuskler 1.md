@@ -18,6 +18,6 @@
 ![[Halsmuskler 1|800]]G?:: [[Os hyoideum]]
 <!--SR:!2026-12-22,16,290-->
 ![[Halsmuskler 1|800]]H?:: [[M. omohyoideus]] (venter sup.)
-<!--SR:!2026-12-13,11,270-->
+<!--SR:!2027-01-25,41,290-->
 ![[Halsmuskler 1|800]]I?:: [[M. sternocleidomasteoideus]]
 <!--SR:!2026-12-17,11,270-->

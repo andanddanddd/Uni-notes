@@ -14,7 +14,7 @@
 ![[Dybe rygmuskler 1|700]]F?:: [[M. psoas major]]
 <!--SR:!2026-12-15,12,270-->
 ![[Dybe rygmuskler 1|700]]G?:: [[N. obturatorius]]
-<!--SR:!2026-12-12,5,230-->
+<!--SR:!2026-12-18,3,210-->
 ![[Dybe rygmuskler 1|700]]H?:: [[N. genitofemoralis]]
 <!--SR:!2026-12-19,5,210-->
 ![[Dybe rygmuskler 1|700]]J?:: [[N. iliohypogastricus]]

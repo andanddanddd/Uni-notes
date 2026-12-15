@@ -3,7 +3,7 @@
 
 ### Generalt
 - Hvad hesser os cuboideum på dansk?:: Terningebenet
-<!--SR:!2026-12-09,12,270-->
+<!--SR:!2026-12-21,6,250-->
 
 #### Placering og orientering
 - Hvor er os cuboideum overordnet?:: Fodroden
