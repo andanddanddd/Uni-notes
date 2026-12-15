@@ -14,4 +14,6 @@
 - [ ] Slide 33
 	- [ ] Man kan se at kvinder vejer 14 kg mindre hvis man kun kigger på køn men kun 6 kg mindre hvis man også kigger på højde, dvs at hvis en kvinde og en mand er lige høje vil kvinden veje 6 kg mindre
 
+- [ ] $$Log(\frac{p}{1-p})=Log(odds)=\alpha +\beta x$$
+
 ![[Statistik - Opgaver 7]]
