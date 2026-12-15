@@ -13,7 +13,7 @@
 ### Relationer
 #### Led
 - Hvilke knogler danner os pisiforme led med?:: Kun [[Os triquetrum]]
-<!--SR:!2026-12-15,28,270-->
+<!--SR:!2027-03-01,76,270-->
 #### Muskler
 #### Kar- og nerveforsyning
 ### Knogletype

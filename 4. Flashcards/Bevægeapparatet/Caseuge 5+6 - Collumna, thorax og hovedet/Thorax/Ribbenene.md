@@ -16,7 +16,7 @@
 
 #### Placering og orientering
 - Hvilken del af ribbenen har et ledhoved?:: Den dorsale del
-<!--SR:!2026-12-11,14,290-->
+<!--SR:!2027-02-10,57,310-->
 - Hvilken højde ligger det forste del af ribbenen i forhold til det bagerste?:: Ribenenes bagflade er superior for deres forflade
 <!--SR:!2026-12-17,10,270-->
 

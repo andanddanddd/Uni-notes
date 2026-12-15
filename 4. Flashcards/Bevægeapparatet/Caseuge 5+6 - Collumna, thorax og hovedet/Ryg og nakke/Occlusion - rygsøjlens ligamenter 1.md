@@ -6,7 +6,7 @@
 ![[Rygsøjlens ligamenter 1|850]]A?:: [[Lig. lonitudinale anterius]]
 <!--SR:!2026-12-08,4,270-->
 ![[Rygsøjlens ligamenter 1|850]]B?:: Art. zygopophysialis
-<!--SR:!2026-12-15,5,230-->
+<!--SR:!2026-12-28,13,230-->
 ![[Rygsøjlens ligamenter 1|850]]C?:: [[Lig. interspinale]]
 <!--SR:!2026-12-17,10,270-->
 ![[Rygsøjlens ligamenter 1|850]]D?:: [[Lig. supraspinale]]

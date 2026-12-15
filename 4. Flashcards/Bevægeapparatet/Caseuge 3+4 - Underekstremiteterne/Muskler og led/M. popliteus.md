@@ -5,7 +5,7 @@
 - Hvor er m. popliteus overordnet?:: Underbenets bagerste loge
 <!--SR:!2026-12-23,16,290-->
 - Hvor dybt ligger m. popliteus?:: Dybt
-<!--SR:!2026-12-12,10,270-->
+<!--SR:!2027-01-22,38,290-->
 
 ### Form
 - Hvilken form har m. popliteus?:: Kort flad

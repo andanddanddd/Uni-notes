@@ -15,7 +15,7 @@
 ![[Hofte anatomi 2||650]]F?:: Foramen inrapirifprme
 <!--SR:!2027-02-12,60,310-->
 ![[Hofte anatomi 2||650]]G?:: [[Lig. sacrospinale]]
-<!--SR:!2026-12-11,16,290-->
+<!--SR:!2027-02-20,67,310-->
 ![[Hofte anatomi 2||650]]H?:: Spina ischiadica
 <!--SR:!2027-01-18,46,290-->
 ![[Hofte anatomi 2||650]]I?:: Foramen ischiadicum minus

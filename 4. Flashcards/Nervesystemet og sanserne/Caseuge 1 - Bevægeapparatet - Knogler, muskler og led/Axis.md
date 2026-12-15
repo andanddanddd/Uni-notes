@@ -2,7 +2,7 @@
 
 
 - Hvad hedder axis på dansk?:: Taphvirvlen
-<!--SR:!2026-12-14,7,170-->
+<!--SR:!2027-01-02,18,190-->
 - Hvilken ryghvirvel er axis?:: C2
 <!--SR:!2026-12-18,12,270-->
 - Hvad kaldes processen der går op og danner led med atlas?:: Dens

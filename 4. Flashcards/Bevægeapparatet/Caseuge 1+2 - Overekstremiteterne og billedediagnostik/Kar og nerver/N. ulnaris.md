@@ -5,7 +5,7 @@
 - Hvilke rygmarvssegmenter innervere n. ulnaris?:: C8-T1
 <!--SR:!2026-12-15,9,250-->
 - Hvilken motorisk funktion har n. ulnaris?:: Den innerve [[M. flexor carpi ulnaris]] og dele af [[M. flexor digitorum profundus]] og en del af håndens muskler
-<!--SR:!2026-12-13,9,250-->
+<!--SR:!2027-01-07,23,250-->
 - Hvilken sensorisk funktion har n. ulnaris?:: Ulnare dele af hånden
 <!--SR:!2026-12-16,10,270-->
 - Hvordan præsentere en patient med skade på n. ulnaris sig typisk?:: Klohånd og svært ved at sprede fingerne

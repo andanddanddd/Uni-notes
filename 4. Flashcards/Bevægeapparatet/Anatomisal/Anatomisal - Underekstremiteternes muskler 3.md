@@ -14,4 +14,4 @@
 ![[Pasted image 20261207141426.png]]6?:: [[M. semimembranosus]]
 <!--SR:!2026-12-11,3,250-->
 ![[Pasted image 20261207141426.png]]7?:: [[M. gastrocnemius]] (caput med.)
-<!--SR:!2026-12-12,3,250-->
+<!--SR:!2026-12-27,12,270-->

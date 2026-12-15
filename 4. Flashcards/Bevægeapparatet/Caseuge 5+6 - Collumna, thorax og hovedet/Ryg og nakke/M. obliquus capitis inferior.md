@@ -14,10 +14,10 @@
 - Hvor udspringer mm. obliquus capitis inf.?
 ?
 - [[Torntappe]]n på C2 (se [[Axis]])
-- [[Tværtappe]]ne på C2 (se [[Atlas]])
+- [[Tværtappe]]ne på C1 (se [[Atlas]])
 #### Insertion
 - Hvor har mm. obliquus capitis inf. insertion?
-<!--SR:!2026-12-12,5,210-->
+<!--SR:!2026-12-31,16,230-->
 
 ### Funktion
 - Hvilke bevægelser udfører mm. obliquus capitis inf.?

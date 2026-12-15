@@ -14,4 +14,4 @@
 ![[Underfoden 1|700]]E?:: [[M. tibialis posterior]]
 <!--SR:!2026-12-14,13,230-->
 ![[Underfoden 1|700]]F?:: [[Lig. calcaneonaviculare plantare]]
-<!--SR:!2026-12-14,12,270-->
+<!--SR:!2027-01-31,47,290-->

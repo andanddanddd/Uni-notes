@@ -5,7 +5,7 @@
 - Hvor er m. flexor pollicis brevis overordnet?:: Thenar (tommelfingerbaldens muskelgruppe)
 <!--SR:!2027-01-28,44,290-->
 - Hvor dybt ligger m. flexor pollicis brevis?:: Superficielt (men delvist dækket af [[M. abductor pollicis brevis]])
-<!--SR:!2026-12-08,14,290-->
+<!--SR:!2027-02-07,54,310-->
 
 ### Form
 - Hvilken form har m. flexor pollicis brevis?:: Kort

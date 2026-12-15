@@ -1,7 +1,7 @@
 #flashcards/3/Nervesystemet #flashcards/5/Bevægeapparatet 
 
 - Hvor på rygvirvlerne hæfter den?:: Den går fra proccessus transversi til en højere processus spniosus, [[Tværtappe]], [[Torntappe]]
-<!--SR:!2026-12-13,11,270-->
+<!--SR:!2027-01-25,41,290-->
 - Funktion?:: Stabilisering og rotation
 <!--SR:!2026-12-19,12,270-->
 

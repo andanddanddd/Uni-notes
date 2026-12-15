@@ -32,7 +32,7 @@
 ![[Femoris 1|600]]N?:: Fossa trochanterica
 <!--SR:!2027-02-15,70,270-->
 ![[Femoris 1|600]]O?::Crista intertrochanterica
-<!--SR:!2026-12-12,18,250-->
+<!--SR:!2027-02-13,60,270-->
 ![[Femoris 1|600]]P?:: Tuberosiras glutea
 <!--SR:!2026-12-24,26,270-->
 ![[Femoris 1|600]]Q?:: Labium laterale

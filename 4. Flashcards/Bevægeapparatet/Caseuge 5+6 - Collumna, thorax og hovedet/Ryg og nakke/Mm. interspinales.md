@@ -18,7 +18,7 @@
 <!--SR:!2026-12-22,15,290-->
 #### Insertion
 - Hvor har mm. interspinales insertion?:: [[Torntappe]]
-<!--SR:!2026-12-12,16,290-->
+<!--SR:!2027-02-15,62,310-->
 
 ### Funktion
 - Hvilke bevægelser udfører mm. interspinales?

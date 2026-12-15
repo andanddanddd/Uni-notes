@@ -3,7 +3,7 @@
 
 ![[Pasted image 20261112112207.png]]
 ![[Pasted image 20261112112219.png]]1?:: Crista iliaca
-<!--SR:!2026-12-15,14,290-->
+<!--SR:!2027-02-11,58,310-->
 ![[Pasted image 20261112112219.png]]2?:: Spina iliaca anterior superior
 <!--SR:!2026-12-14,16,290-->
 ![[Pasted image 20261112112219.png]]3?:: Ligamentum inguinale

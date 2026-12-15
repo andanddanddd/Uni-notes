@@ -10,7 +10,7 @@
 ![[Hånd muskler 1|800]]C?:: [[M. flexor pollicis longus]] (sene)
 <!--SR:!2026-12-21,14,290-->
 ![[Hånd muskler 1|800]]D?:: [[M. opponens digiti minimi]]
-<!--SR:!2026-12-13,24,250-->
+<!--SR:!2027-03-09,84,270-->
 ![[Hånd muskler 1|800]]E?:: [[M. flexor pollicis brevis]]
 <!--SR:!2027-01-22,46,290-->
 ![[Hånd muskler 1|800]]F?:: [[M. abductor pollicis brevis]]

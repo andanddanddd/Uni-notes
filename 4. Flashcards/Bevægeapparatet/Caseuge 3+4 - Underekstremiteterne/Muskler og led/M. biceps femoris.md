@@ -5,7 +5,7 @@
 - Hvor er m. biceps femoris overordnet?:: Lårets bagertse muskelgruppe
 <!--SR:!2026-12-23,16,290-->
 - Hvor dybt ligger m. biceps femoris?:: Superficielt
-<!--SR:!2026-12-12,16,290-->
+<!--SR:!2027-02-19,66,310-->
 
 ### Form
 - Hvilken form har m. biceps femoris?

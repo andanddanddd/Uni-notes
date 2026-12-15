@@ -4,7 +4,7 @@
 
 
 ![[Sternum 1|600]]A?:: Manibirum sterni
-<!--SR:!2026-12-13,16,290-->
+<!--SR:!2027-02-18,65,310-->
 ![[Sternum 1|600]]B?:: Corpus sterni
 <!--SR:!2026-12-22,15,290-->
 ![[Sternum 1|600]]C?:: Processus xipoideus

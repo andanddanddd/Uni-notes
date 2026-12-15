@@ -11,7 +11,7 @@
 - [[Det nedre ankelled]]
 - [[Ledene melle fodrodsknoglerne]]
 - [[Ledene mellem fodrodsknogler og mellemfodsknoglerne]]
-<!--SR:!2026-12-12,16,290-->
+<!--SR:!2027-02-17,64,310-->
 
 [[Occlusion - fodens muskler 1]]
 [[Occlusion - fodens muskler 2]]

@@ -16,7 +16,7 @@
 <!--SR:!2026-12-18,16,230-->
 #### Insertion
 - Hvor har m. peroneus brevis insertion?:: Bagerst på malleus lateralis (se [[Fibula]])
-<!--SR:!2026-12-15,5,190-->
+<!--SR:!2026-12-30,15,210-->
 
 ### Funktion
 - Hvilke bevægelser udfører m. peroneus brevis?:: Eversion og plantarflektion af foden

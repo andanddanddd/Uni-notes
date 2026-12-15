@@ -6,6 +6,6 @@
 <!--SR:!2027-02-13,65,310-->
 
 - Hvilken struktur afgrænser a. axillaris opad?:: Costa 1
-<!--SR:!2026-12-12,16,290-->
+<!--SR:!2027-02-18,65,310-->
 - HVilken struktur afgrænser a. axillaris nedad?:: Bagerste axilfold
 <!--SR:!2026-12-16,14,290-->

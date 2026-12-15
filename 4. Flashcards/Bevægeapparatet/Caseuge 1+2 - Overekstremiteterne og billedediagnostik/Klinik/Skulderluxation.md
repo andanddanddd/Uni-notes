@@ -1,7 +1,7 @@
 #flashcards/5/Bevægeapparatet [[Articulatio humeri]]
 
 - Hvilket retninger sker skulderluxationer oftest?:: Forudtil
-<!--SR:!2026-12-14,16,290-->
+<!--SR:!2027-02-14,61,310-->
 - Hvilket ligament overrives typisk ved skulderluxation? (forudtil):: [[Ligamenta glenohumeralia]]
 <!--SR:!2027-02-18,66,310-->
 - Hvilken bevægelse giver oftest skulderluxation?:: Forceret udadrotation

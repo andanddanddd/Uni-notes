@@ -9,3 +9,4 @@
 ![[Pasted image 20261207141649.png]]4?:: [[M. extensor hallucis longus]] (sene)
 <!--SR:!2026-12-14,4,270-->
 ![[Pasted image 20261207141649.png]]5?:: M. cutaneus dorsalis medialis
+<!--SR:!2026-12-16,1,230-->

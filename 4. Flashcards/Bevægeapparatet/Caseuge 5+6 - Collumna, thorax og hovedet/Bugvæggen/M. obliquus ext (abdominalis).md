@@ -10,7 +10,7 @@
 ### Form
 - Hvilken form har m. obliquus ext. abdominalis?
 - Hvor stor er m. obliquus ext. abdominalis?:: Den største af bugvægens muskler
-<!--SR:!2026-12-15,12,270-->
+<!--SR:!2027-01-27,43,290-->
 
 ### Forløb
 - Hvilken retning går fibrenen i m. obliquus ext abdominalis?:: Nedad fremad (skråt)
