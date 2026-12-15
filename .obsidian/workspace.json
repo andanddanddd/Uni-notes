@@ -105,7 +105,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -307,12 +307,13 @@
       "obsidian-spaced-repetition:Review flashcards": false
     }
   },
-  "active": "2c7066ced5184667",
+  "active": "69ed54d6402a522d",
   "lastOpenFiles": [
+    "Externe dokumenter/Statistik/Stata filer/Regression 1.dta",
+    "0. De allervigtigste/Statistik/Stata kommandoer.md",
     "Externe dokumenter/Statistik/Slides/regression E26.pdf",
     "Externe dokumenter/Statistik/Opgaver/regression_opgave1 (kursusgang 7).pdf",
     "3. Forelæsninger/Statistik/Forelæsning - Regressionsanalyse.md",
-    "0. De allervigtigste/Statistik/Stata kommandoer.md",
     "1. Fag/Statistik.md",
     "0. De allervigtigste/Eksamensplan 5 sem.md",
     "Statistik - Opgaver 7.md",
