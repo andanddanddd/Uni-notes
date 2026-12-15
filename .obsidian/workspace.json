@@ -284,7 +284,7 @@
             }
           }
         ],
-        "currentTab": 7
+        "currentTab": 5
       }
     ],
     "direction": "horizontal",
@@ -302,17 +302,16 @@
       "bases:Create new base": false,
       "obsidian-excalidraw-plugin:New drawing": false,
       "obsidian-git:Open Git source control": false,
-      "table-editor-obsidian:Advanced Tables Toolbar": false,
-      "obsidian-spaced-repetition:Review flashcards": false
+      "table-editor-obsidian:Advanced Tables Toolbar": false
     }
   },
-  "active": "2c7066ced5184667",
+  "active": "0620d66ef0f3a4b2",
   "lastOpenFiles": [
+    "0. De allervigtigste/Statistik/Stata kommandoer.md",
     "0. De allervigtigste/Statistik/Statistik formelsamling.md",
     "3. Forelæsninger/Statistik/Forelæsning - Signifikanstest, små grupper, ANOVA.md",
     "4. Flashcards/Projekt 4 sem/ANOVA.md",
     "Externe dokumenter/Statistik/Slides/Slides - dag 5 sttitsik.pdf",
-    "0. De allervigtigste/Statistik/Stata kommandoer.md",
     "4. Flashcards/Statistik/Kursusgang 3/Central Limit theorem (CLT) og bootstrapping.md",
     "Billeder/Statistik/Kursusgang 6/Pasted image 20261214100756.png",
     "Billeder/Statistik/Kursusgang 6/Pasted image 20261214093135.png",
