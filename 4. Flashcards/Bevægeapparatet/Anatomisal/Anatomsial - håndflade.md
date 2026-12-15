@@ -3,7 +3,7 @@
 ![[Pasted image 20261111100239.png]]
 
 ![[Pasted image 20261111100250.png]]1?:: Radius
-<!--SR:!2026-12-11,16,290-->
+<!--SR:!2027-02-18,65,310-->
 ![[Pasted image 20261111100250.png]]2?:: Ulna
 <!--SR:!2026-12-22,15,290-->
 ![[Pasted image 20261111100250.png]]3?:: Membrana interossea
@@ -15,7 +15,7 @@
 ![[Pasted image 20261111100250.png]]6?:: Tuberculum os trapezii
 <!--SR:!2027-01-10,26,230-->
 ![[Pasted image 20261111100250.png]]7?:: Os pisiforme
-<!--SR:!2026-12-13,16,290-->
+<!--SR:!2027-02-01,48,290-->
 ![[Pasted image 20261111100250.png]]8?:: Phalanges proximales
 <!--SR:!2026-12-19,16,290-->
 ![[Pasted image 20261111100250.png]]9?:: Phalanges mediae

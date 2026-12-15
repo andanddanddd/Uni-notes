@@ -5,7 +5,7 @@
 - Hvad hedder scapula på dansk?:: Skulderbladet
 <!--SR:!2027-01-17,65,310-->
 - Hvad er scapulas funktion?:: Agere bevægelig platform for overarmen
-<!--SR:!2026-12-11,11,270-->
+<!--SR:!2027-01-25,41,290-->
 
 #### Placering og orientering
 - Hvordan vender scapula i forhold til frontalplan?:: Drejet 40 grader på en måde hvor de mediale dele er mere posteriort end de laterale

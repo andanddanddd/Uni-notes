@@ -10,6 +10,6 @@
 ![[Fodens muskler 5|650]]4?:: [[M. peroneus brevis]]
 <!--SR:!2026-12-13,4,270-->
 ![[Fodens muskler 5|650]]5?:: [[M. peroneus longus]]
-<!--SR:!2026-12-12,4,270-->
+<!--SR:!2026-12-30,15,290-->
 ![[Fodens muskler 5|650]]6?:: N. cutaneus dorsalis intermedius
 <!--SR:!2026-12-17,2,210-->

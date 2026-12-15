@@ -14,7 +14,7 @@
 ![[Armens arterier 2|500]]E?:: [[A. ulnaris]]
 <!--SR:!2026-12-21,14,290-->
 ![[Armens arterier 2|500]]F?:: Ramus palmaris profundus
-<!--SR:!2026-12-15,11,270-->
+<!--SR:!2027-01-23,39,290-->
 ![[Armens arterier 2|500]]G?:: [[Arcus palmaris superficialis]]
 <!--SR:!2027-01-30,47,290-->
 ![[Armens arterier 2|500]]H?:: [[Aa. digitales palmares communes]]

@@ -40,4 +40,4 @@
 <!--SR:!2026-12-20,17,250-->
 
 - Hvad hedder musklerne der ligger inde mellem tærene?:: [[Mm. interossei (fod)]]
-<!--SR:!2026-12-13,16,290-->
+<!--SR:!2027-02-20,67,310-->

@@ -5,6 +5,6 @@
 - Hvilken stor vene tømmes ud i v. poplites?:: [[V. saphena parva]]
 <!--SR:!2027-01-04,32,270-->
 - Hvilken struktur afgrænser v. poplitea opadtil?:: Hiatus adductorius
-<!--SR:!2026-12-10,12,270-->
+<!--SR:!2027-01-29,45,290-->
 - Hvad bliver v. poplitea til?:: [[V. femoralis]]
 <!--SR:!2027-02-07,54,310-->

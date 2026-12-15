@@ -5,9 +5,9 @@
 ![[Pasted image 20261207142309.png]]1?:: Collum femoris
 <!--SR:!2026-12-31,16,290-->
 ![[Pasted image 20261207142309.png]]2?:: Trochanter major
-<!--SR:!2026-12-13,4,270-->
+<!--SR:!2026-12-29,14,290-->
 ![[Pasted image 20261207142309.png]]3?:: Trochanter minor
-<!--SR:!2026-12-12,4,270-->
+<!--SR:!2026-12-31,16,290-->
 ![[Pasted image 20261207142309.png]]4?:: [[Acetabulum]]
 <!--SR:!2026-12-14,4,270-->
 ![[Pasted image 20261207142309.png]]5?:: Fovea capitis femoris

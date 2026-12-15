@@ -6,7 +6,7 @@
 ![[Os Occiitale 1|750]]A?:: pars bassilaris
 <!--SR:!2026-12-20,12,270-->
 ![[Os Occiitale 1|750]]B?:: Pars lateralis
-<!--SR:!2026-12-08,4,270-->
+<!--SR:!2026-12-26,11,270-->
 ![[Os Occiitale 1|750]]C?:: Condylus occipitalis
 <!--SR:!2026-12-25,16,290-->
 ![[Os Occiitale 1|750]]D?:: Foramen magnum

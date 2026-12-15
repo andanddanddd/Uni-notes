@@ -9,7 +9,7 @@
 ![[Lårmuskler 1|600]]C?:: Spina iliaca ant. sup.
 <!--SR:!2027-02-16,64,310-->
 ![[Lårmuskler 1|600]]D?:: [[M. tensor fasciae latae]]
-<!--SR:!2026-12-11,17,250-->
+<!--SR:!2027-02-12,59,270-->
 ![[Lårmuskler 1|600]]E?:: [[Tractus iliotibialis]]
 <!--SR:!2026-12-23,16,290-->
 ![[Lårmuskler 1|600]]F?:: [[M. rectus femoris]]

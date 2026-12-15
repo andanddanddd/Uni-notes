@@ -42,7 +42,7 @@
 - Hvad hedder kammen på bagsidet af skaftete af femoris?:: Linea aspera
 <!--SR:!2027-01-03,27,270-->
 	- Hvad er funktionen af linea aspera?:: Forstækning af knoglen og muskeltilhæftning
-<!--SR:!2026-12-11,16,290-->
+<!--SR:!2027-02-20,67,310-->
 	- Hvad kaldes overgangen fra trochanter minor til linea aspera?:: Linea pectinea
 <!--SR:!2027-02-08,61,310-->
 	- Hvad hedder de 2 dele af skaftet adskilt af linea aspera?:: Labium mediale/laterale

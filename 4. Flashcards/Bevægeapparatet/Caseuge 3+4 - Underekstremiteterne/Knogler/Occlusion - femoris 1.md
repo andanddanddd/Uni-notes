@@ -14,7 +14,7 @@
 ![[Femoris 1|600]]E?:: Linea intertrochanterica
 <!--SR:!2027-02-10,63,310-->
 ![[Femoris 1|600]]F?:: Facies patellaris
-<!--SR:!2026-12-15,12,270-->
+<!--SR:!2027-01-31,47,290-->
 ![[Femoris 1|600]]G?:: Fovea capitis femoris
 <!--SR:!2026-12-21,14,290-->
 ![[Femoris 1|600]]H?:: Trochanter minor
@@ -44,7 +44,7 @@
 ![[Femoris 1|600]]T?:: Condylus lateralis
 <!--SR:!2026-12-26,43,290-->
 ![[Femoris 1|600]]U?:: Fossa inercondylaris
-<!--SR:!2026-12-10,7,250-->
+<!--SR:!2027-01-09,25,270-->
 ![[Femoris 1|600]]V?:: Condylus medialis
 <!--SR:!2027-01-29,63,310-->
 

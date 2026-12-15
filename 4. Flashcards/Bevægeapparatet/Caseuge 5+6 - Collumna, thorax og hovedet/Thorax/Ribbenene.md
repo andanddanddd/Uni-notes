@@ -36,7 +36,7 @@
 	- Hvad articulere tuberculum costae med?:: [[Tværtappe]]
 <!--SR:!2027-02-18,65,310-->
 - Hvor på skafetet af ribbenen findes sulcus costae?:: Indersiden
-<!--SR:!2026-12-14,16,290-->
+<!--SR:!2027-02-19,66,310-->
 - Hvilken funktion har sulcus costae?:: Indeholde kar og nerver
 <!--SR:!2026-12-19,16,290-->
 - Hvad er særligt ved costa XI og XII?

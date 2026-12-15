@@ -9,7 +9,7 @@
 - Hvor i låret binder bindevævssepta der opdeler låret?:: Linea aspera samt dens forlængelser (se [[Femoris]])
 <!--SR:!2027-01-29,45,290-->
 - Hvor i låret er de store kar?:: Mellem extensorgruppen og adductorgruppen
-<!--SR:!2026-12-10,16,290-->
+<!--SR:!2027-02-01,48,290-->
 
 ![[Tractus iliotibialis]]
 

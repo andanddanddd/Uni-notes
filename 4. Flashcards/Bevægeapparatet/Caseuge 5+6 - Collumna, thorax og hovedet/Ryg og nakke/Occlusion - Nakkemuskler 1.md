@@ -20,7 +20,7 @@
 ![[Nakkemuskler 1|700]]H?:: [[M. obliquus capitis inferior]]
 <!--SR:!2026-12-22,15,290-->
 ![[Nakkemuskler 1|700]]I?:: [[N. occipitalis major]]
-<!--SR:!2026-12-12,15,290-->
+<!--SR:!2027-02-10,57,310-->
 ![[Nakkemuskler 1|700]]J?:: [[M. Semispinalis]] (cervicis)
 <!--SR:!2026-12-20,11,210-->
 ![[Nakkemuskler 1|700]]K?:: [[A. vertabralis]]

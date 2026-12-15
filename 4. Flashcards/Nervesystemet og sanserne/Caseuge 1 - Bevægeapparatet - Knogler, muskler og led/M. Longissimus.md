@@ -4,7 +4,7 @@
 - Hvilken muskelgruppe tilhøre m. longissimus?:: [[M. Erektor spinae]]
 <!--SR:!2026-12-18,14,290-->
 - Hvor dybt ligger m. longissimus?:: SUperficielt af de dybe rygmuskler
-<!--SR:!2026-12-13,16,290-->
+<!--SR:!2027-02-16,63,310-->
 - Hvor er m. longissimus i forhold til de andre dele a m. erector spinae?:: Mellem de 2 andre ([[M. Iliocostalis]], [[M. Spinalis]])
 <!--SR:!2026-12-14,16,290-->
 

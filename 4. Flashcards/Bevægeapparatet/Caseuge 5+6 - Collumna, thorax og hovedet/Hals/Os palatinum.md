@@ -12,7 +12,7 @@
 - Hvad hedder delen af os palatinum der danner den hårde gane?:: Lamina horizontalis
 <!--SR:!2026-12-21,16,290-->
 - Hvad hedder delen af os palatinum der danner bagsiden af næsehulen?:: Lamina perpendicularis
-<!--SR:!2026-12-14,12,270-->
+<!--SR:!2027-01-28,44,290-->
 
 ### Relationer
 #### Led

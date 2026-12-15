@@ -1,7 +1,7 @@
 #flashcards/3/Nervesystemet #flashcards/5/Bevægeapparatet 
 
 - Hvad hedder ledtapperne på latin?:: Processus articularis
-<!--SR:!2026-12-14,16,290-->
+<!--SR:!2027-02-14,61,310-->
 - Hvor mange ledtapper har hver ryghvirvel?:: 4
 <!--SR:!2027-02-12,64,310-->
 - Hvad er formålet med ledtapperne?:: Danne led med den overliggende og underliggende [[Ryghvirvler]]

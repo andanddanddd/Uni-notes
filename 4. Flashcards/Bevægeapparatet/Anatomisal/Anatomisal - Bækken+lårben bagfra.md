@@ -21,7 +21,7 @@
 ![[Pasted image 20261112112938.png]]9?:: Spina iliaca posterior superior
 <!--SR:!2026-12-27,20,250-->
 ![[Pasted image 20261112112938.png]]10?:: Foramen ischiadicum majus
-<!--SR:!2026-12-14,16,290-->
+<!--SR:!2027-02-17,64,310-->
 ![[Pasted image 20261112112938.png]]11?:: Trochanter major
 <!--SR:!2026-12-23,16,290-->
 ![[Pasted image 20261112112938.png]]12?:: Crista trochanterica

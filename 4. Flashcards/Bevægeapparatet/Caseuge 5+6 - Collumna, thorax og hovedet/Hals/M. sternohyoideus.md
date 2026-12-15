@@ -16,7 +16,7 @@
 <!--SR:!2026-12-15,9,250-->
 #### Insertion
 - Hvor har m. sternohyoideus insertion?:: Nederste rand af [[Os hyoideum]]
-<!--SR:!2026-12-15,12,270-->
+<!--SR:!2027-01-27,43,290-->
 
 ### Funktion
 - Hvilke bevægelser udfører m. sternohyoideus?:: Trække [[Os hyoideum]] nedad

@@ -10,7 +10,7 @@
 ![[Pasted image 20261112112413.png]]4?:: Trochanter major
 <!--SR:!2027-02-11,63,310-->
 ![[Pasted image 20261112112413.png]]5?:: Femur
-<!--SR:!2026-12-12,16,290-->
+<!--SR:!2027-02-16,63,310-->
 ![[Pasted image 20261112112413.png]]6?:: Crista iliaca
 <!--SR:!2026-12-19,16,290-->
 ![[Pasted image 20261112112413.png]]7?:: Spina iliaca anterior superior

@@ -9,6 +9,7 @@
 ![[Fodens knogler 2|800]]3?:: Corpu fibulae
 <!--SR:!2026-12-29,15,290-->
 ![[Fodens knogler 2|800]]4?:: [[Calcaneus]]
+<!--SR:!2026-12-19,4,270-->
 ![[Fodens knogler 2|800]]5?:: Art. tarsi transversa
 <!--SR:!2026-12-13,3,250-->
 ![[Fodens knogler 2|800]]6?:: Lig. bifucatum
@@ -18,8 +19,8 @@
 ![[Fodens knogler 2|800]]8?:: Ossa metatarsalia
 <!--SR:!2026-12-31,16,290-->
 ![[Fodens knogler 2|800]]9?:: Artt. metatasophalangeae
-<!--SR:!2026-12-13,3,250-->
+<!--SR:!2026-12-24,9,250-->
 ![[Fodens knogler 2|800]]10?:: Phalanx proximale
 <!--SR:!2026-12-27,12,270-->
 ![[Fodens knogler 2|800]]11?:: Phalanx distalis
-<!--SR:!2026-12-14,4,270-->
+<!--SR:!2026-12-31,16,290-->

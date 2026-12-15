@@ -16,6 +16,6 @@
 ![[Dybe rygmuskler 2]]F?:: [[M. Iliocostalis]]
 <!--SR:!2027-01-06,23,250-->
 ![[Dybe rygmuskler 2]]G?:: [[M. serratus posterior inferior]]
-<!--SR:!2026-12-10,16,290-->
+<!--SR:!2027-02-17,64,310-->
 ![[Dybe rygmuskler 2]]H?:: [[M. Erektor spinae]]
 <!--SR:!2026-12-21,14,290-->

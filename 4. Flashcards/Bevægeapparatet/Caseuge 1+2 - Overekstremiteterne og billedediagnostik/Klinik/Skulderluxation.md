@@ -13,4 +13,4 @@
 - Hvad tyder en smertebue ved abduction på 60-120 grader på og hvorfor?:: Skade på bursa eller omkringliggende bindevæv, ved denne bue er tuberculum major inde i den ydre ledskål
 <!--SR:!2026-12-21,14,290-->
 - Hvilken struktur er særligt tydlig ved en skulderluxation?:: Acromion
-<!--SR:!2026-12-14,16,290-->
+<!--SR:!2027-02-18,65,310-->

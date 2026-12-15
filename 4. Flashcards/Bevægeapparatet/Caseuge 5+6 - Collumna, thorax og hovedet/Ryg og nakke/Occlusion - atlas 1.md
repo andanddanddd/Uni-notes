@@ -3,7 +3,7 @@
 ![[atlas 1.png]]
 
 ![[Atlas 1|700]]A?:: Processus transversus
-<!--SR:!2026-12-14,16,290-->
+<!--SR:!2027-02-19,66,310-->
 ![[Atlas 1|700]]B?:: Arcus ant.
 <!--SR:!2026-12-22,15,290-->
 ![[Atlas 1|700]]C?:: Tuberculum ant.
