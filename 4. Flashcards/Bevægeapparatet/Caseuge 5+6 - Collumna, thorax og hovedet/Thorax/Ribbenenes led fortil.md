@@ -17,4 +17,4 @@
 - Hvilke ribben hæfter til overliggende ribbensbrusk?:: Costa VIII-X
 <!--SR:!2026-12-17,11,270-->
 - Hvilke ribben ender frit forudtil?:: Costa XI og XII
-<!--SR:!2026-12-12,16,290-->
+<!--SR:!2027-02-18,65,310-->

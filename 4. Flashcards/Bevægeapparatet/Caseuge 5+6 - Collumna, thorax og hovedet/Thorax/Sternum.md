@@ -10,7 +10,7 @@
 <!--SR:!2026-12-23,16,290-->
 #### Form og størrelse
 - Hvilken ende af sternum er tykkest?:: Den kranielle
-<!--SR:!2026-12-11,7,250-->
+<!--SR:!2027-01-09,25,270-->
 - Hvad kaldes den øverte del af sternum?:: Manubrium
 <!--SR:!2026-12-18,15,290-->
 	- Hvor er manubrium sterni bredest?:: Opadtil

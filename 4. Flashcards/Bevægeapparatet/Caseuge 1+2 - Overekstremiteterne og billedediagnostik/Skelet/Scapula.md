@@ -75,7 +75,7 @@
 ![[Scapula Anatomi 1|700]]E?:: Angulus superior
 <!--SR:!2027-01-11,45,290-->
 ![[Scapula Anatomi 1|700]]F?:: Anhulus lateralis
-<!--SR:!2026-12-12,30,270-->
+<!--SR:!2027-03-06,81,270-->
 ![[Scapula Anatomi 1|700]]G?:: Cavitas glenoidalis
 <!--SR:!2027-01-15,63,310-->
 ![[Scapula Anatomi 1|700]]H?:: Collum scapulae

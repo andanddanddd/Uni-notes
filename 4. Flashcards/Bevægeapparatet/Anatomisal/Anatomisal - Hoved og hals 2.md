@@ -13,7 +13,7 @@
 ![[Pasted image 20261207133724.png]]5?:: [[Kæbespytkirtlen]]
 <!--SR:!2026-12-14,4,270-->
 ![[Pasted image 20261207133724.png]]7?:: [[A. temporalis superficialis]]
-<!--SR:!2026-12-11,3,250-->
+<!--SR:!2026-12-27,12,270-->
 ![[Pasted image 20261207133724.png]]8?:: [[M. temporalis]]
 <!--SR:!2026-12-14,4,270-->
 ![[Pasted image 20261207133724.png]]9?:: [[M. masseter]]

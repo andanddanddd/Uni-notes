@@ -11,7 +11,7 @@
 ![[Knæets muskler 2|600]]D?:: [[M. gastrocnemius]] Caput laterale
 <!--SR:!2027-02-04,64,310-->
 ![[Knæets muskler 2|600]]E?:: [[Lig. collaterale fibulare]]
-<!--SR:!2026-12-10,16,290-->
+<!--SR:!2027-02-16,63,310-->
 ![[Knæets muskler 2|600]]F?:: Lig. popliteum arcuatum
 <!--SR:!2026-12-09,5,230-->
 ![[Knæets muskler 2|600]]G?:: [[M. popliteus]]

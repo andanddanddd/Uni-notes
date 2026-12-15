@@ -14,4 +14,4 @@
 ![[Underbenets muskler 4|700]]E?:: [[Lig. popliteofibulare]]
 <!--SR:!2026-12-29,15,250-->
 ![[Underbenets muskler 4|700]]F?:: [[M. peroneus brevis]]
-<!--SR:!2026-12-11,9,250-->
+<!--SR:!2027-01-15,31,270-->

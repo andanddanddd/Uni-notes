@@ -13,7 +13,7 @@
 ![[Pasted image 20261111100250.png]]5?:: Retinaculum mm. flexorum
 <!--SR:!2026-12-23,16,290-->
 ![[Pasted image 20261111100250.png]]6?:: Tuberculum os trapezii
-<!--SR:!2026-12-11,9,210-->
+<!--SR:!2027-01-10,26,230-->
 ![[Pasted image 20261111100250.png]]7?:: Os pisiforme
 <!--SR:!2026-12-13,16,290-->
 ![[Pasted image 20261111100250.png]]8?:: Phalanges proximales

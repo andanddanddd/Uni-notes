@@ -10,7 +10,7 @@
 <!--SR:!2026-12-24,9,250-->
 ![[Pasted image 20261207150710.png]]4?:: N. digitales palmaris proprius
 ![[Pasted image 20261207150710.png]]5?:: Ramus. profundus [[N. ulnaris]]
-<!--SR:!2026-12-13,3,250-->
+<!--SR:!2026-12-24,9,250-->
 ![[Pasted image 20261207150710.png]]6?:: [[M. abductor digiti minimi]]
 <!--SR:!2026-12-27,12,270-->
 ![[Pasted image 20261207150710.png]]7?:: [[A. ulnaris]]

@@ -15,7 +15,7 @@
 - Hvor udspringer m. spinalis?
 #### Insertion
 - Hvor har m. spinalis insertion?:: [[Torntappe]]n
-<!--SR:!2026-12-13,11,270-->
+<!--SR:!2027-01-26,42,290-->
 
 ### Funktion
 - Hvilke bevægelser udfører m. spinalis?

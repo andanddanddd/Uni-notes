@@ -39,7 +39,7 @@
 - [[Pars femoropatellaris]]
 - [[Pars femorotibialis medialis]]
 - [[Pars femorotibialis lateralis]]
-<!--SR:!2026-12-12,15,290-->
+<!--SR:!2027-02-12,59,310-->
 
 - Hvorfor kan knæledet kun rotere når det er flekteret?:: Der er ligamenterne og andre bløddele løsere
 <!--SR:!2026-12-23,16,290-->

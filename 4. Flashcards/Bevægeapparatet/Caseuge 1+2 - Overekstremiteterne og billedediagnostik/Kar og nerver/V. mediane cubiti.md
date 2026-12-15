@@ -1,7 +1,7 @@
 #flashcards/5/Bevægeapparatet 
 
 - Hvor er v. medina cubiti?:: Inderisden af albuen (superficielt)
-<!--SR:!2026-12-13,16,290-->
+<!--SR:!2027-02-17,64,310-->
 - Hvor starter og slutter v. mediana cubiti?:: Den forbinder [[V. basilica]] og [[V. cephalica]]
 <!--SR:!2027-01-14,38,290-->
 - Hvilken klinisk relevans har v. medianecubiti?:: Der tages ofte blodprøver heri

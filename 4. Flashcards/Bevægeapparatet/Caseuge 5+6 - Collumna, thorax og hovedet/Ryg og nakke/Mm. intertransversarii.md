@@ -15,7 +15,7 @@
 <!--SR:!2026-12-23,16,290-->
 #### Udspring
 - Hvor udspringer mm. intertransversarii?:: [[Tværtappe]]
-<!--SR:!2026-12-12,15,290-->
+<!--SR:!2027-02-12,59,310-->
 #### Insertion
 - Hvor har mm. intertransversarii insertion?:: [[Tværtappe]]
 <!--SR:!2027-01-29,46,290-->
