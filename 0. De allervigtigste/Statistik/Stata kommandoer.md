@@ -49,7 +49,7 @@
 | Kruskal-Wallis test      | kwallis "variabel 1", by("variabel 2") |                                                                                  |
 | Kendall tau test         | ktau "Variabel 1" "Variabel 2"         |                                                                                  |
 | Sperman rho test         | sperman "Variabel 1" "Variabel 2"      |                                                                                  |
-## Regresion
+## Regression
 | Test | Kommando | **Yderligere kommentare** |
 | ---- | -------- | ------------------------- |
 ## Plots
