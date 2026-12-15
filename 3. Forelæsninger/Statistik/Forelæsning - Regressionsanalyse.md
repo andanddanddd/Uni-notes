@@ -11,5 +11,7 @@
 - [ ] "Coeffeicient" i stata = hældning (a eller $\beta$)
 - [ ] WTF b = $\alpha$ og a = $\beta$?????
 - [ ] 0 hypotese = korrelation = 0 (dvs beta = 0 og r^2 = 0)
+- [ ] Slide 33
+	- [ ] Man kan se at kvinder vejer 14 kg mindre hvis man kun kigger på køn men kun 6 kg mindre hvis man også kigger på højde, dvs at hvis en kvinde og en mand er lige høje vil kvinden veje 6 kg mindre
 
 ![[Statistik - Opgaver 7]]
