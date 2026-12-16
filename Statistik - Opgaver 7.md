@@ -26,3 +26,6 @@ v1 = selvvurderet helvbred
 		- ![[Pasted image 20261216094153.png]]
 	- Herefter laves selve rehresionen
 		- ![[Pasted image 20261216094449.png]]
+		![[Pasted image 20261216094654.png]]
+		- Eftersom odds ratio for vægt er under 1 kan man se at jo tungere man bliver jo værre er oddsne for at have et godt selvvurderet helbred
+		- DVs negativ sammenhæng (-3% pr vægtenhed, $(0,97-1)\cdot 100=-3\%$)
