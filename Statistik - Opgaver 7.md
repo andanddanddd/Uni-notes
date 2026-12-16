@@ -20,3 +20,9 @@ v1 = selvvurderet helvbred
 - #### Hvis nu sammenhængen var omvendt (at vægt medførte dårligt helbred) kunne vi måske en regressionsmodel. Det kan ikke være en lineær regression (hvorfor?).
 	- Man kan ikke have normianl variabel på y-aksen ved lineær regression, i stedet laves logistisk regression hvilket kræver dikotomisering
 	- Dikotomisering ses herunder
+		- ![[Pasted image 20261216094107.png]]
+	- DIkotomiseringen tjekkes
+		- ![[Pasted image 20261216094132.png]]
+		- ![[Pasted image 20261216094153.png]]
+	- Herefter laves selve rehresionen
+		- ![[Pasted image 20261216094449.png]]
