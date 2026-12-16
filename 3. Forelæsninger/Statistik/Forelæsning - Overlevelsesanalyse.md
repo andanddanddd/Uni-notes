@@ -10,3 +10,5 @@
 - [ ] Når ovelevelsesfunktion (s(t)) går under 0.5 kigges på medianen
 - [ ] Jo færre i risiko jo stejlere bliver trinene (i KM plot) eftersom at 1 død tilsvarer en større andel af de overlevende
 - [ ] 2 kurver med overleveles som funktion af tid må ikke krydse, så er de ikke proportionelle og så kan man ikke lave HR
+
+![[Statistik - Opgaver 8]]
