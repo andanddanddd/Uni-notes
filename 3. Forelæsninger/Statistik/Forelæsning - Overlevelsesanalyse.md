@@ -6,3 +6,5 @@
 	- [ ] Resultere i at vi ikke kan regne gennemsnitlig overlevelse
 	- [ ] Antager at cencurering ikke er informativ, dvs at de har samme sansynilghed som de andre
 		- [ ] Go antagelse hvis det skyldes at studiet stopper eller de flytter
+- [ ] Når ovelevelsesfunktion (s(t)) går under 0.5 kigges på medianen
+- [ ] Jo færre i risiko jo stejlere bliver trinene (i KM plot) eftersom at 1 død tilsvarer en større andel af de overlevende
