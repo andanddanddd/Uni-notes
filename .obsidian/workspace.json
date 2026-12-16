@@ -12,12 +12,24 @@
             "id": "8b24ca9fccde86cc",
             "type": "leaf",
             "state": {
-              "type": "image",
+              "type": "markdown",
               "state": {
-                "file": "Billeder/Statistik/Kursusgang 7/Pasted image 20261216094654.png"
+                "file": "0. De allervigtigste/Statistik/Statistik formelsamling.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
               },
-              "icon": "lucide-image",
-              "title": "Pasted image 20261216094654"
+              "icon": "lucide-file",
+              "title": "Statistik formelsamling"
             }
           },
           {
@@ -40,15 +52,16 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "3. Forelæsninger/Statistik/Forelæsning - Regressionsanalyse.md",
+                "file": "3. Forelæsninger/Statistik/Forelæsning - Overlevelsesanalyse.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Forelæsning - Regressionsanalyse"
+              "title": "Forelæsning - Overlevelsesanalyse"
             }
           }
-        ]
+        ],
+        "currentTab": 2
       },
       {
         "id": "89f56745304b3f97",
@@ -68,31 +81,19 @@
             }
           },
           {
-            "id": "69ed54d6402a522d",
+            "id": "b2e03d5cea0eab04",
             "type": "leaf",
             "state": {
               "type": "pdf",
               "state": {
-                "file": "Externe dokumenter/Statistik/Opgaver/regression_opgave1 (kursusgang 7).pdf"
+                "file": "Externe dokumenter/Statistik/Slides/Dag8_Overlevelsesanalyse_E26_uden_noter.pdf"
               },
               "icon": "lucide-file-text",
-              "title": "regression_opgave1 (kursusgang 7)"
-            }
-          },
-          {
-            "id": "a6c64946ee3e110f",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "Externe dokumenter/Statistik/Slides/regression E26.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "regression E26"
+              "title": "Dag8_Overlevelsesanalyse_E26_uden_noter"
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -154,7 +155,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 308.05348205566406
+    "width": 308.05348205566406,
+    "collapsed": true
   },
   "right": {
     "id": "7b58e3336d696721",
@@ -292,14 +294,20 @@
       "obsidian-spaced-repetition:Review flashcards": false
     }
   },
-  "active": "750616f935318b58",
+  "active": "b2e03d5cea0eab04",
   "lastOpenFiles": [
-    "0. De allervigtigste/Statistik/Statistik formelsamling.md",
+    "3. Forelæsninger/Statistik/Forelæsning - Overlevelsesanalyse.md",
+    "Externe dokumenter/Statistik/Slides/Dag8_Overlevelsesanalyse_E26_uden_noter.pdf",
+    "Externe dokumenter/Statistik/Slides/regression E26.pdf",
+    "1. Fag/Statistik.md",
     "3. Forelæsninger/Statistik/Forelæsning - Regressionsanalyse.md",
+    "Externe dokumenter/Statistik/Slides/msoE6E1.tmp",
+    "0. De allervigtigste/Statistik/Statistik formelsamling.md",
+    "Billeder/Statistik/Kursusgang 7/Pasted image 20261216094654.png",
+    "Externe dokumenter/Statistik/Slides/msoD4CE.tmp",
+    "Billeder/Statistik/Kursusgang 8",
     "0. De allervigtigste/Statistik/Stata kommandoer.md",
     "4. Flashcards/Statistik/Kursusgang 7/Statistik - Opgaver 7.md",
-    "Externe dokumenter/Statistik/Slides/regression E26.pdf",
-    "Billeder/Statistik/Kursusgang 7/Pasted image 20261216094654.png",
     "Billeder/Statistik/Kursusgang 7/Pasted image 20261216094449.png",
     "Billeder/Statistik/Kursusgang 7/Pasted image 20261216094345.png",
     "Billeder/Statistik/Kursusgang 7/Pasted image 20261216094317.png",
@@ -312,7 +320,6 @@
     "Billeder/Statistik/Kursusgang 7/Pasted image 20261216091157.png",
     "Billeder/Statistik/Kursusgang 7/Pasted image 20261216090414.png",
     "Externe dokumenter/Statistik/Stata filer/Regression 1.dta",
-    "1. Fag/Statistik.md",
     "0. De allervigtigste/Eksamensplan 5 sem.md",
     "3. Forelæsninger/Statistik/Forelæsning - Kursusintro, Stata-intro, deskriptiv beskrivelse, visua-lisering.md",
     "Externe dokumenter/Statistik/Opgaver/regression_opgave1.pdf",
@@ -321,24 +328,19 @@
     "4. Flashcards/Bevægeapparatet/Caseuge 1+2 - Overekstremiteterne og billedediagnostik/Muskler og led/Occlusion humerus.md",
     "4. Flashcards/Bevægeapparatet/Caseuge 1+2 - Overekstremiteterne og billedediagnostik/Kar og nerver/Occlusion - armens arterier 2.md",
     "4. Flashcards/Projekt 4 sem/ANOVA.md",
-    "Externe dokumenter/Statistik/Slides/Slides - dag 5 sttitsik.pdf",
     "4. Flashcards/Statistik/Kursusgang 3/Central Limit theorem (CLT) og bootstrapping.md",
     "Billeder/Statistik/Kursusgang 6/Pasted image 20261214100756.png",
     "4. Flashcards/Statistik/Kursusgang 6/Kendel tau og sperman rho.md",
     "4. Flashcards/Bevægeapparatet/Caseuge 3+4 - Underekstremiteterne/Muskler og led/Occlusion - underbenests muskler 1.md",
     "4. Flashcards/Statistik/Kursusgang 6/Wilcoxon matched pairs signed rank test (wilcoxon signed rank sum).md",
-    "Billeder/Statistik/Kursusgang 6",
     "3. Forelæsninger/Statistik/Forelæsning - Non-parametriske tests.md",
     "4. Flashcards/Statistik/Kursusgang 6/Krustal-Wallsog.md",
     "4. Flashcards/Statistik/Kursusgang 6/Normalfordeling og dens betydning i statistiske test.md",
     "4. Flashcards/Statistik/Kursusgang 6/Mann-whitney (wilcoxon rank-sum).md",
-    "Externe dokumenter/Statistik/Slides/Slides - dag 6 statistik.pdf",
     "3. Forelæsninger/Statistik/Forelæsning - Normalfordeling og konfidensintervaller.md",
     "4. Flashcards/Statistik/Kursusgang 6/Statistik - Opgaver 6.md",
-    "Externe dokumenter/Statistik/Opgaver/NonParaOpgave.pdf",
     "4. Flashcards/Statistik/Kursusgang 5/T-test.md",
     "4. Flashcards/Statistik/Kursusgang 5/Frihedsgrader (statitsik).md",
-    "4. Flashcards/Statistik/Kursusgang 5/Statistik - Opgaver 5.md",
     "Untitled.canvas"
   ]
 }
