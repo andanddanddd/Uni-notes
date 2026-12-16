@@ -58,6 +58,12 @@
 | Overblik ved normianle/ordinale variabler | , base                              | Til sidst                                                                                                                            |
 | Lige linje på plot                        | lfit "variabel 1" "variabel 2"      |                                                                                                                                      |
 | r^2 værdi                                 | correlate "variabel 1" "variabel 2" |                                                                                                                                      |
+## Overlevelsesanalyse
+| Test/værdi                       | Kommando                                       | **Yderligere kommentare** |
+| -------------------------------- | ---------------------------------------------- | ------------------------- |
+| Definer data som overlevesesdata | stset "tidsvariabel", failure ("dødsvariabel") |                           |
+| Kaplan-Meier-kurve               | sts graph, by("variabel)                       |                           |
+
 ## Plots
 
 | Plot        | Kommando                              | Ydderligere kommentare                                                                  |
