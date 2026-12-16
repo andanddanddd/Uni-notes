@@ -21,7 +21,7 @@
 
 ### Funktion
 - Hvilke bevægelser udfører m. anconeus?:: Ekstension af albueledet (svag) samt stabilisering af radiohumealledet
-<!--SR:!2026-12-14,28,270-->
+<!--SR:!2027-04-02,107,290-->
 
 ### Innerversion og reflekser
 Myotomer (hvilket niveu af rygmarven innervere musklen, ikke det præcise men mere den reneralle altså C,T,L,S)

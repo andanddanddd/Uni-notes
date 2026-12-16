@@ -18,7 +18,7 @@
 <!--SR:!2026-12-17,10,270-->
 #### Insertion
 - Hvor har m. extensor hallucis longus insertion?:: Phalanx distale af storetåen
-<!--SR:!2026-12-11,18,250-->
+<!--SR:!2027-01-31,46,250-->
 
 ### Funktion
 - Hvilke bevægelser udfører m. extensor hallucis longus?:: Ekstension af storetåen og dorsiflektion af foden

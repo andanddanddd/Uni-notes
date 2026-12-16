@@ -15,6 +15,6 @@
 ![[Hoved og hals 3|600]]6?:: [[M. sternocleidomasteoideus]]
 <!--SR:!2026-12-31,16,290-->
 ![[Hoved og hals 3|600]]7?:: Nn. supraclaviculares
-<!--SR:!2026-12-16,1,190-->
+<!--SR:!2026-12-17,1,170-->
 ![[Hoved og hals 3|600]]8?:: [[M. omohyoideus]] (venter inf.)
 <!--SR:!2026-12-14,4,270-->

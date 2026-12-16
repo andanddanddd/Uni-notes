@@ -10,7 +10,7 @@
 ![[Rygsøjlens ligamenter 1|850]]C?:: [[Lig. interspinale]]
 <!--SR:!2026-12-17,10,270-->
 ![[Rygsøjlens ligamenter 1|850]]D?:: [[Lig. supraspinale]]
-<!--SR:!2026-12-16,2,230-->
+<!--SR:!2026-12-21,5,230-->
 ![[Rygsøjlens ligamenter 1|850]]E?:: [[discus intervertebralis]]
 <!--SR:!2026-12-25,16,290-->
 ![[Rygsøjlens ligamenter 1|850]]F?:: Foramen intervertebrale

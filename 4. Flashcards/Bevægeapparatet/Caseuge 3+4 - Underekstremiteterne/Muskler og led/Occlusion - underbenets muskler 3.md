@@ -8,7 +8,7 @@
 ![[Underbenets muskler 3|600]]B?:: [[M. semitendinosus]]
 <!--SR:!2027-02-11,63,310-->
 ![[Underbenets muskler 3|600]]C?:: [[M. flexor digitorum longus]]
-<!--SR:!2026-12-14,9,250-->
+<!--SR:!2027-01-07,22,250-->
 ![[Underbenets muskler 3|600]]D?:: [[M. biceps femoris]]
 <!--SR:!2027-02-20,67,310-->
 ![[Underbenets muskler 3|600]]E?:: [[M. plantaris]]

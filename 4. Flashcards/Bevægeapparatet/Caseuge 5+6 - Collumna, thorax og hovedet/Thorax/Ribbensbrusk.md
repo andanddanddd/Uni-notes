@@ -7,4 +7,4 @@
 - Hvilken funktion har ribbensbrusk?:: Elasticitet
 <!--SR:!2026-12-15,14,290-->
 - Hvilken type brusk består ribbensbrusk af?:: [[Hyalin brusk]]
-<!--SR:!2026-12-15,15,290-->
+<!--SR:!2027-02-13,59,310-->

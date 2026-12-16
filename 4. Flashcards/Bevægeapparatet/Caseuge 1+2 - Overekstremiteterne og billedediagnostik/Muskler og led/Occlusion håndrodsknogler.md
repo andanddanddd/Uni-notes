@@ -15,7 +15,7 @@
 ![[Hånd(knogle) anatomi 1]]F?:: Phalanx proximalis
 <!--SR:!2027-01-14,63,310-->
 ![[Hånd(knogle) anatomi 1]]G?:: Phalanx distalis
-<!--SR:!2026-12-16,37,290-->
+<!--SR:!2027-05-14,149,310-->
 ![[Hånd(knogle) anatomi 1]]H?:: Phalanz proximalis
 <!--SR:!2027-01-21,65,310-->
 ![[Hånd(knogle) anatomi 1]]I?:: Ossa sesamoidea

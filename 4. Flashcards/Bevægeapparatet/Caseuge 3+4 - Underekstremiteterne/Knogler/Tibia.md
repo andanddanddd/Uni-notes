@@ -34,7 +34,7 @@
 - Type af ossifikation
 - Ossifikationstidpunkt
 - I hvilken epifyseskive sker vækst af tibia?:: Den proxmiale
-<!--SR:!2026-12-12,23,250-->
+<!--SR:!2027-03-04,78,270-->
 ### Inspektion og palpation
 ### Klinik
 

@@ -22,7 +22,7 @@
 - Hvor udspringer caput longum?:: Tuberculum infraglenoidale
 <!--SR:!2026-12-20,6,150-->
 - Hvor udspringer caput laterale?:: [[Humerus]] bagflade superiort for sulcus n. radii
-<!--SR:!2026-12-12,26,270-->
+<!--SR:!2027-03-24,98,290-->
 - Hvor udspringer caput mediale?:: [[Humerus]] bagflade inferiort for sulcus n. radii
 <!--SR:!2026-12-22,33,270-->
 

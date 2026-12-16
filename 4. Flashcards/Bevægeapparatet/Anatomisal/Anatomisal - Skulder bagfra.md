@@ -17,4 +17,4 @@
 ![[Pasted image 20261112113841.png]]7?:: M. triceps brachii
 <!--SR:!2027-02-19,66,310-->
 ![[Pasted image 20261112113841.png]]8?:: M. triceps brachii tendon
-<!--SR:!2026-12-14,12,270-->
+<!--SR:!2027-01-30,45,290-->

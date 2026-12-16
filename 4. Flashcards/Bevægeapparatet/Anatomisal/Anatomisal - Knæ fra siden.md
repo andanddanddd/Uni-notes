@@ -11,7 +11,7 @@
 ![[Pasted image 20261111095106.png]]5?:: [[Patella]]
 <!--SR:!2026-12-19,16,290-->
 ![[Pasted image 20261111095106.png]]6?:: Lig. collaterale tibiale
-<!--SR:!2026-12-13,16,290-->
+<!--SR:!2027-02-21,67,310-->
 ![[Pasted image 20261111095106.png]]7?:: [[Fibula]]
 <!--SR:!2026-12-11,16,290-->
 ![[Pasted image 20261111095106.png]]8?:: [[Tibia]]

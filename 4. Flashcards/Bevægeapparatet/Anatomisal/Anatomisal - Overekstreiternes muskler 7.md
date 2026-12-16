@@ -9,6 +9,7 @@
 ![[Pasted image 20261207150710.png]]3?:: [[M. flexor pollicis brevis]]
 <!--SR:!2026-12-24,9,250-->
 ![[Pasted image 20261207150710.png]]4?:: N. digitales palmaris proprius
+<!--SR:!2026-12-19,3,250-->
 ![[Pasted image 20261207150710.png]]5?:: Ramus. profundus [[N. ulnaris]]
 <!--SR:!2026-12-24,9,250-->
 ![[Pasted image 20261207150710.png]]6?:: [[M. abductor digiti minimi]]

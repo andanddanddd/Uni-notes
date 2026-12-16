@@ -5,7 +5,7 @@
 <!--SR:!2026-12-12,2,190-->
 ### Ledtype
 - Hvilken ledtype er det øvre ankelled?:: Hængselsled (sammensat)
-<!--SR:!2026-12-12,16,290-->
+<!--SR:!2027-02-21,67,310-->
 
 ### Ledflader
 - Hvad danner ledhoved i det øvre ankelled?:: Trocklea tali (se [[Talus]])

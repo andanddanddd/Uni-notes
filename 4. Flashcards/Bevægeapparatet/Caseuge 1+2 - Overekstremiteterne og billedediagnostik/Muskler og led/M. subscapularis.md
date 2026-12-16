@@ -16,7 +16,7 @@
 
 ### Insertion
 - Hvor har m. subscapularis insertion?:: Tuberculum minoris humeri (se [[Humerus]])
-<!--SR:!2026-12-12,19,210-->
+<!--SR:!2027-02-11,57,230-->
 
 ### Funktion
 - Hvilken funktion har m. subscapularis?:: Indadrotation af overarmen

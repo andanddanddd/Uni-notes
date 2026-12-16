@@ -30,7 +30,7 @@
 ?
 - Hovedet flyttes fremad (ved oprejst stilling)
 - Løfte hovedet (ved liggende stilling)
-<!--SR:!2026-12-11,11,270-->
+<!--SR:!2027-01-26,41,290-->
 
 - Hvad kaldes det når 1 m. sternocleidomasteoideus trækker sig sammen?:: Torticollis
 <!--SR:!2026-12-22,7,190-->

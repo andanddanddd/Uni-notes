@@ -5,7 +5,7 @@
 ![[Pasted image 20261207141426.png]]1?:: N. peroneus communis
 <!--SR:!2026-12-17,3,230-->
 ![[Pasted image 20261207141426.png]]2?:: [[M. gastrocnemius]] (caput lat.)
-<!--SR:!2026-12-13,4,270-->
+<!--SR:!2026-12-18,2,250-->
 ![[Pasted image 20261207141426.png]]3?:: N. cutaneus surae medialis
 <!--SR:!2026-12-11,1,230-->
 ![[Pasted image 20261207141426.png]]4?:: [[M. gracilis]]

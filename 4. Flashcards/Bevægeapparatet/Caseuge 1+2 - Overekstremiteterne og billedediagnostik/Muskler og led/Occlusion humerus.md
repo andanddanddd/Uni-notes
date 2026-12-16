@@ -8,7 +8,7 @@
 ![[Humerus anatomi 1|700]]B?:: Tuberculum majus
 <!--SR:!2027-01-18,66,310-->
 ![[Humerus anatomi 1|700]]C?::Tuberositas deltoidea
-<!--SR:!2026-12-15,22,210-->
+<!--SR:!2027-02-02,48,210-->
 ![[Humerus anatomi 1|700]]D?:: Epicondylus lateralis
 <!--SR:!2027-01-29,63,310-->
 ![[Humerus anatomi 1|700]]E?::Crista tuberculi majoris

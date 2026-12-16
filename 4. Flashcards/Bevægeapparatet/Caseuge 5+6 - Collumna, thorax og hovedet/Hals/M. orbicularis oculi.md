@@ -15,7 +15,7 @@
 - Pars orbitalis (tykke yderste del)
 - Pars palpebralis (delen i øjenlågene)
 - Pars lacrimalis (dybe del af musklen der ligger udner tåresækken)
-<!--SR:!2026-12-15,8,250-->
+<!--SR:!2027-01-12,27,270-->
 
 ### Forløb
 #### Udspring

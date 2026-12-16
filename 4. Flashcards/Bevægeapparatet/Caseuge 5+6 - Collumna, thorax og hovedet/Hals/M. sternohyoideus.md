@@ -13,7 +13,7 @@
 ### Forløb
 #### Udspring
 - Hvor udspringer m. sternohyoideus?:: Bagfladen af manubrium sterni (se [[Sternum]])
-<!--SR:!2026-12-15,9,250-->
+<!--SR:!2027-01-18,33,270-->
 #### Insertion
 - Hvor har m. sternohyoideus insertion?:: Nederste rand af [[Os hyoideum]]
 <!--SR:!2027-01-27,43,290-->

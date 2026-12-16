@@ -7,7 +7,7 @@
 - Hvem får oftest subluxation af albueledet?:: Børn i alderen 2-4
 <!--SR:!2026-12-22,16,290-->
 - Hvordan holdes armen typisk under en subluxation af albueledet?:: Armen holdes tæt mod kroppen med let bøjet albue, underarmen er typisk proneret
-<!--SR:!2026-12-16,16,290-->
+<!--SR:!2027-02-21,67,310-->
 - Hvad ville ses under inspektion af et subluxeret albueled?:: Ingen hævelse, misfarvning eller deformitet (fejlstilling)
 <!--SR:!2026-12-18,16,290-->
 - Hvornår tages røntgen af et subluuxeret albueled?:: Ikke som udgangspunkt, kun ved mistanke om fraktur

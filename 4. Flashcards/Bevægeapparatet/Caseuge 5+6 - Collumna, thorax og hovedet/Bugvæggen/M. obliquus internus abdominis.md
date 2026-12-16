@@ -12,7 +12,7 @@
 
 ### Forløb
 - Hvilken retning går fibrene i m. obliquus int. abdominalis?:: Fremad opad (bagertse er nærmest vertikalt)
-<!--SR:!2026-12-16,12,270-->
+<!--SR:!2027-02-01,47,290-->
 #### Udspring
 - Hvor udspringer m. obliquus int. abdominalis?
 ?
