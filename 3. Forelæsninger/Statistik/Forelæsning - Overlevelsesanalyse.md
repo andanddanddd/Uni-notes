@@ -3,7 +3,8 @@
 - [ ] Kan også være forbliver syge eller forbliver raske (tid til hændelse data)
 - [ ] Man kigger på om hændelsen sker og hvornår
 - [ ] Cencureret = kan ikke følge pt længere (udgår fra studiet)
-	- [ ] Resultere i at vi ikke kan regne gennemsnitlig overlevelse
+	- [ ] Resultere i at vi ikke kan regne gennemsnitlig overlevelse ( man regner median i stedet)
+		- [ ] Hvis datasætet ikke går ned til 0.5 kan man heller ikke regne median
 	- [ ] Antager at cencurering ikke er informativ, dvs at de har samme sansynilghed som de andre
 		- [ ] Go antagelse hvis det skyldes at studiet stopper eller de flytter
 - [ ] Når ovelevelsesfunktion (s(t)) går under 0.5 kigges på medianen
