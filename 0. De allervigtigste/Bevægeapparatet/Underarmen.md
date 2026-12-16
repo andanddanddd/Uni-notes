@@ -13,7 +13,7 @@
 - Hvad hedder forlængelsen af fascia antebrachii?:: [[Retinaculum extensorum]]
 <!--SR:!2027-02-03,67,270-->
 - Hvad hedder ligamentet der distalt binder [[Radius]] og [[Ulna]] sammen?:: [[Discus articularis]]
-<!--SR:!2026-12-15,13,230-->
+<!--SR:!2027-01-14,29,230-->
 
 ### Muskler til flektion
 - Hvilke muskler er i 1. lag af underarmens foreste loge?
