@@ -50,8 +50,12 @@
 | Kendall tau test         | ktau "Variabel 1" "Variabel 2"         |                                                                                  |
 | Sperman rho test         | sperman "Variabel 1" "Variabel 2"      |                                                                                  |
 ## Regression
-| Test | Kommando | **Yderligere kommentare** |
-| ---- | -------- | ------------------------- |
+| Test/værdi                                | Kommando                          | **Yderligere kommentare**                                      |
+| ----------------------------------------- | --------------------------------- | -------------------------------------------------------------- |
+| Lineær regression                         | regress "variabel Y" "variabel X" | Der kan tilføjes flere variabelr til "x" bare ved et mellemrum |
+|                                           |                                   |                                                                |
+| Regn som norminale/ordniale variabler     | i."variabel"<br>                  |                                                                |
+| Overblik ved normianle/ordinale variabler | , base                            | Til sidst                                                      |
 ## Plots
 
 | Plot        | Kommando                              | Ydderligere kommentare                                                                  |

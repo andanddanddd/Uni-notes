@@ -61,7 +61,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       },
       {
         "id": "89f56745304b3f97",
@@ -306,14 +306,16 @@
       "obsidian-spaced-repetition:Review flashcards": false
     }
   },
-  "active": "2daa2754f4555b92",
+  "active": "2c7066ced5184667",
   "lastOpenFiles": [
-    "Pasted image 20261216090414.png",
-    "Statistik - Opgaver 7.md",
-    "3. Forelæsninger/Statistik/Forelæsning - Regressionsanalyse.md",
-    "Externe dokumenter/Statistik/Opgaver/regression_opgave1 (kursusgang 7).pdf",
-    "Externe dokumenter/Statistik/Stata filer/Regression 1.dta",
+    "0. De allervigtigste/Statistik/Statistik formelsamling.md",
     "0. De allervigtigste/Statistik/Stata kommandoer.md",
+    "Statistik - Opgaver 7.md",
+    "Pasted image 20261216091157.png",
+    "Externe dokumenter/Statistik/Opgaver/regression_opgave1 (kursusgang 7).pdf",
+    "Pasted image 20261216090414.png",
+    "3. Forelæsninger/Statistik/Forelæsning - Regressionsanalyse.md",
+    "Externe dokumenter/Statistik/Stata filer/Regression 1.dta",
     "Externe dokumenter/Statistik/Slides/regression E26.pdf",
     "1. Fag/Statistik.md",
     "0. De allervigtigste/Eksamensplan 5 sem.md",
@@ -323,7 +325,6 @@
     "4. Flashcards/Bevægeapparatet/Caseuge 3+4 - Underekstremiteterne/Muskler og led/Occlusion - underbenets muskler 4.md",
     "4. Flashcards/Bevægeapparatet/Caseuge 1+2 - Overekstremiteterne og billedediagnostik/Muskler og led/Occlusion humerus.md",
     "4. Flashcards/Bevægeapparatet/Caseuge 1+2 - Overekstremiteterne og billedediagnostik/Kar og nerver/Occlusion - armens arterier 2.md",
-    "0. De allervigtigste/Statistik/Statistik formelsamling.md",
     "4. Flashcards/Projekt 4 sem/ANOVA.md",
     "Externe dokumenter/Statistik/Slides/Slides - dag 5 sttitsik.pdf",
     "4. Flashcards/Statistik/Kursusgang 3/Central Limit theorem (CLT) og bootstrapping.md",
@@ -352,7 +353,4 @@
     "Billeder/Statistik/Kursusgang 4-5/Pasted image 20261211092039.png",
     "Billeder/Statistik/Kursusgang 4-5/Pasted image 20261211092018.png",
     "Billeder/Statistik/Kursusgang 4-5/Pasted image 20261211091633.png",
-    "Billeder/Statistik/Kursusgang 4-5/Pasted image 20261211091618.png",
-    "Untitled.canvas"
-  ]
-}
+  
