@@ -63,6 +63,7 @@
 | -------------------------------- | ---------------------------------------------- | ------------------------- |
 | Definer data som overlevesesdata | stset "tidsvariabel", failure ("dødsvariabel") |                           |
 | Kaplan-Meier-kurve               | sts graph, by("variabel)                       |                           |
+|                                  | sts test jobgrade                              |                           |
 
 ## Plots
 
