@@ -41,4 +41,10 @@ $$p(r)=\frac{n!}{x!(n-r)}\cdot \pi^r \cdot (1-\pi)^{n-r}$$
 | kendal tau test                      | $$\tau=\frac{S}{\frac{1}{2}n(n-1)}$$                                | $\tau$=værdi der skal konverteres til p-værdi<br>S = P-Q (værdi fra data)<br>n = antal prøver                                                                                                            | [[Kendel tau og sperman rho]] |
 | Sperman rho                          | $$r=1-\frac{6 \Sigma d^2}{n^3-n}$$                                  | r = værdi der skal konverteres til p-værdi<br>d = værdi fra data<br>n = antalprøver                                                                                                                      | [[Kendel tau og sperman rho]] |
 
+| **Værdi**            | **Formel**                                                     | **Forkortelser**                                                                                  | **Yderligere kommentare** |
+| -------------------- | -------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- | ------------------------- |
+| Logistsik sammenhæng | $$Log \left( \frac{p}{1-p} \right)=Log(odds)=\alpha +\beta x$$ | p = sansynlighed for et udfald<br>$\alpha$ = skæring med y-akse<br>$\beta$ = hældningskoefficient |                           |
+## Regression
+
 ![[Pasted image 20261210094208.png]]
+

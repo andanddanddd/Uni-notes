@@ -50,12 +50,14 @@
 | Kendall tau test         | ktau "Variabel 1" "Variabel 2"         |                                                                                  |
 | Sperman rho test         | sperman "Variabel 1" "Variabel 2"      |                                                                                  |
 ## Regression
-| Test/værdi                                | Kommando                          | **Yderligere kommentare**                                      |
-| ----------------------------------------- | --------------------------------- | -------------------------------------------------------------- |
-| Lineær regression                         | regress "variabel Y" "variabel X" | Der kan tilføjes flere variabelr til "x" bare ved et mellemrum |
-|                                           |                                   |                                                                |
-| Regn som norminale/ordniale variabler     | i."variabel"<br>                  |                                                                |
-| Overblik ved normianle/ordinale variabler | , base                            | Til sidst                                                      |
+| Test/værdi                                | Kommando                            | **Yderligere kommentare**                                                                                                            |
+| ----------------------------------------- | ----------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
+| Lineær regression                         | regress "variabel Y" "variabel X"   | Der kan tilføjes flere variabelr til "x" bare ved et mellemrum                                                                       |
+| Logistisk regression                      | logistic "Varibel Y "Variabel X"    | Der kan tilføjes flere variabelr til "x" bare ved et mellemrum<br>Tilføj, coef for at få hældningskoefficient i stedet for oddsratio |
+| Regn som norminale/ordniale variabler     | i."variabel"<br>                    |                                                                                                                                      |
+| Overblik ved normianle/ordinale variabler | , base                              | Til sidst                                                                                                                            |
+| Lige linje på plot                        | lfit "variabel 1" "variabel 2"      |                                                                                                                                      |
+| r^2 værdi                                 | correlate "variabel 1" "variabel 2" |                                                                                                                                      |
 ## Plots
 
 | Plot        | Kommando                              | Ydderligere kommentare                                                                  |
