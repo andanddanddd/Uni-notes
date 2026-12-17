@@ -4,6 +4,8 @@
 - #### C1 Indlæs eksamen_F24.dta, og se på variablene. Hvad er tid nul, hændelse og censurering her? En deltager har chd = 0 og pyar = 12: Hvad kan der være sket? Hvornår ville det være et problem for analysen? 
 - #### C2 Deklarér data som overlevelsesdata. Hvor mange døde af hjertesygdom, og hvor mange personår er der i alt? 
 - #### C3 Tegn Kaplan-Meier-kurver for de fire jobgrade-grupper, og beskriv, hvad de viser. Hvorfor ligger kurverne så højt? 
+	- ![[Pasted image 20261217102722.png]]
+	- ![[Pasted image 20261217102709.png]]
 - #### C4 Aflæs den andel, der er i live uden CHD-død efter 25 år i jobgrade 1 og 4, og tjek med sts list, at(). Hvorfor kan median overlevelsestiden ikke estimeres her? 
 	![[Pasted image 20261217094649.png]]
 - #### C5 Opstil en relevant nulhypotese, og lav en formel test. Angiv df, og fortolk. Ved I nu, hvilke grupper der adskiller sig?
@@ -25,5 +27,16 @@
 - #### D4 Justér modellen fra D1 for alder. Hvad sker der med HR for jobgrade 3 og 4? Konkludér om confounding – med begrundelse. Fortolk også HR for alder pr. år og pr. 10 år. 
 	![[Pasted image 20261217101942.png]]
 		Man kan se at HR for jobgrade 3+4 falder væsenligt når der justeres for alder, konfidensintervallerne overlapper ikke med den gamle HR men overlapper med konfidensintervallerne for den gamle HR
-	HR for alder er 1.1 år år dvs $1.1^{10}$
-#### D5 Er betingelsen om proportionale hazards rimelig? Brug KM-kurverne fra C3 og et log-log-plot (stphplot).
+	HR for alder er 1.1 år år dvs $1.1^{10}=2.6$ for 10 år
+- #### D5 Er betingelsen om proportionale hazards rimelig? Brug KM-kurverne fra C3 og et log-log-plot (stphplot).
+	![[Pasted image 20261217102759.png]]
+		De krydser ikke hinanden
+
+## Opgave E
+En nyopdaget immun-markør på de hvide blodlegemer, Paxlimus, har muligvis betydning for overlevelsen hos folk, der er blevet hjertetransplanteret. I en gruppe af transplanterede har man registreret, om markøren er til stede eller ej, og registreret forløbet hos patienterne. Da sygdommen er sjælden, er det et samarbejde mellem mange lande, og en del patienter censureres fra undersøgelsen undervejs. Der er registreret oplysninger om 172 personer (reeks25_paxlimus.dta). 
+#### E1 Redegør for, hvorfor det er relevant at analysere denne form for data med overlevelsesstatistik (frem for fx med logistisk regression). 
+- Der er et tidsperspektiv i forhold til forløbet af patienterne, derudover kan man tage højde for censur i en overlevelsesanalyse hvilket man ikke kan ved logaritmisk regression
+#### E2 Brug Stata til at fremstille en grafisk beskrivelse af overlevelsen i grupperne med og uden Paxlimus. Aflæs på figuren, hvad 1-års overlevelsen (365 dage) ca. er i de to grupper, og estimér den mediane overlevelse i de to grupper. 
+#### E3 Foretag en formel test af, om der er forskel på overlevelsen i de to grupper, og fortolk resultatet. 
+#### E4 Lav en Cox-regression med Paxlimus (model 1) og med Paxlimus og alder (model 2). Navngiv regressionstypen, og fortolk, hvad forekomsten af Paxlimus betyder for dødeligheden. Kan alder antages at være en confounder for Paxlimus' betydning for overlevelsen? Statistik og studiedesign (medicin) · E26 · Dag 8 4 
+#### E5 Hvilke betingelser er der for at bruge denne form for regressionsmodel? Bedøm på baggrund af jeres tidligere svar i opgaven, om I tror, betingelserne er opfyldt.
