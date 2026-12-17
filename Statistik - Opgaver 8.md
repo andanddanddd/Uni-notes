@@ -48,4 +48,12 @@ Her laves en log-rank test
 Man kan se på chi^2 testen at der er en forskel med p<0.05
 	
 #### E4 Lav en Cox-regression med Paxlimus (model 1) og med Paxlimus og alder (model 2). Navngiv regressionstypen, og fortolk, hvad forekomsten af Paxlimus betyder for dødeligheden. Kan alder antages at være en confounder for Paxlimus' betydning for overlevelsen? Statistik og studiedesign (medicin) · E26 · Dag 8 4 
+Coxmodellen
+![[Pasted image 20261217104943.png]]
+![[Pasted image 20261217105026.png]]
+På de 2 billeder over ses 2 cox-modellerm i begge ses at dem med paxlimus.markører har en vlsenlig højere HR end dem uden (begge statistsik signifikant p<0.05 og konfidensintervaller der ikek kydser 0). 
+Man kan se at alder har en lille påvirkning på HZ for paxlimus men dette er ikke stort nok til at sige at alder er en konfounder, særligt når man ser på de 2 confidensintervaller (1.10-2.80 og 1.07-2.70) er der meget overlap
 #### E5 Hvilke betingelser er der for at bruge denne form for regressionsmodel? Bedøm på baggrund af jeres tidligere svar i opgaven, om I tror, betingelserne er opfyldt.
+Proportionelle hazards - På kaplan-meier plottet kan man se at de 2 linjer krydser, dermed er dette ikke opfyldt
+Ikke-informativ censurering - Dette vides ikke noget om, i datasættete findes intet om censurering men der står i den indledesde tekst at der er censurering
+Uafhængige patienter - Dette må antages
