@@ -105,7 +105,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -308,13 +308,14 @@
   },
   "active": "2daa2754f4555b92",
   "lastOpenFiles": [
-    "Pasted image 20261217094405.png",
-    "Externe dokumenter/Statistik/Opgaver/Dag8_oevelser_E26.pdf",
+    "Externe dokumenter/Statistik/Slides/Dag8_Overlevelsesanalyse_E26_uden_noter.pdf",
     "Statistik - Opgaver 8.md",
+    "Pasted image 20261217094649.png",
+    "Externe dokumenter/Statistik/Opgaver/Dag8_oevelser_E26.pdf",
+    "Pasted image 20261217094405.png",
     "Externe dokumenter/Statistik/Opgaver/mso3AA9.tmp",
     "3. Forelæsninger/Statistik/Forelæsning - Overlevelsesanalyse.md",
     "0. De allervigtigste/Statistik/Stata kommandoer.md",
-    "Externe dokumenter/Statistik/Slides/Dag8_Overlevelsesanalyse_E26_uden_noter.pdf",
     "Externe dokumenter/Statistik/Slides/regression E26.pdf",
     "1. Fag/Statistik.md",
     "3. Forelæsninger/Statistik/Forelæsning - Regressionsanalyse.md",
@@ -334,7 +335,6 @@
     "4. Flashcards/Statistik/Kursusgang 7",
     "Billeder/Statistik/Kursusgang 7",
     "Billeder/Statistik/Kursusgang 7/Pasted image 20261216091157.png",
-    "Billeder/Statistik/Kursusgang 7/Pasted image 20261216090414.png",
     "0. De allervigtigste/Eksamensplan 5 sem.md",
     "3. Forelæsninger/Statistik/Forelæsning - Kursusintro, Stata-intro, deskriptiv beskrivelse, visua-lisering.md",
     "3. Forelæsninger/Statistik/Forelæsning - Signifikanstest, små grupper, ANOVA.md",
@@ -343,7 +343,6 @@
     "4. Flashcards/Bevægeapparatet/Caseuge 1+2 - Overekstremiteterne og billedediagnostik/Kar og nerver/Occlusion - armens arterier 2.md",
     "4. Flashcards/Projekt 4 sem/ANOVA.md",
     "4. Flashcards/Statistik/Kursusgang 3/Central Limit theorem (CLT) og bootstrapping.md",
-    "Billeder/Statistik/Kursusgang 6/Pasted image 20261214100756.png",
     "4. Flashcards/Statistik/Kursusgang 6/Kendel tau og sperman rho.md",
     "4. Flashcards/Bevægeapparatet/Caseuge 3+4 - Underekstremiteterne/Muskler og led/Occlusion - underbenests muskler 1.md",
     "4. Flashcards/Statistik/Kursusgang 6/Wilcoxon matched pairs signed rank test (wilcoxon signed rank sum).md",
