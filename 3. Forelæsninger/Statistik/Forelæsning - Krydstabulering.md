@@ -2,7 +2,7 @@
 
 - [ ] $\chi$ 
 - [ ] $\chi$ = summen af tallene i søjlerne (O-E)^2/E (der er 2 på slide 16)
-- [ ] 
+- [ ] CI for OR er ikke symmetrisk
 
 |         | Syge           | Raske            |                                                               |
 | ------- | -------------- | ---------------- | ------------------------------------------------------------- |
