@@ -59,6 +59,20 @@
               "icon": "lucide-file",
               "title": "Statistik - Opgaver 8"
             }
+          },
+          {
+            "id": "27fd300ac617b4b7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "4. Flashcards/Statistik/Kursusgang 7/Statistik - Opgaver 7.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Statistik - Opgaver 7"
+            }
           }
         ],
         "currentTab": 2
@@ -167,8 +181,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 308.05348205566406,
-    "collapsed": true
+    "width": 308.05348205566406
   },
   "right": {
     "id": "7b58e3336d696721",
@@ -308,8 +321,13 @@
   },
   "active": "2daa2754f4555b92",
   "lastOpenFiles": [
-    "Externe dokumenter/Statistik/Slides/Dag8_Overlevelsesanalyse_E26_uden_noter.pdf",
+    "Pasted image 20261217101152.png",
+    "4. Flashcards/Statistik/Kursusgang 7/Statistik - Opgaver 7.md",
+    "4. Flashcards/Statistik/Kursusgang 2/Opgaver statistik.md",
+    "4. Flashcards/Statistik/Kursusgang 6/Statistik - Opgaver 6.md",
+    "1. Fag/Statistik.md",
     "Statistik - Opgaver 8.md",
+    "Externe dokumenter/Statistik/Slides/Dag8_Overlevelsesanalyse_E26_uden_noter.pdf",
     "Pasted image 20261217094649.png",
     "Externe dokumenter/Statistik/Opgaver/Dag8_oevelser_E26.pdf",
     "Pasted image 20261217094405.png",
@@ -317,14 +335,12 @@
     "3. Forelæsninger/Statistik/Forelæsning - Overlevelsesanalyse.md",
     "0. De allervigtigste/Statistik/Stata kommandoer.md",
     "Externe dokumenter/Statistik/Slides/regression E26.pdf",
-    "1. Fag/Statistik.md",
     "3. Forelæsninger/Statistik/Forelæsning - Regressionsanalyse.md",
     "Externe dokumenter/Statistik/Slides/msoE6E1.tmp",
     "0. De allervigtigste/Statistik/Statistik formelsamling.md",
     "Billeder/Statistik/Kursusgang 7/Pasted image 20261216094654.png",
     "Externe dokumenter/Statistik/Slides/msoD4CE.tmp",
     "Billeder/Statistik/Kursusgang 8",
-    "4. Flashcards/Statistik/Kursusgang 7/Statistik - Opgaver 7.md",
     "Billeder/Statistik/Kursusgang 7/Pasted image 20261216094449.png",
     "Billeder/Statistik/Kursusgang 7/Pasted image 20261216094345.png",
     "Billeder/Statistik/Kursusgang 7/Pasted image 20261216094317.png",
@@ -351,8 +367,6 @@
     "4. Flashcards/Statistik/Kursusgang 6/Normalfordeling og dens betydning i statistiske test.md",
     "4. Flashcards/Statistik/Kursusgang 6/Mann-whitney (wilcoxon rank-sum).md",
     "3. Forelæsninger/Statistik/Forelæsning - Normalfordeling og konfidensintervaller.md",
-    "4. Flashcards/Statistik/Kursusgang 6/Statistik - Opgaver 6.md",
-    "4. Flashcards/Statistik/Kursusgang 5/T-test.md",
     "Untitled.canvas"
   ]
 }
