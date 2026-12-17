@@ -37,6 +37,15 @@ En nyopdaget immun-markør på de hvide blodlegemer, Paxlimus, har muligvis bety
 #### E1 Redegør for, hvorfor det er relevant at analysere denne form for data med overlevelsesstatistik (frem for fx med logistisk regression). 
 - Der er et tidsperspektiv i forhold til forløbet af patienterne, derudover kan man tage højde for censur i en overlevelsesanalyse hvilket man ikke kan ved logaritmisk regression
 #### E2 Brug Stata til at fremstille en grafisk beskrivelse af overlevelsen i grupperne med og uden Paxlimus. Aflæs på figuren, hvad 1-års overlevelsen (365 dage) ca. er i de to grupper, og estimér den mediane overlevelse i de to grupper. 
+For defineres dataen som overlevelsesdata
+	![[Pasted image 20261217103651.png]]
+Herefter tegnes en kaplan-Meier kurve med kommandoen "sts graph, by(paxlimus)"
+	![[Pasted image 20261217103821.png]]
+På kurven kan man se at ca 45% gruppen der har paxlimus-markøreren er i live efter 1 år med en median overlevelsestid på ca 300 dage, mens 65% af gruppen uden paxlimus-markøren er i live efter et år, i gruppen uden paxlimus-markøren kan median overlevelsestid ikke bestemmes da der stadig er mere end 50% i live efter forsøges slutning
 #### E3 Foretag en formel test af, om der er forskel på overlevelsen i de to grupper, og fortolk resultatet. 
+Her laves en log-rank test
+	![[Pasted image 20261217104338.png]]
+Man kan se på chi^2 testen at der er en forskel med p<0.05
+	
 #### E4 Lav en Cox-regression med Paxlimus (model 1) og med Paxlimus og alder (model 2). Navngiv regressionstypen, og fortolk, hvad forekomsten af Paxlimus betyder for dødeligheden. Kan alder antages at være en confounder for Paxlimus' betydning for overlevelsen? Statistik og studiedesign (medicin) · E26 · Dag 8 4 
 #### E5 Hvilke betingelser er der for at bruge denne form for regressionsmodel? Bedøm på baggrund af jeres tidligere svar i opgaven, om I tror, betingelserne er opfyldt.
