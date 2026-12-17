@@ -13,8 +13,9 @@
 	- ![[Pasted image 20261217094405.png]]
 	- HR stiger når man går jobgrader "ned", p-værdier er lave og konfidensintervallerne indeholder ikke 0 så de er alle statistisk signifikante
 - #### D2 Beregn ud fra C4 risikoen for at dø af hjertesygdom inden 25 år, 1 − S(25), i jobgrade 1 og 4, og forholdet mellem dem. Sammenlign med HR for jobgrade 4. Hvorfor er tallene ikke ens – og hvornår ville de være tæt på hinanden? 
-	$$H_{JB1}=1-S(25)=1-0.89=11\%$$ $$HR_{JB1(25)}=$$
-	$$H_{JB4}=1-S(25)=1-0.75=25\%$$
+	$$H_{JB1}=1-S(25)=1-0.89=11\%$$
+	$$H_{JB4}=1-S(25)=1-0.75=25\%$$  $$RR=\frac{0.25}{0.11}=2.3$$
+	HR (2.8) og RR (2.3) er ikke ens eftersom RR tager højde for alt der er sket i 25 år mens HR kun tager risikoen lige nu (HR kan ses som nuværende hældning mens RR kan ses som integralet indtil nu)
 #### D3 Kan alder være en confounder for sammenhængen mellem jobgrade og CHD-død? Gå de tre kriterier igennem, og tjek dem i data: Er alder skævt fordelt mellem jobgrade-grupperne (tabstat)? Er alder en risikofaktor (stcox age)? Tegn en DAG. 
 #### D4 Justér modellen fra D1 for alder. Hvad sker der med HR for jobgrade 3 og 4? Konkludér om confounding – med begrundelse. Fortolk også HR for alder pr. år og pr. 10 år. 
 #### D5 Er betingelsen om proportionale hazards rimelig? Brug KM-kurverne fra C3 og et log-log-plot (stphplot).
