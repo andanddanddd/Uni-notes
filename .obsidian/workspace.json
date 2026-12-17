@@ -52,16 +52,16 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "3. Forelæsninger/Statistik/Forelæsning - Overlevelsesanalyse.md",
+                "file": "Statistik - Opgaver 8.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Forelæsning - Overlevelsesanalyse"
+              "title": "Statistik - Opgaver 8"
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       },
       {
         "id": "89f56745304b3f97",
@@ -91,9 +91,21 @@
               "icon": "lucide-file-text",
               "title": "Dag8_Overlevelsesanalyse_E26_uden_noter"
             }
+          },
+          {
+            "id": "63625317c9980429",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "Externe dokumenter/Statistik/Opgaver/Dag8_oevelser_E26.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "Dag8_oevelser_E26"
+            }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -248,8 +260,8 @@
             "state": {
               "type": "review-queue-list-view",
               "state": {},
-              "icon": "lucide-ghost",
-              "title": "review-queue-list-view"
+              "icon": "SpacedRepIcon",
+              "title": "Notes Review Queue"
             }
           },
           {
@@ -290,13 +302,18 @@
       "bases:Create new base": false,
       "obsidian-excalidraw-plugin:New drawing": false,
       "obsidian-git:Open Git source control": false,
-      "table-editor-obsidian:Advanced Tables Toolbar": false
+      "table-editor-obsidian:Advanced Tables Toolbar": false,
+      "obsidian-spaced-repetition:Review flashcards": false
     }
   },
-  "active": "0620d66ef0f3a4b2",
+  "active": "2daa2754f4555b92",
   "lastOpenFiles": [
-    "0. De allervigtigste/Statistik/Stata kommandoer.md",
+    "Pasted image 20261217094405.png",
+    "Externe dokumenter/Statistik/Opgaver/Dag8_oevelser_E26.pdf",
+    "Statistik - Opgaver 8.md",
+    "Externe dokumenter/Statistik/Opgaver/mso3AA9.tmp",
     "3. Forelæsninger/Statistik/Forelæsning - Overlevelsesanalyse.md",
+    "0. De allervigtigste/Statistik/Stata kommandoer.md",
     "Externe dokumenter/Statistik/Slides/Dag8_Overlevelsesanalyse_E26_uden_noter.pdf",
     "Externe dokumenter/Statistik/Slides/regression E26.pdf",
     "1. Fag/Statistik.md",
@@ -318,10 +335,8 @@
     "Billeder/Statistik/Kursusgang 7",
     "Billeder/Statistik/Kursusgang 7/Pasted image 20261216091157.png",
     "Billeder/Statistik/Kursusgang 7/Pasted image 20261216090414.png",
-    "Externe dokumenter/Statistik/Stata filer/Regression 1.dta",
     "0. De allervigtigste/Eksamensplan 5 sem.md",
     "3. Forelæsninger/Statistik/Forelæsning - Kursusintro, Stata-intro, deskriptiv beskrivelse, visua-lisering.md",
-    "Externe dokumenter/Statistik/Opgaver/regression_opgave1.pdf",
     "3. Forelæsninger/Statistik/Forelæsning - Signifikanstest, små grupper, ANOVA.md",
     "4. Flashcards/Bevægeapparatet/Caseuge 3+4 - Underekstremiteterne/Muskler og led/Occlusion - underbenets muskler 4.md",
     "4. Flashcards/Bevægeapparatet/Caseuge 1+2 - Overekstremiteterne og billedediagnostik/Muskler og led/Occlusion humerus.md",
@@ -339,7 +354,6 @@
     "3. Forelæsninger/Statistik/Forelæsning - Normalfordeling og konfidensintervaller.md",
     "4. Flashcards/Statistik/Kursusgang 6/Statistik - Opgaver 6.md",
     "4. Flashcards/Statistik/Kursusgang 5/T-test.md",
-    "4. Flashcards/Statistik/Kursusgang 5/Frihedsgrader (statitsik).md",
     "Untitled.canvas"
   ]
 }
