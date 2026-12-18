@@ -64,14 +64,19 @@
 | Definer data som overlevesesdata | stset "tidsvariabel", failure ("dødsvariabel") |                           |
 | Kaplan-Meier-kurve               | sts graph, by("variabel)                       |                           |
 |                                  | sts test jobgrade                              |                           |
+|                                  | stcox "variabel"                               | base til sidst er godt    |
 ![[Pasted image 20261217105712.png]]
 ## Krydstabulering
-| Test/værdi                                         | Kommando            | **Yderligere kommentare**                                               |
-| -------------------------------------------------- | ------------------- | ----------------------------------------------------------------------- |
-| Diverse "general" info om variblen og variabeltype | describe "variabel" | Kan tilføjes flere variabler bagefter                                   |
-| $\chi^2$                                           | , chi               | (efter tabulate)<br>"expected" kan tilføjes for at få forventet værdier |
-| rækkeprocenter                                     | , row               | (efter tabulate)                                                        |
-| Risiko ratio<br>Risiko diference                   | cc                  |                                                                         |
+| Test/værdi                                         | Kommando                    | **Yderligere kommentare**                                                                                              |
+| -------------------------------------------------- | --------------------------- | ---------------------------------------------------------------------------------------------------------------------- |
+| Diverse "general" info om variblen og variabeltype | describe "variabel"         | Kan tilføjes flere variabler bagefter                                                                                  |
+| $\chi^2$                                           | , chi                       | (efter tabulate)<br>"expected" kan tilføjes for at få forventet værdier                                                |
+| rækkeprocenter                                     | , row                       | (efter tabulate)                                                                                                       |
+| Risiko ratio (udfra datasæt)<br>Risiko diference   | cs "variabel 1" "variabel2" |                                                                                                                        |
+| RIsiko ratio (udfra tabel)                         | csi (a b c d)               | a,b,,d er værdierne i de 4 felter i tabellen (efter læseretning som udgangspunkt)                                      |
+| odds ratio (udfra datasæt)                         | cc "variabel 1" "variabel2" |                                                                                                                        |
+| odds ratio (udfra tabel)                           | cci (a b c d)               | a,b,,d er værdierne i de 4 felter i tabellen (efter læseretning som udgangspunkt)<br>Tilføj , woolf (ved ikke hvorfor) |
+|                                                    |                             |                                                                                                                        |
 ![[Pasted image 20261217161625.png]]
 ## Plots
 
