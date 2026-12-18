@@ -52,12 +52,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "3. Forelæsninger/Statistik/Forelæsning - Valg af metode, styrkeberegning.md",
+                "file": "Statistik - Opgaver 10.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Forelæsning - Valg af metode, styrkeberegning"
+              "title": "Statistik - Opgaver 10"
             }
           },
           {
@@ -66,12 +66,22 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "4. Flashcards/Statistik/Kursusgang 5/T-test.md",
+                "file": "3. Forelæsninger/Statistik/Forelæsning - Non-parametriske tests.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
               },
               "icon": "lucide-file",
-              "title": "T-test"
+              "title": "Forelæsning - Non-parametriske tests"
             }
           }
         ],
@@ -117,9 +127,21 @@
               "icon": "lucide-file-text",
               "title": "styrkeberegning E26"
             }
+          },
+          {
+            "id": "d820217513f7c1db",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "Externe dokumenter/Statistik/Slides/Slides - dag 6 statistik.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "Slides - dag 6 statistik"
+            }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -321,20 +343,23 @@
       "obsidian-spaced-repetition:Review flashcards": false
     }
   },
-  "active": "245ae580ba545f55",
+  "active": "2c7066ced5184667",
   "lastOpenFiles": [
-    "3. Forelæsninger/Statistik/Forelæsning - Valg af metode, styrkeberegning.md",
-    "4. Flashcards/Statistik/Kursusgang 5/T-test.md",
-    "Externe dokumenter/Statistik/Slides/styrkeberegning E26.pdf",
-    "Statistik - Opgaver 10.md",
     "0. De allervigtigste/Statistik/Stata kommandoer.md",
+    "0. De allervigtigste/Statistik/Statistik formelsamling.md",
+    "Statistik - Opgaver 10.md",
+    "Externe dokumenter/Statistik/Slides/styrkeberegning E26.pdf",
     "Externe dokumenter/Statistik/Opgaver/opgaver statistik 10.pdf",
+    "3. Forelæsninger/Statistik/Forelæsning - Valg af metode, styrkeberegning.md",
+    "Externe dokumenter/Statistik/Slides/Slides - dag 6 statistik.pdf",
+    "3. Forelæsninger/Statistik/Forelæsning - Non-parametriske tests.md",
+    "4. Flashcards/Statistik/Kursusgang 6/Mann-whitney (wilcoxon rank-sum).md",
+    "4. Flashcards/Statistik/Kursusgang 5/T-test.md",
     "1. Fag/Statistik.md",
     "3. Forelæsninger/Statistik/Forelæsning - Krydstabulering.md",
     "Billeder/Statistik/Kursusgang 9/Pasted image 20261217161625.png",
     "4. Flashcards/Statistik/Kursusgang 10",
     "Billeder/Statistik/Kursusgang 10",
-    "0. De allervigtigste/Statistik/Statistik formelsamling.md",
     "Externe dokumenter/Statistik/Slides/Dag9_Krydstabeller_E26_uden_noter.pdf",
     "3. Forelæsninger/Statistik/Forelæsning - Overlevelsesanalyse.md",
     "Billeder/Statistik/Kursusgang 8/Pasted image 20261217094405.png",
@@ -346,7 +371,6 @@
     "4. Flashcards/Statistik/Kursusgang 8/Statistik - Opgaver 8.md",
     "Billeder/Statistik/Kursusgang 8/Pasted image 20261217105026.png",
     "Billeder/Statistik/Kursusgang 8/Pasted image 20261217104943.png",
-    "Externe dokumenter/Statistik/Slides/Dag8_Overlevelsesanalyse_E26_uden_noter.pdf",
     "Billeder/Statistik/Kursusgang 8/Pasted image 20261217104338.png",
     "Billeder/Statistik/Kursusgang 8/Pasted image 20261217103821.png",
     "Billeder/Statistik/Kursusgang 8/Pasted image 20261217103651.png",
@@ -366,9 +390,6 @@
     "4. Flashcards/Statistik/Kursusgang 3/Central Limit theorem (CLT) og bootstrapping.md",
     "4. Flashcards/Statistik/Kursusgang 6/Kendel tau og sperman rho.md",
     "4. Flashcards/Bevægeapparatet/Caseuge 3+4 - Underekstremiteterne/Muskler og led/Occlusion - underbenests muskler 1.md",
-    "4. Flashcards/Statistik/Kursusgang 6/Wilcoxon matched pairs signed rank test (wilcoxon signed rank sum).md",
-    "3. Forelæsninger/Statistik/Forelæsning - Non-parametriske tests.md",
-    "4. Flashcards/Statistik/Kursusgang 6/Krustal-Wallsog.md",
     "Untitled.canvas"
   ]
 }
