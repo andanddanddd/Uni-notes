@@ -19,5 +19,8 @@ Projektlederen mener det vil tage alt for lang tid at få samlet dem sammen og d
 $$n_{pr gruppe}=\frac{(u+v)^2 \cdot(SD_1^2+SD_2^2)}{(\bar{x_1}-\bar{x_2})^2}=50=\frac{(1.28+1.96)^2 \cdot (0.67^2+0.45^2)}{(\bar{x_1}-\bar{x_2})^2}$$
 	Nej
 
-
+![[Pasted image 20261218123919.png]]
 Projektet går i gang og det lykkes kun at måle hos 40 mænd og 50 kvinder, til gengæld var SD noget højere end forventet, nemlig 0,75 i begge grupper. Hos mændene er gennemsnittet 1,45 mikrogram/l, hos kvinderne 1,85 mikrogram/l. Hvad var styrken i undersøgelsen (1‐beta) – og hvad betyder det?
+![[Pasted image 20261218124203.png]]
+
+Styrken var 70% (dvs) ![[Pasted image 20261218124454.png]]
