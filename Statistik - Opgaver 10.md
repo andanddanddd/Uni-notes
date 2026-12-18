@@ -8,4 +8,4 @@ Projektlederen har vurderet at en relevant forskel som vi ikke vil overse er 0,2
 
 Computeren er i stykker og der bliver rykket for et svar, så beregningen udføres i hånden.
 
-$$\frac{(u+v)^2 \cdot(SD_1^2+SD_2^2)}{(\bar{x_1}-\bar{x_2})^2}=$$\frac{(u+v)^2 \cdot(SD_1^2+SD_2^2)}{(\bar{x_1}-\bar{x_2})^2}$$
+$$\frac{(u+v)^2 \cdot(SD_1^2+SD_2^2)}{(\bar{x_1}-\bar{x_2})^2}=\frac{(1.28+1.96)^2 \cdot(0.67^2+0.45^2)}{0.25^2}$$
