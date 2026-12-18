@@ -9,4 +9,4 @@
 [[Statistik - Opgaver 7]]
 [[Statistik - Opgaver 8]]
 [[Statistik - Opgaver 9]]
-[[Statistik - Opgaver 10]]
+[[dd]]
