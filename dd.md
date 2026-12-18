@@ -24,3 +24,18 @@ Projektet går i gang og det lykkes kun at måle hos 40 mænd og 50 kvinder, til
 ![[Pasted image 20261218124203.png]]
 
 Styrken var 70% (dvs) ![[Pasted image 20261218124454.png]]
+Herefter kan laves t-test (eftersom varians nu er det samme)
+
+## Opgave 3
+Vi vil undersøge forekomsten af kløe efter udsættelse for vaskepulver. Vi tror på baggrund af litteraturen at forekomsten (prævalensen) er 10% i den almindelige befolkning og vil nu undersøge om forekomsten hos en gruppe, der er udsat for et bestemt vaskepulver er øget. 
+
+Prævalens er en proportion (andel, procentandel), den findes i Stata under >proportions>two independent samples (brug Chi‐squared eller likelihood‐ratio test). [tidligere G*Power under ”Exact”]. 
+
+Hvor store grupper skal vi have hvis vi vil undersøge om forekomsten er 50% forøget i gruppen der bruger vaskepulver? 
+![[Pasted image 20261218125228.png]]
+
+Vi har svært ved at finde så mange der bruger det bestemte vaskepulver. Hvad sker der hvis vi vil undersøge færre med vaskepulver og til gengæld ser flere fra den almindelige befolkning? 
+
+Vi kan f.eks. sætte andelen til 5:1, hvad betyder det for størrelsen af undersøgelsen?
+![[Pasted image 20261218125414.png]]
+![[Pasted image 20261218125513.png]]
