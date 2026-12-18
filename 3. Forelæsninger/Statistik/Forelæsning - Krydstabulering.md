@@ -11,4 +11,3 @@
 |         | 40 (15%)       | 260 (85%)        | Tabellen er forkert (15 og 85%, hvilket alt er baseret udfra) |
 $\chi^2$=11.2
 p < 0.01
-![[Pasted image 20261217161625.png]]

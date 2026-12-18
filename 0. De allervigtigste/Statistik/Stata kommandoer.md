@@ -65,6 +65,14 @@
 | Kaplan-Meier-kurve               | sts graph, by("variabel)                       |                           |
 |                                  | sts test jobgrade                              |                           |
 ![[Pasted image 20261217105712.png]]
+## Krydstabulering
+| Test/værdi                                         | Kommando            | **Yderligere kommentare**                                               |
+| -------------------------------------------------- | ------------------- | ----------------------------------------------------------------------- |
+| Diverse "general" info om variblen og variabeltype | describe "variabel" | Kan tilføjes flere variabler bagefter                                   |
+| $\chi^2$                                           | , chi               | (efter tabulate)<br>"expected" kan tilføjes for at få forventet værdier |
+| rækkeprocenter                                     | , row               | (efter tabulate)                                                        |
+| Risiko ratio<br>Risiko diference                   | cc                  |                                                                         |
+![[Pasted image 20261217161625.png]]
 ## Plots
 
 | Plot        | Kommando                              | Ydderligere kommentare                                                                  |
@@ -84,3 +92,4 @@
 | Definer værdi                     | local "navn" = værdi                                     | Værdi kan eks være r(mean) eller lignedne taget fra en tabel                     |
 | Tabel udfra 2 variabler           | "tabeltype" "variabel 1 " if "variabel 2" == værdi<br>   | tabeltypen er fx summarize eller mean<br>værdien vil oftest være enten 0 eller 1 |
 | Tabel udfra 2 variabler           | Bysort "variabel 1", sort: "tabeltype" "variabel 2"      |                                                                                  |
+| Slet variabel                     | drop "variabel"                                          | Kan tilføjes flere variabler bagefter                                            |
