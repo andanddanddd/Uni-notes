@@ -11,7 +11,7 @@
 - Hvad er viras kappe lavet af?:: Fedt fra humane celler, når de bevæger sig ud af cellen
 <!--SR:!2026-12-10,63,310-->
 - Hvilken funktion har glykoproteinerne på virus?:: Komme ind i celler
-<!--SR:!2026-12-14,67,310-->
+<!--SR:!2027-10-07,291,330-->
 - Hvad kaldes viruses genom + dens kapsel?:: Nukleokapsid
 <!--SR:!2026-110-04,12,12,270-->
 - Hvad er funktionen af M-proteiner?:: Hjælpe med budding og stabilisere kontakten mellem glykoprotein og værtscelle
@@ -35,7 +35,7 @@
 ![[Excalidraw/Mikrobiologi/Virus struktur|Virus struktur]] C?:: Protein kapsel
 <!--SR:!2026-12-14,67,310-->
 ![[Excalidraw/Mikrobiologi/Virus struktur|Virus struktur]] D:: Tegument
-<!--SR:!2026-11-08,34,270-->
+<!--SR:!2027-01-05,16,250-->
 ![[Excalidraw/Mikrobiologi/Virus struktur|Virus struktur]] E?:: Lipidmembran
-<!--SR:!2026-12-03,58,310-->
+<!--SR:!2027-08-23,246,330-->
 

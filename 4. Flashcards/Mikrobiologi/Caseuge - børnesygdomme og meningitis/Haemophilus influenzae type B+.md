@@ -7,7 +7,7 @@ Gram-farvning
 - Hvilken form har H. influenzae?:: Lille stav (pleomorf)![[Pasted image 20260922094654.png]]
 <!--SR:!2026-11-27,45,290-->
 - Hvor lever H. influenzae normalt?:: Normalflora i øvre luftveje
-<!--SR:!2026-12-15,63,310-->
+<!--SR:!2027-07-02,194,310-->
 ## Patogenese
 Celler inficeret
 - Hvilke patogenesefaktorer har H. influenzae type B?

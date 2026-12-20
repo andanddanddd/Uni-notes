@@ -6,4 +6,4 @@
 <!--SR:!2026-11-29,61,310-->
 - Hvilket stof kombineres trimethoprim ofte med [[Sulfamethizol]]
 - Hvad bruges trimethhoprim til?:: Urinvejsinfektioner (dog ikke ofte i DK længere)
-<!--SR:!2026-11-23,56,310-->
+<!--SR:!2027-08-17,240,330-->

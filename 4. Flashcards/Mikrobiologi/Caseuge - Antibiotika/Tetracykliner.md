@@ -9,6 +9,6 @@
 - Hvilken type antibiotika er tetracyclinerne? (bakteriecider eller bakteriestatiske):: [[Bakteriostatisk virkende stoffer]]
 <!--SR:!2027-01-06,90,290-->
 - Hvilken effekt har tetracykliner molekylært?:: Stopper proteintranslation reversibelt ved at stoppe tRNA fra at binde til mRNA
-<!--SR:!2026-10-22,21,270-->
+<!--SR:!2026-12-31,11,250-->
 
 [[Doxycyklin]]

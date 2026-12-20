@@ -35,13 +35,13 @@
 
 ## Diagonstik
 - Hvordan diagnosticeres adenovirus?:: PCR (af enten fæces eller snot)
-<!--SR:!2026-11-07,25,270-->
+<!--SR:!2027-03-24,94,290-->
 
 ## Forebyggelse og behandling
 - Hvordan behandles adenovirus?:: Typisk er symptombehandling nok
 <!--SR:!2026-10-20,15,290-->
 - Hvordan forebygges adenovirus?:: God hygiejne, derudover er der en oral vaccine men den bruges kun meget lidt (militær i USA)
-<!--SR:!2026-11-29,45,290-->
+<!--SR:!2027-06-19,181,310-->
 
 
 

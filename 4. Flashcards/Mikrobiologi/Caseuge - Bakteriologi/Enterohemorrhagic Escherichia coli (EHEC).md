@@ -5,7 +5,7 @@
 - Hvilket toksin producere EHEC?:: Et toksin der minder meget om [[Shiga toksin]]
 <!--SR:!2026-12-03,64,310-->
 - Hvor inficere EHEC?:: Slutningen af colon
-<!--SR:!2026-11-28,60,310-->
+<!--SR:!2027-01-19,30,290-->
 - Hvordan sætter EHEC sig fast til tarmen?:: Ligesom [[Enteropatogene escherichia coli (EPEC)+]] (først sidder lidt fast og derefter meget)
 <!--SR:!2026-12-01,63,310-->
 - Hvordan behandles EHEC?:: KUN væsker og elektrolytter IKKE antibiotika

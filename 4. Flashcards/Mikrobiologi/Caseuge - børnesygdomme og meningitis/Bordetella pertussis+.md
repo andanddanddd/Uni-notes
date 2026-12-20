@@ -38,7 +38,7 @@
 - Hvad kaldes sygdommen forårsaget af B. pertussis i daglig tale?:: [[Kighoste]]
 <!--SR:!2026-12-13,59,310-->
 - Hvilken patientgruppe bliver mest syg af B. pertussis?:: Børn
-<!--SR:!2026-12-19,65,310-->
+<!--SR:!2027-01-22,33,290-->
 - Hvorfor kan B. pertussis lede til dehydrering?:: At synke kan give et hosteadfærd derfor prøver børn at undgå det
 <!--SR:!2026-12-12,58,310-->
 
@@ -52,7 +52,7 @@
 - Når man skal dyrke B. pertussis behandler man prøven med penicilin, hvorfor? og hvorfor er man ikke bange for at dræbe B. pertussis?:: Den har naturlig resistens så alle stammer er resistente, man gør det altså for at forhindre "støj" fra andre bakterier
 <!--SR:!2026-12-17,63,310-->
 - Hvordan diagnosticeres B. pertussi oftest?:: Fluroscerende antistoftest
-<!--SR:!2026-10-30,22,250-->
+<!--SR:!2027-02-13,55,250-->
 
 ## Forebyggelse og behandling
 - Hvordan forebygges infektioner ved B. pertussis?:: Vaccine
@@ -64,7 +64,7 @@
 
 #### Vaccine
 - Hvad kendetegner B. pertussis vaccinen?:: [[Subunitvacciner]] der indeholder toksiner samt adhæsionsproteiner
-<!--SR:!2026-12-16,62,310-->
+<!--SR:!2027-06-30,192,310-->
 - Hvornår gives B. pertussis vaccinen?:: ved 3, 5, 12 mdr, 5 år og i 3. trimester af graviditet
 <!--SR:!2026-12-20,66,310-->
 - Hvordan har B. perussis-vaccinen udviklet sig?:: Det startede som en levende svækkede bakterie men nu er den en toksidvaccine

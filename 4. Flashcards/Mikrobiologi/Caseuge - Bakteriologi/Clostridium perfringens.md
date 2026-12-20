@@ -12,7 +12,7 @@
 - Hvilken type cellevæg har C. perfringes?:: [[Gram-positive bakterier]]
 <!--SR:!2026-11-25,43,290-->
 - Hvilken form har C. perfringes?:: Stav
-<!--SR:!2026-12-15,63,310-->
+<!--SR:!2027-09-16,270,330-->
 - Hvordan lejres C. perfringes?
 - Hvor lever C. perfringes normalt?:: GI af mange dyr og i jorden
 <!--SR:!2026-12-26,67,310-->
@@ -21,7 +21,7 @@
 
 ## Patogenese
 - Hvad er inkubtionstiden på madforgiftning grundet C. perfringens?:: 8-24 timer
-<!--SR:!2026-11-28,60,310-->
+<!--SR:!2027-06-24,186,310-->
 - Hvilke celler inficere C. perfringes?:: Det gør den ikke, den laver kolonier og secenere toksiner
 <!--SR:!2026-12-12,60,310-->
 - Hvilke patogenesefaktorer har C. perfringes?

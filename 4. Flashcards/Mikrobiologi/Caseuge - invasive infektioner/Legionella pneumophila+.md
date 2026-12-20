@@ -81,7 +81,7 @@
 Dyrkningsmedie?
 Hvordan genkendes den?
 - Hvordan diagnosticeres L. pneumophila?:: Urinprøve eller bakteriekulturer (man kan også bruge PCR eller massespektroskopi)
-<!--SR:!2026-11-14,26,270-->
+<!--SR:!2027-01-03,14,250-->
 - Hvilke problemer har urinprøve som diagnostik for L. pneumophilia?:: Den opfanger kun havldelen af serotyper
 <!--SR:!2026-10-23,16,290-->
 - Hvordan dyrkes L. pneumophila?:: På specialplader med mange aminosyrer

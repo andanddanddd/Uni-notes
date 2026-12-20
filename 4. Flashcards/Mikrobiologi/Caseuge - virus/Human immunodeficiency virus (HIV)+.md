@@ -12,7 +12,7 @@
 - Hvilke celler inficere HIV?:: Cd4+ [[T-celler]] og [[Monocytter]]
 <!--SR:!2026-12-10,56,310-->
 - Hvilken receptor binder HIV til?:: Cd4 (og 2 chemokinreceptorer, CCR5 og CxCR4)
-<!--SR:!2026-12-19,65,310-->
+<!--SR:!2027-09-23,277,330-->
 - Hvordan kommer HIV ind i celler?:: Membranfusion med cellemembranen
 <!--SR:!2026-12-15,63,310-->
 - Hvornår laver HIV mRNA?:: Udfra DNA når det er integreret i værtcellens genom
@@ -38,14 +38,14 @@
 - Hvad gør proteinert VPU?:: Inhibere tetherin der forhindre budding
 <!--SR:!2026-10-26,13,210-->
 - Hvad gør proteinet NeF?:: Mindsker antallet ah [[MHC-I molekyler]] på overfladen
-<!--SR:!2026-11-02,25,270-->
+<!--SR:!2027-01-02,13,250-->
 - Hvad gør Vpx?:: Stopper en antiviral protein der forhindre revers transskription ved at mindske mængden af dNTP
 <!--SR:!2026-10-26,13,250-->
 - Hvorfor er det svært at lave et godt adaptivt repons mod glykoproteinerne på HIV?:: Der er hypervariable regioner i *env* genet (der laver glykoproteinerne)
 <!--SR:!2026-12-22,64,310-->
 ## Smitte og epidimologi
 - I hvilken gruppe er der flest tilfælde af HIV? (i den vestlige verden):: 70% af alle tilfælde kommer fra MSM
-<!--SR:!2026-12-11,59,310-->
+<!--SR:!2027-08-30,253,330-->
 - Hvor mange smittetilfælde kommer fra seksuel kontakt blandt heteroseksuelle?:: 24% i den vestlige verden (størstedelen af smittetilfælde i Afrika er herfra)
 <!--SR:!2026-12-21,67,310-->
 - Hvorfor tror man ikke at HIV smitter igennem myg og lignende?:: Man ser ikke "tilfældig" smitte af børn
@@ -73,7 +73,7 @@
 - Hvor længe går der fra infektion af HIV til [[AIDS]] indtræder?:: Omkring 10 år
 <!--SR:!2026-12-07,55,310-->
 - Hvilken type infektioner får mennesker med AIDS ofte?:: Opportunistiske infektioner
-<!--SR:!2026-12-17,63,310-->
+<!--SR:!2027-09-15,269,330-->
 - Hvilken effekt har HIV på [[B-celler]]?:: Eftersom T-celler hjælper med modning af B-celler er det til tider svært at lave de rigtige antistofresponser
 <!--SR:!2026-12-14,60,310-->
 ## Diagonstik

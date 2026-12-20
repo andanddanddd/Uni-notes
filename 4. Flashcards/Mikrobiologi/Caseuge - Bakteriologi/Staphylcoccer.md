@@ -9,7 +9,7 @@
 - Hvilken staphylcoc er koagulase+?:: [[Staphylococcus aureus+]]
 <!--SR:!2026-12-03,64,310-->
 - Hvilke(n) staphylcoc er koagulase-?:: [[Staphylococcus epidermidis]] og [[Staphylococcus saprophyticus]]
-<!--SR:!2026-11-25,58,310-->
+<!--SR:!2027-06-18,180,310-->
 - Hvordan er lejringen af staphylcoccer?:: Klaser (ligner vindruer)
 <!--SR:!2026-11-21,54,310-->
 - Hvilken type cellevæg har staphylcoccer?:: Den er gram positiv ([[Gram-positive bakterier]])

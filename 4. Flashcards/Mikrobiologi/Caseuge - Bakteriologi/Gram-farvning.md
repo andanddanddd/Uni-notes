@@ -13,7 +13,7 @@ Hvorfor skal vi varme dem op???? Ødelægger det ikke det vi skal teste for?
 - Hvilken type bakterier bliver røde ved gram-farvning?:: [[Gram-negative bakterier]]
 <!--SR:!2026-11-25,64,310-->
 - Hvad bruges til at give den lilla farve i gram-farvning?:: Crystalviolet modificeret med jodjodkalium
-<!--SR:!2026-11-23,63,310-->
+<!--SR:!2027-07-01,193,310-->
 
 - Hvorfor må man ikke blande bakterierne og vand for godt sammen når man laver gram-farvning?:: Det ødelægger lejring
 <!--SR:!2026-12-14,62,310-->
@@ -35,7 +35,7 @@ Hvorfor skal vi varme dem op???? Ødelægger det ikke det vi skal teste for?
 ![[Gram-inddeling]] B?:: Gram negativ
 <!--SR:!2026-11-24,63,310-->
 ![[Gram-inddeling]] C?:: Murein
-<!--SR:!2026-11-28,67,310-->
+<!--SR:!2027-07-17,209,310-->
 ![[Gram-inddeling]] D?:: Det periplatiske rum
 <!--SR:!2026-11-26,65,310-->
 ![[Gram-inddeling]] E?:: LPS

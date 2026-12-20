@@ -7,4 +7,4 @@
 - Hvad er forskellen på kravene for gram-positive/negative bakterier før der kan konstateres bakterieuri?:: Der må være lidt flere gram-negative end gram positive bakterier
 <!--SR:!2026-12-07,67,310-->
 - Hvordan tages en urinprøve der skal bestemme om der er bakteriuri eller ej?:: Midtstråleurin
-<!--SR:!2026-12-01,63,310-->
+<!--SR:!2027-09-14,268,330-->

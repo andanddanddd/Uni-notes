@@ -2,8 +2,8 @@
 
 mRNA er en damp
 
-- Hvad er princippet bag DNA/mRNA-baseret vacciner?:: Vi kan selv syntetisere peptider fra patogener og dermed presentere dem på [[MHC-I molekyler]] og dermed få et respons imod dem, samtidig ender de nytyntetiserede proteiner på overfladen af cellen som kan bruges til B-celle-respons 
-<!--SR:!2026-11-21,60,310-->
+- Hvad er princippet bag DNA/mRNA-baseret vacciner?:: Vi kan selv syntetisere peptider fra patogener og dermed presentere dem på [[MHC-I molekyler]] og dermed få et respons imod dem, samtidig ender de nytyntetiserede proteiner på overfladen af cellen som kan bruges til B-celle-respons
+<!--SR:!2027-09-03,257,330-->
 - Hvor vil man have DNA i DNA-vacciner til at ende?:: Det skal helst ikke koples ind i genommet
 <!--SR:!2026-11-28,67,310-->
 - Hvordan undgås at arvematrialet i vacciner med mRNA/DNA ender i genomet?:: Laver det til et plasmid (circulært DNA)

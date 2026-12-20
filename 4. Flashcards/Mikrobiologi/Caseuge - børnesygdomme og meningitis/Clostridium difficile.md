@@ -3,7 +3,7 @@
 
 ## Generalt
 - Hvilken type cellevæg har C. difficile?:: [[Gram-positive bakterier]]
-<!--SR:!2026-12-10,56,310-->
+<!--SR:!2027-01-17,28,290-->
 - Hvilken form har C. difficile?:: Stav
 <!--SR:!2026-12-02,48,290-->
 - Hvordan lejres C. difficile?
@@ -19,7 +19,7 @@
 - Hvad gør C. difficile toksin A?:: Øger permabilitet af enterocytter (forårsager diarre)
 <!--SR:!2026-11-18,40,290-->
 - Hvad gør C. difficile toksin B?:: Ødelægger cytoskelet af enterocytter
-<!--SR:!2026-11-25,43,290-->
+<!--SR:!2027-01-10,21,270-->
 - Hvilke patogenesefaktorer har C. difficile?
 
 
@@ -47,7 +47,7 @@
 Dyrkningsmedie?
 Hvordan genkendes den?
 - Hvordan diagnosticeres C. difficile?:: Elisa af toksiner fra fæces
-<!--SR:!2026-10-30,24,270-->
+<!--SR:!2027-02-24,66,270-->
 
 ## Forebyggelse og behandling
 - Hvilke antibiotika er C. difficile resistente overfor?:: [[Flourquinoloner]] (sporene er resistente overfor det meste)

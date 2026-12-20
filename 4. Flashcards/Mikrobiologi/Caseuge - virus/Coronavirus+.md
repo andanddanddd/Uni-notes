@@ -23,7 +23,7 @@
 - Hvilke celler inficere coronavirus?:: Epitelceller i luftvejene
 <!--SR:!2026-12-13,55,310-->
 - Hvilken receptor bruger SARS-COV-1/2 til at komme ind i cellerne med?:: ACE-2
-<!--SR:!2026-12-15,57,310-->
+<!--SR:!2027-08-22,245,330-->
 - Hvordan kommer coronavirus ind i cellen? (mekanisme):: Membranfusion
 <!--SR:!2026-12-16,58,310-->
 - Hvad er specielt ved coronavirus RNA-polymerase?:: Den kan "hoppe" mellem forskelige steder på RNA og mellem forskellige stykker RNA hvilket resultere i rekombination, derudover har den en høj fejlrate

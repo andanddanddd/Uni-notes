@@ -10,7 +10,7 @@
 - Hvad kaldes det hvis der er en infektion i talgkirtlen i øjenlåget?:: Bygkorn
 <!--SR:!2026-11-09,46,290-->
 - Hvad kaldes infektioner i subcutis?:: [[Cellulitis]]
-<!--SR:!2026-12-04,67,310-->
+<!--SR:!2027-07-15,207,310-->
 - Hvad kaldes infektion i de øverste hudlag?:: [[Impetigo]]
 <!--SR:!2027-01-10,89,290-->
 

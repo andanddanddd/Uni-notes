@@ -7,7 +7,7 @@
 - Tonsilitis
 - Belægninger i øvre luftveje
 - Obstruktion af luftveje
-<!--SR:!2026-10-16,11,250-->
+<!--SR:!2026-12-26,6,230-->
 
 - Hvilke komplikation kan toksinet i difteri medføre?
 ?

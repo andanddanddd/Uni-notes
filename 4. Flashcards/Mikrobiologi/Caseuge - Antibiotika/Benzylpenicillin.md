@@ -1,6 +1,6 @@
 #flashcards/5/Mikrobiologi 
 
 - Hvad kaldes benzylpenicilin også?:: Penicilin G
-<!--SR:!2026-11-03,43,290-->
+<!--SR:!2027-01-10,21,270-->
 - Hvilken type bakterier bruges benzylpenicilin til?:: [[Gram-positive bakterier]]
 <!--SR:!2026-11-24,63,310-->

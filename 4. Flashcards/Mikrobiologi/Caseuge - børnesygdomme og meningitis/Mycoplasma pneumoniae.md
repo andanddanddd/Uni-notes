@@ -27,7 +27,7 @@
 
 ## Symptomer og komplikationer
 - Hvilke infektioner giver M. pneumoniae?:: [[Atypisk pneumoni]]
-<!--SR:!2026-12-01,47,290-->
+<!--SR:!2027-05-05,136,290-->
 
 - Hvilke komplikationer kan M. pneumoniae give?:
 ## Diagnostik

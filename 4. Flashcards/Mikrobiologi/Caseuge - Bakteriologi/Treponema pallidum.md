@@ -26,4 +26,4 @@
 - Hvordan diagnosticeres syfilis idag?:: mikroskopi af chancre eller test af antistoffer
 <!--SR:!2026-11-22,34,290-->
 - Hvilke faktorer kan "hjælpe" med at give et falsk-positivt T. pallidum antigentest?:: [[Systematisk lupus ery (SLE)]], stofmisbrug, alderdom og graviditet
-<!--SR:!2026-11-07,33,270-->
+<!--SR:!2027-01-06,17,250-->

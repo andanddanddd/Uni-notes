@@ -11,7 +11,7 @@
 - Hvilken polaritet har murein og hvilken effekt har det?:: Meget hydrofil, dermed kan hydrophofe stoffer ikke gennemtrænge bakteriecellevæggen på trods af at de kan komme igennem doppeltlippidlaget (særligt for grampositive bakterier)
 <!--SR:!2026-11-14,54,310-->
 - Hvilken forskel er der på peptidbroerne i [[Gram-positive bakterier]] og [[Gram-negative bakterier]]?:: Gram positive bakterier har 5 ekstra glycin til at binde de 2 peptidkæder sammen
-<!--SR:!2026-11-24,64,310-->
+<!--SR:!2027-07-05,197,310-->
 - Hvad hedder de 2 modificerde monosakkarider som Murein består af? (forkortet)
 ?
 - NAM
@@ -25,7 +25,7 @@
 - Hvor laves og modificeres selve monosakkariderne til murein?:: Cytoplasma
 <!--SR:!2026-11-22,61,310-->
 - Hvordan kommer de modificerede monosakkarider ud af cellen?:: En "lipid-carrier"
-<!--SR:!2026-11-28,67,310-->
+<!--SR:!2027-07-14,206,310-->
 - Hvilken [[Antibiotika]] kan inhibere de modificerede monosakkariders transport ud af cellen?:: [[Bacitracin]]
 <!--SR:!2026-11-02,18,190-->
 - Hvor sammensættes de modificerede monosakkarider til strenge?:: Udenfor cellen dvs i [[Det periplasitiske rum]] eller i selve peptidoglykanlaget

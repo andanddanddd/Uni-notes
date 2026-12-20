@@ -44,7 +44,7 @@
 - Hvad sker med malaria efter 1-2 uger i leverceller?:: De bliver frigivet til blodbanen for de inficere erytrocytter
 <!--SR:!2026-10-27,14,290-->
 - Hvor længe er malaria inde i en erytrocyt?:: 2-3 dage før den brister og de skal finde en ny erytrocyt
-<!--SR:!2026-10-30,15,290-->
+<!--SR:!2026-12-28,8,270-->
 - Hvordan kommer malaria ud af erytrocytter?:: Lyse
 <!--SR:!2026-10-31,16,290-->
 - Hvordan reproducere malaria?:: Typisk haploid (celledeling), men i blodlumen kan de udvikle sig til at dele sig sexuelt
@@ -58,7 +58,7 @@
 
 ## Symptomer og komplikationer
 - Hvilke symptomer ses oftest  ved malaria?:: Symptomer der ligner influenze (hovedpine, feber, ledsmerter, manglende appatit, opkast, diarre, hoste og utilpashed)
-<!--SR:!2026-11-25,37,290-->
+<!--SR:!2027-04-05,106,290-->
 - Hvor ofte giver malaria cycklisk feber?:: Sjældent
 <!--SR:!2026-10-31,16,290-->
 - Hvad er cyklisk feber?

@@ -1,7 +1,7 @@
 #flashcards/5/Mikrobiologi 
 
 - Hvilken type cellevæg gar neisseria?:: [[Gram-negative bakterier]]
-<!--SR:!2026-12-09,63,310-->
+<!--SR:!2027-01-21,32,290-->
 - Hvilken form har neisseria?:: Kokker
 <!--SR:!2026-12-12,65,310-->
 - Hvilken patientgruppe har øget risiko for at få bakterieæmi af neisseria?:: Dem med sygdomme i [[Komplementsystemet]], særligt dem der ikke kan producere [[Membranangrebskompleks (MAC)]] (men det ses også i ellers raske individer)

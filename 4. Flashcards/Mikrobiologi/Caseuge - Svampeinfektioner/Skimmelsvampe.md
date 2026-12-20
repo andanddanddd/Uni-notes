@@ -7,7 +7,7 @@
 - Hvem får oftest systemiske infektioner med skimmelsvampe?:: Immunkomprimiterede
 <!--SR:!2026-12-12,66,310-->
 - Hvilke infektioner giver skimmelsvampe oftest?:: Hud, hår og neglesvamp
-<!--SR:!2026-11-14,39,290-->
+<!--SR:!2027-05-26,157,310-->
 - Hvilke ikke overfladiske infektioner giver skimmelsvampe oftest?:: Lungeinfektioner og infektioner i bihulerne
 <!--SR:!2026-11-17,45,290-->
 - Hvilker toksin kan nogle skimmelsvampe lave der kan være i fødevarer?:: aflatoxin

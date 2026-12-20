@@ -2,7 +2,7 @@
 
 
 - Hvilken virusfamilie bor rhinovirus i?:: [[Enterovirus]]
-<!--SR:!2026-10-19,14,290-->
+<!--SR:!2027-01-29,40,290-->
 ## Struktur
 - Hvilken form har kapslen på rhinovirus
 - Har rhinovirus en lipidmembran?:: Nej
@@ -15,11 +15,11 @@
 - Hvilke celler inficere rhinovirus?:: Epitelceller i næsen og nasopharynx
 <!--SR:!2026-10-20,15,290-->
 - Hvordan kommer rhinovirus ind i cellen?:: Micropinocytose eller endocytose
-<!--SR:!2026-10-16,11,270-->
+<!--SR:!2027-01-20,31,270-->
 - Hvilken receptor bruger rhinovirus til at komme ind i celler med?:: ICAM-1 eller LDLr
 <!--SR:!2026-10-21,16,290-->
 - Hvornår/hvordan slipper RNAet ud af kapslen?:: I endosomet
-<!--SR:!2026-11-06,24,270-->
+<!--SR:!2027-02-23,65,270-->
 - Replikation
 - Hvordan inducere rhinovirus symptomer under forkølelse?:: Det er primært immunresponset vi kan mærke, blandt andet  der sker
 <!--SR:!2026-10-21,16,290-->

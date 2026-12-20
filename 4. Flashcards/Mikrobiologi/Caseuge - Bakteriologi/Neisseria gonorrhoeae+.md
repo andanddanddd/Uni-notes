@@ -89,7 +89,7 @@ Kan give blivende bruskskade
 
 
 - Hvordan behandles en infektion med N. gonorrhoeae overordnet?:: [[Ceftriaxon]] (IM) og [[Azithromycin]]
-<!--SR:!2026-10-23,23,250-->
+<!--SR:!2027-01-01,12,230-->
 - Hvor foregår behandlingen af N. gonorrhoeae typisk?:: Man giver typisk medicin allerede i almen praksis så komplience ikke kan være et problem
 <!--SR:!2026-12-13,67,310-->
 

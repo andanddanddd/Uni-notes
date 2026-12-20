@@ -5,4 +5,4 @@
 - Hvad gør LOS overordnet?:: Inducere inflammation og cytokinproduktion
 <!--SR:!2026-12-05,60,310-->
 - Hvilken modifikatino kan ske på LOS der hælder [[Neisseria]] med at overleve i blodbanen?:: Der tilføjes sialinsyre til kernen
-<!--SR:!2026-12-06,61,310-->
+<!--SR:!2027-01-20,31,290-->

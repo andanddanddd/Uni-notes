@@ -2,7 +2,7 @@
 
 
 - Hvordan smitter VZV?:: Ved inhalation
-<!--SR:!2026-12-20,66,310-->
+<!--SR:!2027-09-27,281,330-->
 - Hvordan kan VZV sprede sig systematisk i modsætning til de andre [[Alfaherpesvirus]]er?:: Den starter sin infektion i [[Tonsillerne]] og bruger derfor immunceller til at sprede sig systematisk
 <!--SR:!2026-12-16,62,310-->
 - Hvilken sygdom giver VZV som primær infektion?:: [[Varicella (skoldkopper)]]

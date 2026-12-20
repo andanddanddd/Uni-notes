@@ -3,7 +3,7 @@
 - Hvilken bakterie forårsager TSS?:: [[Staphylococcus aureus+]]
 <!--SR:!2026-11-25,58,310-->
 - Hvilken toxin forårsager TSS?:: Toxic shock syndrome toxin-1 (TSST-1)
-<!--SR:!2026-12-02,65,310-->
+<!--SR:!2027-09-26,280,330-->
 - Hvilken type [[Eksotoksiner]] er TSST-1?:: Superantigen
 <!--SR:!2026-11-26,58,310-->
 - Hvilket stof er essentielt for udviklingen af TSS?:: Ilt

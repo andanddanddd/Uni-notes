@@ -13,7 +13,7 @@
 <!--SR:!2026-10-26,7,250-->
 
 - Hvordan behandles viral hepatitis overordnet?:: Antivirale midler eller immunsuprimerende
-<!--SR:!2026-10-31,12,270-->
+<!--SR:!2027-01-22,33,270-->
 
 ![[Hepatitis A]]
 

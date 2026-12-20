@@ -1,7 +1,7 @@
 #flashcards/5/Mikrobiologi 
 
 - Hvordan smitter ETEC?:: Fæces til mund
-<!--SR:!2026-11-13,44,290-->
+<!--SR:!2027-06-15,177,310-->
 - Hvornår sker smitte med ETEC typisk?:: På rejser (og tilfældige andre udbrud)
 <!--SR:!2026-12-06,67,310-->
 - Hvilke 2 enterotoksiner kan ETEC producere?:: LT og ST
