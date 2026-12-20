@@ -20,7 +20,7 @@
 ?
 - [[Biofilm]]
 - Cytolysin
-<!--SR:!2026-11-06,38,290-->
+<!--SR:!2027-01-08,19,270-->
 
 ## Behandling
 - Hvilken effekt har penicilin på E. faecalis?:: Det er kun bakteriestatisk

@@ -56,7 +56,7 @@
 
 - Hvilke komplikationer kan B. burgdorferi give?:
 - I hvilket stadie af borrelia er der flest systemiske komplikation?:: Stadie 2
-<!--SR:!2026-10-21,16,290-->
+<!--SR:!2027-02-22,64,310-->
 #### Stadie 1
 - Hvilke symptomer sker overordnet i stadie 1 af borrelia?:: Rundt udslet (skydeskive), derudover kan hovedpine, træthed og general utilpashed forekomme
 <!--SR:!2027-01-10,66,310-->

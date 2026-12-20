@@ -11,7 +11,7 @@
 - Hvor lever M. tuberculosis normalt?
 - Hvilket oxidativt miljø lever M. tuberculosis bedst i?
 - Hvad kendetegner motiliteten af M. tuberculosis?:: Den er ikke motil
-<!--SR:!2026-10-30,17,250-->
+<!--SR:!2027-02-21,63,270-->
 
 ## Patogenese
 - Hvilke celler inficere M. tuberculosis?:: Makrofager

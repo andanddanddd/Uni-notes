@@ -20,7 +20,7 @@
 - Hvad er erhvervet resistens?:: resistens der opstod efter bakterien har mødt antibiotika
 <!--SR:!2026-11-16,56,310-->
 - Hvordan kan bakterier vælge at blive resistente og hvorfor er det pludselig en hel koloni af resistente bakterier?:: Der sker en tilfældig mutation hvilket medfører at den specifikke bakterie overlever mens alle de andre dør, herefter vil den resistente bakterie formere sig og dermed fås en stamme af resistente bakterier (selektion)
-<!--SR:!2026-11-23,61,310-->
+<!--SR:!2027-09-08,262,330-->
 - Hvordan kan bakterie overfører plasmider til hinanden?
 ?
 - Direkte kontakt [[konjugation (resistens)]]

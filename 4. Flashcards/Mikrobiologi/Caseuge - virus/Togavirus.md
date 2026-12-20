@@ -2,7 +2,7 @@
 
 
 - Hvad kaldes togavirus også?:: Alphavirus
-<!--SR:!2026-10-17,12,270-->
+<!--SR:!2026-12-26,6,250-->
 ## Struktur
 - Hvilken form har kapslen på togavirus
 - Har togavirus en lipidmembran?:: Ja

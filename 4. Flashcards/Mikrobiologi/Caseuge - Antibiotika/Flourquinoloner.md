@@ -6,4 +6,4 @@
 - Hvad hedder det mest almindelige flourquinolon?:: [[Ciprofloxacin]]
 <!--SR:!2026-11-16,11,190-->
 - Hvordan bliver bakterier resistente overfor flourquinoloner?:: De ændre deres DNA-gyrase/helicase
-<!--SR:!2026-11-05,41,290-->
+<!--SR:!2027-01-09,20,270-->
