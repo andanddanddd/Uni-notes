@@ -79,7 +79,7 @@
 - [[Artritis]]
 #### Stadie 3
 - Hvad sker overordnet i stadie 3 af borrelia?:: B burgdoferi har typisk indfundet sig i et væv og giver symptomer der (men ikke systemisk), typisk enten hud eller led, og i sjældne tilfælde CNS, dvs bakteiren bliver holdt i skak
-<!--SR:!2026-10-22,16,290-->
+<!--SR:!2027-02-25,67,310-->
 - Hvornår sker stadie 3 af borrelia?:: Måneder til år efter flåtbidet
 <!--SR:!2026-10-22,16,290-->
 - Hvilke led påvirkes typisk i stadie 3 af borrelia?:: De store led særligt knæled

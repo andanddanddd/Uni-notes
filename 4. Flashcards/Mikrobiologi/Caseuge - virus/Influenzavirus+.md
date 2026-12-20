@@ -37,13 +37,13 @@
 - Hvornår slipper influenza ud af endosomet?:: Når pH falder
 <!--SR:!2026-12-19,65,310-->
 - Hvor foregår transskription henne?:: Nucleus
-<!--SR:!2026-12-19,65,310-->
+<!--SR:!2027-01-22,33,290-->
 
 ## Epidimologi
 - Hvorfor har influenza mulighed for at give gentagne pandemier?:: Eftersom det består af 8 seperate stykker RNA er der mulighed for [[Antigenskift]], dette er særligt muligt da der findes mange influenzavarianter i dyr
 <!--SR:!2026-12-23,65,310-->
 - Hvor længe tager det for [[Genetisk drift]] at "lave" en virus som igen kan smitte et tidligere inficeret menneske?:: 3-5 år
-<!--SR:!2026-12-16,62,310-->
+<!--SR:!2027-09-11,265,330-->
 - Hvornår er der flest tilfælde af influenza A+B?:: Vinterhalvåretet (Oktober til april i den norlige hemisphere)
 <!--SR:!2026-12-12,58,310-->
 - Hvornår er der flest tilfælde af influenza C?:: Den er ikke sæsonafhængig men smitter primært børn under 4 år

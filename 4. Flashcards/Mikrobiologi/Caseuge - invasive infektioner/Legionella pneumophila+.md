@@ -46,7 +46,7 @@
 <!--SR:!2026-10-20,11,270-->
 
 - Hvordan har L. pneumophilia "lært" at overleve intracellulært?:: I naturen bliver den tit spist af amøber og protozoer
-<!--SR:!2026-10-22,16,290-->
+<!--SR:!2027-02-06,48,290-->
 
 ![[Pasted image 20261001140844.png]]
 ## Smitte og epidimologi 

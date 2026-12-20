@@ -27,7 +27,7 @@
 - Hvad er rebound immunitet?:: Når immunaktivitet vender tilbage efter det har været nedsat, eks efter corona eller efter antiinflammatorik behandling
 <!--SR:!2026-12-24,66,310-->
 - Hvad menes med at kunne sejre sig selv ihjel med vacciner?:: Vi har vaccineret mod de patogener som førhen oftest gav meningitis dvs der er relativt flere af nogle andre patogener men der er bare mange færre totalt
-<!--SR:!2026-12-16,62,310-->
+<!--SR:!2027-09-12,266,330-->
 ## Patogenese
 
 - Hvad er meningitis overordnet?:: Infektion i [[Subaraknoidalrummet]]

@@ -1,7 +1,7 @@
 #flashcards/5/Mikrobiologi 
 
 - Hvad er sepsis?:: Livstruende tilstand med organpåvirkning grundet dysreguleret immunrespons
-<!--SR:!2026-10-22,16,290-->
+<!--SR:!2027-02-23,65,310-->
 - Hvilke skala bruges til at vurdere om en person har sepsis?:: [[Sequential Organ Fauilere Assesment (SOFA)]]
 <!--SR:!2026-10-23,16,290-->
 

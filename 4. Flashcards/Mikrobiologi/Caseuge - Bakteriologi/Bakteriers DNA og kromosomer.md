@@ -7,7 +7,7 @@
 - Hvad er funktionen af bakteriers plasmider?:: De kan dele dem mellem bakterier (give dem til hinanden), hvilket blandt andet er vigtigt for resistens [[Resistente bakterier]]
 <!--SR:!2026-11-29,67,310-->
 - Hvor længe tager det at replikere et helt sæt DNA i bakterier?:: Oftest 40 min
-<!--SR:!2026-11-27,66,310-->
+<!--SR:!2027-09-28,282,330-->
 - Hvordan kan en bakterie dele sig hver 20 min hvis det tager 40 min at replikere dens DNA?:: Den har 2 replikationer i gang på en gang
 <!--SR:!2026-11-19,59,310-->
 - Hvordan reguleres DNA syntese i bakterier?:: Starten af processen, det sker når bakterien har delt sig, resten kører lidt af sig selv

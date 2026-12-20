@@ -19,7 +19,7 @@
 - Hvor længe går der fra myggestik til man opdager malaria for P. ovale?:: Der kan gå flere måneder
 <!--SR:!2026-10-28,15,290-->
 - Hvor længe går der fra myggestik til man opdager malaria for P. vivax?:: Der kan gå flere år
-<!--SR:!2026-10-28,15,290-->
+<!--SR:!2026-12-29,9,270-->
 - Hvordan overlever for der bor i malariaområde?:: Der anses det som en børnesygdom hvorefter der opbygges immunitet
 <!--SR:!2026-10-31,16,290-->
 - Hvorfor er der stor risiko for at flygtninge der besøger der malariaramte hjemland bliver syge?:: De har mistet deres immunitet
@@ -30,7 +30,7 @@
 <!--SR:!2026-10-28,15,290-->
 ## Patogenese
 - Hvilken "art" af malaria er farligst?:: [[Plasmodium falciparum]]
-<!--SR:!2026-10-22,7,250-->
+<!--SR:!2026-12-24,4,230-->
 - Hvilke celler inficere malaria først i mennesker?:: Leverceller
 <!--SR:!2026-10-31,16,290-->
 - Hvor længe er malaria i leverceller?:: 1-2 uger
@@ -42,7 +42,7 @@
 - Hvordan kan nogle typer af malaria give tilbagefald?:: De kan lave [[Hypnozoiter]] (inaktive malaria i leverceller)
 <!--SR:!2027-01-09,65,310-->
 - Hvad sker med malaria efter 1-2 uger i leverceller?:: De bliver frigivet til blodbanen for de inficere erytrocytter
-<!--SR:!2026-10-27,14,290-->
+<!--SR:!2027-02-12,54,310-->
 - Hvor længe er malaria inde i en erytrocyt?:: 2-3 dage før den brister og de skal finde en ny erytrocyt
 <!--SR:!2026-12-28,8,270-->
 - Hvordan kommer malaria ud af erytrocytter?:: Lyse

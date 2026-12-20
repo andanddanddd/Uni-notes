@@ -63,7 +63,7 @@ Kan give blivende bruskskade
 - Hvad kaldes tilstanden når N. gonorrhoeae når adnexa?:: [[Pelvic inflammatory disease (PID)]]
 <!--SR:!2026-11-05,33,270-->
 - Hvilken tilstand kan det give hvis N. gonorrhoeae bevæger sig "dybere" i en mand:: [[Epididymidis]]
-<!--SR:!2026-12-14,67,310-->
+<!--SR:!2027-01-23,34,290-->
 - Hvad sker overordnet hvis man for N. gonorrhoeae fra oralsex?:: Det giver usymptomatisk pharyngitis
 <!--SR:!2026-12-07,62,310-->
 
@@ -91,7 +91,7 @@ Kan give blivende bruskskade
 - Hvordan behandles en infektion med N. gonorrhoeae overordnet?:: [[Ceftriaxon]] (IM) og [[Azithromycin]]
 <!--SR:!2027-01-01,12,230-->
 - Hvor foregår behandlingen af N. gonorrhoeae typisk?:: Man giver typisk medicin allerede i almen praksis så komplience ikke kan være et problem
-<!--SR:!2026-12-13,67,310-->
+<!--SR:!2027-10-10,294,330-->
 
 
 

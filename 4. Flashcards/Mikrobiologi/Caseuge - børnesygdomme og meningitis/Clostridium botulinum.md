@@ -10,7 +10,7 @@
 - Hvordan lejres C. botulinum?
 - Hvor lever C. botulinum normalt?
 - Hvilket oxidativt miljø lever C. botulinum bedst i?:: Anaerobt
-<!--SR:!2026-12-20,66,310-->
+<!--SR:!2027-09-27,281,330-->
 
 ## Patogenese
 - Hvilke celler inficere C. botulinum?
@@ -41,4 +41,4 @@ Hvordan genkendes den?
 - Hvilke resistensmekanismer har C. botulinum?
 - Hvordan forebygges C. botulinum?
 - Hvordan behandles C. botulinum?:: Antitoksin
-<!--SR:!2026-12-19,65,310-->
+<!--SR:!2027-01-21,32,290-->

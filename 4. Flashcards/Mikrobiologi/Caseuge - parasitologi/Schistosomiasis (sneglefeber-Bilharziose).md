@@ -7,4 +7,4 @@
 - [[Akut schistosomiasis]]
 - [[Kronisk schistosomiasis]]
 - [[Katayama feber]]
-<!--SR:!2026-10-22,7,250-->
+<!--SR:!2026-12-24,4,230-->

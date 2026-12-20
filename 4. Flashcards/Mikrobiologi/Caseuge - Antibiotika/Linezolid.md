@@ -1,7 +1,7 @@
 #flashcards/5/Mikrobiologi 
 
 - Hvilken type bakterie bruges linezolid imod?:: [[Gram-positive bakterier]]
-<!--SR:!2026-11-17,57,310-->
+<!--SR:!2027-01-18,29,290-->
 - Hvorfor var det sværre for bakterier at opnå resistens mod linezolid i forhold til andre bakterier?:: Linezolid er 100% syntetisk og har ikke en naturlig version
 <!--SR:!2026-11-26,64,310-->
 - Hvordan opnås resistense mod linezolid?:: Ændring af ribosom

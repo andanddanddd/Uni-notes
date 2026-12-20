@@ -7,7 +7,7 @@
 - Har flavivirus en lipidmembran?:: Ja
 <!--SR:!2026-10-17,12,270-->
 - Hvilken type arvematriale bruger flavivirus?:: RNA+
-<!--SR:!2026-12-03,44,290-->
+<!--SR:!2027-04-28,129,290-->
 - Hvilken struktur har flavivirus´ arvematriale
 ## Livscyklus
 - Hvilke celler inficere flavivirus

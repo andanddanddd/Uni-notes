@@ -19,11 +19,11 @@
 <!--SR:!2026-12-12,58,310-->
 ## Symptomer og komlikation
 - Hvilken sygdom giver C. tetani typisk?:: [[Stivkrampe]]
-<!--SR:!2026-12-09,55,310-->
+<!--SR:!2027-08-13,236,330-->
 - Hvad kaldes tetanus' toksin der giver sygdom?:: [[Tetanospasmin]]
 <!--SR:!2026-11-11,37,290-->
 - Hvorfor sker neonatal tetanus?:: Tetanus i navlestrengen
-<!--SR:!2026-11-29,45,290-->
+<!--SR:!2027-06-20,182,310-->
 - Hvad er typisk det første symptom på stivkrampe?:: Låst kæbe
 <!--SR:!2026-12-21,67,310-->
 - Hvordan dør man af stivkræmpe?:: paralyseret respirationsmuskulatur

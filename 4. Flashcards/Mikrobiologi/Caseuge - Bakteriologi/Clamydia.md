@@ -13,7 +13,7 @@
 - Hvordan undergår clamydia at blive dræbt at lysosomale stoffer?:: De ændre membranen af endosomet for at undgå fusion med lysosomet
 <!--SR:!2026-12-04,59,310-->
 - Hvilken effekt har interferon-$\gamma$ på clamydia?:: Det inducere nedbrydning af tryptofan hvilket clamydia optager fra celler, dermed stoppes clmydias deling
-<!--SR:!2026-12-05,60,310-->
+<!--SR:!2027-01-20,31,290-->
 
 - Hvad kaldes en clamydia når den er ekstracellulær?:: Elementarlegeme
 <!--SR:!2026-12-24,66,270-->

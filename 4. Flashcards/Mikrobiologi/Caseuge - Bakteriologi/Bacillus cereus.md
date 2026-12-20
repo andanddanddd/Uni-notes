@@ -8,7 +8,7 @@
 - Hvilke del af B. cereus overlever opvarmning?:: Spore
 <!--SR:!2026-11-09,42,290-->
 - Hvad hedder toksinet som giver madforgiftning dannet af B. cereus?:: Cereulid
-<!--SR:!2026-12-05,51,250-->
+<!--SR:!2027-01-15,26,230-->
 - Hvad er inkubationstid og varighed af opkastningsformen af madforgiftning grundet B. cereus?:: Inkubationstid = 15 min til 6 timer og varigheden er under 24 timer
 <!--SR:!2026-11-25,58,310-->
 

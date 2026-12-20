@@ -2,7 +2,7 @@
 
 
 - Hvad er en provirus?:: DNA laves af en retrovirus
-<!--SR:!2026-12-20,66,310-->
+<!--SR:!2027-07-12,204,310-->
 - Hvilke "komplikationer" giver retrovira ofte?:: Cancer
 <!--SR:!2026-12-11,57,310-->
 ## Struktur
@@ -15,7 +15,7 @@
 
 ## Karakteristiske gener/proteiner
 - Hvad koder *pol* for?:: Revers transkripase og integrase (precursers)
-<!--SR:!2026-10-23,18,270-->
+<!--SR:!2026-12-30,10,250-->
 - Hvad gør integrase?:: Inkoperere provirus i genomet
 <!--SR:!2026-12-26,67,310-->
 - Hvilket enzym bruger retrovirus til at lave RNA om til DNA?:: Revers transskripase

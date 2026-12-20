@@ -11,7 +11,7 @@
 ?
 - [[Salmonella Typhimurium]]
 - [[Salmonella enteriditis+]]
-<!--SR:!2026-11-19,42,250-->
+<!--SR:!2027-01-09,20,230-->
 
 Hvilken type gastroenteritis giver non-tyfoid salmonella oftest?:: [[Inflammatorisk enterocolitis]]
 <!--SR:!2026-11-23,56,310-->

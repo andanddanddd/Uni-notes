@@ -27,7 +27,7 @@
 - Hvordan kommer de modificerede monosakkarider ud af cellen?:: En "lipid-carrier"
 <!--SR:!2027-07-14,206,310-->
 - Hvilken [[Antibiotika]] kan inhibere de modificerede monosakkariders transport ud af cellen?:: [[Bacitracin]]
-<!--SR:!2026-11-02,18,190-->
+<!--SR:!2026-12-30,10,170-->
 - Hvor sammensættes de modificerede monosakkarider til strenge?:: Udenfor cellen dvs i [[Det periplasitiske rum]] eller i selve peptidoglykanlaget
 <!--SR:!2026-11-22,62,310-->
 - Hvilken [[Antibiotika]] kan inhibere sammensætningen af de modificerede monosakkarider til strenge?:: [[Vancomyocin]]
@@ -41,7 +41,7 @@
 <!--SR:!2026-11-28,67,310-->
 
 - Hvilken modificering kan ske til lysin i de krydsbindende peptidkæder?:: Carboxylering af sidekæden
-<!--SR:!2026-11-28,67,310-->
+<!--SR:!2027-07-18,210,310-->
 - Hvilken aminosyre kløves væk i transpeptidationen?:: D-alanin
 <!--SR:!2026-11-14,54,310-->
 - Hvilken [[Antibiotika]] ligner D-alanin-dimere?:: [[Penicilin]]

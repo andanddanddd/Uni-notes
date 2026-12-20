@@ -39,7 +39,7 @@ Tendens
 - Hvilke langtidsvarende komplikation/skader giver S. pneumoniae ved [[Pneumoni]]?:: Ingen, det skader ikke de alveolære vægge'
 <!--SR:!2026-10-21,16,290-->
 - Hvor længe bruger S. pneumoniae på at sprede sig fra en lobe til andre lober?:: 10 dage
-<!--SR:!2026-10-22,16,290-->
+<!--SR:!2027-02-05,47,290-->
 - Hvad er de 4 stadier af pneumoni grundet S. pneumoniae?
 ?
 - Serøs fase

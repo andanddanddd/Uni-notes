@@ -7,7 +7,7 @@
 - Hvilken type patogen er T. gondii?:: [[Protozoa]]
 <!--SR:!2026-10-27,14,290-->
 - Hvilken type [[Protozoa]] er T. gondii?:: [[Sporozoa]]
-<!--SR:!2026-10-31,16,290-->
+<!--SR:!2026-12-28,8,270-->
 - Hvilke dyr inficere T. gondii?:: De fleste varmblodede dyr (særligt katte)
 <!--SR:!2026-11-13,24,270-->
 - Hvilken effekt har T. gondii på gnavere?:: De bliver mere risikovillige

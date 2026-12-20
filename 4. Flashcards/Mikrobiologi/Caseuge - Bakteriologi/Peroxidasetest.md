@@ -5,6 +5,6 @@
 - Hvad bruges peroxidasetest til?:: At skeldne mellem aerobe (eller fakultativtanaerobe) bakterier og anaerobe bakterier (i paksis [[Streptococcer]] og [[Staphylcoccer]])
 <!--SR:!2026-12-13,59,310-->
 - Hvornår kan peroxidasetest give falsk positive resultater?:: Ved prøver på blod/serum
-<!--SR:!2026-12-20,66,310-->
+<!--SR:!2027-09-30,284,330-->
 
 ![[Pasted image 20260922135201.png]]

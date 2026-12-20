@@ -66,6 +66,6 @@
 - Hvordan forebygges coronaviris?:: Vaccine (mod [[Covid-19]])
 <!--SR:!2026-10-20,15,290-->
 - Hvad kendetegner [[Covid-19]]-vaccinen?:: mRNA-vaccine mod spike-proteiner
-<!--SR:!2026-10-21,16,290-->
+<!--SR:!2027-02-24,66,310-->
 
 

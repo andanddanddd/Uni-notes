@@ -3,7 +3,7 @@
 - Hvad kendetegner strukturen af beta-lactamere?:: En ring med 4 led ($\beta$-lactamring)
 <!--SR:!2026-11-24,62,310-->
 - Hvilken effekt har sidekæden på beta-lavtamere?:: Den bestemmer spectret af antibiotikaen, samt farmakokinetikken
-<!--SR:!2026-11-29,67,310-->
+<!--SR:!2027-10-09,293,330-->
 - Hvilken type antibiotika er $\beta$-lactamere? (bakteriecidt vs bakteriestatisk):: [[Bakteriecider]]
 <!--SR:!2026-11-29,67,310-->
 - Hvilken polaritet har $\beta$-lactamere?:: Polære

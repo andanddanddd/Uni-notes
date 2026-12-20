@@ -58,7 +58,7 @@
 <!--SR:!2026-11-16,27,270-->
 ## Diagonstik
 - Hvornår i sygdomsforløbet kan man finde antistoffer mod morbillivirus i blodet?:: Når udslettet kommer
-<!--SR:!2026-10-21,16,290-->
+<!--SR:!2027-02-05,47,290-->
 - Hvordan diagnosticeres morbilivirus?:: Serologi
 <!--SR:!2026-11-18,29,270-->
 

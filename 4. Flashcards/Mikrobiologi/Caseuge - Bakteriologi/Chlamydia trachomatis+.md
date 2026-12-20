@@ -5,7 +5,7 @@
 
 ## Smitte
 - Hvad er sansynligheden for at en person med C. trachomatis giver det videre?:: 25-59% pr samleje
-<!--SR:!2026-11-30,56,310-->
+<!--SR:!2027-06-12,174,310-->
 ## Patogenese
 - Hvor hurtigt deler clamydia sig?:: Det tager op til 40 timer
 <!--SR:!2026-11-29,55,310-->

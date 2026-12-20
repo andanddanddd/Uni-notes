@@ -48,9 +48,9 @@
 <!--SR:!2026-12-19,65,310-->
 
 - Hvilke komplikationer kan C. perfringes give?:: [[Crepitus]]
-<!--SR:!2026-10-16,13,230-->
+<!--SR:!2027-01-19,30,230-->
 - Hvad kendetegner en sårinfektion grundet C. perfringens?::
-<!--SR:!2026-12-19,65,310-->
+<!--SR:!2027-09-22,276,330-->
 ## Diagnostik
 Dyrkningsmedie?
 Hvordan genkendes den?

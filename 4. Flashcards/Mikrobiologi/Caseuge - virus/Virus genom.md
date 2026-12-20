@@ -9,7 +9,7 @@
 - Hvilken forskel er der på strukturen af et gen i en virus og et menneske?:: Virus har ingen introns
 <!--SR:!2026-11-28,54,310-->
 - Hvad er forskellen på et gen og en open reading frame?:: ORF er bare en stykke nukleinsyre med et start og slut-codon
-<!--SR:!2026-12-02,58,310-->
+<!--SR:!2027-08-21,244,330-->
 - Hvordan får virus plads til så mange open reading frames på meget lidt plads?:: De kan forekomme i begge retninger og de kan ligge oveni hinaden (som om der er sket frameshift) ![[Pasted image 20260916151447.png]]
 <!--SR:!2026-12-11,64,310-->
 

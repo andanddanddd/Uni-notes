@@ -1,7 +1,7 @@
 #flashcards/5/Mikrobiologi 
 
 - Hvad er en urinvejsinfektion?:: Infekion i urinvejene (fra nyre til uretha) inkl prostata for mænd
-<!--SR:!2026-12-08,67,310-->
+<!--SR:!2027-10-04,288,330-->
 - Hvad menes med gentagnde urinvejsinfektioner?:: Urincejsinfektioner idenfor kort tid med forskellige patogener
 <!--SR:!2026-12-03,63,310-->
 - Hvad kan abcsesser i cortex af nyren tyde på?:: At det er en sekundær infektion

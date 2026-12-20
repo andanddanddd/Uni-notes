@@ -7,7 +7,7 @@ mRNA er en damp
 - Hvor vil man have DNA i DNA-vacciner til at ende?:: Det skal helst ikke koples ind i genommet
 <!--SR:!2026-11-28,67,310-->
 - Hvordan undgås at arvematrialet i vacciner med mRNA/DNA ender i genomet?:: Laver det til et plasmid (circulært DNA)
-<!--SR:!2026-11-25,65,310-->
+<!--SR:!2027-09-19,273,330-->
 - Eksempel på mRNA-vaccine?:: Covid-19-vaccine
 <!--SR:!2026-11-26,66,310-->
 - Hvilken ulempe kan mRNA/DNA-vacciner have?:: Der er ofte kun få antigener (man skal sikre sig at man ikke kan have "de forkerte" HLA-molekyler)

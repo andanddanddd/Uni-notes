@@ -5,6 +5,6 @@
 - Hvordan forhinde M-protein bakterien i at blive opsoineret?:: Først binder den fibrinogen (en slags skjold) herefter binder den regulerende komplementfaktorer (faktor H)
 <!--SR:!2026-12-01,63,310-->
 - Hvilken bakterie har M-protein på sin overflade?:: [[Streptococcus pyogenes+]]
-<!--SR:!2026-12-01,64,310-->
+<!--SR:!2027-09-20,274,330-->
 - Hvorfor er det svært at lave en gentagent immunforsvar mod M-protein?:: Den kan ændres (Og man giver antibiotika mod S. pyogenes så man når ikke at lave et ordenligt adaptivt respons)
 <!--SR:!2027-07-03,195,310-->

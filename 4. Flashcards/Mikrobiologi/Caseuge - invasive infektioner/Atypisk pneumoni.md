@@ -13,7 +13,7 @@
 - [[Mycoplasma pneumoniae]]
 - [[Legionella pneumophila+]]
 - [[Corxiella burnetii]]
-<!--SR:!2026-11-08,26,270-->
+<!--SR:!2027-03-03,73,270-->
 
 - Hvilke parakliniske prøver laves for at diagnosticere atypisk pneumoni?:: PCR (fra både ovre og nedre luftveje) urinprøve hvis [[Legionella pneumophila+]] mistænkes
 <!--SR:!2026-11-20,32,270-->
