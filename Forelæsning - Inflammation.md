@@ -2,6 +2,6 @@
 
 ![[Kardinaltegn]]
 
-![[Akut bakteriel inflammation ved i huden]]
+![[Akut bakteriel inflammation ved stik i huden]]
 
 ![[Anafylaktoksiner]]

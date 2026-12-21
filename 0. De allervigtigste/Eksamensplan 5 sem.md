@@ -5,6 +5,7 @@
 	- [ ] Overfør immo flashcards fra remnote
 	- [ ] 100 flashcards
 	- [ ] Immunologisk hukommelse (dele af kap 9+10 i immobogen)
+	- [ ] Bakteriestruktur
 	- [ ] Generel virusstruktur, opbygning og livscyklus
 	- [ ] Overordnet beskrive forløbet ved en zoonotisk event
 - [ ] **22/12-26** (Vacciner)
@@ -132,10 +133,23 @@
 - [ ] **20/1-27** 
 	- [ ] Eksamenssæt og alle mulige flashcards
 - [ ] **21/1-27 EKSAMEN BEVÆGEAPPARATET**
-- [ ] **22/1-27** 
+- [ ] **22/1-27 FRI**
 - [ ] **23/1-27** 
+	- [ ] Kursusgang 1
+	- [ ] Kursusgang 2
+	- [ ] Kursusgang 3
+	- [ ] Kursusgang 4
 - [ ] **24/1-27** 
+	- [ ] Kursusgang 5
+	- [ ] Kursusgang 6
+	- [ ] Kursusgang 7
 - [ ] **25/1-27** 
+	- [ ] Kursusgang 8
+	- [ ] Kursusgang 9
+	- [ ] Kursusgang 10
 - [ ] **26/1-27** 
+	- [ ] Eksamenssæt
+	- [ ] Flashcards
 - [ ] **27/1-27** 
+	- [ ] Eksamenssæt
 - [ ] **28/1-27 EKSAMEN STATISTIK**

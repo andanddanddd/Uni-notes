@@ -23,12 +23,26 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Akut bakteriel inflammation ved i huden.md",
+                "file": "Mastceller.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Akut bakteriel inflammation ved i huden"
+              "title": "Mastceller"
+            }
+          },
+          {
+            "id": "dd7ba665995d77ca",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Anafylaktoksiner.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Anafylaktoksiner"
             }
           }
         ],
@@ -268,13 +282,15 @@
   },
   "active": "8a24b8473b405366",
   "lastOpenFiles": [
-    "Forelæsning - Inflammation.md",
+    "TNF-alfa.md",
+    "Mastceller.md",
+    "Akut bakteriel inflammation ved stik i huden.md",
     "Anafylaktoksiner.md",
-    "Akut bakteriel inflammation ved i huden.md",
+    "0. De allervigtigste/Eksamensplan 5 sem.md",
+    "Forelæsning - Inflammation.md",
     "Kardinaltegn.md",
     "2. Caseuger/Immunologi/Caseuge 1 - Det innate immunsystem.md",
     "1. Fag/Immunologi.md",
-    "0. De allervigtigste/Eksamensplan 5 sem.md",
     "Billeder/Statistik/Kursusgang 10/Pasted image 20261218123425.png",
     "Billeder/Statistik/Kursusgang 10/Pasted image 20261218125513.png",
     "Externe dokumenter/Statistik/Slides/styrkeberegning E26.pdf",
@@ -312,8 +328,6 @@
     "3. Forelæsninger/Statistik/Forelæsning - Regressionsanalyse.md",
     "3. Forelæsninger/Statistik/Forelæsning - Kursusintro, Stata-intro, deskriptiv beskrivelse, visua-lisering.md",
     "3. Forelæsninger/Statistik/Forelæsning - Signifikanstest, små grupper, ANOVA.md",
-    "4. Flashcards/Bevægeapparatet/Caseuge 3+4 - Underekstremiteterne/Muskler og led/Occlusion - underbenets muskler 4.md",
-    "4. Flashcards/Bevægeapparatet/Caseuge 1+2 - Overekstremiteterne og billedediagnostik/Muskler og led/Occlusion humerus.md",
     "Untitled.canvas"
   ]
 }
