@@ -19,8 +19,8 @@
 - Hvilke celler bliver skilt fra ved positiv selektion?:: Dem der ikke reagere
 - Hvor foregår positiv selektion?:: Cortex
 - Hvor stor en andel af thymocytterne består påsitiv selektion?:: få procent
-- Hvad sker med celler der reagere på MHC-I molekyler ved positiv selektion?:: De mister deres CD4 så de nu kun er CD8+
-- Hvad sker med celler der reagere på MHC-II molekyler ved positiv selektion?:: De mister deres CD8 så de nu kun er CD4?
+- Hvad sker med celler der reagere på [[MHC-I molekyler]] ved positiv selektion?:: De mister deres CD4 så de nu kun er CD8+
+- Hvad sker med celler der reagere på [[MHC-II molekyler]]] ved positiv selektion?:: De mister deres CD8 så de nu kun er CD4?
 #### Negativ selektion
 - Hvor foregår negativ selektion?:: Medulla
 - Hvorfor er negativ selektion vigtig?:: For at stoppe autoimmune reaktion

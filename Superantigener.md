@@ -1,0 +1,6 @@
+#flashcards/3/Immunologi #flashcards/5/Mikrobiologi 
+
+- Hvad er et superantigen?:: Et antigen der kan aktivere T-celler uanset om de har den "rigtige" TCR eller ej
+- Hvordan får superantigener aktiveret de "ligegyldige" T-celler?:: De sætter sig på ydersiden af [[MHC-II molekyler]] og binder dermed de 2 sammen
+- Hvilket signal 2 bruger superantigener?:: Det gør de ikke signal 1 er kraftigt nok
+- Superantigener får os til at producere mange =="ligegyldige"== T-celler der producere ==interferon-γ== dermed bliver makrofagerne meget aktive, de producere dermed andre cytokiner der kan give ==organsvigt== i for store mængder

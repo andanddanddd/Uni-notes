@@ -11,3 +11,5 @@
 ![[MAIT celler]]
 
 ![[Modning af T-celler]]
+
+![[Den immonologiske synapse]]

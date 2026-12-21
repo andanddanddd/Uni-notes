@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Modning af T-celler.md",
+                "file": "T-celler.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,7 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Modning af T-celler"
+              "title": "T-celler"
             }
           },
           {
@@ -295,13 +295,22 @@
   },
   "active": "f8f96351db9090d5",
   "lastOpenFiles": [
-    "0. De allervigtigste/Eksamensplan 5 sem.md",
-    "Modning af T-celler.md",
+    "Den immonologiske synapse.md",
     "T-celler.md",
+    "CD8+ T-celler.md",
+    "Aktivering af CD8+ t-celler.md",
+    "CD4+ T-celler.md",
+    "Aktivering af CD4+ T-celler.md",
+    "Forelæsning - T-celler.md",
+    "Superantigener.md",
+    "2. Caseuger/Immunologi/Caseuge 2 - Det adaptive immunsystem.md",
+    "1. Fag/Immunologi.md",
+    "4. Flashcards/Immunologi/Caseuge 1 - Det innate immunsystem/Toll Lignende receptors (TLR.md",
+    "Modning af T-celler.md",
+    "MHC-I molekyler.md",
+    "0. De allervigtigste/Eksamensplan 5 sem.md",
     "MAIT celler.md",
     "NKT-celler.md",
-    "CD8+ T-celler.md",
-    "CD4+ T-celler.md",
     "T-reg-celler.md",
     "iTreg (pTreg).md",
     "Rfh-celler.md",
@@ -312,15 +321,6 @@
     "Th1-celler.md",
     "Interferon gamma.md",
     "Lymfotoksin-alpha.md",
-    "4. Flashcards/Immunologi/Caseuge 1 - Det innate immunsystem/NK-celler.md",
-    "IL-12.md",
-    "Forelæsning - T-celler.md",
-    "2. Caseuger/Immunologi/Caseuge 2 - Det adaptive immunsystem.md",
-    "Forelæsning - Det adaptive immunsystems celler I T-cellers antigenreceptor og antigenpræsenterende molekyler 8.md",
-    "Antigenpræsentation.md",
-    "Krydspræsentation.md",
-    "MHC molekyler.md",
-    "MHC-II molekyler.md",
     "Billeder/Statistik/Kursusgang 10/Pasted image 20261218123425.png",
     "Billeder/Statistik/Kursusgang 10/Pasted image 20261218125513.png",
     "Externe dokumenter/Statistik/Slides/styrkeberegning E26.pdf",
