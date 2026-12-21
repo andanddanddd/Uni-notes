@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Det periplasitiske rum.md",
+                "file": "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Gram-farvning.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,7 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Det periplasitiske rum"
+              "title": "Gram-farvning"
             }
           },
           {
@@ -77,7 +77,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "spore",
+                "query": "gram far",
                 "matchingCase": true,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -247,6 +247,7 @@
   },
   "active": "8f39d2647c3f9ef5",
   "lastOpenFiles": [
+    "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Det periplasitiske rum.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Bakterier peptidoglykanlag.md",
     "4. Flashcards/Molekylær biologi/Caseuge 1/Bakterier.md",
     "Techoinsyre.md",
@@ -272,7 +273,6 @@
     "4. Flashcards/Immunologi/Caseuge 2 - Det innate immunsystem/Aktivering af CD8+ t-celler.md",
     "4. Flashcards/Immunologi/Caseuge 2 - Det innate immunsystem/CD4+ T-celler.md",
     "4. Flashcards/Immunologi/Caseuge 2 - Det innate immunsystem/Aktivering af CD4+ T-celler.md",
-    "4. Flashcards/Immunologi/Caseuge 2 - Det innate immunsystem/Forelæsning - T-celler.md",
     "Billeder/Statistik/Kursusgang 10/Pasted image 20261218123425.png",
     "Billeder/Statistik/Kursusgang 10/Pasted image 20261218125513.png",
     "Externe dokumenter/Statistik/Slides/styrkeberegning E26.pdf",
