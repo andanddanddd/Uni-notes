@@ -31,7 +31,7 @@
 - Hvordan sker smitte oftest når s. aureus giver pneumoni?:: Der inhaleres støv fra sengetøj eller lignende
 <!--SR:!2026-11-24,57,310-->
 - Hvad hedder toxinet fra s. aureus der giver madforgiftning?:: [[S. aureus enterotoxin]]
-<!--SR:!2026-11-27,59,310-->
+<!--SR:!2027-09-01,254,330-->
 - Hvad kaldes sygdommen forårsaget af s. aureus som oftest optræder ved forlænget brug af en tampon?:: [[Toxic shock syndrome (TSS)]]
 <!--SR:!2026-12-03,66,310-->
 

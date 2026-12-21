@@ -6,7 +6,7 @@
 - Hvilken form har HIVs kapsel?:: Kegleformet
 <!--SR:!2026-12-10,58,310-->
 - Hvilken funktion har de accessoriske proteiner i HIV?:: Undvige immunforsvaret (der kan ske replikationcykler uden dem derfor er de accessoriske)
-<!--SR:!2026-11-28,44,290-->
+<!--SR:!2027-06-16,177,310-->
 
 ## Livscyklus
 - Hvilke celler inficere HIV?:: Cd4+ [[T-celler]] og [[Monocytter]]
@@ -51,7 +51,7 @@
 - Hvorfor tror man ikke at HIV smitter igennem myg og lignende?:: Man ser ikke "tilfældig" smitte af børn
 <!--SR:!2026-12-21,67,310-->
 - Hvor mange smittetilfælde kommer fra deling af nåle? (i den vestlige verden):: 6%
-<!--SR:!2026-12-17,63,310-->
+<!--SR:!2027-09-16,269,330-->
 - Hvordan smitter HIV?
 ?
 - Sexuel kontakt

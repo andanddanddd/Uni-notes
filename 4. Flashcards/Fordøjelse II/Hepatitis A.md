@@ -44,7 +44,7 @@
 
 ## Diagonstik
 - Hvordan diagnosticeres hepatitis A?:: IgM antistoffer i serum
-<!--SR:!2026-10-26,7,250-->
+<!--SR:!2026-12-25,4,230-->
 
 ## Forebyggelse og behandling
 

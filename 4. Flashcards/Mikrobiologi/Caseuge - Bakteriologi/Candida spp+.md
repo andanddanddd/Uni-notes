@@ -11,7 +11,7 @@
 - Hvad er candida intertrigo?:: Candida mellem hudfolder
 <!--SR:!2026-12-08,67,310-->
 - Hvorfor hjælper en podning sjældent med at påvise candidainfektion?:: Ofte vil man bare påvise normalfloraen
-<!--SR:!2026-12-08,67,310-->
+<!--SR:!2027-10-11,294,330-->
 - Hvor er candida auris typisk et problem?:: Hospitaler
 <!--SR:!2026-12-08,67,310-->
 - Hvor bliver man smittet af candida fra?:: En normalflora

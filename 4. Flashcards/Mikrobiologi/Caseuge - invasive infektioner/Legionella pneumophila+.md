@@ -87,7 +87,7 @@ Hvordan genkendes den?
 - Hvordan dyrkes L. pneumophila?:: På specialplader med mange aminosyrer
 <!--SR:!2026-11-27,39,290-->
 - Hvilke ulemper har det at bruge dyrkning til diagnostik af L. pneumophilia?:: Det tager lang tid (3-5 dage) og kræver en speciel dyrkningsmedie
-<!--SR:!2026-10-24,15,290-->
+<!--SR:!2027-02-22,63,310-->
 - Hvilke toks-værdier ændre sig ved en L. pneumophilia infektion?
 ?
 - GCS kan falde

@@ -4,7 +4,7 @@ Hvorfor skal vi varme dem op???? Ødelægger det ikke det vi skal teste for?
 
 
 - Hvad bruges gram farvning til?:: Gramfarvning bruges til at differentiere bakterier baseret på deres cellevægsstruktur og inddele dem i gram-positive og gram-negative.
-<!--SR:!2026-11-22,62,310-->
+<!--SR:!2027-09-12,265,330-->
 - Hvad er princippet bag gram-farvning overrdnet?:: Ved de [[Gram-positive bakterier]] bliver det blå kompleks ikke skyldes væk med alkohol dermed forbliver de blå mens de [[Gram-negative bakterier]] bliver "klare"
 <!--SR:!2026-11-20,59,310-->
 - Hvad bruges til at give den røde farve i gram farvning?:: Safranin

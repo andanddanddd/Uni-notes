@@ -5,7 +5,7 @@
 - [[Lipid A]]
 - Kernen [[Kernen af LPS]]
 - [[O-antigen]]
-<!--SR:!2026-10-25,40,290-->
+<!--SR:!2027-04-17,117,290-->
 
 - Hvilken del af LPS gør den polær?:: [[O-antigen]]
 <!--SR:!2026-11-26,66,310-->

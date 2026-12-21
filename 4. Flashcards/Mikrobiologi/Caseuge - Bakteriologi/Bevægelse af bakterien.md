@@ -5,7 +5,7 @@
 - Hvad menes med at bakterien "tumbler"?:: Den drejer lidt tilfældigt rundt på stedet
 <!--SR:!2026-11-23,63,310-->
 - Hvad skal [[Flagel]]en gøre for at få bakterien til at svømme?:: Bevæge sig mod uret
-<!--SR:!2026-11-19,58,310-->
+<!--SR:!2027-06-19,180,310-->
 - Hvad skal [[Flagel]]en gøre for at få bakterien til at tumble?:: Bevæge sig med uret
 <!--SR:!2026-11-20,60,310-->
 - Hvorfor sker tumbling?:: Fordi flagellerne bliver viklet ind i hinanden
