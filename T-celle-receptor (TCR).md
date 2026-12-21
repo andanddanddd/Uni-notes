@@ -8,4 +8,4 @@
 - Hvad hedder kæderne i den mindre almindelige type TCR?::  $\gamma$ og δ
     - Hvad kan en TCR med  $\gamma$ og δ kæder binde til?:: lipider
 - Hvordan virker genrekomnination af TCR?:: Ligesom ved BCR
-- Hvor i kroppen begynder T-celler at udtrykke TCR?:: [[t]]
+- Hvor i kroppen begynder T-celler at udtrykke TCR?:: [[Thymus]]

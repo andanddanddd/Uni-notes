@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "T-celle-receptor (TCR).md",
+                "file": "MHC-II molekyler.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,7 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "T-celle-receptor (TCR)"
+              "title": "MHC-II molekyler"
             }
           },
           {
@@ -295,9 +295,14 @@
   },
   "active": "f8f96351db9090d5",
   "lastOpenFiles": [
+    "MHC molekyler.md",
+    "MHC-II molekyler.md",
+    "4. Flashcards/Immunologi/Caseuge 1 - Det innate immunsystem/Afslutning af inflammation.md",
     "0. De allervigtigste/Eksamensplan 5 sem.md",
-    "T-celle-receptor (TCR).md",
+    "MHC-I molekyler.md",
     "Antigenpræsentation.md",
+    "CD3 komplekset.md",
+    "T-celle-receptor (TCR).md",
     "Forelæsning - Det adaptive immunsystems celler I T-cellers antigenreceptor og antigenpræsenterende molekyler 8.md",
     "2. Caseuger/Immunologi/Caseuge 2 - Det adaptive immunsystem.md",
     "3. Forelæsninger/Immunologi/Caseuge 2 - Det adaptive immunsystem/Forelæsning - Det adaptive immunsystems humorale komponenter.md",
@@ -316,11 +321,6 @@
     "4. Flashcards/Immunologi/Caseuge 1 - Det innate immunsystem/NOD 2.md",
     "4. Flashcards/Immunologi/Caseuge 1 - Det innate immunsystem/NOD 1.md",
     "4. Flashcards/Immunologi/Caseuge 1 - Det innate immunsystem/TLR 9.md",
-    "uCPG.md",
-    "4. Flashcards/Immunologi/Caseuge 1 - Det innate immunsystem/TLR 8.md",
-    "4. Flashcards/Immunologi/Caseuge 1 - Det innate immunsystem/TLR 7.md",
-    "4. Flashcards/Immunologi/Caseuge 1 - Det innate immunsystem/TLR 3.md",
-    "4. Flashcards/Immunologi/Caseuge 1 - Det innate immunsystem/Scavangerreceptorer.md",
     "Billeder/Statistik/Kursusgang 10/Pasted image 20261218123425.png",
     "Billeder/Statistik/Kursusgang 10/Pasted image 20261218125513.png",
     "Externe dokumenter/Statistik/Slides/styrkeberegning E26.pdf",
