@@ -5,3 +5,7 @@
 ![[Akut bakteriel inflammation ved stik i huden]]
 
 ![[Anafylaktoksiner]]
+
+![[Makrofager]]
+
+![[Neutrofile granulocytter]]
