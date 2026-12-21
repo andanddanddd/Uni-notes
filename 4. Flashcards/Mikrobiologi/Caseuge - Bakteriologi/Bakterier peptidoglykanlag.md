@@ -25,15 +25,12 @@
 ## Syntese
 - Hvor laves og modificeres selve monosakkariderne til murein?:: Cytoplasma
 <!--SR:!2026-11-22,61,310-->
-	Hvordan modificeres NAM og NAG så de kan indgå i murein?:: Der tilføjes UDP
-- Hvordan kommer de modificerede monosakkarider ud af cellen?:: En "lipid-carrier" (bactoprenol)
+	Hvordan modificeres NAM og NAG så de kan indgå i murein?:: Der tilføjes først UDP der efterfølegnde fjernes ved tilføjes den kyrdsbindende peptidkæde (alt sammen i cytoplasma)
+- Hvordan kommer de modificerede monosakkarider ud af cellen?:: En "lipid-carrier" (bactoprenol) sættes fast på polysakkariden med peptidkæden derpå, hvorefter den flipper ud på ydsersiden
+- Hvad er en unit der transporetres ud af bakteriens til brug i peptidoglykanlaget?:: En unit består af både NAM og NAG med påsat peptidkæde
+- Hvornår sammenslttes NAM og NAG?:: I cytoplasma efter peptidkæden er påsat NAM (og så selvfølgelig igen ektracellulært med en anden unit)
+- I hvilken rækkefølge sker den ekstracellulære samling af murein?:: Først sammensættes sukkerklderne og derefter sker krydsbindingerne
 <!--SR:!2027-07-14,206,310-->
-- Hvilken [[Antibiotika]] kan inhibere de modificerede monosakkariders transport ud af cellen?:: [[Bacitracin]]
-<!--SR:!2026-12-30,10,170-->
-- Hvor sammensættes de modificerede monosakkarider til strenge?:: Udenfor cellen dvs i [[Det periplasitiske rum]] eller i selve peptidoglykanlaget
-<!--SR:!2026-11-22,62,310-->
-- Hvilken [[Antibiotika]] kan inhibere sammensætningen af de modificerede monosakkarider til strenge?:: [[Vancomyocin]]
-<!--SR:!2026-11-03,46,290-->
 - Hvad kaldes processen hvor de 2 polysakkarider krydsbindes med peptidkæder?:: Transpeptidation
 <!--SR:!2026-11-26,65,310-->
 - Hvilke 2 peptider danner krydsbindinger i murein?
@@ -45,6 +42,16 @@
 - Hvilken modificering kan ske til lysin i de krydsbindende peptidkæder?:: Carboxylering af sidekæden
 <!--SR:!2027-07-18,210,310-->
 - Hvilken aminosyre kløves væk i transpeptidationen?:: D-alanin
+- Hvor sammensættes de modificerede monosakkarider til strenge?:: Udenfor cellen dvs i [[Det periplasitiske rum]] eller i selve peptidoglykanlaget
+
+## Antibiotikas påvirkning af bakterier peptidoglykanlag
+- Hvilken [[Antibiotika]] kan inhibere de modificerede monosakkariders transport ud af cellen?:: [[Bacitracin]]
+<!--SR:!2026-12-30,10,170-->
+
+<!--SR:!2026-11-22,62,310-->
+- Hvilken [[Antibiotika]] kan inhibere sammensætningen af de modificerede monosakkarider til strenge?:: [[Vancomyocin]]
+<!--SR:!2026-11-03,46,290-->
+
 <!--SR:!2026-11-14,54,310-->
 - Hvilken [[Antibiotika]] ligner D-alanin-dimere?:: [[Penicilin]]
 <!--SR:!2026-11-21,60,310-->

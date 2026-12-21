@@ -1,7 +1,7 @@
 #flashcards/5 
 
 
-- [ ] **21/12-26** (Immo)
+- [x] **21/12-26** (Immo)
 	- [x] Overfør immo flashcards fra remnote
 	- [x] 100 flashcards
 	- [x] Immunologisk hukommelse (dele af kap 9+10 i immobogen)
