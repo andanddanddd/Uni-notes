@@ -21,3 +21,5 @@
 ![[Scavangerreceptorer]]
 
 ![[Intracellulære PRR]]
+
+![[Inflammasomer]]
