@@ -13,12 +13,22 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Patterne recognition receptors.md",
+                "file": "T-celle-receptor (TCR).md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
               },
               "icon": "lucide-file",
-              "title": "Patterne recognition receptors"
+              "title": "T-celle-receptor (TCR)"
             }
           },
           {
@@ -27,7 +37,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Afslutning af inflammation.md",
+                "file": "4. Flashcards/Immunologi/Caseuge 1 - Det innate immunsystem/Afslutning af inflammation.md",
                 "mode": "source",
                 "source": false
               },
@@ -41,7 +51,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Anafylaktoksiner.md",
+                "file": "4. Flashcards/Immunologi/Caseuge 1 - Det innate immunsystem/Anafylaktoksiner.md",
                 "mode": "source",
                 "source": false
               },
@@ -285,32 +295,32 @@
   },
   "active": "f8f96351db9090d5",
   "lastOpenFiles": [
-    "Toll Lignende receptors (TLR.md",
-    "Intracellulære PRR.md",
-    "AIM 2 receptoren.md",
-    "RIF 1.md",
-    "STING.md",
-    "Pyriner.md",
-    "NLRP.md",
-    "NOD 2.md",
-    "NOD 1.md",
-    "TLR 9.md",
+    "0. De allervigtigste/Eksamensplan 5 sem.md",
+    "T-celle-receptor (TCR).md",
+    "Antigenpræsentation.md",
+    "Forelæsning - Det adaptive immunsystems celler I T-cellers antigenreceptor og antigenpræsenterende molekyler 8.md",
+    "2. Caseuger/Immunologi/Caseuge 2 - Det adaptive immunsystem.md",
+    "3. Forelæsninger/Immunologi/Caseuge 2 - Det adaptive immunsystem/Forelæsning - Det adaptive immunsystems humorale komponenter.md",
+    "1. Fag/Immunologi.md",
+    "4. Flashcards/Immunologi/Caseuge 2 - Det innate immunsystem/B-celle-receptor (BCR).md",
+    "4. Flashcards/Immunologi/Caseuge 1 - Det innate immunsystem/Antistoffer.md",
+    "4. Flashcards/Immunologi/Caseuge 1 - Det innate immunsystem/Toll Lignende receptors (TLR.md",
+    "4. Flashcards/Immunologi/Caseuge 1 - Det innate immunsystem/Inflammasomer.md",
+    "4. Flashcards/Immunologi/Caseuge 1 - Det innate immunsystem/Patterne recognition receptors.md",
+    "4. Flashcards/Immunologi/Caseuge 1 - Det innate immunsystem/Intracellulære PRR.md",
+    "4. Flashcards/Immunologi/Caseuge 1 - Det innate immunsystem/AIM 2 receptoren.md",
+    "4. Flashcards/Immunologi/Caseuge 1 - Det innate immunsystem/RIF 1.md",
+    "4. Flashcards/Immunologi/Caseuge 1 - Det innate immunsystem/STING.md",
+    "4. Flashcards/Immunologi/Caseuge 1 - Det innate immunsystem/Pyriner.md",
+    "4. Flashcards/Immunologi/Caseuge 1 - Det innate immunsystem/NLRP.md",
+    "4. Flashcards/Immunologi/Caseuge 1 - Det innate immunsystem/NOD 2.md",
+    "4. Flashcards/Immunologi/Caseuge 1 - Det innate immunsystem/NOD 1.md",
+    "4. Flashcards/Immunologi/Caseuge 1 - Det innate immunsystem/TLR 9.md",
     "uCPG.md",
-    "TLR 8.md",
-    "TLR 7.md",
-    "TLR 3.md",
-    "Patterne recognition receptors.md",
-    "Scavangerreceptorer.md",
-    "Kulhydratbindende PRR.md",
-    "Forelæsning - Innate immunsystems genkendelse af omverdenen.md",
-    "2. Caseuger/Immunologi/Caseuge 1 - Det innate immunsystem.md",
-    "Forelæsning - Inflammation.md",
-    "Makrofager.md",
-    "Foam cells.md",
-    "Neutrofile granulocytter.md",
-    "Afslutning af inflammation.md",
-    "4. Flashcards/Immunologi/Caseuge 1 - Det innate immunsystem/NK-celler.md",
-    "Akut bakteriel inflammation ved stik i huden.md",
+    "4. Flashcards/Immunologi/Caseuge 1 - Det innate immunsystem/TLR 8.md",
+    "4. Flashcards/Immunologi/Caseuge 1 - Det innate immunsystem/TLR 7.md",
+    "4. Flashcards/Immunologi/Caseuge 1 - Det innate immunsystem/TLR 3.md",
+    "4. Flashcards/Immunologi/Caseuge 1 - Det innate immunsystem/Scavangerreceptorer.md",
     "Billeder/Statistik/Kursusgang 10/Pasted image 20261218123425.png",
     "Billeder/Statistik/Kursusgang 10/Pasted image 20261218125513.png",
     "Externe dokumenter/Statistik/Slides/styrkeberegning E26.pdf",

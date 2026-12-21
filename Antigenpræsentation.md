@@ -1,0 +1,48 @@
+#flashcards/3/Immunologi 
+
+![[T-celle-receptor (TCR)]]
+    - Hvad kan TCR binde til?→Små linære fragmenter
+    - Hvor mange peptidkæder ebstår TCR af?→2
+    - Hvor mange hypoervariable regioner har TCR?→3 pr peptidkæde
+    - Hvad heder kæderne i den mest almindelige type TCR?→α og β
+        - Hvad kan de binde til?→peptoder
+    - Hvad hedder kæderne i den mindre almindelige type TCR?→ $\gamma$ og δ
+        - Hvad kan de binde til?→lipider
+    - Hvordan virker genrekomnination af TCR?→Ligesom ved BCR
+    - Hvor i kroppen begynder T-celler at udtrykke TCR?→Thymus
+- CD3 komplekset
+    - Hvorfro er CD3 komplekset nødvendigt?→Fordi TCR næsten igen intracellulær del har
+    - Hvilken funktion har CD3 komplekset?→Udøve inracellulær signalering for TCR
+- MHC molekyler
+    - Hvad er vævstype?→Ens sammensætning af MHC-molekyler
+    - Hvad er MHC en forkortelse for?→Major histocompatibility Complex
+    - Hvilken funktion har MHC molekylerne?→Fremvise antigener for T-celler
+    - Hvordan ser MHC molekyler ud?→De har en kløft hvorved et antigen kan side i
+    - Hvorfor er det vigtigt at alle celler har MCH I receptorer?→Så de kan vise hvis de er cancer eller inficeret med virus
+    - Hvilken type MHC molekyle kan binde længst kæder?→MHC-II
+    - Hvor "nedbrydes" proteiner for at de kan vises på en MHC-molekyle?→Proteasomet
+    - MHC-I
+        - Hvilke celler har MHC-I molekyler?→Alle kerneholdige celler
+        - Hvad kaldes proteasomet i immunceller?→Immunproteasom
+        - Hvad er særligt ved immunproteasom?→Det efterlade ren hydrofob ende så peptidet kan sidde bedre på MHC molekylet
+        - Hvad gør TAP?→Transportere peptider ind i ER så de kan koples sammen med MHC molekylet
+        - Hvilke peptider viser MHC I?→Endogene peptider
+        - Hvornår kommer peptidkæden på MHC I?→I ER
+        - Hvor mange gange stikker MHC-I molekylet ned i cellemembranen?→1
+        - Hvor mange ankerpositioner har MHC-I?→1-2
+        - Hvad hedder de 3 proteiner der hjælper med anitigener med bindingen til MHC-I?
+            - Tapasin
+            - ERp57
+            - Calreticulin
+    - MHC-II
+        - Hvilke celler har MHC-II molekyler?→Dendritiske celler monocytter, makrofager, B-celler
+        - Hvornår koples peptidkæden på MHC II?→I et endolysosom (eller fagolysosom)
+        - I {{37497684944325504::kløften}} på MHC-II sider {{0241534736316793::den invariante kæde}} som virker {{30653382248541317::blokerende}}, den nedbrydes dog af {{4569838377098746::det lave pH}} i {{8436845630657375::endolysosomet}} der sidder dog en rest kaldt {{14542685710058634::CLIP}} som senre fjernes af {{003226695279789249::HLA-DM}}
+        - Hvorfor er den invariante kæde smart?→Så MHC-II ikek binder endogene antigener
+        - Hvor mange gange stikker MHC-II molekylerne ned i cellemembranen?→2
+        - Hvor mange ankerpositioner har MHC-II?→3-4
+    - ![](https://remnote-user-data.s3.amazonaws.com/7lcgzrVrvZeWp3dNf7tn4W8YpqudieeZJKnX-93KvzDoIoy-Ldp2W1PYReyz1XZiHZLg-mJ3kjryRxlA4GSg2u4uVsMTnA90JES09GkAoDBBPrpQbuDVK2lI6Fp1B35B.png)![](https://remnote-user-data.s3.amazonaws.com/vV7-C-nXhqu1WERxCaIyN1fqJuSrneql-ZQWrKmdDgtbbx2m8GCJvOKHNUMeQDygw9BWOu_BLJM16ujolukVaBQ3idt39RvjVb08fbR9rW49GxDPGFb4XuARq0tJdG4_.png)
+- Krydspræsentation
+    - Hvad er krydspræsentation?→Præsentation ved både MHCII Og MHC-II molekyler
+    - Hvilke celler kan lave krydspræsentation?→Dendritisek celler
+    - Hvorfor er krydspræsentation vigtig?→Så de cytotoksiske T-celler bliver aktiveret ved virusinfektion, de dendritiske celler kan altså aktivere T-cellerne uden selv at være infeicret med virus

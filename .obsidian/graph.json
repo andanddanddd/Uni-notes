@@ -1,6 +1,6 @@
 {
   "collapse-filter": false,
-  "search": "flashcards/5/m",
+  "search": "flashcards/3/i",
   "showTags": false,
   "showAttachments": true,
   "hideUnresolved": false,
@@ -60,6 +60,6 @@
   "repelStrength": 20,
   "linkStrength": 0.70517757809157,
   "linkDistance": 30,
-  "scale": 0.015837481973841293,
+  "scale": 0.14594111703981588,
   "close": false
 }
