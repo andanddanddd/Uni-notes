@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "IL-4.md",
+                "file": "iTreg (pTreg).md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,7 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "IL-4"
+              "title": "iTreg (pTreg)"
             }
           },
           {
@@ -295,9 +295,15 @@
   },
   "active": "f8f96351db9090d5",
   "lastOpenFiles": [
-    "Th2-celler.md",
-    "IL-4.md",
+    "T-reg-celler.md",
+    "iTreg (pTreg).md",
     "CD4+ T-celler.md",
+    "Rfh-celler.md",
+    "0. De allervigtigste/Eksamensplan 5 sem.md",
+    "Th17-celler.md",
+    "Th2-celler.md",
+    "IL-13.md",
+    "IL-4.md",
     "Th1-celler.md",
     "Interferon gamma.md",
     "Lymfotoksin-alpha.md",
@@ -309,18 +315,12 @@
     "Forelæsning - Det adaptive immunsystems celler I T-cellers antigenreceptor og antigenpræsenterende molekyler 8.md",
     "Antigenpræsentation.md",
     "Krydspræsentation.md",
-    "0. De allervigtigste/Eksamensplan 5 sem.md",
     "MHC molekyler.md",
     "MHC-II molekyler.md",
     "4. Flashcards/Immunologi/Caseuge 1 - Det innate immunsystem/Afslutning af inflammation.md",
     "MHC-I molekyler.md",
     "CD3 komplekset.md",
     "T-celle-receptor (TCR).md",
-    "3. Forelæsninger/Immunologi/Caseuge 2 - Det adaptive immunsystem/Forelæsning - Det adaptive immunsystems humorale komponenter.md",
-    "1. Fag/Immunologi.md",
-    "4. Flashcards/Immunologi/Caseuge 2 - Det innate immunsystem/B-celle-receptor (BCR).md",
-    "4. Flashcards/Immunologi/Caseuge 1 - Det innate immunsystem/Antistoffer.md",
-    "4. Flashcards/Immunologi/Caseuge 1 - Det innate immunsystem/Toll Lignende receptors (TLR.md",
     "Billeder/Statistik/Kursusgang 10/Pasted image 20261218123425.png",
     "Billeder/Statistik/Kursusgang 10/Pasted image 20261218125513.png",
     "Externe dokumenter/Statistik/Slides/styrkeberegning E26.pdf",

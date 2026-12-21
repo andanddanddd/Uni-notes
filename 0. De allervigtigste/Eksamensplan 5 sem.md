@@ -95,7 +95,8 @@
 	- [ ] Lab
 	- [ ] Alle bakteroer der ikke har passet andre steder
 - [ ] **8/1-27 EKSAMEN MIKRO**
-- [ ] **9/1-27**
+- [ ] **9/1-27 
+	- [ ] Flashcards BEVÆGEAPPARATET
 - [ ] **10/1-27** 
 	- [ ] IBD
 	- [ ] Mave-tarm-blødninger
