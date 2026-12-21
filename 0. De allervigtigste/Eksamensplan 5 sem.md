@@ -6,8 +6,8 @@
 	- [x] 100 flashcards
 	- [x] Immunologisk hukommelse (dele af kap 9+10 i immobogen)
 	- [ ] Bakteriestruktur
-	- [ ] Generel virusstruktur, opbygning og livscyklus
-	- [ ] Overordnet beskrive forløbet ved en zoonotisk event
+	- [x] Generel virusstruktur, opbygning og livscyklus
+	- [x] Overordnet beskrive forløbet ved en zoonotisk event
 - [ ] **22/12-26** (Vacciner)
 	- [ ] Vaciner slides
 	- [ ] Immonologi kap 17 (s. 353 - 370)
