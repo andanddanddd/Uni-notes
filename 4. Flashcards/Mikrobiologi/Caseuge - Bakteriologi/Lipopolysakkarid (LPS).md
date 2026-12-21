@@ -3,7 +3,7 @@
 - Hvad er de 3 komponenter af LPS?
 ?
 - [[Lipid A]]
-- Kernen [[Kernen af LPS]]
+- Kernen ([[Kernen af LPS]])
 - [[O-antigen]]
 <!--SR:!2027-04-17,117,290-->
 

@@ -5,3 +5,8 @@
 <!--SR:!2027-10-03,287,330-->
 - Hvordan genkendes bakteriespore på lysmikroskopi?:: De farves ikke så der danens "et hul" i bakterien
 <!--SR:!2026-12-12,58,310-->
+- Hvordan er strukturen af en bakteriespore?
+?
+- Doppelt lipidmembran fyldt med glykoproteiner
+- Den er tør (man har lukket meget kalcium derind)
+- Yderst har den et lag kertin
