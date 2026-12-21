@@ -20,6 +20,7 @@
 
 - Hvilken monoskakkrid har påkoplet den krydsbindende peptidkæde?:: NAM
 <!--SR:!2026-10-17,31,270-->
+- Hvilket særligt mplekyle har gram-positive bakterier i deres peptidoglykanlag?:: [[Lipoteichoinsyre (LTA)]] og [[Techoinsyre]]
 
 ## Syntese
 - Hvor laves og modificeres selve monosakkariderne til murein?:: Cytoplasma
