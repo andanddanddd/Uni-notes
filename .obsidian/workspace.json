@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Pili.md",
+                "file": "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Bakteriespore.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,7 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Pili"
+              "title": "Bakteriespore"
             }
           },
           {
@@ -77,7 +77,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "bakteries",
+                "query": "spore",
                 "matchingCase": true,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -106,8 +106,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 308.05348205566406,
-    "collapsed": true
+    "width": 308.05348205566406
   },
   "right": {
     "id": "7b58e3336d696721",
@@ -248,10 +247,11 @@
   },
   "active": "8f39d2647c3f9ef5",
   "lastOpenFiles": [
-    "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Bakteriens ydre strukture.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Pili.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Flagel.md",
     "4. Flashcards/Molekylær biologi/Caseuge 1/Bakterier.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Bakteriens ydre strukture.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Pili (og pilus).md",
+    "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/konjugation (resistens).md",
+    "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Flagel.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Bakteriens kapsel.md",
     "0. De allervigtigste/Eksamensplan 5 sem.md",
     "4. Flashcards/Immunologi/Caseuge 2 - Det innate immunsystem/Th17-celler.md",
@@ -273,7 +273,6 @@
     "4. Flashcards/Immunologi/Caseuge 2 - Det innate immunsystem/MAIT celler.md",
     "4. Flashcards/Immunologi/Caseuge 2 - Det innate immunsystem/NKT-celler.md",
     "4. Flashcards/Immunologi/Caseuge 2 - Det innate immunsystem/T-reg-celler.md",
-    "4. Flashcards/Immunologi/Caseuge 2 - Det innate immunsystem/iTreg (pTreg).md",
     "Billeder/Statistik/Kursusgang 10/Pasted image 20261218123425.png",
     "Billeder/Statistik/Kursusgang 10/Pasted image 20261218125513.png",
     "Externe dokumenter/Statistik/Slides/styrkeberegning E26.pdf",

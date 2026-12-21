@@ -4,8 +4,7 @@
 <!--SR:!2027-09-26,279,330-->
 - Hvad er bakteriens ydre strukture?
 ?
-- [[Pili]]
+- [[Pili (og pilus)]]
 - [[Flagel]]
 - Kapsel [[Bakteriens kapsel]]
-- [[Pilus]]
 <!--SR:!2026-11-25,64,310-->
