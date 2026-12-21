@@ -10,4 +10,4 @@
 ![[MHC-I molekyler]]
 
 ![[MHC-II molekyler]]
-- MHC-II
+

@@ -38,6 +38,7 @@
 	- [ ] **Bacteroides fragilis**
 	- [ ] Helicobactor pylori
 	- [ ] 300 flashcards
+	- [ ] 1 eksamenssæt
 - [ ] **30/12-26** (Antibiotika)
 	- [ ] Antibiotika slides x2
 	- [ ] Antibiotika fra listen
@@ -89,14 +90,12 @@
 	- [ ] 300 flashcards
 	- [ ] 1 eksamensæt
 - [ ] **7/1-27** 
-	- [ ] 2 eksamenssæt 
+	- [ ] 3 eksamenssæt 
 	- [ ] 400 flashcards
 	- [ ] Lab
 	- [ ] Alle bakteroer der ikke har passet andre steder
-- [ ] **8/1-27** 
-	- [ ] 2 Eksamenssæt
-	- [ ] 500 flashcards
-- [ ] **9/1-27 EKSAMEN MIKRO**
+- [ ] **8/1-27 EKSAMEN MIKRO**
+- [ ] **9/1-27**
 - [ ] **10/1-27** 
 	- [ ] IBD
 	- [ ] Mave-tarm-blødninger

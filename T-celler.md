@@ -1,0 +1,6 @@
+#flashcards/3/Immunologi 
+
+- Hvor mange af lymfocytterne er T-celler?:: 55-85%
+![[CD4+ T-celler]]
+
+[[T]]

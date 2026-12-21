@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "MHC-II molekyler.md",
+                "file": "T-celler.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,7 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "MHC-II molekyler"
+              "title": "T-celler"
             }
           },
           {
@@ -295,16 +295,20 @@
   },
   "active": "f8f96351db9090d5",
   "lastOpenFiles": [
+    "CD4+ T-celler.md",
+    "T-celler.md",
+    "Forelæsning - T-celler.md",
+    "2. Caseuger/Immunologi/Caseuge 2 - Det adaptive immunsystem.md",
+    "Forelæsning - Det adaptive immunsystems celler I T-cellers antigenreceptor og antigenpræsenterende molekyler 8.md",
+    "Antigenpræsentation.md",
+    "Krydspræsentation.md",
+    "0. De allervigtigste/Eksamensplan 5 sem.md",
     "MHC molekyler.md",
     "MHC-II molekyler.md",
     "4. Flashcards/Immunologi/Caseuge 1 - Det innate immunsystem/Afslutning af inflammation.md",
-    "0. De allervigtigste/Eksamensplan 5 sem.md",
     "MHC-I molekyler.md",
-    "Antigenpræsentation.md",
     "CD3 komplekset.md",
     "T-celle-receptor (TCR).md",
-    "Forelæsning - Det adaptive immunsystems celler I T-cellers antigenreceptor og antigenpræsenterende molekyler 8.md",
-    "2. Caseuger/Immunologi/Caseuge 2 - Det adaptive immunsystem.md",
     "3. Forelæsninger/Immunologi/Caseuge 2 - Det adaptive immunsystem/Forelæsning - Det adaptive immunsystems humorale komponenter.md",
     "1. Fag/Immunologi.md",
     "4. Flashcards/Immunologi/Caseuge 2 - Det innate immunsystem/B-celle-receptor (BCR).md",
@@ -317,10 +321,6 @@
     "4. Flashcards/Immunologi/Caseuge 1 - Det innate immunsystem/RIF 1.md",
     "4. Flashcards/Immunologi/Caseuge 1 - Det innate immunsystem/STING.md",
     "4. Flashcards/Immunologi/Caseuge 1 - Det innate immunsystem/Pyriner.md",
-    "4. Flashcards/Immunologi/Caseuge 1 - Det innate immunsystem/NLRP.md",
-    "4. Flashcards/Immunologi/Caseuge 1 - Det innate immunsystem/NOD 2.md",
-    "4. Flashcards/Immunologi/Caseuge 1 - Det innate immunsystem/NOD 1.md",
-    "4. Flashcards/Immunologi/Caseuge 1 - Det innate immunsystem/TLR 9.md",
     "Billeder/Statistik/Kursusgang 10/Pasted image 20261218123425.png",
     "Billeder/Statistik/Kursusgang 10/Pasted image 20261218125513.png",
     "Externe dokumenter/Statistik/Slides/styrkeberegning E26.pdf",
