@@ -14,3 +14,5 @@
 - Herefter overtager [[Leukotriner]], [[Prostaglandin]]er og [[Platelet activating factor]]
 
 ![[Rekrutering af leukocytter]]
+
+![[Systemiske effekter ved infllamtion]]

@@ -9,3 +9,7 @@
 ![[Makrofager]]
 
 ![[Neutrofile granulocytter]]
+
+![[NK-celler]]
+
+![[Afslutning af inflammation]]

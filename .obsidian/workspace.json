@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Neutrofile granulocytter.md",
+                "file": "Makrofager.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Neutrofile granulocytter"
+              "title": "Makrofager"
             }
           },
           {
@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Rekrutering af leukocytter.md",
+                "file": "Afslutning af inflammation.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Rekrutering af leukocytter"
+              "title": "Afslutning af inflammation"
             }
           },
           {
@@ -49,8 +49,7 @@
               "title": "Anafylaktoksiner"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       },
       {
         "id": "89f56745304b3f97",
@@ -284,15 +283,23 @@
       "obsidian-spaced-repetition:Review flashcards": false
     }
   },
-  "active": "8a24b8473b405366",
+  "active": "f8f96351db9090d5",
   "lastOpenFiles": [
-    "Neutrofile granulocytter.md",
-    "Rekrutering af leukocytter.md",
     "Forelæsning - Inflammation.md",
+    "Neutrofile granulocytter.md",
+    "Afslutning af inflammation.md",
+    "4. Flashcards/Immunologi/Caseuge 1 - Det innate immunsystem/NK-celler.md",
+    "Akut bakteriel inflammation ved stik i huden.md",
+    "Systemiske effekter ved infllamtion.md",
+    "Rekrutering af leukocytter.md",
+    "Diapedese.md",
+    "IL-8.md",
+    "E-selektin.md",
+    "P-selektin.md",
+    "ICAM-1.md",
     "2. Caseuger/Immunologi/Caseuge 1 - Det innate immunsystem.md",
     "1. Fag/Immunologi.md",
     "1. Fag/Statistik.md",
-    "Akut bakteriel inflammation ved stik i huden.md",
     "Makrofager.md",
     "Prostaglandin.md",
     "Mastceller.md",
@@ -313,25 +320,17 @@
     "Billeder/Statistik/Kursusgang 10/Pasted image 20261218124454.png",
     "Billeder/Statistik/Kursusgang 10/Pasted image 20261218124203.png",
     "Billeder/Statistik/Kursusgang 10/Pasted image 20261218123919.png",
-    "0. De allervigtigste/Statistik/Stata kommandoer.md",
-    "0. De allervigtigste/Statistik/Statistik formelsamling.md",
     "Externe dokumenter/Statistik/Slides/Slides - dag 6 statistik.pdf",
-    "3. Forelæsninger/Statistik/Forelæsning - Non-parametriske tests.md",
-    "4. Flashcards/Statistik/Kursusgang 6/Mann-whitney (wilcoxon rank-sum).md",
-    "4. Flashcards/Statistik/Kursusgang 5/T-test.md",
-    "3. Forelæsninger/Statistik/Forelæsning - Krydstabulering.md",
     "Billeder/Statistik/Kursusgang 9/Pasted image 20261217161625.png",
     "4. Flashcards/Statistik/Kursusgang 10",
     "Billeder/Statistik/Kursusgang 10",
     "Externe dokumenter/Statistik/Slides/Dag9_Krydstabeller_E26_uden_noter.pdf",
-    "3. Forelæsninger/Statistik/Forelæsning - Overlevelsesanalyse.md",
     "Billeder/Statistik/Kursusgang 8/Pasted image 20261217094405.png",
     "Externe dokumenter/Statistik/Slides/mso9973.tmp",
     "Billeder/Statistik/Kursusgang 9",
     "4. Flashcards/Statistik/Kursusgang 9",
     "4. Flashcards/Statistik/Kursusgang 8",
     "Billeder/Statistik/Kursusgang 8/Pasted image 20261217105712.png",
-    "4. Flashcards/Statistik/Kursusgang 8/Statistik - Opgaver 8.md",
     "Untitled.canvas"
   ]
 }

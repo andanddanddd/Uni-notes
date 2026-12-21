@@ -6,3 +6,4 @@
 - Produkter fra bakterier (N-formylpeptider)
 
 - Hvilket cytokin producere makrofagerne?:: [[TNF-alfa]]
+- Hvad kaldes
