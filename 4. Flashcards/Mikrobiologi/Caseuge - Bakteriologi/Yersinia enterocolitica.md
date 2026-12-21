@@ -11,4 +11,4 @@
 - Hvilken del af tarmen inficere Y. enterocolitica?:: Terminal ileum
 <!--SR:!2026-12-02,63,310-->
 - Hvad er inkubationstiden af Y. enterocolitica?:: 4-6 dage
-<!--SR:!2026-11-01,32,270-->
+<!--SR:!2027-03-17,86,270-->

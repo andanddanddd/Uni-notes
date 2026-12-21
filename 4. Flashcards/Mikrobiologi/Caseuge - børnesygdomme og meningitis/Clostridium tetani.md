@@ -34,7 +34,7 @@
 - Hvad kendetegner C. tetani vaccinen?:: Toksidvaccine ([[Subunitvacciner]])
 <!--SR:!2026-12-18,64,310-->
 - Hvordan behandles en infektion med C. tetani?:: [[Passiv immunisering]], antitoksin, [[Benzylpenicillin]] og evt muskel relaksantia (kan føre til respiratorbehandling)
-<!--SR:!2026-11-22,40,290-->
+<!--SR:!2027-04-16,116,290-->
 
 
 

@@ -14,7 +14,7 @@
 - Hvad er nosokomiel diarre?:: Diarre der kommer fra et hospital
 <!--SR:!2026-12-06,67,310-->
 - Hvad betyder det at diarre er selvlimiterende?:: Det kræver ikke behandling
-<!--SR:!2026-12-01,63,310-->
+<!--SR:!2027-09-17,270,330-->
 - Hvad er dysenteri?:: Hyppige afføringer (mere end 30 på en dag)
 <!--SR:!2026-11-03,39,290-->
 

@@ -14,7 +14,7 @@
 - Endocarditis
 - Intra-abdominale abscesser
 - [[Bacterieæmi]]
-<!--SR:!2026-10-31,31,270-->
+<!--SR:!2027-03-13,82,270-->
 
 - Hvilke patogenesefaktorer har E. faecalis?
 ?

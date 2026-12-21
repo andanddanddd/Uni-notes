@@ -5,4 +5,4 @@
 - Hvordan kan passiv immunisering ske naturligt?:: Fra mor til barn via placenta eller modermælk
 <!--SR:!2026-11-16,56,310-->
 - Hvor længe varer passiv immunisering?:: Kort tid, op til få uger
-<!--SR:!2026-11-18,58,310-->
+<!--SR:!2027-08-31,253,330-->

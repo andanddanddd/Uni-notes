@@ -7,6 +7,6 @@
 - Hvad kan abcsesser i cortex af nyren tyde på?:: At det er en sekundær infektion
 <!--SR:!2026-12-08,67,310-->
 - Hvordan kan diverse sten hjælpe bakterier i en UVI?:: De kan danne biofilm derpå
-<!--SR:!2026-12-07,66,310-->
+<!--SR:!2027-09-26,279,330-->
 
 ![[Prostatitis]]

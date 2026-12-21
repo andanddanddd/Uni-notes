@@ -3,7 +3,7 @@
 - Hvilken type cellevæg har H. pylori?:: [[Gram-negative bakterier]]
 <!--SR:!2027-02-06,48,290-->
 - Hvad gør helicobactor pylori?:: Sænker pH
-<!--SR:!2026-12-04,65,310-->
+<!--SR:!2027-07-09,200,310-->
 - Hvordan smitter H. pylori?:: Oral-oral eller fæcal-oral (dvs mellem mennesker)
 <!--SR:!2026-12-03,64,310-->
 - Hvornår bliver man oftest smittet med H. pylori?:: I barndommen

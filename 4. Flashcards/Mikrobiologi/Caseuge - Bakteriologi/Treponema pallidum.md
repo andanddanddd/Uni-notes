@@ -2,7 +2,7 @@
 
 ## Generalt
 - Hvilken sygdom giver Treponema pallidum?:: [[Syfilis]]
-<!--SR:!2026-11-02,46,290-->
+<!--SR:!2027-06-25,186,310-->
 - Hvilken type cellevæg har T. pallidum?:: Den secenere hverken eksotoksiner eller har LPS (den er en spiral)
 <!--SR:!2026-12-12,65,310-->
 

@@ -12,7 +12,7 @@
 - Hvorfor behøves en RNA+ virus ikke at have RNA-afhængig-RNA-polymerase med sig?:: Den kan bare have et ORF til at kode det dvs enzymet ender med at være der når den skal bruge det (altså til selve RNA-replikation) Derimod skal en RNA- virus undergå replikation inden der kan ske nogen form for translation
 <!--SR:!2026-12-11,64,310-->
 - Hvordan kan en virus nogle gange lave transskription i cytoplasma?:: Hvis det er en RNA-virus skal den alligevel bruge sine egne enzymer, så er der ingen grund til at skulle ind i kernen
-<!--SR:!2026-12-11,64,310-->
+<!--SR:!2027-09-23,276,330-->
 - Hvor formere virus sig?:: Altíd intracellulært
 <!--SR:!2026-12-10,64,310-->
 - Når en virus er kommet ind i en celle hvordan deler den sig så overordnet?:: Den bruger cellens egne mekanismer til at replikere dens genom og syntetisere dens kapsel

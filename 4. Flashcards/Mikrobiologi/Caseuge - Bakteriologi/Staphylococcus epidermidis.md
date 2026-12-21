@@ -5,8 +5,8 @@
 - Hvor findes s. epidermidis normalt?:: Hud (det er den mest almindelige bakterie på huden)
 <!--SR:!2026-11-23,55,310-->
 - Hvad er staphylococcus epidermidis primære patogenesefaktor?:: Den danner [[Biofilm]]
-<!--SR:!2026-11-23,56,310-->
+<!--SR:!2027-08-19,241,330-->
 - Hvilke infektioner forårsager staphylocoocus epidermidis oftest?:: Alt der indvolvere et fremmeslegeme (kateter, elektroder, venflon, hofter)
-<!--SR:!2026-11-06,43,290-->
+<!--SR:!2027-06-11,172,310-->
 - Hvorfor er s. epidermidis (og andre staphylcoccer) gode til at leve på huden af mennesker?:: De producere lipaser (og andre enzymer)
 <!--SR:!2026-12-05,67,310-->

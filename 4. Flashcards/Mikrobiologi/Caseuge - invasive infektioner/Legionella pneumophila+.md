@@ -14,7 +14,7 @@
 
 ## Patogenese
 - Hvilke celler inficere L. pneumophila?:: Makrofager i [[Alveoler]]ne
-<!--SR:!2026-11-28,40,290-->
+<!--SR:!2027-05-31,161,310-->
 - Hvilken effekt har makrofagerne i alveolerne på væksten af L. pneumophilia?:: De forhindre ikke vækst (eller dræber) før de bliver aktiveret af cytokiner
 <!--SR:!2026-10-22,16,290-->
 - Hvordan undgår L. pneumophila at dø intracellulært?:: Forhindre fusion af fagosom og lysosom

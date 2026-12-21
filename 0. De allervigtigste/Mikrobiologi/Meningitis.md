@@ -85,7 +85,7 @@
 - [[Nakke-ryg-stivhed]]
 - Feber
 - Ændret bevisthedsniveu
-<!--SR:!2026-12-18,64,310-->
+<!--SR:!2027-07-07,198,310-->
 
 - Hvad er "meningitistriaden"?:: [[Nakke-ryg-stivhed]], feber og ændret bevisthedsniveu
 <!--SR:!2026-12-15,61,310-->
@@ -94,7 +94,7 @@
 
 ## Behandling
 - Hvorfor er der mange af de meningitispatienter der får antibiotika præhospitalt der dør?:: Det er dem der er sygest
-<!--SR:!2026-12-09,57,310-->
+<!--SR:!2027-08-23,245,330-->
 - Hvad er initialbehandling til meningitis inden man kender patogenet?:: [[Ceftriaxon]] og [[Penicilin]]
 <!--SR:!2026-12-26,67,310-->
 - Hvorfor gives der både ceftriacon og penicin som initialbehandling?:: [[Ceftriaxon]] virker overfor det meste men [[Listeria monocytogenes+]] er resistent derfor

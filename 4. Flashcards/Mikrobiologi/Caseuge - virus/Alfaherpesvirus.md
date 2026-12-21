@@ -18,7 +18,7 @@ HSV 1 og 2
 - Hvordan kommer $\alpha$-HPV ind i celler?:: Membranfusion
 <!--SR:!2026-11-25,43,290-->
 - Hvornår bliver $\alpha$-HPVs DNA lavet om til et episom?:: I neuroner (hviket deaktivere det)
-<!--SR:!2026-12-16,62,310-->
+<!--SR:!2027-09-10,263,330-->
 - Hvor i neuronerne ender $\alpha$-HPV?:: [[Soma (neuron)]] (i mange tilfælde vil det være sensoriske ganglier)
 <!--SR:!2026-12-14,60,310-->
 - Hvad er forskellen på early, og imidiate-early gener?:: Imidiate early laver proteiner der skal bruges til early-generne (DNA-polymerase) derudover bruges imidiate-earlygenerne til at gøre værstcellen mere favorabel for virussen

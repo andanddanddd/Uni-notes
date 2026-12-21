@@ -17,7 +17,7 @@
 - Hvilken type antibiotika er aminoglykosiderne? (bakteriecider eller bakteriestatiske):: [[Bakteriecider]]
 <!--SR:!2026-11-20,59,310-->
 - Hvilken bivirkning har aminoglykosider?:: Det påvirker [[N. vestibulocochlearis]]
-<!--SR:!2026-10-28,40,290-->
+<!--SR:!2027-01-10,20,270-->
 
 [[Gentamicin]]
 [[Tobramycin]]

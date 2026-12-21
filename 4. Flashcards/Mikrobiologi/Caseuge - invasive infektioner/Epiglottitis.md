@@ -8,7 +8,7 @@
 ## Subtyper
 ## Patogenese
 - Hvilken patigen har historisk givet flest epiglotitiser og hvorfor gør den det ikke mere?:: [[Haemophilus influenzae type B+]] men nu vaccinere vi imod det
-<!--SR:!2026-10-22,16,290-->
+<!--SR:!2027-02-07,48,290-->
 - Hvilke patogener giver oftest epiglotitis i dag?
 ?
 - [[Streptococcus pneumoniae+]]

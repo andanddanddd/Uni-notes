@@ -26,6 +26,6 @@
 - Direkte kontakt [[konjugation (resistens)]]
 - [[Bakteriofager]] (transduktion)
 - Optag fra døde bakterier (transformation)
-<!--SR:!2026-11-29,67,310-->
+<!--SR:!2027-01-25,35,290-->
 
 ![[Pasted image 20260902102900.png]]

@@ -16,7 +16,7 @@
 ?
 - NAM
 - NAG
-<!--SR:!2026-11-04,47,290-->
+<!--SR:!2027-01-13,23,270-->
 
 - Hvilken monoskakkrid har påkoplet den krydsbindende peptidkæde?:: NAM
 <!--SR:!2026-10-17,31,270-->

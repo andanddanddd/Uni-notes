@@ -9,7 +9,7 @@
 - Hvordan kan store hydrophile stoffer komme igennem cellevæg+membran på gramnegative bakterier?:: De har hver deres mekanisme
 <!--SR:!2026-11-20,60,310-->
 - Hvad hedder området mellem de 2 doppeltlipidlag i en gram-negativ bakterier?:: [[Det periplasitiske rum]]/periplasma
-<!--SR:!2026-10-31,45,290-->
+<!--SR:!2027-06-20,181,310-->
 
 ![[Lipopolysakkarid (LPS)]]
 

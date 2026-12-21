@@ -4,7 +4,7 @@
 
 ## Generalt
 - Hvilken type cellevæg har M. tuberculosis?:: [[Gram-positive bakterier]]
-<!--SR:!2026-11-06,22,250-->
+<!--SR:!2027-01-02,12,230-->
 - Hvilken form har M. tuberculosis?:: Stav
 <!--SR:!2026-12-05,47,290-->
 - Hvordan lejres M. tuberculosis?

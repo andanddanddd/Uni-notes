@@ -27,7 +27,7 @@
 - Hvilke myg kan smitte malaria?:: Kvinder
 <!--SR:!2026-10-30,15,290-->
 - Hvorfor bliver man typisk ikke smittet med malaria i fx DK?:: Der er få smittetilfælde og mygene er derfor raske, hvis mygene bliver inficeret dør de (pga kulden vist nok)
-<!--SR:!2026-10-28,15,290-->
+<!--SR:!2027-02-22,63,310-->
 ## Patogenese
 - Hvilken "art" af malaria er farligst?:: [[Plasmodium falciparum]]
 <!--SR:!2026-12-24,4,230-->
