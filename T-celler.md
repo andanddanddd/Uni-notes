@@ -4,4 +4,10 @@
 
 ![[CD4+ T-celler]]
 
-[
+![[CD8+ T-celler]]
+
+![[NKT-celler]]
+
+![[MAIT celler]]
+
+![[Modning af T-celler]]
