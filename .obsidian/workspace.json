@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Gram-farvning.md",
+                "file": "4. Flashcards/Mikrobiologi/Caseuge - virus/Virus livscyklus.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,7 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Gram-farvning"
+              "title": "Virus livscyklus"
             }
           },
           {
@@ -77,7 +77,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "gram far",
+                "query": "virus",
                 "matchingCase": true,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -247,13 +247,17 @@
   },
   "active": "8f39d2647c3f9ef5",
   "lastOpenFiles": [
+    "3. Forelæsninger/Mikrobiologi/Caseuge - Virus/Forelæsning - Virus struktur, genetik og klassifikation.md",
+    "4. Flashcards/Immunologi/Caseuge 1 - Det innate immunsystem/Virus struktur.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - virus/Virus livscyklus.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - virus/Klassificering af virus.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Gram-farvning.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Det periplasitiske rum.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Bakterier peptidoglykanlag.md",
     "4. Flashcards/Molekylær biologi/Caseuge 1/Bakterier.md",
     "Techoinsyre.md",
     "Lipoteichoinsyre (LTA).md",
     "0. De allervigtigste/Mikrobiologi/Gram-positive bakterier.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Gram-farvning.md",
     "0. De allervigtigste/Mikrobiologi/Gram-negative bakterier.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Lipopolysakkarid (LPS).md",
     "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Bakteriers cellemembran.md",
@@ -269,10 +273,6 @@
     "4. Flashcards/Immunologi/Caseuge 2 - Det innate immunsystem/T-celler.md",
     "4. Flashcards/Immunologi/Caseuge 2 - Det innate immunsystem/Immunchechpoints.md",
     "4. Flashcards/Immunologi/Caseuge 2 - Det innate immunsystem/Den immonologiske synapse.md",
-    "4. Flashcards/Immunologi/Caseuge 2 - Det innate immunsystem/CD8+ T-celler.md",
-    "4. Flashcards/Immunologi/Caseuge 2 - Det innate immunsystem/Aktivering af CD8+ t-celler.md",
-    "4. Flashcards/Immunologi/Caseuge 2 - Det innate immunsystem/CD4+ T-celler.md",
-    "4. Flashcards/Immunologi/Caseuge 2 - Det innate immunsystem/Aktivering af CD4+ T-celler.md",
     "Billeder/Statistik/Kursusgang 10/Pasted image 20261218123425.png",
     "Billeder/Statistik/Kursusgang 10/Pasted image 20261218125513.png",
     "Externe dokumenter/Statistik/Slides/styrkeberegning E26.pdf",

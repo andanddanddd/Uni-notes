@@ -1,5 +1,6 @@
 #flashcards/3/Immunologi #flashcards/5/Mikrobiologi 
 
+- Hvad kaldes en ekstracellulær virus?:: Virion
 ## Ankomst til cellen
 - Hvordan kommer virus ind i en celle?:: Enten receptormedieret endocytose eller fusion med cellemembranen
 <!--SR:!2026-12-08,63,310-->
@@ -23,6 +24,7 @@
 <!--SR:!2026-12-09,62,310-->
 - Hvornår sker replikation af det virale genom?:: Ligesåsnart det kan dvs når de rigtige early gener er lavet
 <!--SR:!2026-12-09,63,310-->
+- Ved hvilke vira sker flest mutationer?:: Dem der bruger RNA som genom
 
 #### Viral proteinsyntese
 - Hvor forgår transskription henne?:: Enten cytoplasma eller i cellekernen
