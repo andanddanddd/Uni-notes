@@ -8,7 +8,7 @@ Hvad kaldes hepatitis B også og hvorfor?:: Serum hepatitis da den kan overføre
 - Har hepatitis B en lipidmembran?:: Ja
 <!--SR:!2026-12-28,67,310-->
 - Hvilken type arvematriale bruger hepatitis B?:: Doppeltstrenget DNA
-<!--SR:!2026-12-13,55,310-->
+<!--SR:!2027-01-19,29,290-->
 - Hvilken struktur har hepatitis B´ arvematriale
 ## Livscyklus
 - Hvilke celler inficere hepatitis B
