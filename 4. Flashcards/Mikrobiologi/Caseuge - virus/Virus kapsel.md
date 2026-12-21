@@ -1,7 +1,7 @@
 #flashcards/5/Mikrobiologi [[4. Flashcards/Immunologi/Caseuge 1 - Det innate immunsystem/Virus struktur|Virus struktur]]
 
 - Hvor mange proteiner består kapsel typisk af?:: En del men typisk ikke mange forskellige (3 ish)
-<!--SR:!2026-12-07,62,310-->
+<!--SR:!2027-09-14,267,330-->
 - Hvilke virus har en head-tail-kapsel?:: Kun [[Bakteriofager]]
 <!--SR:!2026-12-03,58,310-->
 - Hvordan samles viras kapsel?:: Den samler sig selv

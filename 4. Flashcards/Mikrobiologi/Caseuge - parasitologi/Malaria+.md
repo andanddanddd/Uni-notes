@@ -36,7 +36,7 @@
 - Hvor længe er malaria i leverceller?:: 1-2 uger
 <!--SR:!2026-10-27,14,290-->
 - Hvad kaldes malaria når de frigives fra leverecellerne?:: Merozoitter
-<!--SR:!2026-10-20,1,150-->
+<!--SR:!2026-12-22,1,130-->
 - Hvilke typer af malaria producere [[Hypnozoiter]]?:: [[Plasmodium vivax]] og [[Plasmodium ovale]]
 <!--SR:!2026-10-24,11,270-->
 - Hvordan kan nogle typer af malaria give tilbagefald?:: De kan lave [[Hypnozoiter]] (inaktive malaria i leverceller)
@@ -48,7 +48,7 @@
 - Hvordan kommer malaria ud af erytrocytter?:: Lyse
 <!--SR:!2026-10-31,16,290-->
 - Hvordan reproducere malaria?:: Typisk haploid (celledeling), men i blodlumen kan de udvikle sig til at dele sig sexuelt
-<!--SR:!2026-10-27,14,290-->
+<!--SR:!2027-02-13,54,310-->
 - Hvad kaldes cellerne der kommer fra sexuel deling af malaria?::  [[Sporozoitter]]
 <!--SR:!2026-10-25,12,270-->
 - Hvorfor sker cyklisk feber ved malaria?:: Alle blodceller lyseres på en gang, dermed udsendes mange parasitter og dermed mange PAMPs

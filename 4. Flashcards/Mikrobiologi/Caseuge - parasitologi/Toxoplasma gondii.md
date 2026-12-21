@@ -3,7 +3,7 @@
 - Hvilken sygdom giver T. gondii?:: [[Toxoplasmose]]
 <!--SR:!2026-10-25,12,270-->
 - Hvilken sygdom giver toxoplasma gondii?:: [[Haresyge]]
-<!--SR:!2026-11-21,32,270-->
+<!--SR:!2027-04-20,120,290-->
 - Hvilken type patogen er T. gondii?:: [[Protozoa]]
 <!--SR:!2026-10-27,14,290-->
 - Hvilken type [[Protozoa]] er T. gondii?:: [[Sporozoa]]
@@ -19,4 +19,4 @@
 - Hvordan behandles T. gondii?:: Oftest selvlimiterende
 <!--SR:!2026-11-19,31,270-->
 - Hvordan forebygges T. gondii?:: Det er særligt kogenit [[Toxoplasmose]] der skal forebygges, det gøres ved at undgå råt kød, vaske grøntsager grundigt, have godhygiejne ved kontakt med jord og undgå direkte kontakt med kattebakke
-<!--SR:!2026-10-27,14,290-->
+<!--SR:!2027-02-02,43,290-->

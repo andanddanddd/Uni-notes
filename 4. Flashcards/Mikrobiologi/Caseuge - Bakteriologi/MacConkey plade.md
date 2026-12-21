@@ -7,6 +7,6 @@
 - Hvornår sker farveskift på MacConkey-pladen?:: Når en laktosefermenterende bakterie vokser derpå vil der være et pH skift så bakterierne bliver lyserøde
 <!--SR:!2026-12-18,64,310-->
 - Hvad siger det om en bakterie hvis den er laktosefermenterende?:: Den er en del af normalfloraen i tarmen
-<!--SR:!2026-12-16,62,310-->
+<!--SR:!2027-09-11,264,330-->
 
 ![[Pasted image 20260922140340.png]]

@@ -3,7 +3,7 @@
 - Hvad er i levende svækkede vacciner?:: En virusvariant vi ikke bliver syge af (eller bakterier)
 <!--SR:!2026-11-19,59,310-->
 - Hvordan laves levende svækkede vacciner?:: Man sætter virusen i et dyr (abe eller høne) som den ikke normalt vil inficere, den skal derfor mutere for at kunne trænge ind i de nye celler dermed bliver de uskadelige overfor mennesker
-<!--SR:!2026-10-21,37,290-->
+<!--SR:!2027-05-19,149,310-->
 - Hvilken type adaptiv respons sker ved levende svækkede vacciner?:: Tc-respons
 <!--SR:!2026-11-01,45,290-->
 - Hvilke fordele har levende svækkkede vacciner?

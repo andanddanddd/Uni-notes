@@ -21,7 +21,7 @@
 - Fremmedlegemer (kateter)
 - Ny bakterieflora
 - Svækket immunsystem
-<!--SR:!2026-12-05,64,310-->
+<!--SR:!2027-09-19,272,330-->
 
 ## Risikofaktorer
 - Hvorfor får kvinder oftere cystitis?:: Kortere urethra

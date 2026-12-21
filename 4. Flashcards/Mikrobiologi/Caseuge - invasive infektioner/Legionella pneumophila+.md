@@ -99,7 +99,7 @@ Hvordan genkendes den?
 ?
 - Kun let forhøjede leukocytter og uden dominerende neutrofile granulocytter
 - Tegn på lever eller nyreskade
-<!--SR:!2026-11-20,32,270-->
+<!--SR:!2027-03-18,87,270-->
 
 - Hvad ses typisk på en gram-farvning af opspyt fra en person inficerede med L. pneumophilia?:: Mange neutrofile granulocytter men nærmest ingen bakterier
 <!--SR:!2026-10-23,16,290-->

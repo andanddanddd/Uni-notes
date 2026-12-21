@@ -25,11 +25,11 @@
 - Hvilken receptor bruger SARS-COV-1/2 til at komme ind i cellerne med?:: ACE-2
 <!--SR:!2027-08-22,245,330-->
 - Hvordan kommer coronavirus ind i cellen? (mekanisme):: Membranfusion
-<!--SR:!2026-12-16,58,310-->
+<!--SR:!2027-06-18,179,310-->
 - Hvad er specielt ved coronavirus RNA-polymerase?:: Den kan "hoppe" mellem forskelige steder på RNA og mellem forskellige stykker RNA hvilket resultere i rekombination, derudover har den en høj fejlrate
 <!--SR:!2026-10-21,16,290-->
 - Hvordan kommer coronavirus ud af cellen?:: Den får en lipidmembran og kommer ind i en vesikel i golgi herefter sker exocytose
-<!--SR:!2026-10-24,16,290-->
+<!--SR:!2027-02-26,67,310-->
 ## Smitte og epidemiologi
 - Hvornår ses flest tilfælde af coronavirus?:: Vinter og tidlig forår
 <!--SR:!2026-12-06,47,290-->

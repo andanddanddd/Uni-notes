@@ -71,7 +71,7 @@
 - Hvordan diagnosticeres influenza oftest?:: Kliniske fund
 <!--SR:!2026-12-10,58,310-->
 - Hvilke laboratorietest laves for at diagnosticere influenza?:: Isolering af virus og PCR
-<!--SR:!2026-12-09,57,310-->
+<!--SR:!2027-06-15,176,310-->
 ## Forebyggelse og behandling
 - Hvordan behandles influenza oftest?:: Symptombehandling
 <!--SR:!2026-12-18,64,310-->

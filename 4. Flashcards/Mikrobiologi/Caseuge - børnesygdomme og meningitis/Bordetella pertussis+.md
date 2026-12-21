@@ -25,7 +25,7 @@
 <!--SR:!2026-11-01,19,210-->
 
 - Hvilke mekanismer giver den karakteristisek hoste fra B. pertussis?:: Der er meget mucus samtidig med at hostereceptorer bliver mere følsomme og cillierne bliver ødelagt så de nedre luftveje er generalt dårligere til at komme af med mucus
-<!--SR:!2026-12-19,65,310-->
+<!--SR:!2027-07-08,199,310-->
 ## Smitte og epidimologi
 - Hvor smitsom er B. pertussis?:: MEGET smitsom
 <!--SR:!2026-12-14,60,310-->
@@ -34,7 +34,7 @@
 
 ## Symptomer og komplikationer
 - Hvilken infektion giver B. pertussis typisk?:: [[Bronkopneumoni]]
-<!--SR:!2026-10-29,22,250-->
+<!--SR:!2027-03-08,77,270-->
 - Hvad kaldes sygdommen forårsaget af B. pertussis i daglig tale?:: [[Kighoste]]
 <!--SR:!2026-12-13,59,310-->
 - Hvilken patientgruppe bliver mest syg af B. pertussis?:: Børn

@@ -5,6 +5,6 @@
 - Hvor stor en andel af mennesker har syfilis får tærtier syfilis?:: 1/3 (de havde sjældent symptomer på primær eller skundær)
 <!--SR:!2026-12-08,63,310-->
 - Hvorfor er tærtier syfilis blevet mere sjældent selvom syfilistilfælde er steget?:: Der går så lang tid før tærtier syfilis finder sted at mange når at blive behandlet for en ureleteret infektion og dermed også dræber [[Treponema pallidum]] i processen
-<!--SR:!2026-12-02,58,310-->
+<!--SR:!2027-08-27,249,330-->
 - Hvad sker overordnet i tærtier syfilis?:: Der dannes en nekotiserende granuloma
 <!--SR:!2026-11-14,40,290-->

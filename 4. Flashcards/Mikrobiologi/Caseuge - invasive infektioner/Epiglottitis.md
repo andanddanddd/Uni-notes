@@ -14,7 +14,7 @@
 - [[Streptococcus pneumoniae+]]
 - [[Streptococcus pyogenes+]]
 - [[Staphylococcus aureus+]]
-<!--SR:!2026-12-06,47,290-->
+<!--SR:!2027-05-07,137,290-->
 
 ## Klinisk præsentation
 

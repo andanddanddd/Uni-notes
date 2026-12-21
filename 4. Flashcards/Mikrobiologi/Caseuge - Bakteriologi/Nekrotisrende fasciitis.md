@@ -3,4 +3,4 @@
 - Hvilken bakterie forårsager oftest nekrotiserende fasciitis?:: [[Streptococcus pyogenes+]]
 <!--SR:!2026-11-27,60,310-->
 - Hvad er nekrotiserende fasciitis overordnet?:: En infektion der går igennem alle hudens lag, facier og muskler
-<!--SR:!2026-11-24,57,310-->
+<!--SR:!2027-08-24,246,330-->

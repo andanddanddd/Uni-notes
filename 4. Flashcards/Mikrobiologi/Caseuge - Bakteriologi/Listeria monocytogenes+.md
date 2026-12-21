@@ -5,7 +5,7 @@
 - Hvilken type cellevæg har L. monocytogenes?:: Gram-positiv ([[Gram-positive bakterier]])
 <!--SR:!2026-11-05,41,290-->
 - Hvornår er L. monocytogenes bevægelig?:: Ved 25 grader
-<!--SR:!2026-11-06,42,290-->
+<!--SR:!2027-04-22,122,290-->
 - Hvad sker med L. monocytogenes ved køleskabstempertur?:: Den formere sig
 <!--SR:!2026-11-24,57,310-->
 - Hvilke madvarer har oftest L. monocytogenes i sig?:: Dem med lang holdbarhed

@@ -7,7 +7,7 @@
 - Hvordan ser pseudomembranøs collitis ud makroskopisk?:: Lyse grågule/hvidlige belægninger (pseudomembraner)
 <!--SR:!2026-10-23,3,250-->
 - Hvad består pseudomembraner af?:: Inflammatorisk eksudat (slim, fibrin og cellerester)
-<!--SR:!2026-10-23,3,250-->
+<!--SR:!2026-12-23,2,230-->
 - Hvilke symptomer har pseudomembranøs collitis?
 ?
 - Løs afføring/diarre (kan være blodig)
@@ -16,4 +16,4 @@
 <!--SR:!2026-10-24,4,270-->
 
 - Hvilken komplikation kan PMC lede til?:: [[Toksisk megacolon]]
-<!--SR:!2026-10-25,3,250-->
+<!--SR:!2026-12-23,2,230-->

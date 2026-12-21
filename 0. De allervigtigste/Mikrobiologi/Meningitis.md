@@ -88,7 +88,7 @@
 <!--SR:!2027-07-07,198,310-->
 
 - Hvad er "meningitistriaden"?:: [[Nakke-ryg-stivhed]], feber og ændret bevisthedsniveu
-<!--SR:!2026-12-15,61,310-->
+<!--SR:!2027-09-09,262,330-->
 - Hvad er forskellen i symptombillede mellem meningitis og [[Encephalitis]]?:: ENcephalitis giver flere neurale udfald
 <!--SR:!2026-12-17,63,310-->
 
