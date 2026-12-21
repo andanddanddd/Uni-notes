@@ -25,7 +25,8 @@
 ## Syntese
 - Hvor laves og modificeres selve monosakkariderne til murein?:: Cytoplasma
 <!--SR:!2026-11-22,61,310-->
-- Hvordan kommer de modificerede monosakkarider ud af cellen?:: En "lipid-carrier"
+	Hvordan modificeres NAM og NAG så de kan indgå i murein?:: Der tilføjes UDP
+- Hvordan kommer de modificerede monosakkarider ud af cellen?:: En "lipid-carrier" (bactoprenol)
 <!--SR:!2027-07-14,206,310-->
 - Hvilken [[Antibiotika]] kan inhibere de modificerede monosakkariders transport ud af cellen?:: [[Bacitracin]]
 <!--SR:!2026-12-30,10,170-->

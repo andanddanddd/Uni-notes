@@ -14,6 +14,7 @@
 <!--SR:!2027-08-29,252,330-->
 - Hvad kaldes en flagel der er i bunden/halen af en bakterie?:: Polar
 <!--SR:!2027-05-01,177,310-->
+- Hvilke typer af patogene bakterier har flageller?:: Kun [[Gram-negative bakterier]]
 - Hvad kaldes de 4 typer af bakterier baseret på flagellokalitation?
 ?
 - Monotrichous (en polar flagel)

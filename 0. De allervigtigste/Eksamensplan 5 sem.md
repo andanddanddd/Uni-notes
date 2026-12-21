@@ -5,7 +5,7 @@
 	- [x] Overfør immo flashcards fra remnote
 	- [x] 100 flashcards
 	- [x] Immunologisk hukommelse (dele af kap 9+10 i immobogen)
-	- [ ] Bakteriestruktur
+	- [x] Bakteriestruktur
 	- [x] Generel virusstruktur, opbygning og livscyklus
 	- [x] Overordnet beskrive forløbet ved en zoonotisk event
 - [ ] **22/12-26** (Vacciner)
