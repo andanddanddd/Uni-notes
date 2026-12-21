@@ -4,7 +4,7 @@
 - [ ] **21/12-26** (Immo)
 	- [x] Overfør immo flashcards fra remnote
 	- [ ] 100 flashcards
-	- [ ] Immunologisk hukommelse (dele af kap 9+10 i immobogen)
+	- [x] Immunologisk hukommelse (dele af kap 9+10 i immobogen)
 	- [ ] Bakteriestruktur
 	- [ ] Generel virusstruktur, opbygning og livscyklus
 	- [ ] Overordnet beskrive forløbet ved en zoonotisk event

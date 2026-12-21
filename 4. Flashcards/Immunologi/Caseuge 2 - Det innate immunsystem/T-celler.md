@@ -15,3 +15,5 @@
 ![[Den immonologiske synapse]]
 
 ![[Immunchechpoints]]
+
+![[Memory-t-celler]]
