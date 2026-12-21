@@ -2,7 +2,7 @@
 
 
 - [ ] **21/12-26** (Immo)
-	- [ ] Overfør immo flashcards fra remnote
+	- [x] Overfør immo flashcards fra remnote
 	- [ ] 100 flashcards
 	- [ ] Immunologisk hukommelse (dele af kap 9+10 i immobogen)
 	- [ ] Bakteriestruktur
