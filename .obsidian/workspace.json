@@ -4,32 +4,31 @@
     "type": "split",
     "children": [
       {
-        "id": "d6a845a27b882733",
+        "id": "92456d3121365746",
         "type": "tabs",
-        "dimension": 45.11898980087422,
         "children": [
           {
-            "id": "48c1a08981f744bf",
+            "id": "f8f96351db9090d5",
             "type": "leaf",
             "state": {
-              "type": "image",
-              "state": {
-                "file": "Billeder/Statistik/Kursusgang 10/Pasted image 20261218125513.png"
-              },
-              "icon": "lucide-image",
-              "title": "Pasted image 20261218125513"
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
             }
           },
           {
-            "id": "69d0ab0fd8206501",
+            "id": "8a24b8473b405366",
             "type": "leaf",
             "state": {
-              "type": "image",
+              "type": "markdown",
               "state": {
-                "file": "Billeder/Statistik/Kursusgang 10/Pasted image 20261218123425.png"
+                "file": "Akut bakteriel inflammation ved i huden.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-image",
-              "title": "Pasted image 20261218123425"
+              "icon": "lucide-file",
+              "title": "Akut bakteriel inflammation ved i huden"
             }
           }
         ],
@@ -38,7 +37,6 @@
       {
         "id": "89f56745304b3f97",
         "type": "tabs",
-        "dimension": 54.88101019912578,
         "children": [
           {
             "id": "714fcb5e056f2a6d",
@@ -53,16 +51,21 @@
             }
           },
           {
-            "id": "f8f96351db9090d5",
+            "id": "8f39d2647c3f9ef5",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "0. De allervigtigste/Eksamensplan 5 sem.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Eksamensplan 5 sem"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -263,8 +266,15 @@
       "obsidian-spaced-repetition:Review flashcards": false
     }
   },
-  "active": "0620d66ef0f3a4b2",
+  "active": "8a24b8473b405366",
   "lastOpenFiles": [
+    "Forelæsning - Inflammation.md",
+    "Anafylaktoksiner.md",
+    "Akut bakteriel inflammation ved i huden.md",
+    "Kardinaltegn.md",
+    "2. Caseuger/Immunologi/Caseuge 1 - Det innate immunsystem.md",
+    "1. Fag/Immunologi.md",
+    "0. De allervigtigste/Eksamensplan 5 sem.md",
     "Billeder/Statistik/Kursusgang 10/Pasted image 20261218123425.png",
     "Billeder/Statistik/Kursusgang 10/Pasted image 20261218125513.png",
     "Externe dokumenter/Statistik/Slides/styrkeberegning E26.pdf",
@@ -300,16 +310,10 @@
     "4. Flashcards/Statistik/Kursusgang 2/Opgaver statistik.md",
     "4. Flashcards/Statistik/Kursusgang 6/Statistik - Opgaver 6.md",
     "3. Forelæsninger/Statistik/Forelæsning - Regressionsanalyse.md",
-    "0. De allervigtigste/Eksamensplan 5 sem.md",
     "3. Forelæsninger/Statistik/Forelæsning - Kursusintro, Stata-intro, deskriptiv beskrivelse, visua-lisering.md",
     "3. Forelæsninger/Statistik/Forelæsning - Signifikanstest, små grupper, ANOVA.md",
     "4. Flashcards/Bevægeapparatet/Caseuge 3+4 - Underekstremiteterne/Muskler og led/Occlusion - underbenets muskler 4.md",
     "4. Flashcards/Bevægeapparatet/Caseuge 1+2 - Overekstremiteterne og billedediagnostik/Muskler og led/Occlusion humerus.md",
-    "4. Flashcards/Bevægeapparatet/Caseuge 1+2 - Overekstremiteterne og billedediagnostik/Kar og nerver/Occlusion - armens arterier 2.md",
-    "4. Flashcards/Projekt 4 sem/ANOVA.md",
-    "4. Flashcards/Statistik/Kursusgang 3/Central Limit theorem (CLT) og bootstrapping.md",
-    "4. Flashcards/Statistik/Kursusgang 6/Kendel tau og sperman rho.md",
-    "4. Flashcards/Bevægeapparatet/Caseuge 3+4 - Underekstremiteterne/Muskler og led/Occlusion - underbenests muskler 1.md",
     "Untitled.canvas"
   ]
 }
