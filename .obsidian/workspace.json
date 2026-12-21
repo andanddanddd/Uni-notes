@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "T-celler.md",
+                "file": "IL-4.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,7 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "T-celler"
+              "title": "IL-4"
             }
           },
           {
@@ -295,7 +295,14 @@
   },
   "active": "f8f96351db9090d5",
   "lastOpenFiles": [
+    "Th2-celler.md",
+    "IL-4.md",
     "CD4+ T-celler.md",
+    "Th1-celler.md",
+    "Interferon gamma.md",
+    "Lymfotoksin-alpha.md",
+    "4. Flashcards/Immunologi/Caseuge 1 - Det innate immunsystem/NK-celler.md",
+    "IL-12.md",
     "T-celler.md",
     "Forelæsning - T-celler.md",
     "2. Caseuger/Immunologi/Caseuge 2 - Det adaptive immunsystem.md",
@@ -314,13 +321,6 @@
     "4. Flashcards/Immunologi/Caseuge 2 - Det innate immunsystem/B-celle-receptor (BCR).md",
     "4. Flashcards/Immunologi/Caseuge 1 - Det innate immunsystem/Antistoffer.md",
     "4. Flashcards/Immunologi/Caseuge 1 - Det innate immunsystem/Toll Lignende receptors (TLR.md",
-    "4. Flashcards/Immunologi/Caseuge 1 - Det innate immunsystem/Inflammasomer.md",
-    "4. Flashcards/Immunologi/Caseuge 1 - Det innate immunsystem/Patterne recognition receptors.md",
-    "4. Flashcards/Immunologi/Caseuge 1 - Det innate immunsystem/Intracellulære PRR.md",
-    "4. Flashcards/Immunologi/Caseuge 1 - Det innate immunsystem/AIM 2 receptoren.md",
-    "4. Flashcards/Immunologi/Caseuge 1 - Det innate immunsystem/RIF 1.md",
-    "4. Flashcards/Immunologi/Caseuge 1 - Det innate immunsystem/STING.md",
-    "4. Flashcards/Immunologi/Caseuge 1 - Det innate immunsystem/Pyriner.md",
     "Billeder/Statistik/Kursusgang 10/Pasted image 20261218123425.png",
     "Billeder/Statistik/Kursusgang 10/Pasted image 20261218125513.png",
     "Externe dokumenter/Statistik/Slides/styrkeberegning E26.pdf",
