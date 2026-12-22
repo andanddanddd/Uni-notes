@@ -21,7 +21,7 @@
 - Hvor længe går der fra myggestik til man opdager malaria for P. vivax?:: Der kan gå flere år
 <!--SR:!2026-12-29,9,270-->
 - Hvordan overlever for der bor i malariaområde?:: Der anses det som en børnesygdom hvorefter der opbygges immunitet
-<!--SR:!2026-10-31,16,290-->
+<!--SR:!2027-02-24,64,310-->
 - Hvorfor er der stor risiko for at flygtninge der besøger der malariaramte hjemland bliver syge?:: De har mistet deres immunitet
 <!--SR:!2026-10-31,16,290-->
 - Hvilke myg kan smitte malaria?:: Kvinder

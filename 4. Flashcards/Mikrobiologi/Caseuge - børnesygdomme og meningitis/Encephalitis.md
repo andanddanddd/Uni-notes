@@ -18,7 +18,7 @@
 - Hovedpine
 - Feber
 - Nedsat bevisthed (eller andre neurale udfald)
-<!--SR:!2026-10-16,16,290-->
+<!--SR:!2027-02-26,66,310-->
 
 ## Komplikationer
 

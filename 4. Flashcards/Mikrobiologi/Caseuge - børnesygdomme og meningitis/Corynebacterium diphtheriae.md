@@ -30,6 +30,7 @@
 - Hvilken tendens har smittetilfælde med C. diphtheriae
 - Hvordan smitter C. diphtheriae?
 - Hvem smittes typisk af C. diphtheriae?:: Mennesker der ikke er vaccineret eller har nedsat immunforsvar
+<!--SR:!2026-12-26,4,270-->
 
 ## Symptomer og komplikationer
 - Hvilke infektioner giver C. diphtheriae?
@@ -46,6 +47,7 @@
 ## Diagnostik
 - Hvilket dyrkningsmedie bruges til C. diphteri?:: Tellurie agar
 - Hvordan ses c. dipteri på en tellurit agar plade?:: Den danner sorte belægninger fordi den reducere tellurit til metalisk tellurium
+<!--SR:!2026-12-26,4,270-->
 Hvordan genkendes den?
 - Hvordan diagnosticeres C. diphtheriae?:: Typisk ved kliniske tegn ellers kan den dyrkes på specialmedie (tellurie agar) eller man kan lave en farvning der viser metachromatiske granula, erudover er lejringen (kinesiske skrifttegn) karakteristisk (PCR kan også laves)
 

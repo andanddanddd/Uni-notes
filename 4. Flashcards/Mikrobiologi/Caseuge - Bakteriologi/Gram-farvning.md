@@ -22,6 +22,7 @@ Hvorfor skal vi varme dem op???? Ødelægger det ikke det vi skal teste for?
 - Hvorfor kan et præperat til tider ligne det både er rødt og blåt?:: Det ændre sin cellevæg gennem sin replikationscyklus
 <!--SR:!2026-12-20,66,310-->
 - Hvilken del af bakterien farves ved gram-farvning?:: [[Bakterier peptidoglykanlag]] (både den røre og blå farve)
+<!--SR:!2026-12-26,4,270-->
 
 ![[Gram-negative bakterier]]
 

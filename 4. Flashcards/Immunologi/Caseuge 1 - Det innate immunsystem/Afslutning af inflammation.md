@@ -1,6 +1,7 @@
 #flashcards/3/Immunologi #flashcards/5/Mikrobiologi 
 
 - Hvorfor afsluttes inflamation passivt?:: Fordi fagocytter dør og hvis ikke der er flere PAMPs vil der ikke produceres nye kemokiner
+<!--SR:!2026-12-26,4,270-->
 - Hvad hedder de 2 aktive inflamationsdæmpnede lipider?
 ?
 - Resolvin

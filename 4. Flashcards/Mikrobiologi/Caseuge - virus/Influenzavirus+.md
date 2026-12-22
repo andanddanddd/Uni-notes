@@ -24,7 +24,7 @@
 - Hvilke arter kan influenza D inficere?:: Køer og grise
 <!--SR:!2026-12-09,57,310-->
 - Hvilke(n) undertype af influenza giver de værste infektioner?:: A (og B)
-<!--SR:!2026-12-14,60,310-->
+<!--SR:!2027-09-05,257,330-->
 - Hvilken undertype af influenza ses oftest?:: A
 <!--SR:!2026-12-19,65,310-->
 ## Livscyklus

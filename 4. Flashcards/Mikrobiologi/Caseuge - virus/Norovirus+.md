@@ -19,7 +19,7 @@
 <!--SR:!2027-07-05,195,310-->
 ## Smitte og epidemiologi
 - Hvornår på året ses flest norovirus-tilfælde?:: Vinter
-<!--SR:!2026-10-19,14,290-->
+<!--SR:!2027-02-15,55,310-->
 - Hvor "lever" norovirus normalt
 - Hvordan smitter norovirus?:: Fæcal-oralt mellem mennesker, men de kan også overleve i mad og vand, de kan dermed smitte derigennem
 <!--SR:!2027-10-01,285,330-->
@@ -48,7 +48,7 @@
 <!--SR:!2026-12-15,57,310-->
 ## Diagonstik
 - Hvordan diagnosticeres norovirus?:: RT-PCR af fæcesprøver (den detektere RNA)
-<!--SR:!2026-12-05,47,290-->
+<!--SR:!2027-06-27,187,310-->
 
 ## Forebyggelse og behandling
 - Hvorfor kan man blive inficere med norovirus flere gange?:: Der er mange variation og vores respons forsvinder (man kan blive inficeret med den samme norovirus efter 2-3 pr)

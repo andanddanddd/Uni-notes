@@ -13,7 +13,7 @@
 <!--SR:!2026-11-05,16,230-->
 ## Livscyklus
 - Hvilket glykoprotein bruger rotavirus til at komme ind i celler og hvordan aktiveres den?:: Hemagluttin (VP4), den aktiveres ved at proteolyse
-<!--SR:!2026-11-09,25,270-->
+<!--SR:!2027-02-28,68,270-->
 - Hvilke celler inficere rotavirus?:: Enterocytter i tyndtarmen
 <!--SR:!2026-12-04,46,290-->
 - Hvordan kommer rotavirus ind i cellen? (mekanisme):: Endocytose

@@ -31,4 +31,4 @@
 - Hvad hedder strukturen bestående af et lag bakterier der sidder sammen af lipopolysakkarider?:: [[Biofilm]]
 <!--SR:!2026-11-24,63,310-->
 - Hvor hurtigt er bakteriers metabolisme i forhold til eukaryoters?:: Bakteriers metabolisme er ofte meget hurtigere, derfor kan de dele sig meget hurtigt
-<!--SR:!2026-11-17,57,310-->
+<!--SR:!2027-08-23,244,330-->

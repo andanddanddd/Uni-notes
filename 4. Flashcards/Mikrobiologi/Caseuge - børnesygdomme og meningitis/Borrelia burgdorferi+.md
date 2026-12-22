@@ -11,7 +11,7 @@
 - Hvor lever B. burgdorferi normalt?
 - Hvilket oxidativt miljø lever B. burgdorferi bedst i?
 - Hvad kendetegner motiliteten af B. burgdorferi?:: De er MEGET motile
-<!--SR:!2026-10-22,16,290-->
+<!--SR:!2027-02-24,64,310-->
 
 ## Patogenese
 - Hvilke celler inficere B. burgdorferi?
@@ -66,7 +66,7 @@
 <!--SR:!2027-02-15,55,310-->
 #### Stadie 2
 - Hvad sker overodnet i stadie 2 af borrelia?:: B. burgdorferi spreder sig til store dele af kroppen inkl CNS, hjerte, led og det kan give nye udslet lidt rundt omrking
-<!--SR:!2026-10-20,15,290-->
+<!--SR:!2027-02-21,61,310-->
 - Hvad kaldes stadie 2 af borrelia?:: Tidlig disseminationsstadiet
 <!--SR:!2027-05-20,149,310-->
 - Hvornår sker stadie 2 af borrelia?:: Uger til måneder efter flåtbidet

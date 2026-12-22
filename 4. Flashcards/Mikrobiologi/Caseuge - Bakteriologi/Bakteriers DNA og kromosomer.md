@@ -1,7 +1,7 @@
 #flashcards/5/Mikrobiologi 
 
 - Hvor mange kromosomer har bakterier?:: Oftest 1 men de kan have flere
-<!--SR:!2026-11-25,64,310-->
+<!--SR:!2027-09-25,277,330-->
 - Hvilken "form" har bakteriers kromosomer?:: Typisk circulære men de kan være lineære
 <!--SR:!2026-11-21,61,310-->
 - Hvad er funktionen af bakteriers plasmider?:: De kan dele dem mellem bakterier (give dem til hinanden), hvilket blandt andet er vigtigt for resistens [[Resistente bakterier]]

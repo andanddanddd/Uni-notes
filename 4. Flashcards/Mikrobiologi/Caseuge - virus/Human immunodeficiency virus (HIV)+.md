@@ -42,7 +42,7 @@
 - Hvad gør Vpx?:: Stopper en antiviral protein der forhindre revers transskription ved at mindske mængden af dNTP
 <!--SR:!2026-10-26,13,250-->
 - Hvorfor er det svært at lave et godt adaptivt repons mod glykoproteinerne på HIV?:: Der er hypervariable regioner i *env* genet (der laver glykoproteinerne)
-<!--SR:!2026-12-22,64,310-->
+<!--SR:!2027-09-22,274,330-->
 ## Smitte og epidimologi
 - I hvilken gruppe er der flest tilfælde af HIV? (i den vestlige verden):: 70% af alle tilfælde kommer fra MSM
 <!--SR:!2027-08-30,253,330-->
@@ -61,7 +61,7 @@
 
 ## Symptomer og komplikationer
 - Hvilken sygdom kan den initielle HIV-infektion ofte forveksles med?:: [[Mononukleose]]
-<!--SR:!2026-12-15,61,310-->
+<!--SR:!2027-01-22,31,290-->
 - Hvilke symptomer har den initielle HIV-infektion?
 ?
 - Feber

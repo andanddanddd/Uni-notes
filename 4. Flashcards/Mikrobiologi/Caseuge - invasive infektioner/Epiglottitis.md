@@ -31,6 +31,7 @@
 
 ## Diagnose
 - Hvordan ses epiglotitis på et røntgen?:: Noget der ligner en to,melfinger på et røntgen set fra siden (thumbprint sign)![[Pasted image 20261222114627.png]]
+<!--SR:!2026-12-26,4,270-->
 
 ## Behandling
 - Hvordan behandles epiglottitis

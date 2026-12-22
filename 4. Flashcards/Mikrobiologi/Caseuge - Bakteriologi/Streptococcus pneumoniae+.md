@@ -57,7 +57,7 @@ Tendens
 <!--SR:!2026-10-21,16,290-->
 ###### Røde hepatisationsstadium
 - Hvor længe varer det røde hepatisationsstadium af pneumoni grundet s. pneumoniae?:: ca 3 dage (dag 2-4)
-<!--SR:!2026-10-21,16,290-->
+<!--SR:!2027-02-27,67,310-->
 - Hvad kendetegner det røde hepatisationsstadium?:: Blodfyldt sekret, mange neutrofile granulocytter men få bakterier
 <!--SR:!2027-02-14,54,310-->
 ###### Grå hepatisationsstadium
@@ -73,7 +73,7 @@ Tendens
 - Hvordan kan streptococcus pneumoniae genkendes?:: Den laver falde kolonier og laver $\alpha$-hæmolyse
 <!--SR:!2027-01-16,95,290-->
 - Hvilken test laves for at genkende s. pneumoniae fra de andre [[Streptococcer]] og hvordan gendkendes s. pneumonia derpå?:: [[Optochin test]] S. pneumonia er følsom overfor optochin derfor laves en hæmningszone
-<!--SR:!2026-12-13,59,310-->
+<!--SR:!2027-01-22,31,290-->
 - Hvorfor kan det være svært at dyrke S. pneumoniae når patienter indlægges med pneumoni?:: De indlægges typisk på dag 2/3 her er de i det røde hepatisationsstadium hvor ekspektorat er mere præget af neutrofile granulocytter end bakterier
 <!--SR:!2027-02-26,66,310-->
 

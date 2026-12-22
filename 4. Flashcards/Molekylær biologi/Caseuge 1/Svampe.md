@@ -9,7 +9,7 @@
 - Hvad er overordnet de 2 typer af svampe?:: [[Gærsvampe]] og [[Skimmelsvampe]]
 <!--SR:!2027-10-03,287,330-->
 - Hvad er resultatet af en gram-farvning af svampe?:: Den bliver gram-positiv
-<!--SR:!2026-12-06,65,310-->
+<!--SR:!2027-01-23,32,290-->
 - Er svampe kønnet eller ukønnet?:: det varierer
 <!--SR:!2027-09-18,270,330-->
 - Hvad er en hyfe?:: En streng svampeceller med sammenhængende cellevæg

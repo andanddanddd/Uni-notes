@@ -3,7 +3,7 @@
 - Hvordan kendetegnes opbygningen af gram-positive bakterier overordnet?:: Tykt lag peptidoglykan
 <!--SR:!2026-11-21,61,310-->
 - Hvilken farve bliver gram-positive bakterier ved [[Gram-farvning]]?:: Lilla
-<!--SR:!2026-11-17,57,310-->
+<!--SR:!2027-08-25,246,330-->
 
 [[Staphylcoccer]]
 [[Streptococcer]]

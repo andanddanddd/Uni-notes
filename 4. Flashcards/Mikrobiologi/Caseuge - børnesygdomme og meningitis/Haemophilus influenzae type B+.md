@@ -41,6 +41,7 @@ Smitevej
 - Hvilke(n) type pneumoni giver H. influenzae?:: Både [[Bronkopneumoni]], [[Lobær pneumoni]] og [[Atypisk pneumoni]]
 <!--SR:!2026-10-22,16,290-->
 - Hvilken tilstand giver øget risiko for h. influenza?:: Manglende milt (den har kapsel)
+<!--SR:!2026-12-26,4,270-->
 
 
 ## Diagnostik
@@ -56,6 +57,7 @@ Smitevej
 <!--SR:!2027-08-21,242,330-->
 - Hvordan behandles H. influenza? (-meningitis):: [[Amoxicillin]] + [[Clavulansyre]]
 - Hvordan behandles meningitis med H. influenza?:: [[Ceftriaxon]]
+<!--SR:!2026-12-25,3,250-->
 #### Vaccination
 - Hvad kendetegner HIB vccinationen?:: konjugatvaccine mod kapslen ([[Subunitvacciner]])
 <!--SR:!2026-12-07,55,310-->

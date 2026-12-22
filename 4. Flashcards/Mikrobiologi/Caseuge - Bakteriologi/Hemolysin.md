@@ -3,7 +3,7 @@
 - Hvad skal ske med hemolysin for den bliver aktiv?:: Den skal sættes sammen med andre hæmolysin-proteiner
 <!--SR:!2026-12-05,67,310-->
 - Hvad gør hemolysin når det er oligomeseret?:: Danner en porer
-<!--SR:!2026-12-01,64,310-->
+<!--SR:!2027-09-21,273,330-->
 - Hvad gør hemolysin overordnet?:: Lysere erytrocytter
 <!--SR:!2026-11-21,54,310-->
 - Hvilken bakterie udskiller $\alpha$-hemolysin?:: [[Staphylococcus aureus+]]

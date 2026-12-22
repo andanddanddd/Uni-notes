@@ -6,7 +6,7 @@
 - Hvilken type cellevæg har P. aeruginosa?:: [[Gram-negative bakterier]]
 <!--SR:!2026-10-29,16,290-->
 - Hvilken form har P. aeruginosa?:: Stav
-<!--SR:!2026-10-29,16,290-->
+<!--SR:!2027-02-25,65,310-->
 - Hvordan lejres P. aeruginosa?
 - Hvor lever P. aeruginosa normalt?:: Vand (eller våde overflader) og grøntsager
 <!--SR:!2026-10-31,16,290-->
@@ -15,7 +15,7 @@
 - Hvad kendetegner mobiliteten af P. aeruginosa?:: Den er motil (både ved hjælp af [[Flagel]]ler, men også [[Twiching]]
 <!--SR:!2026-10-24,11,270-->
 - Hvad kendetegner P. aeruginosa på en dyrkning?:: Den er klistret og grøn (ikke pga hemolyse)
-<!--SR:!2026-10-25,12,270-->
+<!--SR:!2026-12-28,6,250-->
 
 ## Patogenese
 - Hvilke celler inficere P. aeruginosa?
@@ -70,7 +70,7 @@ Hvordan genkendes den?
 - [[Tetracykliner]]
 - [[Chloramphenicol]]
 - [[Vancomyocin]]
-<!--SR:!2026-10-25,6,210-->
+<!--SR:!2026-12-25,3,190-->
 
 - Hvorfor er P. aeruginosa resistent overfor så mange antibiotika?:: Den er bare impermibel
 <!--SR:!2026-12-27,7,270-->

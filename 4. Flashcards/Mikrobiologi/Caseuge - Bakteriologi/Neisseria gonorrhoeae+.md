@@ -17,7 +17,7 @@ Methylblot på slide 8
 - Hvor lever N. gonorrhoeae normalt?:: De lever kun i mennesker
 <!--SR:!2026-12-11,65,310-->
 - Hvordan smitter N. gonorrhoeae?:: Samleje (dvs bakteriern kommer ind igennem slimhinder), det kan IKKE smitte fra objekter eks tiletbræt
-<!--SR:!2026-12-06,61,310-->
+<!--SR:!2027-09-09,261,330-->
 - Hvornår kan N. gonorrhoeae findes i rectum for hhv mænd og kvinder?:: Den findes kun i mænds rectum hvis de har analsex mens den for kvinder godt selv kan vandre fra vagina til rectum
 <!--SR:!2026-12-13,67,310-->
 - Hvad er den overordnede tendens i smittetilfælde med N. gonorrhoeae?:: Den stiger

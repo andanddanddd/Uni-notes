@@ -1,7 +1,7 @@
 #flashcards/5/Mikrobiologi 
 
 - Hvilken form har børneorm?:: [[Rundorm]]
-<!--SR:!2026-10-30,15,290-->
+<!--SR:!2027-02-22,62,310-->
 - Hvor mange børn er smittet af børneorm i DK?:: Omrking 20%
 <!--SR:!2026-10-31,16,290-->
 - Hvem bliver oftest smittet af børneorm?:: Børn i alderen 5-11

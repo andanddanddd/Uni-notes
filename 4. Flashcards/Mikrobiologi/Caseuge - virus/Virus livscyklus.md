@@ -31,7 +31,7 @@
 - Hvor forgår transskription henne?:: Enten cytoplasma eller i cellekernen
 <!--SR:!2027-09-22,274,330-->
 - Hvordan laver en RNA+ virus mRNA?:: Det er allerede mRNA
-<!--SR:!2026-12-14,67,310-->
+<!--SR:!2027-10-12,294,330-->
 - Hvordan laver en RNA- virus mRNA?: Det skal undergå en form for replikation så det bliver RNA+/mRNA, dette kræver et enzym virussen selv skal have med
 - Hvordan laver en DNA virus mRNA?:: PÅ samme måde som det ville ske hvis det var cellens eget DNA
 <!--SR:!2027-10-12,294,330-->

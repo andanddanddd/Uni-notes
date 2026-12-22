@@ -4,7 +4,7 @@
 
 ## Struktur
 - Hvilken form har kapslen på morbilli virus?:: Helical
-<!--SR:!2026-10-19,14,290-->
+<!--SR:!2027-02-03,43,290-->
 - Har morbilli virusen lipidmembran?:: Ja
 <!--SR:!2026-12-19,60,310-->
 - Hvilken type arvematriale bruger morbilli virus?:: RNA-
@@ -14,7 +14,7 @@
 - Hvordan smitter morbilli virus?:: Aerosoler
 <!--SR:!2027-03-02,70,270-->
 - Hvilke celler inficere morbillivirus?:: Epitelceller i luftvejene i starten herfra spreder det sig gennem blodbanen
-<!--SR:!2026-12-18,59,310-->
+<!--SR:!2027-09-04,256,330-->
 - Hvordan kommer morbilli virus ind i cellen?
 
 - Hvilket protein bruger morbilivirus til at binde til vores celler?:: Hemaglutin
@@ -27,7 +27,7 @@
 - Hvem smittes oftest af morbillivirus?:: Børn
 <!--SR:!2027-06-28,189,310-->
 - Hvor længe er kan en person inficeret med morbillivirus smitte?:: 2-3 dage før udslettet kommer og 4 dage efter det forsvinder
-<!--SR:!2026-12-13,55,310-->
+<!--SR:!2027-08-14,235,330-->
 - Hvor "lever" morbillivirus normalt?:: Kun i mennesker
 <!--SR:!2026-10-20,15,290-->
 ## Symptomer og komplikationer

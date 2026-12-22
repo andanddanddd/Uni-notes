@@ -30,7 +30,7 @@ HSV 1 og 2
 - Hvad bliver transskriberet i latensfasen af VZV?:: VLT
 <!--SR:!2027-02-08,48,250-->
 - Hvor dybt går infektioner med HSV-1/2?:: Typsik kun epidermis
-<!--SR:!2026-12-18,64,310-->
+<!--SR:!2027-09-24,276,330-->
 
 
 Neurotrope (inficere neuroner (som sekunldær infektioenr))

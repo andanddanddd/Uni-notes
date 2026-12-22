@@ -14,10 +14,10 @@
 - Koagulase
 - Diverse enzymer
 - [[Hemolysin]]
-<!--SR:!2026-12-18,66,270-->
+<!--SR:!2027-06-18,178,270-->
 
 - Hvorfor er katalase en patogenesefaktor?:: $H_2O_2$ er essentielt for ROS-produktion
-<!--SR:!2026-11-25,57,310-->
+<!--SR:!2027-08-24,245,330-->
 - Hvilket protein "hjælper" koagulase med at lave koagulere plasma?:: "clumbing factor"
 <!--SR:!2027-01-23,32,290-->
 - Hvad hedder protein laves a s. aureus der kan nedbryde hvide blodceller?:: Leucocidin

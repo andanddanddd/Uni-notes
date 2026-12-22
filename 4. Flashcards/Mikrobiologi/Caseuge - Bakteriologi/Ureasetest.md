@@ -3,7 +3,7 @@
 - Hvad gør urease?:: Neutralisere syre omkring bakterien
 <!--SR:!2026-11-28,60,310-->
 - Hvilke bakterier bruges ureasetest til?:: De store enterobakterier
-<!--SR:!2026-12-12,60,310-->
+<!--SR:!2027-09-05,257,330-->
 - Hvordan laves ureasetest overordnet?:: Podepind med bakterier tilsættes til et ureaserør (indeholder vist noget syre og  en indikator)
 <!--SR:!2027-07-11,203,310-->
 

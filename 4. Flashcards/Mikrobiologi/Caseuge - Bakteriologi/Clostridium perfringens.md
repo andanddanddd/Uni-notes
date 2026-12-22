@@ -60,7 +60,7 @@ Hvordan genkendes den?
 - Hvilke resistensmekanismer har C. perfringes?
 - Hvordan forebygges C. perfringes?
 - Hvordan behandles gastroenteritis C. perfringes?:: Det gør det typisk ikke, hvis det gør er det vand + elektrolytter
-<!--SR:!2026-12-19,65,310-->
+<!--SR:!2027-09-27,279,330-->
 
 - Hvilken effekt har antibiotika på madforgiftning grundet C. perfringens?:: Ingen
 <!--SR:!2026-11-04,40,290-->
