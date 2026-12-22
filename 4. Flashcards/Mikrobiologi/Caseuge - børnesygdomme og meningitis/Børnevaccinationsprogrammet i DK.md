@@ -9,6 +9,7 @@
 - [[Bordetella pertussis+]]
 - [[Haemophilus influenzae type B+]]
 - [[Streptococcus pneumoniae+]]
+- [[Polio]]
 <!--SR:!2026-12-20,66,310-->
 
 [[Bordetella pertussis+]]
