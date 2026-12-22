@@ -57,6 +57,7 @@ Hvordan genkendes den?
 - Hvordan forebygges C. diphtheriae overordnet?
 - Hvordan testes om en stamme af C. diphtheriae kan producere toksid?:: Eleks test (agar plade med antitoksin)
 <!--SR:!2026-12-26,4,270-->
+- Hvad sker der hvis belægningerne i difteri hives af?:: Blødning
 #### Vaccine
 - Hvornår gives C. diphtheriae vaccinen?:: 3,5,12 mdr og 5 år
 <!--SR:!2027-09-07,261,330-->

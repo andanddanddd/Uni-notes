@@ -10,6 +10,7 @@
 	- [x] Overordnet beskrive forløbet ved en zoonotisk event
 - [ ] **22/12-26** (Vacciner)
 	- [ ] Vaciner slides
+	- [ ] Børnesygdomme slides
 	- [x] Immonologi kap 17 (s. 353 - 370)
 	- [ ] Børnevaccinationsprogrammet (listen)
 	- [ ] Vaccinationerne til vokse og andre risikogrupper på listen

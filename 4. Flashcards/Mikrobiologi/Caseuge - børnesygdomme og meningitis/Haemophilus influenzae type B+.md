@@ -55,7 +55,7 @@ Smitevej
 - Hvordan forebygges infektioner med H. influenzae type B?:: Vacciation
 <!--SR:!2026-12-11,57,310-->
 - Hvordan behandles H. influenza? (-meningitis):: [[Amoxicillin]] + [[Clavulansyre]]
-- Hvordan behandles meningitis med H. influenza?:: [[Amoxicillin]] + [[Clavulansyre]] og [[Rifampicin]]
+- Hvordan behandles meningitis med H. influenza?:: [[Ceftriaxon]]
 #### Vaccination
 - Hvad kendetegner HIB vccinationen?:: Kapsidvaccine ([[Subunitvacciner]])
 <!--SR:!2026-12-07,55,310-->
