@@ -4,7 +4,7 @@
 ## Generalt
 - Hvilken type cellevæg har B. pertussis?:: [[Gram-negative bakterier]]
 <!--SR:!2026-10-29,22,250-->
-- Hvilken form har B. pertussis?:: Kokker
+- Hvilken form har B. pertussis?:: Kokker (kan ligne korte )
 <!--SR:!2026-11-01,25,290-->
 - Hvor lever B. pertussis normalt?:: I mennesker (den giver forkølelse i ellers raske voksne dermed kan de smitte til børn der bliver meget syge)
 <!--SR:!2026-11-25,43,290-->
@@ -29,7 +29,7 @@
 ## Smitte og epidimologi
 - Hvor smitsom er B. pertussis?:: MEGET smitsom
 <!--SR:!2026-12-14,60,310-->
-- Hvilken smittevej har B. pertussis?:: Inhalation
+- Hvilken smittevej har B. pertussis?:: Inhalation (den kan overleve i er par dage på overflader så den kan smitte derigennem)
 <!--SR:!2026-12-21,67,310-->
 
 ## Symptomer og komplikationer

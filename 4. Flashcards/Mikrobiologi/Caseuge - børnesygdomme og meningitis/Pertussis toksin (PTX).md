@@ -6,3 +6,9 @@
 <!--SR:!2026-11-18,40,290-->
 - Hvorfor er det smart for [[Bordetella pertussis+]] at øge cAMP?:: Det hjælper dem med at overleve ved at hæmme chemotaksis og oxidativ burst
 <!--SR:!2026-12-12,58,310-->
+- Hvordan hjælper PTX bakterien med at overleve og skabe sygdom?
+?
+- Hjælper med tilhæftning
+- Stimulere deling af t-celler så de migrere væk fra thymus
+- Stopper T-cellers migration væk fra kar
+- Gør karene mere modtagelse overfor histamin så de dilatere, dette fører til hævelse som gør det vsærre at trække vejret
