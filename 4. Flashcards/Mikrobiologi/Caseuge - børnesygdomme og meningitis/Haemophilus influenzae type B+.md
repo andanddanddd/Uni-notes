@@ -8,6 +8,10 @@ Gram-farvning
 <!--SR:!2027-05-02,131,290-->
 - Hvor lever H. influenzae normalt?:: Normalflora i øvre luftveje
 <!--SR:!2027-07-02,194,310-->
+- Hvilket oxidativt miljø lever H. influenza i?:: Facultativt anaerob
+- Hvor mobil er h. influenza?:: Non motil
+- Hvad H. influenza en kapsel?:: Nogle har, men eftersom vi vaccinere imod kapslen har dem giver sygdom i dag sjældent en kapsel
+- Hvor har H. influenza fået sit navn fra?:: Den blev fundet under en influenzza pandemi og man troede derfor den gav infuenza
 ## Patogenese
 Celler inficeret
 - Hvilke patogenesefaktorer har H. influenzae type B?
@@ -36,12 +40,13 @@ Smitevej
 
 - Hvilke(n) type pneumoni giver H. influenzae?:: Både [[Bronkopneumoni]], [[Lobær pneumoni]] og [[Atypisk pneumoni]]
 <!--SR:!2026-10-22,16,290-->
+- Hvilken tilstand giver øget risiko for h. influenza?:: Manglende milt (den har kapsel)
 
 
 ## Diagnostik
 - Hvilket medie bruges til dyrkning af H. influenzae type B?:: [[Chokoladeagerplader]]
 <!--SR:!2027-09-15,267,330-->
-- Hvad gøres med en [[Blodplader agerplade]] for at H. influenzae kan gro derpå?:: Man laver en stribe af [[Staphylcoccer]]
+- Hvad gøres med en [[Blodplader agerplade]] for at H. influenzae kan gro derpå?:: Man laver en stribe af [[Staphylococcus aureus+]]
 <!--SR:!2026-12-06,54,310-->
 
 ## Forebyggelse og behandling
