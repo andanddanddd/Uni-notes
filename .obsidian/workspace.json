@@ -25,12 +25,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "4. Flashcards/Mikrobiologi/Caseuge - børnesygdomme og meningitis/Clostridium tetani.md",
+                "file": "4. Flashcards/Mikrobiologi/Caseuge - børnesygdomme og meningitis/Corynebacterium diphtheriae.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Clostridium tetani"
+              "title": "Corynebacterium diphtheriae"
             }
           },
           {
@@ -53,16 +53,16 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "4. Flashcards/Mikrobiologi/Caseuge - børnesygdomme og meningitis/Bordetella pertussis+.md",
+                "file": "1. Fag/Mikrobiologi.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Bordetella pertussis+"
+              "title": "Mikrobiologi"
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -265,22 +265,22 @@
       "obsidian-spaced-repetition:Review flashcards": false
     }
   },
-  "active": "4cc1ebc42539beb0",
+  "active": "81448c0c0dac6c04",
   "lastOpenFiles": [
+    "1. Fag/Mikrobiologi.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - børnesygdomme og meningitis/Bordetella pertussis+.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - børnesygdomme og meningitis/Corynebacterium diphtheriae.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - børnesygdomme og meningitis/Clostridium tetani.md",
+    "0. De allervigtigste/Eksamensplan 5 sem.md",
     "4. Flashcards/Mikrobiologi/Caseuge - børnesygdomme og meningitis/Kighoste.md",
     "4. Flashcards/Mikrobiologi/Caseuge - børnesygdomme og meningitis/Paroxysms.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - børnesygdomme og meningitis/Bordetella pertussis+.md",
     "4. Flashcards/Mikrobiologi/Caseuge - børnesygdomme og meningitis/Adenylate cyclase toksin (ACT).md",
     "4. Flashcards/Mikrobiologi/Caseuge - børnesygdomme og meningitis/Pertussis toksin (PTX).md",
     "4. Flashcards/Mikrobiologi/Caseuge - børnesygdomme og meningitis/Tracheal cytotoxin (TCT).md",
     "4. Flashcards/Mikrobiologi/Caseuge - børnesygdomme og meningitis/Filamentous haemagglutin (FHA).md",
-    "1. Fag/Mikrobiologi.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - børnesygdomme og meningitis/Clostridium tetani.md",
     "Tetanolysin.md",
     "4. Flashcards/Mikrobiologi/Caseuge - børnesygdomme og meningitis/Stivkrampe.md",
     "Tetanospasmin.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - børnesygdomme og meningitis/Corynebacterium diphtheriae.md",
-    "0. De allervigtigste/Eksamensplan 5 sem.md",
     "4. Flashcards/Mikrobiologi/Caseuge - børnesygdomme og meningitis/Difteri.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Staphylcoccer.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Chlamydia psittaci.md",

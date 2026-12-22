@@ -145,7 +145,7 @@ Gram-negative bakterier
 - [ ] Treponema pallidum
 - [ ] Borrelia burgdorferi
 - [ ] Haemophilus influenzae type B
-- [ ] Bordetella pertussis
+- [x] Bordetella pertussis
 
 Gram negative anaerobe
 
