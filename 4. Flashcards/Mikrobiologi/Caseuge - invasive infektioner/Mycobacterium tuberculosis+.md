@@ -25,12 +25,12 @@
 ## Smitte og epidimologi
 - Hvilken tendens har smittetilfælde med M. tuberculosis
 - Hvordan smitter M. tuberculosis?:: Inhalation
-<!--SR:!2026-11-12,28,270-->
+<!--SR:!2027-04-08,107,290-->
 
 ## Symptomer og komplikationer
 - Hvilke infektioner giver M. tuberculosis?
 - Hvilken sygdom giver M. tuberculosis?:: [[Tuberculose]]
-<!--SR:!2026-10-23,16,290-->
+<!--SR:!2027-02-27,67,310-->
 
 - Hvilke komplikationer kan M. tuberculosis give?:
 ## Diagnostik

@@ -12,7 +12,7 @@
 - Hvilken struktur har morbilli virus arvematriale
 ## Livscyklus
 - Hvordan smitter morbilli virus?:: Aerosoler
-<!--SR:!2026-11-09,25,270-->
+<!--SR:!2027-03-02,70,270-->
 - Hvilke celler inficere morbillivirus?:: Epitelceller i luftvejene i starten herfra spreder det sig gennem blodbanen
 <!--SR:!2026-12-18,59,310-->
 - Hvordan kommer morbilli virus ind i cellen?

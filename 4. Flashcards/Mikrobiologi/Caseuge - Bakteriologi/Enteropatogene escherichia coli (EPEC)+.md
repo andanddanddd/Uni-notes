@@ -11,7 +11,7 @@
 - Hvad hedder overfladeproteinet som EPEC sætter ind i enterocytten?:: TIR
 <!--SR:!2026-12-02,63,310-->
 - Hvad hedder proteinet EPEC bruger til at sidde fast til TIR med?:: Intimin
-<!--SR:!2026-12-07,67,310-->
+<!--SR:!2027-10-08,290,330-->
 - Hvorfor giver det diarre at EPEc sætter sig godt fast til enterocytterne?:: Mikrovili bliver skadet i processen så de optager ikke særlig godt
 <!--SR:!2026-12-06,66,310-->
 

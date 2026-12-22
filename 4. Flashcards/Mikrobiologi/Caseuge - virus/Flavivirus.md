@@ -5,7 +5,7 @@
 ## Struktur
 - Hvilken form har kapslen på flavivirus
 - Har flavivirus en lipidmembran?:: Ja
-<!--SR:!2026-10-17,12,270-->
+<!--SR:!2026-12-28,6,250-->
 - Hvilken type arvematriale bruger flavivirus?:: RNA+
 <!--SR:!2027-04-28,129,290-->
 - Hvilken struktur har flavivirus´ arvematriale

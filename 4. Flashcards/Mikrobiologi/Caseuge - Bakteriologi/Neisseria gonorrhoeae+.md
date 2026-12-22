@@ -74,7 +74,7 @@ Kan give blivende bruskskade
 - Hvilken bakterier tester man for samtidig test for N. gonorrhoeae?:: [[Chlamydia trachomatis+]]
 <!--SR:!2026-11-28,54,310-->
 - Hvorfor poder man mange steder fra når man skla dyrke N. gonorrhoeae?:: Den er svær at dyrke
-<!--SR:!2026-12-07,62,310-->
+<!--SR:!2027-09-10,262,330-->
 - Hvorfor kan immunsystemet nemt genkende N. gonorrhoeaes pili men uden at kunne lave et godt adaptivt respons imod det eller kunne bruge det i en vaccine?:: De varriere meget fra gonokok til gonokok
 <!--SR:!2026-12-08,63,310-->
 - Hvorfor er N. gonorrhoeae ofte resistent?:: Den kan optage resistente plasmider fra andre [[Neisseria]]-arter

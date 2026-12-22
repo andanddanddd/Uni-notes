@@ -52,7 +52,7 @@
 <!--SR:!2027-01-26,98,290-->
 
 - Hvad er den mest normale sygdom forårsaget af streptococcus pyogenes?:: Pharyngitis
-<!--SR:!2026-12-02,65,310-->
+<!--SR:!2027-09-24,276,330-->
 - Hvilken lokal komplikation har pharyngitis forårsaget af S. pyogenes?:: [[Peritonsilære abscesser]]
 <!--SR:!2026-11-22,55,310-->
 - Hvem får oftest pharyngitis forårsaget af S. pyogenes?:: Skolebørn (5-15 år)

@@ -5,6 +5,6 @@
 - Hvilken del af mavetarmkanalen inficere STEC?:: Colon
 <!--SR:!2027-01-31,104,290-->
 - Hvilke symptomer har STEC?:: Vandig diarre (evt blodig) svære mavekræmper (typisk ingen eller meget lidt feber)
-<!--SR:!2026-10-26,33,270-->
+<!--SR:!2027-04-25,124,290-->
 - Hvilke konsekvenser har det når shigatoksin optages systemoisk?:: Endothelskade
 <!--SR:!2026-11-06,42,290-->

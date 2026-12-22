@@ -22,7 +22,7 @@
 - Hvilke patogenesefaktorer har P. aeruginosa?:: [[Biofilm]], flaggel, pili LPS
 <!--SR:!2026-12-27,6,250-->
 - Hvilken "normal" energikilde har P. aeruginosa svært ved at bruge?:: Den kan ikke nedbruge polysakarider (inkl sukrose og laktose)
-<!--SR:!2026-10-31,16,290-->
+<!--SR:!2027-02-07,47,290-->
 - Hvilket eksotoksin producere P. aeruginosa?:: Eksotoksin a (det ligner toksinet dannet af [[Corynebacterium diphtheriae]])
 <!--SR:!2026-10-27,14,290-->
 - Hvilken del af ECM nedbrydes af P. aeruginosa?:: Elastin
@@ -47,9 +47,9 @@
 - Hvad kendetegner infektionen af P. aeruginosa i personer med [[Cystisk fibrose]]?:: Den bliver kronisk
 <!--SR:!2026-10-28,15,290-->
 - Hvilken infektioner giver P. aeruginosa ofte ved svømmere?:: [[Otitis eksterna]]
-<!--SR:!2026-10-28,15,290-->
+<!--SR:!2027-02-22,62,310-->
 - Hvilke infektioner giver P. aeruginosa typisk på sygehuse?:: Infektioner af sår og luftvejsinfektioner
-<!--SR:!2026-10-26,11,270-->
+<!--SR:!2027-01-21,30,270-->
 - Hvilke komplikationer kan P. aeruginosa give?:: [[Sepsis]] (den er god til at lave inflammation)
 <!--SR:!2026-10-29,16,290-->
 - Hvilken infektion kan forekomme hvis man bader i varmt vand inficeret med P. aeruginosa?:: [[Foliculitis]]

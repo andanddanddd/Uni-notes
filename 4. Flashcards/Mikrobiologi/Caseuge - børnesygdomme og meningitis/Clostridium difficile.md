@@ -5,7 +5,7 @@
 - Hvilken type cellevæg har C. difficile?:: [[Gram-positive bakterier]]
 <!--SR:!2027-01-17,28,290-->
 - Hvilken form har C. difficile?:: Stav
-<!--SR:!2026-12-02,48,290-->
+<!--SR:!2027-07-03,193,310-->
 - Hvordan lejres C. difficile?
 - Hvor lever C. difficile normalt?
 - Hvilket oxidativt miljø lever C. difficile bedst i?:: Anaerob

@@ -18,6 +18,7 @@
 	- [x] Corynebacterium diphtheriae
 - [ ] **23/12-26** (Til Skødstrup)
 	- [ ] 400 flashcards
+	- [ ] Resten fra i går
 - [ ] **24/12-26** (Jul)
 	- [ ] 300 flashcards
 - [ ] **25/12-26** (Til Kolding)

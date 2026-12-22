@@ -34,7 +34,7 @@
 - Hvorfor vil en person der har været i behandling i mange år udvikle AIDS hvis personen stopper behandling?:: En integreret provirus kan ligge latent og vil derfor ikke producere virale produkter og blive opdaget af immunforsvaret og behandlingen, de vil ofte tilfældigt blive reaktiveret
 <!--SR:!2026-12-20,66,310-->
 - Hvad gør proteinet VIF?:: Stopper en antiviral komponent der inducere fejl i revers transskribtion
-<!--SR:!2026-10-28,13,190-->
+<!--SR:!2026-12-29,7,170-->
 - Hvad gør proteinert VPU?:: Inhibere tetherin der forhindre budding
 <!--SR:!2026-10-26,13,210-->
 - Hvad gør proteinet NeF?:: Mindsker antallet ah [[MHC-I molekyler]] på overfladen

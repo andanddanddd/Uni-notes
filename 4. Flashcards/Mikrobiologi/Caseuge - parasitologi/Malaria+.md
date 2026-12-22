@@ -4,7 +4,7 @@
 - Hvor bor malaria?:: Erytrocytter
 <!--SR:!2026-10-20,11,270-->
 - Hvilken type parasit er malaria?:: [[Protozoa]] specifikt [[Sporozoa]]
-<!--SR:!2026-10-31,16,290-->
+<!--SR:!2027-02-25,65,310-->
 - Hvilket "genus" har malaria?:: Plasmodium
 <!--SR:!2026-11-12,24,270-->
 ## Smitte

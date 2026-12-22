@@ -26,7 +26,7 @@
 - Hvor "normal" er norovirus(hvor ofte giver den sygdomme)?:: Det er den mest almindelige virale årsag til diarre i voksne (2. mest i børn)
 <!--SR:!2027-02-24,65,310-->
 - Hvilken genetisk "tilstand" giver resistens mod nogle norovirus?:: Blodtype O
-<!--SR:!2026-12-17,58,310-->
+<!--SR:!2027-08-30,251,330-->
 
 ## Symptomer og komplikationer
 - Hvad er inkubationstiden af norovirus?:: 12-48 timer
@@ -54,7 +54,7 @@
 - Hvorfor kan man blive inficere med norovirus flere gange?:: Der er mange variation og vores respons forsvinder (man kan blive inficeret med den samme norovirus efter 2-3 pr)
 <!--SR:!2026-10-23,16,290-->
 - Hvordan behandles norovirus?:: Vand+elektrolytter
-<!--SR:!2026-10-21,16,290-->
+<!--SR:!2027-02-24,64,310-->
 
 
 

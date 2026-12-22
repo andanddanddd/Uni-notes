@@ -13,7 +13,7 @@
 <!--SR:!2026-10-25,16,290-->
 ## Livscyklus
 - Hvilke celler inficere rhinovirus?:: Epitelceller i næsen og nasopharynx
-<!--SR:!2026-10-20,15,290-->
+<!--SR:!2027-02-23,63,310-->
 - Hvordan kommer rhinovirus ind i cellen?:: Micropinocytose eller endocytose
 <!--SR:!2027-01-20,31,270-->
 - Hvilken receptor bruger rhinovirus til at komme ind i celler med?:: ICAM-1 eller LDLr
@@ -35,7 +35,7 @@
 - Hvilken "sygdom" giver rhinovirus oftest?:: [[Forkølelse]]
 <!--SR:!2026-12-22,63,310-->
 - Udover forkølelse hvilke infektioner kan rhinovirus give?:: Infektioner i nedre luftveje ([[Pneumoni]])
-<!--SR:!2026-10-17,12,270-->
+<!--SR:!2026-12-28,6,250-->
 
 ## Diagonstik
 - Hvordan diagnosticeres rhinovirus?:: Dyrkning, men oftest bliver det ikke diagnosticeret

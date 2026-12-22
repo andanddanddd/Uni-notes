@@ -12,7 +12,7 @@
 - Hvad er samfundserhvervet diarre?:: Diarre, hvis smitte er fra noget i verden, eks mad (dette involvere også rejsereleteret diarre
 <!--SR:!2026-12-04,65,310-->
 - Hvad er nosokomiel diarre?:: Diarre der kommer fra et hospital
-<!--SR:!2026-12-06,67,310-->
+<!--SR:!2027-01-25,34,290-->
 - Hvad betyder det at diarre er selvlimiterende?:: Det kræver ikke behandling
 <!--SR:!2027-09-17,270,330-->
 - Hvad er dysenteri?:: Hyppige afføringer (mere end 30 på en dag)

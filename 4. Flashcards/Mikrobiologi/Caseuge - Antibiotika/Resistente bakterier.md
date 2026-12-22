@@ -1,7 +1,7 @@
 #flashcards/5/Mikrobiologi 
 
 - Hvad menes med en resistent bakterie?:: En bakterie der ikke kan dræbe eller hæmmes af et antibiotika i en concentration der normalt vil opnås det sted i kroppen
-<!--SR:!2026-11-16,56,310-->
+<!--SR:!2027-08-19,240,330-->
 - Hvilke 5 mekanismer bruger bakterier for at blive resistente?
 ?
 - Danner enzymer til at nedbryde lægemidlet

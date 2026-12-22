@@ -15,7 +15,7 @@
 - Hvordan administreres aminoglykosider?:: IV (til tider intrathekalt)
 <!--SR:!2026-11-23,61,310-->
 - Hvilken type antibiotika er aminoglykosiderne? (bakteriecider eller bakteriestatiske):: [[Bakteriecider]]
-<!--SR:!2026-11-20,59,310-->
+<!--SR:!2027-06-23,183,310-->
 - Hvilken bivirkning har aminoglykosider?:: Det påvirker [[N. vestibulocochlearis]]
 <!--SR:!2027-01-10,20,270-->
 

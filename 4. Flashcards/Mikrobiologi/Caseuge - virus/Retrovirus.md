@@ -23,6 +23,6 @@
 - Hvad koder *pro* for?:: En protease til at kløve *gag* og *pol*
 <!--SR:!2026-11-23,39,290-->
 - Hvad koder *gag* for?:: De strukturelle komponenter (precursers)
-<!--SR:!2026-11-26,44,290-->
+<!--SR:!2027-04-29,128,290-->
 - Hvad koder *env* for?:: Glykoproteiner (precurser)
 <!--SR:!2026-11-02,27,270-->

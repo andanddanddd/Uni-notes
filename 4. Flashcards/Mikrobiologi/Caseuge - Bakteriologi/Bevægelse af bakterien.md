@@ -13,4 +13,4 @@
 - I hvilken situration svømmer bakterien?:: Når den er tiltrukket af noget
 <!--SR:!2026-11-21,60,310-->
 - I hvilken situration tumbler bakterien?:: Når den vil væk fra noget
-<!--SR:!2026-11-21,61,310-->
+<!--SR:!2027-09-08,260,330-->

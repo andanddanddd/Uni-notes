@@ -21,7 +21,7 @@
 - Hvordan kommer staphylcoccer ned i dybere hudlag?:: De kan kun komme derned hvis der er åbent dertil  fx ved forbræninger eller sår
 <!--SR:!2026-12-01,63,310-->
 - Hvad findes udenpå kapslen af staphylcoccer?:: Slim
-<!--SR:!2026-11-26,57,310-->
+<!--SR:!2027-08-25,246,330-->
 
 
 ![[Staphylococcus aureus+]]

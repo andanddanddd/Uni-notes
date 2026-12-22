@@ -8,7 +8,7 @@
 - Hvad er inkubationstiden af kighoste?:: 1 uge
 #### Stadie 1
 - Hvad er symptomerne i stadie 1 af kighoste?:: Det ligner forkølelse (snottet, tårer og hoste)
-<!--SR:!2026-12-09,55,310-->
+<!--SR:!2027-08-12,233,330-->
 - Hvad kaldes stadie 1 af kighoste?:: Kataralsk stadie
 <!--SR:!2026-10-30,15,230-->
 - 
@@ -25,4 +25,4 @@
 - Hvor længe varer stadie 3 af kighoste?:: 2-3 uger (op til 6 mdr ifølge bogen)
 <!--SR:!2026-12-15,63,310-->
 - Hvad kaldes stadie 3 af kighoste?:: Rekonvalescens stadie:
-<!--SR:!2026-12-05,30,230-->
+<!--SR:!2027-03-03,71,230-->

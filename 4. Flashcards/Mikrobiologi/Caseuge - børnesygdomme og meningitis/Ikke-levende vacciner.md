@@ -5,7 +5,7 @@
 - Patogener som ikke kan replikere (de er inaktiverede)
 - [[Subunitvacciner]]
 - Kulhydratvacciner
-<!--SR:!2026-11-19,59,310-->
+<!--SR:!2027-09-02,254,330-->
 
 
 - Hvilken type adaptiv respons sker der ved ikke-levende vacciner?:: Th-respons og [[Antistoffer]]

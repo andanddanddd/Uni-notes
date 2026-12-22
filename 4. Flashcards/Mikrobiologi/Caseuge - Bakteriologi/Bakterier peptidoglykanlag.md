@@ -32,7 +32,7 @@
 - I hvilken rækkefølge sker den ekstracellulære samling af murein?:: Først sammensættes sukkerklderne og derefter sker krydsbindingerne
 <!--SR:!2027-07-14,206,310-->
 - Hvad kaldes processen hvor de 2 polysakkarider krydsbindes med peptidkæder?:: Transpeptidation
-<!--SR:!2026-11-26,65,310-->
+<!--SR:!2027-01-24,33,290-->
 - Hvilke 2 peptider danner krydsbindinger i murein?
 ?
 - D-alanin

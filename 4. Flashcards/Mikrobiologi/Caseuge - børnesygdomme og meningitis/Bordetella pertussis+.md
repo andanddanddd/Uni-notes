@@ -32,6 +32,7 @@
 - Hvilken smittevej har B. pertussis?:: Inhalation (den kan overleve i er par dage på overflader så den kan smitte derigennem)
 <!--SR:!2026-12-21,67,310-->
 - Hvornår er B. pertussis mest smitsom?:: Kateralstadie (stadie 1) da der er her der er flest bakterier i snot etc
+<!--SR:!2026-12-26,4,270-->
 
 ## Symptomer og komplikationer
 - Hvilken infektion giver B. pertussis typisk?:: [[Bronkopneumoni]]

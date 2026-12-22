@@ -25,6 +25,7 @@
 - Hvornår sker replikation af det virale genom?:: Ligesåsnart det kan dvs når de rigtige early gener er lavet
 <!--SR:!2026-12-09,63,310-->
 - Ved hvilke vira sker flest mutationer?:: Dem der bruger RNA som genom
+<!--SR:!2026-12-26,4,270-->
 
 #### Viral proteinsyntese
 - Hvor forgår transskription henne?:: Enten cytoplasma eller i cellekernen

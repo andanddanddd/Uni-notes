@@ -15,6 +15,7 @@
 <!--SR:!2026-12-26,6,230-->
 
 - Hvad ses hvis man kigger i mund/svælg på en person med difteri?:: Grå belægninger på mandlerne, ganen, tungen, uvula og nasopharynx
+<!--SR:!2026-12-26,4,270-->
 ### Komplikationer
 - Hvilke komplikation kan toksinet i difteri medføre?
 ?

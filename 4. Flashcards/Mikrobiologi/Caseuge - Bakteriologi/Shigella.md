@@ -3,7 +3,7 @@
 ## Generalt
 - Hvilken gruppe af bakterier har shigella udviklet sig fra [[Escherichia coli+]]
 - Hvor i tarmen inficere shigella?:: Colon
-<!--SR:!2026-11-06,42,290-->
+<!--SR:!2027-06-07,167,310-->
 - Hvor bevægelige er shigella?:: Det er de ikke (de har ingen flaggel)
 <!--SR:!2026-11-24,56,310-->
 

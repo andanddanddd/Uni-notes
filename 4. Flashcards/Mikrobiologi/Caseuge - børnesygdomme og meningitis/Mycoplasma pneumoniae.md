@@ -22,7 +22,7 @@
 
 ## Smitte og epidimologi
 - Hvilken tendens har smittetilfælde med M. pneumoniae:: De forekommer læbende med en lille epidemi ca hver 4 år
-<!--SR:!2026-11-22,38,290-->
+<!--SR:!2027-05-24,153,310-->
 - Hvordan smitter M. pneumoniae?
 
 ## Symptomer og komplikationer
