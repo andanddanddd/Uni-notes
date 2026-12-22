@@ -96,7 +96,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "diph",
+                "query": "pneumo",
                 "matchingCase": true,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -125,8 +125,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 308.05348205566406,
-    "collapsed": true
+    "width": 308.05348205566406
   },
   "right": {
     "id": "7b58e3336d696721",
@@ -268,8 +267,11 @@
   "active": "9389a9b2c2097338",
   "lastOpenFiles": [
     "4. Flashcards/Mikrobiologi/Caseuge - børnesygdomme og meningitis/Corynebacterium diphtheriae.md",
-    "C. diphtheriae toksin (difteritoksin).md",
+    "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Staphylcoccer.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Chlamydia psittaci.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - børnesygdomme og meningitis/Mycoplasma pneumoniae.md",
     "4. Flashcards/Mikrobiologi/Caseuge - børnesygdomme og meningitis/Difteri.md",
+    "C. diphtheriae toksin (difteritoksin).md",
     "Externe dokumenter/MIkrobiologi/Virus/Slides - Virus struktur, genetik og klassifikation 2026.pdf",
     "1. Fag/Mikrobiologi.md",
     "Externe dokumenter/MIkrobiologi/Bakteriologi/Slides - Bakteriestruktur_2026.pdf",
@@ -293,9 +295,6 @@
     "0. De allervigtigste/Mikrobiologi/Gram-positive bakterier.md",
     "0. De allervigtigste/Mikrobiologi/Gram-negative bakterier.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Lipopolysakkarid (LPS).md",
-    "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Bakteriers cellemembran.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Bakteriens ydre strukture.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Bakteriens kapsel.md",
     "Billeder/Statistik/Kursusgang 10/Pasted image 20261218123425.png",
     "Billeder/Statistik/Kursusgang 10/Pasted image 20261218125513.png",
     "Externe dokumenter/Statistik/Slides/styrkeberegning E26.pdf",

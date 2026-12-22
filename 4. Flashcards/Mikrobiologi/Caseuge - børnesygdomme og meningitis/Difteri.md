@@ -3,6 +3,9 @@
 - Hvad kaldes difteri ofte på dansk?:: Strubehoste
 <!--SR:!2026-11-27,45,290-->
 - Hvad er de 2 typer af difteri?:: Respiratorisk og cutant
+### Etiologi
+### Klinisk præsentation
+- Hvad er inkubationstiden af 
 - Hvilke symptomer har difteri?
 ?
 - Tonsilitis
@@ -11,9 +14,7 @@
 <!--SR:!2026-12-26,6,230-->
 
 - Hvad ses hvis man kigger i mund/svælg på en person med difteri?:: Grå belægninger på mandlerne, ganen, tungen, uvula og nasopharynx
-- Hvad består pseudomebranen af der giver belægninger ved difteri?:: Nekrotiske celler
-- Hvorfor er de grå 
-
+### Komplikationer
 - Hvilke komplikation kan toksinet i difteri medføre?
 ?
 - Øjenmuskel pareser
@@ -23,4 +24,11 @@
 <!--SR:!2026-10-24,15,230-->
 
 
-- Hvor
+### Patofysiologi
+- Hvad består pseudomebranen af der giver belægninger ved difteri?:: Nekrotiske celler
+- Hvorfor er de grå lag ved difteri en pseudomembran og ikke en membran?:: Det er ikke et doppelt lipidlag men et lag af nekrotiske celler
+### Diagnose
+se [[Corynebacterium diphtheriae]]
+
+### Behandling
+se [[Corynebacterium diphtheriae]]

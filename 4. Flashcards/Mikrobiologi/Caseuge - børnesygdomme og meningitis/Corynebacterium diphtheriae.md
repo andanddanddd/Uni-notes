@@ -7,7 +7,7 @@
 <!--SR:!2026-11-17,29,230-->
 - Hvordan lejres C. diphtheriae?:: "Kinesiske skriftstegn" ![[Pasted image 20260921142601.png]]
 <!--SR:!2026-12-19,65,310-->
-- Hvor lever C. diphtheriae normalt?
+- Hvor lever C. diphtheriae normalt?:: Kun mennesker
 <!--SR:!2026-09-28,4,270-->
 - Hvilket oxidativt miljø lever C. diphtheriae bedst i?:: Fakultativt Anaerobt
 <!--SR:!2026-11-15,31,270-->
@@ -41,7 +41,8 @@
 <!--SR:!2026-12-23,64,310-->
 
 ## Diagnostik
-Dyrkningsmedie?
+- Hvilket dyrkningsmedie bruges til C. diphteri?:: Tellurie agar
+- Hvordan ses c. dipteri på en tellurit agar plade?:: Den danner sorte belægninger fordi den reducere tellurit til metalisk tellurium
 Hvordan genkendes den?
 - Hvordan diagnosticeres C. diphtheriae?
 
