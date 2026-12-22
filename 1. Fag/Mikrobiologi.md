@@ -112,7 +112,7 @@ Gram-positive bakterier
 
 Gram positive anaerobe
 
-- [ ] Clostridium tetani
+- [x] Clostridium tetani
 - [ ] Clostridium perfringens
 - [ ] Clostridium difficile
 - [ ] Clostridium botulinum
