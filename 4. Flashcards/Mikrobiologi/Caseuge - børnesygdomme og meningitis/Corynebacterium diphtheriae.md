@@ -24,9 +24,12 @@
 - Pili
 - Neuraminidate (hjælper med kolonisering)
 
+- Hvorfor er det kun nogle stammer af c. diphteriae der kan producere toksin?:: De skal være inficeret med en bakteriofag
+
 ## Smitte og epidimologi
 - Hvilken tendens har smittetilfælde med C. diphtheriae
 - Hvordan smitter C. diphtheriae?
+- Hvem smittes typisk af C. diphtheriae?:: Mennesker der ikke er vaccineret eller har nedsat immunforsvar
 
 ## Symptomer og komplikationer
 - Hvilke infektioner giver C. diphtheriae?
@@ -44,14 +47,15 @@
 - Hvilket dyrkningsmedie bruges til C. diphteri?:: Tellurie agar
 - Hvordan ses c. dipteri på en tellurit agar plade?:: Den danner sorte belægninger fordi den reducere tellurit til metalisk tellurium
 Hvordan genkendes den?
-- Hvordan diagnosticeres C. diphtheriae?:: Typisk ved kliniske tegn ellers kan den dyrkes på specialmedie (tellurie agar) eller man kan lave en farvning de rvise chromatiske granula, erudover er lejringen (kinesiske skrifttegn) karakteristisk (PCR kan også laves)
+- Hvordan diagnosticeres C. diphtheriae?:: Typisk ved kliniske tegn ellers kan den dyrkes på specialmedie (tellurie agar) eller man kan lave en farvning der viser metachromatiske granula, erudover er lejringen (kinesiske skrifttegn) karakteristisk (PCR kan også laves)
 
 ## Forebyggelse og behandling
 - Hvilke resistensmekanismer har C. diphtheriae?
 - Hvordan forebygges C. diphtheriae?:: Vaccine
 <!--SR:!2026-12-15,63,310-->
-- Hvordan behandles C. diphtheriae?:: Penicilin eller [[Makrolider]] (evt antitoksin)
+- Hvordan behandles C. diphtheriae?:: [[Benzylpenicillin]] eller [[Makrolider]] ved allergi (evt antitoksin)
 - Hvordan forebygges C. diphtheriae overordnet?
+- Hvordan testes om en stamme af C. diphtheriae kan producere toksid?:: Eleks test (agar plade med antitoksin)
 #### Vaccine
 - Hvornår gives C. diphtheriae vaccinen?:: 3,5,12 mdr og 5 år
 <!--SR:!2027-09-07,261,330-->

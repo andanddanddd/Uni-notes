@@ -11,6 +11,7 @@
 - Tonsilitis
 - Belægninger i øvre luftveje (pseudomembranøs pharyngitis)
 - Obstruktion af luftveje
+- Let feber
 <!--SR:!2026-12-26,6,230-->
 
 - Hvad ses hvis man kigger i mund/svælg på en person med difteri?:: Grå belægninger på mandlerne, ganen, tungen, uvula og nasopharynx
@@ -21,10 +22,10 @@
 - Respirationslammelse 
 - Blokerede luftveje
 - Myokarditis (føre til hjertestop)
-- Perifær neuropati
+- Perifær neuropati (grundet fjernet myelisering)
 <!--SR:!2026-10-24,15,230-->
 
-
+- Hvorfor kan luftvejen til tider blive blokeret ved difteri?:: Hvis en psudomembran løsrives kan den virke blokerende
 ### Patofysiologi
 - Hvad består pseudomebranen af der giver belægninger ved difteri?:: Nekrotiske celler
 - Hvorfor er de grå lag ved difteri en pseudomembran og ikke en membran?:: Det er ikke et doppelt lipidlag men et lag af nekrotiske celler

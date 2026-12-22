@@ -15,7 +15,7 @@
 	- [ ] Vaccinationerne til vokse og andre risikogrupper på listen
 	- [ ] Epidimologi ved vaccinationer
 	- [ ] 150 flashcards
-	- [ ] Corynebacterium diphtheriae
+	- [x] Corynebacterium diphtheriae
 - [ ] **23/12-26** (Til Skødstrup)
 	- [ ] 400 flashcards
 - [ ] **24/12-26** (Jul)

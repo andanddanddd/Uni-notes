@@ -108,7 +108,7 @@ Gram-positive bakterier
 - [ ] Mycoplasma pneumoniae
 - [ ] Mycolpasma genitalium
 - [ ] Bacillus cereus
-- [ ] Corynebacterium diphtheriae
+- [x] Corynebacterium diphtheriae
 
 Gram positive anaerobe
 

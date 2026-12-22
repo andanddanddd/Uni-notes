@@ -62,7 +62,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -96,7 +96,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "pneumo",
+                "query": "penicillin G",
                 "matchingCase": true,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -264,10 +264,11 @@
       "obsidian-spaced-repetition:Review flashcards": false
     }
   },
-  "active": "9389a9b2c2097338",
+  "active": "4cc1ebc42539beb0",
   "lastOpenFiles": [
-    "4. Flashcards/Mikrobiologi/Caseuge - børnesygdomme og meningitis/Difteri.md",
+    "0. De allervigtigste/Eksamensplan 5 sem.md",
     "4. Flashcards/Mikrobiologi/Caseuge - børnesygdomme og meningitis/Corynebacterium diphtheriae.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - børnesygdomme og meningitis/Difteri.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Staphylcoccer.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Chlamydia psittaci.md",
     "4. Flashcards/Mikrobiologi/Caseuge - børnesygdomme og meningitis/Mycoplasma pneumoniae.md",
@@ -275,7 +276,6 @@
     "Externe dokumenter/MIkrobiologi/Virus/Slides - Virus struktur, genetik og klassifikation 2026.pdf",
     "1. Fag/Mikrobiologi.md",
     "Externe dokumenter/MIkrobiologi/Bakteriologi/Slides - Bakteriestruktur_2026.pdf",
-    "0. De allervigtigste/Eksamensplan 5 sem.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Bakterier peptidoglykanlag.md",
     "3. Forelæsninger/Mikrobiologi/Caseuge - Bakteriologi/Forelæsning -  Bakteriestruktur.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Flagel.md",
