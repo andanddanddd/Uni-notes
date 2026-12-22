@@ -21,4 +21,4 @@ Konjuktioner e rvigtigt så der er en T-celleepitop så der er en T-celle til at
 - Hvad bruges ikke-levende vacciner til? - Bakterieangreb
 <!--SR:!2026-09-02,1,230-->
 - Hvilke vacciner bruger proteiner fra patogener:: [[Influenzavirus+]]-vaccine (Nej? ifølge trine)
-<!--SR:!2026-11-15,55,310-->
+<!--SR:!2027-08-15,236,330-->

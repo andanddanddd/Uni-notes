@@ -8,7 +8,7 @@
 - Har coronavirus en lipidmembran?:: Ja
 <!--SR:!2026-12-20,61,310-->
 - Hvilken type arvematriale bruger coronavirus?:: RNA+
-<!--SR:!2026-10-18,10,270-->
+<!--SR:!2027-01-28,37,290-->
 - Hvilken struktur har coronavirus´ arvematriale
 - Hvad kendetegner strukturen/udseendet af coronavirus?:: Spike-proteiner
 <!--SR:!2026-10-21,16,290-->

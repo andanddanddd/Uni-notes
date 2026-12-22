@@ -5,7 +5,7 @@
 - Hvorfor dør mange protooer udenfor dyr?:: De udtørre
 <!--SR:!2026-10-29,16,290-->
 - Hvordan kan nogle protozoer overleve udenfro dyr?:: De skifter deres phenotype
-<!--SR:!2026-10-29,16,290-->
+<!--SR:!2027-02-25,65,310-->
 - Hvad hedder de 4 typer af protozoa?
 ?
 - [[Amoeba]]

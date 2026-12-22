@@ -38,7 +38,7 @@ Dyrkningsmedie?
 Hvordan genkendes den?
 - Hvordan diagnosticeres M. tuberculosis?
 - Hvad kendetegner tuberculose histologisk?:: Gigant celler og [[Caseøs nekrose]]
-<!--SR:!2026-11-10,26,270-->
+<!--SR:!2027-03-30,98,290-->
 
 ## Forebyggelse og behandling
 - Hvilke resistensmekanismer har M. tuberculosis?

@@ -50,7 +50,7 @@
 - Hvad menes med dysuri?:: Svie eller smerte under vandladning
 <!--SR:!2026-12-07,67,310-->
 - Hvad er pollakisuri?:: Hyppig vandladning
-<!--SR:!2026-12-05,66,310-->
+<!--SR:!2027-10-01,283,330-->
 
 
 ## Behandling

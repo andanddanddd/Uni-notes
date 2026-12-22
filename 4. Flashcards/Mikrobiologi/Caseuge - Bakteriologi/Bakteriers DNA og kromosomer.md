@@ -9,7 +9,7 @@
 - Hvor længe tager det at replikere et helt sæt DNA i bakterier?:: Oftest 40 min
 <!--SR:!2027-09-28,282,330-->
 - Hvordan kan en bakterie dele sig hver 20 min hvis det tager 40 min at replikere dens DNA?:: Den har 2 replikationer i gang på en gang
-<!--SR:!2026-11-19,59,310-->
+<!--SR:!2027-09-03,255,330-->
 - Hvordan reguleres DNA syntese i bakterier?:: Starten af processen, det sker når bakterien har delt sig, resten kører lidt af sig selv
 <!--SR:!2026-11-20,60,310-->
 

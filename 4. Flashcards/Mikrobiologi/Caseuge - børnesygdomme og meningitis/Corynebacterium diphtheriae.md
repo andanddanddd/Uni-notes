@@ -62,4 +62,4 @@ Hvordan genkendes den?
 - Hvornår gives C. diphtheriae vaccinen?:: 3,5,12 mdr og 5 år
 <!--SR:!2027-09-07,261,330-->
 - Hvad kendetegner C. diphtheriae vaccinen overordnet?:: Det er en toksid-vaccine ([[Subunitvacciner]])
-<!--SR:!2026-12-17,63,310-->
+<!--SR:!2027-09-21,273,330-->

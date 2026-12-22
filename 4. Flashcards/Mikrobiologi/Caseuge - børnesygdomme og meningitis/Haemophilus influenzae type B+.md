@@ -53,7 +53,7 @@ Smitevej
 - Hvilke resistensmekanisme har nogle H. influenzae type B?:: $\beta$-lactamase produktion og mange er resistente overfor [[Makrolider]]
 <!--SR:!2026-12-15,61,310-->
 - Hvordan forebygges infektioner med H. influenzae type B?:: Vacciation
-<!--SR:!2026-12-11,57,310-->
+<!--SR:!2027-08-21,242,330-->
 - Hvordan behandles H. influenza? (-meningitis):: [[Amoxicillin]] + [[Clavulansyre]]
 - Hvordan behandles meningitis med H. influenza?:: [[Ceftriaxon]]
 #### Vaccination

@@ -17,7 +17,7 @@ Celler inficeret
 - Kapsel
 - [[Pneumolysin]]
 - IgA-protease
-<!--SR:!2026-10-23,18,270-->
+<!--SR:!2027-01-01,10,250-->
 
 ## Smitte og epidimologi
 Tendens

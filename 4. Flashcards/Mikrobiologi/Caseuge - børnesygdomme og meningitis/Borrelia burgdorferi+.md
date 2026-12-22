@@ -63,7 +63,7 @@
 - Hvor længe varer stadie 1 af borrelia?:: Par dage til flere uger
 <!--SR:!2026-10-23,16,290-->
 - Hvad kaldes udslettet i stadie 1 af borrelia?:: Erythema migrans
-<!--SR:!2026-10-19,14,290-->
+<!--SR:!2027-02-15,55,310-->
 #### Stadie 2
 - Hvad sker overodnet i stadie 2 af borrelia?:: B. burgdorferi spreder sig til store dele af kroppen inkl CNS, hjerte, led og det kan give nye udslet lidt rundt omrking
 <!--SR:!2026-10-20,15,290-->

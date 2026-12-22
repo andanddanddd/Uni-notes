@@ -5,7 +5,7 @@
 - Hvordan ses $\alpha$-hæmolyse?:: Grønlin misfarvning
 <!--SR:!2026-11-28,67,310-->
 - Hvad er $\beta$-hæmolyse overordnet?:: Fuldstændig hæmolyse
-<!--SR:!2026-11-26,65,310-->
+<!--SR:!2027-09-30,282,330-->
 - Hvordan ses $\beta$-hæmolyse overordnet?:: Agaren bliver gennemsigtig
 <!--SR:!2026-11-14,54,310-->
 - Hvad er $\gamma$-hemolyse?:: Ingen hemolyse

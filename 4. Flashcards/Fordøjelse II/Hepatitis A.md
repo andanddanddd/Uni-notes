@@ -18,7 +18,7 @@
 - Hvem smittes oftest af hepatitis?:: Børn og unge
 <!--SR:!2026-11-03,15,290-->
 - Hvor "lever" hepatitis A normalt?:: Kun mennesker
-<!--SR:!2026-11-03,15,290-->
+<!--SR:!2027-02-22,62,310-->
 - Hvordan smitter hepatitis A?:: Fæcal-oralt
 <!--SR:!2027-08-16,239,330-->
 
@@ -40,7 +40,7 @@
 - Hvilken komplikation kan hepatitis A have?:: Akut [[Leverinsufficiens]]
 <!--SR:!2026-10-30,11,270-->
 - Hvad kendetegner symptomer og komplikation på hepatitis i børn der fik det vertikalt?:: De får ikke symptomer men det bliver kronisk
-<!--SR:!2026-11-03,15,290-->
+<!--SR:!2027-02-23,63,310-->
 
 ## Diagonstik
 - Hvordan diagnosticeres hepatitis A?:: IgM antistoffer i serum

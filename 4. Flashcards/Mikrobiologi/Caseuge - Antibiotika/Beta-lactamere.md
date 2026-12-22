@@ -15,7 +15,7 @@
 - Hvilke bivirkninger har $\beta$-lactamere typisk?:: Få dog kan nogle få allergiske reaktioner dertil
 <!--SR:!2026-11-28,66,310-->
 - Hvordan virker $\beta$-lactamere overordnet?:: Binder til transpeptidasen og bleker for vand så den ikke kan komme væk derfra, dermed bliver transpeptidasen deaktiveret og bakterien kan ikke danne sin cellevæg
-<!--SR:!2026-10-27,39,290-->
+<!--SR:!2027-05-29,158,310-->
 
 
 ![[Smalspektret penicilin]]

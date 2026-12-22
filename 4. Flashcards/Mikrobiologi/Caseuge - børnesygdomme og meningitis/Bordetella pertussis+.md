@@ -46,7 +46,7 @@
 
 ## Diagnostik
 - Hvornår er det nemmeste at dyrke B. pertussis?:: Den første uge af infektion (stadie 1) herefter er bakterien måske død ellers har den bare bevæget sig ned i dybere lag
-<!--SR:!2026-12-21,67,310-->
+<!--SR:!2027-10-09,291,330-->
 - Hvorfor kan det være svært at diagnostocere B. pertussis ved dyrkning?:: Der er klart mest bakterie i starter og der ligner det bare en forkølelse
 <!--SR:!2026-12-12,58,310-->
 - Hvor poder man når man vil dyrke B. pertussis?:: Bagvæggen af nasopharynx

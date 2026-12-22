@@ -78,7 +78,7 @@ Kan give blivende bruskskade
 - Hvorfor kan immunsystemet nemt genkende N. gonorrhoeaes pili men uden at kunne lave et godt adaptivt respons imod det eller kunne bruge det i en vaccine?:: De varriere meget fra gonokok til gonokok
 <!--SR:!2026-12-08,63,310-->
 - Hvorfor er N. gonorrhoeae ofte resistent?:: Den kan optage resistente plasmider fra andre [[Neisseria]]-arter
-<!--SR:!2026-12-11,64,310-->
+<!--SR:!2027-09-23,275,330-->
 - Hvor kan man pode for at få en dyrkning af N. gonorrhoeae?
 ?
 - Urethra

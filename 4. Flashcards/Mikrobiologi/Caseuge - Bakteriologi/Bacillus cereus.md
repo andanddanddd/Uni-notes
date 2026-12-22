@@ -6,7 +6,7 @@
 - Hvad kaldes opkastningsformen af madforgiftning grundet B. cereus?:: Fried rice syndrom
 <!--SR:!2026-12-02,63,310-->
 - Hvilke del af B. cereus overlever opvarmning?:: Spore
-<!--SR:!2026-11-09,42,290-->
+<!--SR:!2027-06-06,166,310-->
 - Hvad hedder toksinet som giver madforgiftning dannet af B. cereus?:: Cereulid
 <!--SR:!2027-01-15,26,230-->
 - Hvad er inkubationstid og varighed af opkastningsformen af madforgiftning grundet B. cereus?:: Inkubationstid = 15 min til 6 timer og varigheden er under 24 timer

@@ -4,7 +4,7 @@
 
 ## Generalt
 - Hvilken type cellevæg har M. pneumoniae?:: [[Mycoplasma]]
-<!--SR:!2026-10-20,15,290-->
+<!--SR:!2027-02-23,63,310-->
 - Hvilken form/størrelse har M. pneumoniae?:: Den er lille
 <!--SR:!2026-10-23,16,290-->
 - Hvordan lejres M. pneumoniae?

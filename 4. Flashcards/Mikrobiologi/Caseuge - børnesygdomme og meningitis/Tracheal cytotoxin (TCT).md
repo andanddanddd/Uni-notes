@@ -7,5 +7,5 @@
 - Hvilken effekt har TCT for kighoste?:: Det paralysere cilia i luftvene
 - Hvorfor er det smart for B. pertussis at paralysere cilia?:: Så bliver den ikke skubbet væk
 - Hvor kommer TCT fra?:: [[Bakterier peptidoglykanlag]]![[Pasted image 20260922112959.png]]
-<!--SR:!2026-11-30,46,290-->
+<!--SR:!2027-05-04,133,290-->
 	- Det blå på billedet er TCT

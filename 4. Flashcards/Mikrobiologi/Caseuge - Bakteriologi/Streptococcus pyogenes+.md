@@ -19,7 +19,7 @@
 ?
 - M-protein binder til keratinocytter
 - Hyalyrosyren i kapslen får bakterien til at ligne humane celler så den kan binde til visse adhæsionsproteiner (CD44)
-<!--SR:!2026-12-06,67,310-->
+<!--SR:!2027-07-21,211,310-->
 
 - Hvilke patogenesefaktorer har stretococcus pyogenes?
 ?
