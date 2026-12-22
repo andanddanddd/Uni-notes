@@ -22,6 +22,7 @@
 - [ ] **23/12-26** (Til Skødstrup)
 	- [ ] 300 flashcards
 	- [ ] Vaccinationerne til vokse og andre risikogrupper på listen
+	- [ ] TBE
 - [ ] **24/12-26** (Jul)
 	- [ ] 300 flashcards
 - [ ] **25/12-26** (Til Kolding)

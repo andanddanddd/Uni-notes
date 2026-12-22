@@ -12,4 +12,10 @@
 - [[Polio]]
 <!--SR:!2026-12-20,66,310-->
 
-[[Bordetella pertussis+]]
+- Hvilke patogener vaccineres imod ved 15 mdr og 4 år?
+?
+- [[Morbillivirus+]]
+- [[Mumps virus]]
+- [[Rubulavirus+]]
+
+- Hvilken virus vaccineres imod i 12-års alderen?:: [[Humane Herpes Virus (HPV)]]
