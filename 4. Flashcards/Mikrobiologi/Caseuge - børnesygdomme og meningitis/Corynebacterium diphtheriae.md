@@ -1,15 +1,18 @@
 #flashcards/5/Mikrobiologi 
 ## Generalt
+- Hvad betyder coryne?:: "Club-shabed"
 - Hvilken type cellevæg har C. diphtheriae?:: [[Gram-positive bakterier]]
 <!--SR:!2026-12-12,58,310-->
-- Hvilken form har C. diphtheriae?:: Stav
+- Hvilken form har C. diphtheriae?:: Stav dog pleio
 <!--SR:!2026-11-17,29,230-->
 - Hvordan lejres C. diphtheriae?:: "Kinesiske skriftstegn" ![[Pasted image 20260921142601.png]]
 <!--SR:!2026-12-19,65,310-->
 - Hvor lever C. diphtheriae normalt?
 <!--SR:!2026-09-28,4,270-->
-- Hvilket oxidativt miljø lever C. diphtheriae bedst i?:: Anaerobt
+- Hvilket oxidativt miljø lever C. diphtheriae bedst i?:: Fakultativt Anaerobt
 <!--SR:!2026-11-15,31,270-->
+- Danner C. diphtheriae spore?:: Nej
+- Hvor motile er cornybacterium diphtheriae?:: Imobile
 
 ## Patogenese
 - Hvilke celler inficere C. diphtheriae?

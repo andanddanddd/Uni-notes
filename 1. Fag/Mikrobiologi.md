@@ -92,3 +92,154 @@ Læsning
 - [ ] 72 (Zoonoser)
 - [ ] 75 (Madforgiftninger)
 
+
+Gram-positive bakterier
+
+- [ ] Staphylococcus aureus
+- [ ] Staphylococcus epidermidis
+- [ ] Staphylococcus saprophyticus
+- [ ] Streptococcus pneumoniae
+- [ ] Streptococcus pyogenes
+- [ ] Streptococcus agalactiae
+- [ ] Enterocuccus faecalis
+- [ ] Mycoplasma pneumoniae
+- [ ] Mycobacterium tuberculosis
+- [ ] Listeria monocytogenes
+- [ ] Mycoplasma pneumoniae
+- [ ] Mycolpasma genitalium
+- [ ] Bacillus cereus
+- [ ] Corynebacterium diphtheriae
+
+Gram positive anaerobe
+
+- [ ] Clostridium tetani
+- [ ] Clostridium perfringens
+- [ ] Clostridium difficile
+- [ ] Clostridium botulinum
+
+Gram-negative bakterier
+
+- [ ] Neisseria meningitidis
+- [ ] Neisseria gonorrhoeae
+- [ ] Escherichia coli
+    - [ ] Shiga toxin-producing E. coli (EHEC/VTEC/STEC)
+    - [ ] Enterotoksigene E. coli (rejsediarré)
+    - [ ] Extraintestinal Pathogenic E. coli (ExPEC)/Uropathogenic E. coli (UPEC)
+- [ ] Klebsiella pneumoniae
+- [ ] Proteus mirabilis
+- [ ] Legionella pneumophila
+- [ ] Pseudomonas aeruginosa
+- [ ] Salmonella enteriditis
+- [ ] Salmonella Typhimurium
+- [ ] Salmonella Typhi
+- [ ] Yersinia enterocolitica
+- [ ] Shigella
+    - [ ] S. sonnei
+    - [ ] S. flexneri
+    - [ ] S. dysenteriae
+- [ ] Campylobacter jejuni
+- [ ] Helicobacter pylori
+- [ ] Chlamydia trachomatis
+- [ ] Chlamydia pneumoniae
+- [ ] Chlamydia psittaci
+- [ ] Treponema pallidum
+- [ ] Borrelia burgdorferi
+- [ ] Haemophilus influenzae type B
+- [ ] Bordetella pertussis
+
+Gram negative anaerobe
+
+- [ ] Bacteroides fragilis
+
+Virus
+
+- [x] Generel virusstruktur, opbygning og livscyklus
+- [x] Overordnet beskrive forløbet ved en zoonotisk event
+- [ ] Herpesviruses (HSV-1, HSV-2, EBV, CMV, VZV, HHV-6)
+- [ ] Adenovirus
+- [ ] Rhinovirus
+- [ ] Coronaviridae (COVID.-19)
+- [ ] Norovirus
+- [ ] Rotavirus
+- [ ] HPV
+- [ ] Influenzavirus
+- [ ] human immunodeficiency virus (HIV)
+- [ ] Rubulavirus
+- [ ] Morbillivirus
+- [ ] Respiratory sunctial virus (RSV)
+- [ ] Arboviruses (Togavirus, Flavivirus; Tick-borne encephalitis (TBE), Buniavirus, Filivirus)
+
+Parasitologi
+
+Protozoa
+
+- [ ] Malaria
+- [ ] Entamoeba
+- [ ] Giardia
+- [ ] Toxoplasma gondii
+
+Helminther
+
+- [ ] Cestodes (Bændelorm)
+- [ ] Ascaris (Spolorm)
+- [ ] Enterobiasis (Børneorm)
+- [ ] Schistosomiasis (sneglefeber/Bilharziose)
+
+Opportunistiske svampe
+
+- [ ] Candida spp.
+- [ ] Cryptococcus neoformans
+- [ ] Pneumocystis jiroveci (carinii)
+- [ ] Aspergillus
+
+Antibiotika
+
+Antibiotikabehandling på modulet følger danske retningslinjer for antibiotikabehandling og bliver gennemgået til forelæsninger, studiesal og mikrobiologikurset.
+
+Penicilliner (beta-lactamer):
+
+- [ ] Smalspektret (Benzylpenicillin (IV)/Phenoxymethylpenicillin (PO))
+- [ ] Udvidet spektrum (Ampicillin (IV/PO))
+- [ ] Væsentligt udvidet spektrum (Amoxicillin (PO), Piperacillin (IV))
+- [ ] Beta-lactamase resistente penicilliner (Dicloxacillin (PO))
+- [ ] Pivmecillinam (PO) Mecillinam (IV)
+- [ ] Cefalosporiner (Ceftriaxon (IV/IM))
+- [ ] Carbapenemer (Meropenem (IV))
+
+Beta-lactamase inhibitorer i kombination med penicilliner
+
+- [ ] Clavulansyre (+ amoxacillin) (PO)
+- [ ] Tazobactam (+ piperacillin) (IV)
+
+Andre antibiotika
+
+- [ ] Linezolid (Linezolid (IV/PO))
+- [ ] Linocosamider (Clindamycin (IV/topical))
+- [ ] Fluorquinoloner (Ciprofloxacin (PO/IV))
+- [ ] Makrolider (Clarithromycin (IV), Azithromycin (PO;IV), Roxithromycin (PO))
+- [ ] Aminoglyukosider (Gentamicin (IV), Tobramycin (IV/topical - øjendråber/salve))
+- [ ] Tetracykliner (doxycyklin (PO))
+- [ ] Metronidazol (metronidazol (PO, IV))
+- [ ] Sulfonamider (Sulfamethizol)
+- [ ] Glykopeptider (Vancomycin (IV))
+- [ ] Polymyxiner (Colistin (topical, IV))
+- [ ] Chloramphenicol (topical - øjendråber/salve)
+
+Vacciner
+
+Børnevaccinationsprogram
+
+- [ ] DiTeKiPol Hib PCV13
+- [ ] MFR
+- [ ] DiTeKiPol Booster
+- [ ] HPV
+
+Voksen, risikogrupper og andre
+
+- [ ] TBE
+- [ ] Vaccination mod helvedesild
+- [ ] Hepatitis A, B
+- [ ] RSV
+- [ ] Corona virus
+- [ ] Influenza virus
+- [ ] PCV15

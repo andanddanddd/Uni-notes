@@ -4,26 +4,6 @@
     "type": "split",
     "children": [
       {
-        "id": "92456d3121365746",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "4cc1ebc42539beb0",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "1. Fag/Mikrobiologi.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Mikrobiologi"
-            }
-          }
-        ]
-      },
-      {
         "id": "da5342555c0a1f56",
         "type": "tabs",
         "children": [
@@ -37,6 +17,20 @@
               "pinned": true,
               "icon": "lucide-git-fork",
               "title": "Graph view"
+            }
+          },
+          {
+            "id": "9389a9b2c2097338",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "4. Flashcards/Mikrobiologi/Caseuge - børnesygdomme og meningitis/Corynebacterium diphtheriae.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Corynebacterium diphtheriae"
             }
           },
           {
@@ -54,19 +48,21 @@
             }
           },
           {
-            "id": "2bb3a32cf3a0e60a",
+            "id": "4cc1ebc42539beb0",
             "type": "leaf",
             "state": {
-              "type": "pdf",
+              "type": "markdown",
               "state": {
-                "file": "Externe dokumenter/MIkrobiologi/Virus/Slides - Virus struktur, genetik og klassifikation 2026.pdf"
+                "file": "1. Fag/Mikrobiologi.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-file-text",
-              "title": "Slides - Virus struktur, genetik og klassifikation 2026"
+              "icon": "lucide-file",
+              "title": "Mikrobiologi"
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -124,11 +120,13 @@
               "title": "Bookmarks"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
-    "width": 308.05348205566406
+    "width": 308.05348205566406,
+    "collapsed": true
   },
   "right": {
     "id": "7b58e3336d696721",
@@ -267,19 +265,20 @@
       "obsidian-spaced-repetition:Review flashcards": false
     }
   },
-  "active": "4cc1ebc42539beb0",
+  "active": "9389a9b2c2097338",
   "lastOpenFiles": [
+    "4. Flashcards/Mikrobiologi/Caseuge - børnesygdomme og meningitis/Difteri.md",
     "4. Flashcards/Mikrobiologi/Caseuge - børnesygdomme og meningitis/Corynebacterium diphtheriae.md",
+    "Externe dokumenter/MIkrobiologi/Virus/Slides - Virus struktur, genetik og klassifikation 2026.pdf",
+    "1. Fag/Mikrobiologi.md",
     "Externe dokumenter/MIkrobiologi/Bakteriologi/Slides - Bakteriestruktur_2026.pdf",
     "0. De allervigtigste/Eksamensplan 5 sem.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Bakterier peptidoglykanlag.md",
     "3. Forelæsninger/Mikrobiologi/Caseuge - Bakteriologi/Forelæsning -  Bakteriestruktur.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Flagel.md",
-    "Externe dokumenter/MIkrobiologi/Virus/Slides - Virus struktur, genetik og klassifikation 2026.pdf",
     "2. Caseuger/MIkrobiologi/Caseuge - Bakteriologi.md",
     "3. Forelæsninger/Mikrobiologi/Caseuge - Bakteriologi/Forelæsning - Introduktion til medicinsk mikrobiologi.md",
     "Externe dokumenter/MIkrobiologi/Bakteriologi/Slides - Introduktion til Medicinsk Mikrobiologi.pdf",
-    "1. Fag/Mikrobiologi.md",
     "2. Caseuger/MIkrobiologi/Caseuge - Virus.md",
     "3. Forelæsninger/Mikrobiologi/Caseuge - Virus/Forelæsning - Virus struktur, genetik og klassifikation.md",
     "4. Flashcards/Mikrobiologi/Caseuge - virus/Virus livscyklus.md",
