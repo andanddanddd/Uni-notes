@@ -1,7 +1,7 @@
 #flashcards/5/Mikrobiologi 
 
 ## Generalt
-- Hvilket oxidativt forhold lever C. tetani bedst i?:: Anaerob
+- Hvilket oxidativt forhold lever C. tetani bedst i?:: Anaerob (obligat)
 <!--SR:!2026-12-21,67,310-->
 - Hvilken type cellemembran har C. tetani?:: [[Gram-positive bakterier]]
 <!--SR:!2026-12-21,67,310-->
@@ -11,12 +11,17 @@
 <!--SR:!2026-12-16,62,310-->
 - Hvordan smittes man typisk med C. tetani?:: Stiksår (kan ske uden man har ste såret)
 <!--SR:!2026-12-17,63,310-->
+- Laver C. tetani spore?:: Ja
 
 ## Patogenese
 - Hvordan giver tetanospasmin overordnet symptomer?:: Stopper GABA fra at blive frigivet i synapsekløften
 <!--SR:!2026-12-23,65,310-->
 - Hvordan kommer tetanospasmin hen til axonenden?:: Det bevæger dig retrograd (fra axonende til dendrit) herfra går det over synapsekløften og ender derfor i axonenden på 1. moterneuron
 <!--SR:!2026-12-12,58,310-->
+- Hvorfor er det særligt fødder (træde på et tøm) der giver tetanus?:: Der er typisk lidt værre blodforsyning i foden (c. tetani er obligat anerob)
+- Hvilke patogenesefaktorer har C. tetani?
+?
+- 
 ## Symptomer og komlikation
 - Hvilken sygdom giver C. tetani typisk?:: [[Stivkrampe]]
 <!--SR:!2027-08-13,236,330-->
