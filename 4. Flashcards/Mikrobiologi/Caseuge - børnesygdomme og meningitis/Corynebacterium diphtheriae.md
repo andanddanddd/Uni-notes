@@ -3,7 +3,7 @@
 - Hvad betyder coryne?:: "Club-shabed"
 - Hvilken type cellevæg har C. diphtheriae?:: [[Gram-positive bakterier]]
 <!--SR:!2026-12-12,58,310-->
-- Hvilken form har C. diphtheriae?:: Stav dog pleio
+- Hvilken form har C. diphtheriae?:: Stav dog pleiomoph
 <!--SR:!2026-11-17,29,230-->
 - Hvordan lejres C. diphtheriae?:: "Kinesiske skriftstegn" ![[Pasted image 20260921142601.png]]
 <!--SR:!2026-12-19,65,310-->
@@ -13,6 +13,7 @@
 <!--SR:!2026-11-15,31,270-->
 - Danner C. diphtheriae spore?:: Nej
 - Hvor motile er cornybacterium diphtheriae?:: Imobile
+- Hvilken type hæmolyse kan C. diphteriae lave på blod-ager-plader?:: $\beta$-hæmolyse
 
 ## Patogenese
 - Hvilke celler inficere C. diphtheriae?
@@ -30,7 +31,7 @@
 
 - Hvilke komplikationer kan C. diphtheriae give?
 
-- Hvad gør C. diphteriae farlig?:: [[C. diphtheriae toksin]]
+- Hvad gør C. diphteriae farlig?:: [[C. diphtheriae toksin (difteritoksin)]]
 <!--SR:!2026-11-13,31,270-->
 - Hvilken sygdom giver C. diphteriae?:: [[Difteri]]
 <!--SR:!2026-12-23,64,310-->
