@@ -42,7 +42,7 @@
 ## Smitte og epidimologi
 - Hvilken tendens har smittetilfælde med B. burgdorferi
 - Hvordan smitter B. burgdorferi?:: Gennem flåter
-<!--SR:!2026-10-22,16,290-->
+<!--SR:!2027-02-24,64,310-->
 - Hvilket dyr "bor" B. burgdorferi normalt i?:: Mus
 <!--SR:!2026-10-17,12,270-->
 - Hvilke dyr kan mennesker videregi B. burdorferi til?:: Ingen

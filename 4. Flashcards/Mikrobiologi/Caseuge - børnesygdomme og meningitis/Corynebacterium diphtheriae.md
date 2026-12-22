@@ -56,6 +56,7 @@ Hvordan genkendes den?
 - Hvordan behandles C. diphtheriae?:: [[Benzylpenicillin]] eller [[Makrolider]] ved allergi (evt antitoksin)
 - Hvordan forebygges C. diphtheriae overordnet?
 - Hvordan testes om en stamme af C. diphtheriae kan producere toksid?:: Eleks test (agar plade med antitoksin)
+<!--SR:!2026-12-26,4,270-->
 #### Vaccine
 - Hvornår gives C. diphtheriae vaccinen?:: 3,5,12 mdr og 5 år
 <!--SR:!2027-09-07,261,330-->

@@ -36,7 +36,7 @@
 - Hvor længe er malaria i leverceller?:: 1-2 uger
 <!--SR:!2026-10-27,14,290-->
 - Hvad kaldes malaria når de frigives fra leverecellerne?:: Merozoitter
-<!--SR:!2026-12-22,1,130-->
+<!--SR:!2026-12-24,2,150-->
 - Hvilke typer af malaria producere [[Hypnozoiter]]?:: [[Plasmodium vivax]] og [[Plasmodium ovale]]
 <!--SR:!2026-10-24,11,270-->
 - Hvordan kan nogle typer af malaria give tilbagefald?:: De kan lave [[Hypnozoiter]] (inaktive malaria i leverceller)

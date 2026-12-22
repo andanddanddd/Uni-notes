@@ -33,7 +33,7 @@
 <!--SR:!2026-12-14,67,310-->
 - Hvordan laver en RNA- virus mRNA?: Det skal undergå en form for replikation så det bliver RNA+/mRNA, dette kræver et enzym virussen selv skal have med
 - Hvordan laver en DNA virus mRNA?:: PÅ samme måde som det ville ske hvis det var cellens eget DNA
-<!--SR:!2026-12-14,67,310-->
+<!--SR:!2027-10-12,294,330-->
 - Hvordan laver en ds-RNA virus mRNA?:: Den har et enzym med til at replikere RNA
 <!--SR:!2026-12-13,66,310-->
 - Hvad indeholder virale "early genes" oftest?:: Regulatoriske proteiner og proteiner der skal bruges til replikation (eks RNA-afhængig-RNA-polymerase)

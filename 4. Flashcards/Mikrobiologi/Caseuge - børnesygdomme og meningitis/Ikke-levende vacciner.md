@@ -17,7 +17,7 @@
 - De giver ikke altid et godt og ligeså specifikt respons (der kan mangle DAMPs [[Adjuvans]] og det kan potentielt inficere de forkerte celler eller gøre det det forkerte sted)
 - Indeholder kun få antigener
 - Varer i kortere tid
-<!--SR:!2026-11-15,55,310-->
+<!--SR:!2027-06-10,170,310-->
 
 - Hvilken vaccine indeholder patogener som ikke kan replikere?:: [[Polio]]
 <!--SR:!2026-11-25,65,310-->

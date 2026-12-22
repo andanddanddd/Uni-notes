@@ -37,4 +37,4 @@
 - Færre folk bruger kondomer
 - Datingapps
 - Mere risikovillighed da HIV kan håndteres
-<!--SR:!2026-12-04,59,310-->
+<!--SR:!2027-08-31,252,330-->
