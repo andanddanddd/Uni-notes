@@ -1,6 +1,6 @@
 #flashcards/5/Mikrobiologi 
 ## Generalt
-- Hvad betyder coryne?:: "Club-shabed"
+- Hvad betyder coryne?:: "Club-shabed" (kølle måske)
 - Hvilken type cellevæg har C. diphtheriae?:: [[Gram-positive bakterier]]
 <!--SR:!2026-12-12,58,310-->
 - Hvilken form har C. diphtheriae?:: Stav dog pleiomoph
@@ -44,13 +44,13 @@
 - Hvilket dyrkningsmedie bruges til C. diphteri?:: Tellurie agar
 - Hvordan ses c. dipteri på en tellurit agar plade?:: Den danner sorte belægninger fordi den reducere tellurit til metalisk tellurium
 Hvordan genkendes den?
-- Hvordan diagnosticeres C. diphtheriae?
+- Hvordan diagnosticeres C. diphtheriae?:: Typisk ved kliniske tegn ellers kan den dyrkes på specialmedie (tellurie agar) eller man kan lave en farvning de rvise chromatiske granula, erudover er lejringen (kinesiske skrifttegn) karakteristisk (PCR kan også laves)
 
 ## Forebyggelse og behandling
 - Hvilke resistensmekanismer har C. diphtheriae?
 - Hvordan forebygges C. diphtheriae?:: Vaccine
 <!--SR:!2026-12-15,63,310-->
-- Hvordan behandles C. diphtheriae?
+- Hvordan behandles C. diphtheriae?:: Penicilin eller [[Makrolider]] (evt antitoksin)
 - Hvordan forebygges C. diphtheriae overordnet?
 #### Vaccine
 - Hvornår gives C. diphtheriae vaccinen?:: 3,5,12 mdr og 5 år

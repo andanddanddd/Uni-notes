@@ -5,7 +5,7 @@
 - Hvad er de 2 typer af difteri?:: Respiratorisk og cutant
 ### Etiologi
 ### Klinisk præsentation
-- Hvad er inkubationstiden af 
+- Hvad er inkubationstiden af difteri?:: 2-4 dage
 - Hvilke symptomer har difteri?
 ?
 - Tonsilitis
@@ -18,7 +18,8 @@
 - Hvilke komplikation kan toksinet i difteri medføre?
 ?
 - Øjenmuskel pareser
-- Respirationslammelse
+- Respirationslammelse 
+- Blokerede luftveje
 - Myokarditis (føre til hjertestop)
 - Perifær neuropati
 <!--SR:!2026-10-24,15,230-->
