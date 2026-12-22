@@ -60,7 +60,7 @@
 - Hvordan forebygges infektioner ved B. pertussis?:: Vaccine
 <!--SR:!2026-12-13,59,310-->
 - Hvilken resistensmekanisme har B. persussi smod penicilin?:: Naturlig resistens
-<!--SR:!2026-11-08,30,270-->
+<!--SR:!2027-01-05,14,250-->
 - Hvordan behandles B. pertussi?:: [[Makrolider]] (og [[Tetracykliner]])
 <!--SR:!2026-11-07,29,250-->
 

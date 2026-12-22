@@ -73,7 +73,9 @@
     "preferredDateFormatForNoteReviewQueue": "MMM DD YYYY"
   },
   "buryDate": "2026-12-22",
-  "buryList": [],
+  "buryList": [
+    "d3dcc3a54f8dd"
+  ],
   "historyDeck": null,
   "scheduleData": {
     "version": 1,

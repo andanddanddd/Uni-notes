@@ -29,7 +29,7 @@
 
 ## Symptomer og komplikationer
 - Hvor giver adenovirus oftest infektiner?:: Luftveje og fordøjelseskanal, men det kan også give [[Conjunctivitis]]
-<!--SR:!2026-12-01,47,290-->
+<!--SR:!2027-06-30,190,310-->
 - Hvilke symptomer giver adenovirus når den giver øvre luftvejsinfektioner?:: [[Forkølelse]] plus kulderystelser, hovedpine, feber og muskelsmerter
 <!--SR:!2026-10-21,16,290-->
 

@@ -29,7 +29,7 @@
 - Hvorfor sker neonatal tetanus?:: Tetanus i navlestrengen
 <!--SR:!2027-06-20,182,310-->
 - Hvordan dør man af stivkræmpe?:: paralyseret respirationsmuskulatur
-<!--SR:!2026-12-09,57,310-->
+<!--SR:!2027-08-20,241,330-->
 ## Forebyggelse og behandling
 - Hvordan forebygges infektion med C. tetani overordnet?:: Vaccine
 <!--SR:!2026-12-15,63,310-->

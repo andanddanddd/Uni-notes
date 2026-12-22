@@ -22,4 +22,4 @@
 
 
 - Hvornår forekommer bronkopneumoni oftest?:: Som sekundær infektion til en viral infektion
-<!--SR:!2026-11-10,26,270-->
+<!--SR:!2027-03-30,98,290-->

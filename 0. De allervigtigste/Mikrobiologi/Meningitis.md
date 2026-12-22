@@ -74,7 +74,7 @@
 - Hvad kendetegner meningitis grundet [[Staphylococcus aureus+]]?:: Tidligere eller nuværende infektion af enten [[Endocardidis]] eller [[OSteromyelitis]]
 <!--SR:!2026-11-17,39,290-->
 - Hvad kendetegner meningitis grundet [[Streptococcus agalactiae]]?:: Ældre, strofmisbrug, tidligere eller nuværende infektion af [[Endocardidis]], [[Otitis media]] eller [[Sinuitis]]
-<!--SR:!2026-10-27,21,250-->
+<!--SR:!2027-01-02,11,230-->
 - Hvad kendetegner meningitis grundet [[Escherichia coli+]]?:: Spædbørn og ældre, bakterieæmi
 <!--SR:!2026-11-08,30,270-->
 

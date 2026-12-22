@@ -5,7 +5,7 @@
 - Hvad er svampes cellevæg lavet af?:: Glukoproteiner, glucaner og chitin
 <!--SR:!2027-03-04,73,270-->
 - Hvilken forskel er der på svampes og menneskers cellemembran?:: Svampe har ergosterol deri i stedet for cholesterol
-<!--SR:!2026-12-08,67,310-->
+<!--SR:!2027-07-22,212,310-->
 - Hvad er overordnet de 2 typer af svampe?:: [[Gærsvampe]] og [[Skimmelsvampe]]
 <!--SR:!2027-10-03,287,330-->
 - Hvad er resultatet af en gram-farvning af svampe?:: Den bliver gram-positiv

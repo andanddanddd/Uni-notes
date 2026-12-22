@@ -52,7 +52,7 @@ Tendens
 - Hvor længe varer den serøse fase af pnuemoni grundet s. pneumoniae?:: 1 dag (dag 1)
 <!--SR:!2026-10-21,16,290-->
 - Hvad kendetegner den serøse fase af penumoni grundet s. pneumoniae?:: Væske i alveoler men få neutrofile granulocytter
-<!--SR:!2026-10-23,16,290-->
+<!--SR:!2027-02-06,46,290-->
 - Hvorfor er der få neutrofile granulocytter i den serøse fase af pneumoni grundet s. pneumoniae?:: De bliver dræbt af [[Pneumolysin]]
 <!--SR:!2026-10-21,16,290-->
 ###### Røde hepatisationsstadium
@@ -75,7 +75,7 @@ Tendens
 - Hvilken test laves for at genkende s. pneumoniae fra de andre [[Streptococcer]] og hvordan gendkendes s. pneumonia derpå?:: [[Optochin test]] S. pneumonia er følsom overfor optochin derfor laves en hæmningszone
 <!--SR:!2026-12-13,59,310-->
 - Hvorfor kan det være svært at dyrke S. pneumoniae når patienter indlægges med pneumoni?:: De indlægges typisk på dag 2/3 her er de i det røde hepatisationsstadium hvor ekspektorat er mere præget af neutrofile granulocytter end bakterier
-<!--SR:!2026-10-23,16,290-->
+<!--SR:!2027-02-26,66,310-->
 
 ## Forebyggelse og behandling
 Resistens

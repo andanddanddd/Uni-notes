@@ -4,7 +4,7 @@
 - Hvad er en provirus?:: DNA laves af en retrovirus
 <!--SR:!2027-07-12,204,310-->
 - Hvilke "komplikationer" giver retrovira ofte?:: Cancer
-<!--SR:!2026-12-11,57,310-->
+<!--SR:!2027-08-18,239,330-->
 ## Struktur
 - Har retrovira en lipidmembran?:: Ja
 <!--SR:!2026-12-20,66,310-->

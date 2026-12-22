@@ -9,3 +9,4 @@
 - Stopper fagocytters migration til infektionstedet
 - Inhibere fagocytters fagocytering
 - Dræber fagocytter
+<!--SR:!2026-12-26,4,270-->

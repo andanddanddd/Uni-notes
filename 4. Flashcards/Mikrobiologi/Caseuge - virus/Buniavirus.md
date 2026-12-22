@@ -9,7 +9,7 @@
 - Hvilken type arvematriale bruger buniavirus?:: RNA-
 <!--SR:!2026-10-22,13,230-->
 - Hvilken struktur har buniavirus´ arvematriale?:: Lineært segmenteret
-<!--SR:!2026-11-08,24,250-->
+<!--SR:!2027-02-23,63,250-->
 ## Livscyklus
 - Hvilke celler inficere buniavirus
 - Hvordan kommer buniavirus ind i cellen? (mekanisme)

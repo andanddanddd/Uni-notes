@@ -24,7 +24,7 @@
 - Hvad sker med fagosomet som indeholder L. pneumophilia?:: Det bliver omkranset af ruER (of fusionere ikke med et lysosom)
 <!--SR:!2026-12-23,48,290-->
 - Hvor formere L. pneumophila sig?:: Den er fakultativ intracellulær særligt i makrofager
-<!--SR:!2026-12-04,45,290-->
+<!--SR:!2027-06-21,181,310-->
 - Hvilke patogenesefaktorer har L. pneumophila?:: [[Biofilm]]
 <!--SR:!2026-12-04,46,290-->
 - Hvad kendetegner L. pneumophilas emperaturtolerance/preferance?:: Den kan vækste i temperaturer op mod 45 grader C og dør ikke før meget højere temperaturer

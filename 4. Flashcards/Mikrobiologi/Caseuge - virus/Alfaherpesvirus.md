@@ -6,7 +6,7 @@ HSV 1 og 2
 <!--SR:!2026-12-16,62,310-->
 
 - Hvad kendetegner $\alpha$-HPV?:: De er neurotrope (Inficere neuroner som sekundær infektion)
-<!--SR:!2026-12-08,54,310-->
+<!--SR:!2027-08-07,228,330-->
 - Hvor er $\alpha$-HPV når den er latens?:: Neuroner
 <!--SR:!2026-12-09,57,310-->
 - Hvorfor smitter [[VZV+]] mere end [[HSV-1+]] og [[HSV-2+]]?:: Den kræver ikke direkte kontakt
