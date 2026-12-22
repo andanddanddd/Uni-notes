@@ -13,7 +13,7 @@
 - [[Listeria monocytogenes+]]
 - [[Escherichia coli+]]
 - [[Streptococcus agalactiae]]
-<!--SR:!2026-11-10,33,270-->
+<!--SR:!2027-03-21,89,270-->
 
 - Hvilke bakterier giver oftest meningitis i nyfødte og helt smp børn?
 ?
@@ -33,7 +33,7 @@
 - Hvad er meningitis overordnet?:: Infektion i [[Subaraknoidalrummet]]
 <!--SR:!2026-12-24,65,310-->
 - Hvor i [[Subaraknoidalrummet]] er der særligt meget infektion under en meningitisinfektion?:: [[Virchow robin]]
-<!--SR:!2026-12-01,47,290-->
+<!--SR:!2027-01-14,23,270-->
 - Hvorfor er det svært for immunforsvaret at bekæmpe meningitis?:: Det er ikke meningen at hverken bakterier eller immunceller kan komme igennem blod-hjerne-barrieren
 <!--SR:!2026-12-21,67,310-->
 - Hvilken effekt har meningitis på intracranielt tryk og hvorfor?:: Det stiger pga inflammation resultere i ødemer og nogle gange stopper venerne også med at kunne få ekstra væske væk

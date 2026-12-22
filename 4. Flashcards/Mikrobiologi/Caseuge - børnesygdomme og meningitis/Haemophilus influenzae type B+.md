@@ -57,7 +57,7 @@ Smitevej
 - Hvordan behandles H. influenza? (-meningitis):: [[Amoxicillin]] + [[Clavulansyre]]
 - Hvordan behandles meningitis med H. influenza?:: [[Ceftriaxon]]
 #### Vaccination
-- Hvad kendetegner HIB vccinationen?:: Kapsidvaccine ([[Subunitvacciner]])
+- Hvad kendetegner HIB vccinationen?:: konjugatvaccine mod kapslen ([[Subunitvacciner]])
 <!--SR:!2026-12-07,55,310-->
 - Hvornår gives HIB vaccinationen?:: 3,5 og 12 mdr
 <!--SR:!2026-12-15,63,310-->

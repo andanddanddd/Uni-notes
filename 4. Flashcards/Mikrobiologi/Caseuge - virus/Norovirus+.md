@@ -10,7 +10,7 @@
 - Har norovirus en lipidmembran?:: Nej
 <!--SR:!2026-10-25,16,290-->
 - Hvilken type arvematriale bruger norovirus?:: RNA+
-<!--SR:!2026-12-03,45,290-->
+<!--SR:!2027-06-24,184,310-->
 - Hvilken struktur har norovirus´ arvematriale
 ## Livscyklus
 - Hvilke celler inficere norovirus

@@ -14,7 +14,7 @@ Ku celler der gar virus i sig kan phosporylere acyclovir (hvorfor rammer det ikk
 - Hvor stor er HPV?:: Stor (150-200 nm)
 <!--SR:!2026-12-25,67,310-->
 - Hvad bruger HPV som arvematriale?:: Linerært dsDNA
-<!--SR:!2026-11-27,45,290-->
+<!--SR:!2027-06-22,182,310-->
 - Hvordan "slukkes" HPV?:: Dens DNA pakkes i nukleosomer
 <!--SR:!2026-12-10,58,310-->
 - Har HPV en lipidmembran?:: Ja
@@ -22,7 +22,7 @@ Ku celler der gar virus i sig kan phosporylere acyclovir (hvorfor rammer det ikk
 - Hvordan er infektionsforløbet overordnet af HPV?:: Primær infektion -> replikation -> latens -> reaktivering
 <!--SR:!2026-12-02,48,290-->
 - Hvordan kommer HPV ud af cellen?:: Den får sin lipidmembran i golgi, herfra får den også en vesikel så den kan lave exodytose
-<!--SR:!2026-11-04,28,270-->
+<!--SR:!2027-03-07,75,270-->
 - Hvor ofte reaktiveres HPV
 - Hvad gør HPV for at undgå immunforsvaret? (6)
 ?

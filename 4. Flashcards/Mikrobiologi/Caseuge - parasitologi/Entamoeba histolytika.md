@@ -3,7 +3,7 @@
 - Hvilken type patogen er E. histolytika?:: [[Protozoa]]
 <!--SR:!2027-02-22,62,310-->
 - Hvilken type protozoa er E. histolytika?:: [[Amoeba]]
-<!--SR:!2026-10-31,16,290-->
+<!--SR:!2027-02-27,67,310-->
 - Hvordan smitter E. histolytika?:: Fæcal-oralt vira drikkevand eller mad'
 <!--SR:!2026-10-27,14,290-->
 - Hvor giver E. histolytika overordnet infektioner?:: Tarmen

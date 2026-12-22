@@ -3,7 +3,7 @@
 - Hvad er $\alpha$-hæmolyse overordnet?:: Ufuldstændig hæmolyse
 <!--SR:!2026-11-27,66,310-->
 - Hvordan ses $\alpha$-hæmolyse?:: Grønlin misfarvning
-<!--SR:!2026-11-28,67,310-->
+<!--SR:!2027-10-11,293,330-->
 - Hvad er $\beta$-hæmolyse overordnet?:: Fuldstændig hæmolyse
 <!--SR:!2027-09-30,282,330-->
 - Hvordan ses $\beta$-hæmolyse overordnet?:: Agaren bliver gennemsigtig

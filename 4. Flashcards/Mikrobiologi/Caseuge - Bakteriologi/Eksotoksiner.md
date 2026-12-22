@@ -1,7 +1,7 @@
 #flashcards/3/Immunologi #flashcards/5/Mikrobiologi 
 
 - Hvilke bakterier producere eksotoksiner?:: [[Gram-positive bakterier]]
-<!--SR:!2026-11-22,61,310-->
+<!--SR:!2027-09-06,258,330-->
 - Hvad gør eksotoksiner?:: De er toksiske overfor vores celler
 <!--SR:!2026-11-27,66,310-->
 - Hvad er eksotoksiner?:: Et stof der skal udskilles fra [[Gram-positive bakterier]]

@@ -59,7 +59,7 @@ Tendens
 - Hvor længe varer det røde hepatisationsstadium af pneumoni grundet s. pneumoniae?:: ca 3 dage (dag 2-4)
 <!--SR:!2026-10-21,16,290-->
 - Hvad kendetegner det røde hepatisationsstadium?:: Blodfyldt sekret, mange neutrofile granulocytter men få bakterier
-<!--SR:!2026-10-19,14,290-->
+<!--SR:!2027-02-14,54,310-->
 ###### Grå hepatisationsstadium
 - Hvor længe varer det grå hepatisationsstadium af pneumoni grundet s. pneumoniae?:: ca 4 dage (dag 4-8)
 <!--SR:!2027-01-05,61,310-->

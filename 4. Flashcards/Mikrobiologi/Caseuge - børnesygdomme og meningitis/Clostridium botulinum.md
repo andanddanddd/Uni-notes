@@ -6,7 +6,7 @@
 - Hvilken type cellevæg har C. botulinum?:: [[Gram-positive bakterier]]
 <!--SR:!2026-12-16,62,310-->
 - Hvilken form har C. botulinum?:: Stav
-<!--SR:!2026-12-21,67,310-->
+<!--SR:!2027-10-10,292,330-->
 - Hvordan lejres C. botulinum?
 - Hvor lever C. botulinum normalt?
 - Hvilket oxidativt miljø lever C. botulinum bedst i?:: Anaerobt

@@ -54,7 +54,7 @@
 - Hvilke symptomer giver endemisk coronavirus typisk?:: [[Forkølelse]]
 <!--SR:!2026-12-14,56,310-->
 - Hvem for oftest slemem coronavirusinfektioner?:: Ældre (og immunkomprimiterede)
-<!--SR:!2026-10-19,14,290-->
+<!--SR:!2027-02-16,56,310-->
 
 ## Diagonstik
 - Hvordan diagnosticeres coronavirus oftest?:: De endemiske diagnosticeres typisk ikke man bruger PCR til [[Covid-19]]

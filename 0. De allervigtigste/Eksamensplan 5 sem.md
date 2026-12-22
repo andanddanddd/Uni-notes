@@ -9,20 +9,19 @@
 	- [x] Generel virusstruktur, opbygning og livscyklus
 	- [x] Overordnet beskrive forløbet ved en zoonotisk event
 - [ ] **22/12-26** (Vacciner)
-	- [ ] Vaciner slides
+	- [x] Vaciner slides
 	- [x] Børnesygdomme slides
 	- [x] Immonologi kap 17 (s. 353 - 370)
 	- [ ] Børnevaccinationsprogrammet (listen)
-	- [ ] Vaccinationerne til vokse og andre risikogrupper på listen
-	- [ ] Epidimologi ved vaccinationer
-	- [ ] 150 flashcards
+	- [x] Epidimologi ved vaccinationer
+	- [ ] 250 flashcards
 	- [x] Corynebacterium diphtheriae
 	- [x] Haemafilus influenza
 	- [x] Bortadella persuttis
 	- [x] Clostrium tetani
 - [ ] **23/12-26** (Til Skødstrup)
-	- [ ] 400 flashcards
-	- [ ] Resten fra i går
+	- [ ] 300 flashcards
+	- [ ] Vaccinationerne til vokse og andre risikogrupper på listen
 - [ ] **24/12-26** (Jul)
 	- [ ] 300 flashcards
 - [ ] **25/12-26** (Til Kolding)

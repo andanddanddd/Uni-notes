@@ -25,6 +25,7 @@
 - Dysfagi
 - Ændret stemme
 - Stridor (pivende lyde ved respiration)
+<!--SR:!2026-12-26,4,270-->
 
 ## Komplikationer
 

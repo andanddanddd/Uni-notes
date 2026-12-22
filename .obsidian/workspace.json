@@ -34,30 +34,6 @@
             }
           },
           {
-            "id": "ec073c5357f8a3f7",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "Externe dokumenter/MIkrobiologi/Børnesygdomme og meningitis/Slides - Vaccinationsimmunologi.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "Slides - Vaccinationsimmunologi"
-            }
-          },
-          {
-            "id": "b4cf9830fbf0141e",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "Externe dokumenter/MIkrobiologi/Børnesygdomme og meningitis/Slides - Bakterier_børnesygdomme.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "Slides - Bakterier_børnesygdomme"
-            }
-          },
-          {
             "id": "81448c0c0dac6c04",
             "type": "leaf",
             "state": {
@@ -288,14 +264,15 @@
       "obsidian-spaced-repetition:Review flashcards": false
     }
   },
-  "active": "ec073c5357f8a3f7",
+  "active": "81448c0c0dac6c04",
   "lastOpenFiles": [
+    "Externe dokumenter/MIkrobiologi/Børnesygdomme og meningitis/Slides - Vaccinationsimmunologi.pdf",
+    "0. De allervigtigste/Eksamensplan 5 sem.md",
+    "Externe dokumenter/MIkrobiologi/Børnesygdomme og meningitis/Slides - Bakterier_børnesygdomme.pdf",
     "3. Forelæsninger/Mikrobiologi/Caseuge - Børnesygdomme og Meningitis/Forelæsning - Vaccinationsimmunologi.md",
     "4. Flashcards/Mikrobiologi/Caseuge - børnesygdomme og meningitis/Vaccinationer.md",
-    "3. Forelæsninger/Mikrobiologi/Caseuge - Børnesygdomme og Meningitis/Forelæsning - Bakterier der vaccineres imod.md",
-    "0. De allervigtigste/Eksamensplan 5 sem.md",
     "4. Flashcards/Mikrobiologi/Caseuge - børnesygdomme og meningitis/Haemophilus influenzae type B+.md",
-    "Externe dokumenter/MIkrobiologi/Børnesygdomme og meningitis/Slides - Bakterier_børnesygdomme.pdf",
+    "3. Forelæsninger/Mikrobiologi/Caseuge - Børnesygdomme og Meningitis/Forelæsning - Bakterier der vaccineres imod.md",
     "4. Flashcards/Mikrobiologi/Caseuge - børnesygdomme og meningitis/Corynebacterium diphtheriae.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/C. diphtheriae toksin (difteritoksin).md",
     "4. Flashcards/Mikrobiologi/Caseuge - børnesygdomme og meningitis/Børnevaccinationsprogrammet i DK.md",
@@ -317,7 +294,6 @@
     "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Tetanolysin.md",
     "4. Flashcards/Mikrobiologi/Caseuge - børnesygdomme og meningitis/Stivkrampe.md",
     "4. Flashcards/Mikrobiologi/Caseuge - børnesygdomme og meningitis/Difteri.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Staphylcoccer.md",
     "Externe dokumenter/MIkrobiologi/Virus/Slides - Virus struktur, genetik og klassifikation 2026.pdf",
     "Externe dokumenter/MIkrobiologi/Bakteriologi/Slides - Bakteriestruktur_2026.pdf",
     "Externe dokumenter/MIkrobiologi/Bakteriologi/Slides - Introduktion til Medicinsk Mikrobiologi.pdf",
@@ -334,7 +310,6 @@
     "Billeder/Statistik/Kursusgang 9/Pasted image 20261217161625.png",
     "4. Flashcards/Statistik/Kursusgang 10",
     "Billeder/Statistik/Kursusgang 10",
-    "Externe dokumenter/Statistik/Slides/Dag9_Krydstabeller_E26_uden_noter.pdf",
     "Billeder/Statistik/Kursusgang 8/Pasted image 20261217094405.png",
     "Untitled.canvas"
   ]
