@@ -13,7 +13,7 @@
 - Hvilket oxidativt miljø lever P. aeruginosa bedst i?:: Mange er obligat aerobe men nogle kan bruge nitrat som elektronacceptor
 <!--SR:!2027-02-03,43,290-->
 - Hvad kendetegner mobiliteten af P. aeruginosa?:: Den er motil (både ved hjælp af [[Flagel]]ler, men også [[Twiching]]
-<!--SR:!2026-10-24,11,270-->
+<!--SR:!2027-02-03,43,290-->
 - Hvad kendetegner P. aeruginosa på en dyrkning?:: Den er klistret og grøn (ikke pga hemolyse)
 <!--SR:!2026-12-28,6,250-->
 

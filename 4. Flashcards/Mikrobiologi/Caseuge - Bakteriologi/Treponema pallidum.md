@@ -22,7 +22,7 @@
 - Hvordan behandles T. pallidum?:: [[Penicilin]]
 <!--SR:!2026-11-15,43,290-->
 - Hvad er en gammel alternativ behandling til T. pallidum?:: Feber terapi (den kan ikke tåle varme)
-<!--SR:!2026-12-14,67,310-->
+<!--SR:!2027-10-10,292,330-->
 - Hvordan diagnosticeres syfilis idag?:: mikroskopi af chancre eller test af antistoffer
 <!--SR:!2027-05-06,137,310-->
 - Hvilke faktorer kan "hjælpe" med at give et falsk-positivt T. pallidum antigentest?:: [[Systematisk lupus ery (SLE)]], stofmisbrug, alderdom og graviditet

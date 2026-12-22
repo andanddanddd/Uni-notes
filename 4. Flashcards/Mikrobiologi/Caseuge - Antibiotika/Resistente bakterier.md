@@ -12,7 +12,7 @@
 <!--SR:!2026-11-26,64,310-->
 
 - Hvad er den mest normale mekanisme til resistens?:: Ændring fa målstruktur
-<!--SR:!2026-11-15,54,310-->
+<!--SR:!2027-01-18,27,290-->
 - Hvad kaldes det når en bakterie kun delvist bliver påvirket af et lægemiddel? (de er delvist resistente):: Tolerence
 <!--SR:!2026-11-28,66,310-->
 - Hvad er naturlig resistens?:: Resistens der opstod inden bakterien mødte antibiotika

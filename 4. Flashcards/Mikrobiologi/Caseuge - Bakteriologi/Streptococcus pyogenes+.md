@@ -2,7 +2,7 @@
 
 ## Generalt 
 - Hvordan kan S. pyogenes genkendes?:: Den laver $\beta$-hemolyse
-<!--SR:!2026-11-09,46,290-->
+<!--SR:!2027-06-26,186,310-->
 - Hvad kaldes streptococcus pyogenes også?:: Strep A
 <!--SR:!2026-11-21,54,310-->
 

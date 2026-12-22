@@ -76,7 +76,7 @@
 - Hvordan behandles influenza oftest?:: Symptombehandling
 <!--SR:!2026-12-18,64,310-->
 - Hvordan forebygges influenza?:: Vacciner
-<!--SR:!2026-12-17,63,310-->
+<!--SR:!2027-09-19,271,330-->
 - Hvordan virker antivirale lægemidler mod influenza?
 ?
 - Stopper M2 proteiner fra at tillade hydroner at komme ind til kapslen og dermed denaturere det ikke så RNAet ikke kommer ud i cytoplasmaet

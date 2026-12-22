@@ -28,6 +28,6 @@
 - Hvordan er E. faecalis resistent mod [[Aminoglykosider]]?:: Den har gjort sin membran impermeabel
 <!--SR:!2026-12-06,67,310-->
 - Hvordan behandles med [[Aminoglykosider]] når E. faecalis egentlig er resistent?:: Det gives sammen med penicilin så membranen ødelægges lidt så Aminoglykosiderne kan trænge igennem
-<!--SR:!2026-12-01,63,310-->
+<!--SR:!2027-09-13,265,330-->
 - Hvilken nyere antibiotika bruges til behanlding af E. faecalis?:: [[Linezolid]]
 <!--SR:!2026-11-09,35,270-->

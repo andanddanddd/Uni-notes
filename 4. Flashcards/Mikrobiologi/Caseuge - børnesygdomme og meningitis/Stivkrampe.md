@@ -1,7 +1,7 @@
 #flashcards/5/Mikrobiologi 
 
 - Hvad er typisk det første symptom på stivkrampe?:: Låst kæbe
-<!--SR:!2026-12-21,67,310-->
+<!--SR:!2027-10-07,289,330-->
 - Hvilke symptomer har stivkrampe? (latin med forklaringer)
 ?
 - Trismus (Muskelspasmer, særligt låst kæbe)

@@ -28,7 +28,7 @@ Mutere meget
 
 ## Diagonstik
 - Hvordan diagnosticeres hepatitis C?:: Enten ved påvisning af antistoffer eller antigener
-<!--SR:!2026-11-02,14,290-->
+<!--SR:!2027-02-02,42,290-->
 
 ## Forebyggelse og behandling
 

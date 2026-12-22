@@ -20,7 +20,7 @@
 3. Virusen replikere i insektet
 4. Insektet stikker et nyt dyr der bliver smittet
 5. Afhængigt af dyret uddør virussen eller overlever så et nyt insekt kan komme og blive inficeret
-<!--SR:!2026-10-22,16,290-->
+<!--SR:!2027-02-26,66,310-->
 
 - Hvordan giver det mening af smitte med arbovirus er sesonafhængig?:: Insekterne flytter sig eller går i hi eller noget
 <!--SR:!2026-12-17,58,310-->

@@ -8,13 +8,13 @@
 	- [x] Bakteriestruktur
 	- [x] Generel virusstruktur, opbygning og livscyklus
 	- [x] Overordnet beskrive forløbet ved en zoonotisk event
-- [ ] **22/12-26** (Vacciner)
+- [x] **22/12-26** (Vacciner)
 	- [x] Vaciner slides
 	- [x] Børnesygdomme slides
 	- [x] Immonologi kap 17 (s. 353 - 370)
-	- [ ] Børnevaccinationsprogrammet (listen)
+	- [x] Børnevaccinationsprogrammet (listen)
 	- [x] Epidimologi ved vaccinationer
-	- [ ] 250 flashcards
+	- [x] 250 flashcards
 	- [x] Corynebacterium diphtheriae
 	- [x] Haemafilus influenza
 	- [x] Bortadella persuttis

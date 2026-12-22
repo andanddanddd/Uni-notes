@@ -1,7 +1,7 @@
 #flashcards/5/Mikrobiologi 
 
 - Hvilken bakterie giver kighoste?:: [[Bordetella pertussis+]]
-<!--SR:!2026-10-31,23,250-->
+<!--SR:!2027-03-12,80,270-->
 - Hvad kaldes hosten i kighoste?:: [[Paroxysms]]
 <!--SR:!2026-12-12,60,310-->
 - Hvordan præsentere nyfødte med kighoste sig typisk?:: Mere gispen efter luft end host, derudover tydelige tegn på iltmangel inkl cyanose

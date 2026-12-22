@@ -7,4 +7,4 @@
 - Hvad bruges rifampicin til?:: [[Tuberculose]]
 <!--SR:!2027-01-07,16,230-->
 - Hvordan opnår bakterier resistens mod rifampicin?:: Mutationer ved bindingstedet
-<!--SR:!2026-12-02,63,310-->
+<!--SR:!2027-01-23,32,290-->

@@ -5,6 +5,7 @@
 - Hvad gør TCT molekylært?:: Stimulere NO produktion
 <!--SR:!2026-11-27,43,290-->
 - Hvilken effekt har TCT for kighoste?:: Det paralysere cilia i luftvene
+<!--SR:!2026-12-23,1,230-->
 - Hvorfor er det smart for B. pertussis at paralysere cilia?:: Så bliver den ikke skubbet væk
 - Hvor kommer TCT fra?:: [[Bakterier peptidoglykanlag]]![[Pasted image 20260922112959.png]]
 <!--SR:!2027-05-04,133,290-->

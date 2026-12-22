@@ -27,7 +27,7 @@
 - Hvornår har B. burgdorferi OspC på sin overflade?:: Når den skal inficere mennesker (eller ander pattedyr) men det forsvinder ved stadie 2
 <!--SR:!2026-10-23,16,290-->
 - Hvad kendetegner immunresponset mod b. burgdorferi?:: Når først en infektion er etableret er det virkeligt svært for immunforsvaret at fjerne, selv med store koncentrationer af specifikke antistoffer
-<!--SR:!2026-10-18,10,270-->
+<!--SR:!2027-01-28,37,290-->
 - Hvordan overlever B. burgdorferi immunsystemet?
 ?
 - Binder regulatoriske [[Komplementfaktorer]]

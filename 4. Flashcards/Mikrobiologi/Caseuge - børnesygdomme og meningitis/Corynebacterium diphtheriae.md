@@ -50,6 +50,7 @@
 <!--SR:!2026-12-26,4,270-->
 Hvordan genkendes den?
 - Hvordan diagnosticeres C. diphtheriae?:: Typisk ved kliniske tegn ellers kan den dyrkes på specialmedie (tellurie agar) eller man kan lave en farvning der viser metachromatiske granula, erudover er lejringen (kinesiske skrifttegn) karakteristisk (PCR kan også laves)
+<!--SR:!2026-12-26,4,270-->
 
 ## Forebyggelse og behandling
 - Hvilke resistensmekanismer har C. diphtheriae?

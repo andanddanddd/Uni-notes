@@ -1,7 +1,7 @@
 #flashcards/5/Mikrobiologi 
 
 - Hvad er bronopneumoni overordnet?:: Pneumoni der er staretet i bronkierne herfra kan det sprede sig til resten af lungerne
-<!--SR:!2026-12-14,55,310-->
+<!--SR:!2027-08-17,238,330-->
 - Eksempel på bakterier der kan give bronkopneumoni?
 ?
 - [[Staphylococcus aureus+]]

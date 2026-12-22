@@ -76,7 +76,7 @@
 
 ## Forebyggelse og behandling
 - Hvordan forebygges malaria?:: Lange bukser + ærmer eller andre måder at holde myg væk
-<!--SR:!2026-10-27,14,290-->
+<!--SR:!2027-02-17,57,310-->
 - Hvordan behandles malaria overodnet?:: Dræber [[Hypnozoiter]] og giver blod
 <!--SR:!2026-10-27,14,290-->
 - Hvordan bekæmper kroppen?:: Milten kan finde rigide erytorcytter (dem inficered med malaria) og dræbe dem

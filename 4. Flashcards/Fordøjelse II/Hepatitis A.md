@@ -8,7 +8,7 @@
 - Har hepatitis A en lipidmembran?:: Nej
 <!--SR:!2026-12-16,57,310-->
 - Hvilken type arvematriale bruger hepatitis A?:: RNA+
-<!--SR:!2026-12-22,63,310-->
+<!--SR:!2027-09-12,264,330-->
 - Hvilken struktur har hepatitis A´ arvematriale
 ## Livscyklus
 - Hvilke celler inficere hepatitis A
@@ -16,7 +16,7 @@
 - Replikation
 ## Smitte og epidemiologi
 - Hvem smittes oftest af hepatitis?:: Børn og unge
-<!--SR:!2026-11-03,15,290-->
+<!--SR:!2027-02-21,61,310-->
 - Hvor "lever" hepatitis A normalt?:: Kun mennesker
 <!--SR:!2027-02-22,62,310-->
 - Hvordan smitter hepatitis A?:: Fæcal-oralt

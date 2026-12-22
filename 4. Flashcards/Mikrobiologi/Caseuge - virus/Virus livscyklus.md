@@ -38,7 +38,7 @@
 - Hvordan laver en ds-RNA virus mRNA?:: Den har et enzym med til at replikere RNA
 <!--SR:!2026-12-13,66,310-->
 - Hvad indeholder virale "early genes" oftest?:: Regulatoriske proteiner og proteiner der skal bruges til replikation (eks RNA-afhængig-RNA-polymerase)
-<!--SR:!2026-12-13,66,310-->
+<!--SR:!2027-10-06,288,330-->
 - Hvad inde virale "late genes" oftest?:: Gener til selve strukturen af virusen
 <!--SR:!2026-12-11,64,310-->
 

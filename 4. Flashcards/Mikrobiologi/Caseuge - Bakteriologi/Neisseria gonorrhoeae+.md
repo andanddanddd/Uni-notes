@@ -44,7 +44,7 @@ Overlever godt i neutrofile granulocytter
 - Hvordan inducere N. gonorrhoeae inflammation?:: [[Lipooligosaccharide (LOS)]]
 <!--SR:!2026-12-01,57,310-->
 - Hvordan kan N. gomorrhoeae ændre sin pili?:: I dens DNA findes 1 egentligt gen til pili og mange (15 ish) kodende sekvnser for pili der mangler en promoterregion, gonokkoken kan så kopiere en del af en af de ekstra pili-sekvenser hen til pili-sekvenser med promoterregion
-<!--SR:!2026-11-16,44,290-->
+<!--SR:!2027-01-13,22,270-->
 - Hvilke 2 måder kan fasevariation ske på?
 ?
 - Gentagende sekvenser mellem promoterregionen og genet, disse replikeres ofte forkert når det sker vil genet enten stoppe med at blive transskriberes eller begynde på det igen
@@ -65,14 +65,14 @@ Kan give blivende bruskskade
 - Hvilken tilstand kan det give hvis N. gonorrhoeae bevæger sig "dybere" i en mand:: [[Epididymidis]]
 <!--SR:!2027-01-23,34,290-->
 - Hvad sker overordnet hvis man for N. gonorrhoeae fra oralsex?:: Det giver usymptomatisk pharyngitis
-<!--SR:!2026-12-07,62,310-->
+<!--SR:!2027-09-14,266,330-->
 
 ![[Ophthalmia neonatorum]]
 ## Diagnostik og behandling
 - Hvordan tester man typisk for gonorré?:: PCR-test
 <!--SR:!2026-12-05,60,310-->
 - Hvilken bakterier tester man for samtidig test for N. gonorrhoeae?:: [[Chlamydia trachomatis+]]
-<!--SR:!2026-11-28,54,310-->
+<!--SR:!2027-08-11,232,330-->
 - Hvorfor poder man mange steder fra når man skla dyrke N. gonorrhoeae?:: Den er svær at dyrke
 <!--SR:!2027-09-10,262,330-->
 - Hvorfor kan immunsystemet nemt genkende N. gonorrhoeaes pili men uden at kunne lave et godt adaptivt respons imod det eller kunne bruge det i en vaccine?:: De varriere meget fra gonokok til gonokok

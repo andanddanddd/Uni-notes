@@ -10,6 +10,7 @@ Gram-farvning
 <!--SR:!2027-07-02,194,310-->
 - Hvilket oxidativt miljø lever H. influenza i?:: Facultativt anaerob
 - Hvor mobil er h. influenza?:: Non motil
+<!--SR:!2026-12-26,4,270-->
 - Hvad H. influenza en kapsel?:: Nogle har, men eftersom vi vaccinere imod kapslen har dem giver sygdom i dag sjældent en kapsel
 - Hvor har H. influenza fået sit navn fra?:: Den blev fundet under en influenzza pandemi og man troede derfor den gav infuenza
 ## Patogenese
@@ -39,7 +40,7 @@ Smitevej
 <!--SR:!2026-11-17,39,290-->
 
 - Hvilke(n) type pneumoni giver H. influenzae?:: Både [[Bronkopneumoni]], [[Lobær pneumoni]] og [[Atypisk pneumoni]]
-<!--SR:!2026-10-22,16,290-->
+<!--SR:!2027-02-27,67,310-->
 - Hvilken tilstand giver øget risiko for h. influenza?:: Manglende milt (den har kapsel)
 <!--SR:!2026-12-26,4,270-->
 

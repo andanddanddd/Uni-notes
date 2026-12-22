@@ -1,7 +1,7 @@
 #flashcards/5/Mikrobiologi 
 
 - Hvor hurtigt udskilles sulfamethizol?:: Hurtigt
-<!--SR:!2026-11-15,55,310-->
+<!--SR:!2027-06-09,169,310-->
 - Hvornår bruges sulfamethizo?:: Ukompliceret urinvejsinfektioner (dog ikke ofte i DK længere)
 <!--SR:!2027-02-21,124,290-->
 - Hvilken type bakterier bruegs sulfamethizol imod?:: [[Gram-negative bakterier]]

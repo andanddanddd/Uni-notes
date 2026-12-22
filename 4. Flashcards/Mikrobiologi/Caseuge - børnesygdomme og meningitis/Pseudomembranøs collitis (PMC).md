@@ -1,7 +1,7 @@
 #flashcards/5/Mikrobiologi #flashcards/5/Fordøjelsessystemet-II 
 
 - Hvilken bakterie giver PMC?:: [[Clostridium difficile]]
-<!--SR:!2026-12-11,57,310-->
+<!--SR:!2027-01-20,29,290-->
 - Hvad er PMC overordnet?:: Bakterielle ulcerationer i colon
 <!--SR:!2026-12-13,61,310-->
 - Hvordan ser pseudomembranøs collitis ud makroskopisk?:: Lyse grågule/hvidlige belægninger (pseudomembraner)

@@ -10,6 +10,6 @@ Hvordan virker antibiotika?:: De angriber metabolske processer som er anderledes
 ?
 - [[Bakteriecider]]
 - [[Bakteriostatisk virkende stoffer]]
-<!--SR:!2026-11-29,67,310-->
+<!--SR:!2027-10-09,291,330-->
 
 [[Penicilin]]
