@@ -31,6 +31,7 @@
 <!--SR:!2026-12-14,60,310-->
 - Hvilken smittevej har B. pertussis?:: Inhalation (den kan overleve i er par dage på overflader så den kan smitte derigennem)
 <!--SR:!2026-12-21,67,310-->
+- Hvornår er B. pertussis mest smitsom?:: Kateralstadie (stadie 1) da der er her der er flest bakterier i snot etc
 
 ## Symptomer og komplikationer
 - Hvilken infektion giver B. pertussis typisk?:: [[Bronkopneumoni]]
@@ -47,11 +48,11 @@
 <!--SR:!2026-12-21,67,310-->
 - Hvorfor kan det være svært at diagnostocere B. pertussis ved dyrkning?:: Der er klart mest bakterie i starter og der ligner det bare en forkølelse
 <!--SR:!2026-12-12,58,310-->
-- Hvor poder man når man vil dyrke B. pertussis?:: Bagvæggen af pharynx
+- Hvor poder man når man vil dyrke B. pertussis?:: Bagvæggen af nasopharynx
 <!--SR:!2026-12-16,62,310-->
 - Når man skal dyrke B. pertussis behandler man prøven med penicilin, hvorfor? og hvorfor er man ikke bange for at dræbe B. pertussis?:: Den har naturlig resistens så alle stammer er resistente, man gør det altså for at forhindre "støj" fra andre bakterier
 <!--SR:!2026-12-17,63,310-->
-- Hvordan diagnosticeres B. pertussi oftest?:: Fluroscerende antistoftest
+- Hvordan diagnosticeres B. pertussi oftest?:: Fluroscerende antistoftest, dyrkning eller PCR
 <!--SR:!2027-02-13,55,250-->
 
 ## Forebyggelse og behandling
@@ -59,7 +60,7 @@
 <!--SR:!2026-12-13,59,310-->
 - Hvilken resistensmekanisme har B. persussi smod penicilin?:: Naturlig resistens
 <!--SR:!2026-11-08,30,270-->
-- Hvordan behandles B. pertussi?:: [[Makrolider]] og [[Tetracykliner]]
+- Hvordan behandles B. pertussi?:: [[Makrolider]] (og [[Tetracykliner]])
 <!--SR:!2026-11-07,29,250-->
 
 #### Vaccine

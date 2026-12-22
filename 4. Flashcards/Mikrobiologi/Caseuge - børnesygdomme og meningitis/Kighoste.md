@@ -4,12 +4,14 @@
 <!--SR:!2026-10-31,23,250-->
 - Hvad kaldes hosten i kighoste?:: [[Paroxysms]]
 <!--SR:!2026-12-12,60,310-->
-
+- Hvordan præsentere nyfødte med kighoste sig typisk?:: Mere gispen efter luft end host, derudover tydelige tegn på iltmangel inkl cyanose
+- Hvad er inkubationstiden af kighoste?:: 1 uge
 #### Stadie 1
 - Hvad er symptomerne i stadie 1 af kighoste?:: Det ligner forkølelse (snottet, tårer og hoste)
 <!--SR:!2026-12-09,55,310-->
 - Hvad kaldes stadie 1 af kighoste?:: Kataralsk stadie
 <!--SR:!2026-10-30,15,230-->
+- 
 #### Stadie 2
 - Hvad er symptomerne i stadie 2 af kighoste?:: Hyppige slemme [[Paroxysms]]
 <!--SR:!2027-09-13,266,330-->
