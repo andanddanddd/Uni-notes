@@ -17,9 +17,19 @@
 <!--SR:!2027-05-07,137,290-->
 
 ## Klinisk præsentation
+- Hvordan sidder et menneske (særligt børn) med epiglottitis?:: Tungen ude og bukket fremad
+- Hvilke symptomer har epiglottitis?
+?
+- Feber
+- Savl (man kan ikke synke ordenligt)
+- Dysfagi
+- Ændret stemme
+- Stridor (pivende lyde ved respiration)
 
 ## Komplikationer
 
 ## Diagnose
+- Hvordan ses epiglotitis på et røntgen?:: Noget der ligner en to,melfinger på et røntgen set fra siden (thumbprint sign)![[Pasted image 20261222114627.png]]
 
-	## Behandling
+## Behandling
+- Hvordan behandles epiglottitis

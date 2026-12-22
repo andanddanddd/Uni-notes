@@ -96,7 +96,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "influen",
+                "query": "amox",
                 "matchingCase": true,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -266,15 +266,17 @@
   },
   "active": "9389a9b2c2097338",
   "lastOpenFiles": [
+    "1. Fag/Mikrobiologi.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - børnesygdomme og meningitis/Haemophilus influenzae type B+.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - invasive infektioner/Epiglottitis.md",
+    "Pasted image 20261222114627.png",
     "4. Flashcards/Mikrobiologi/Caseuge - børnesygdomme og meningitis/Børnevaccinationsprogrammet i DK.md",
     "3. Forelæsninger/Mikrobiologi/Caseuge - Børnesygdomme og Meningitis/Forelæsning - Bakterier der vaccineres imod.md",
     "4. Flashcards/Mikrobiologi/Caseuge - børnesygdomme og meningitis/Vaccinationer.md",
     "4. Flashcards/Mikrobiologi/Caseuge - børnesygdomme og meningitis/Corynebacterium diphtheriae.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - børnesygdomme og meningitis/Haemophilus influenzae type B+.md",
     "4. Flashcards/Mikrobiologi/Caseuge - virus/Polio.md",
     "4. Flashcards/Mikrobiologi/Caseuge - børnesygdomme og meningitis/Ikke-levende vacciner.md",
     "4. Flashcards/Mikrobiologi/Caseuge - børnesygdomme og meningitis/Subunitvacciner.md",
-    "1. Fag/Mikrobiologi.md",
     "0. De allervigtigste/Eksamensplan 5 sem.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Tetanospasmin.md",
     "4. Flashcards/Mikrobiologi/Caseuge - børnesygdomme og meningitis/Bordetella pertussis+.md",
@@ -291,7 +293,6 @@
     "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Staphylcoccer.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Chlamydia psittaci.md",
     "4. Flashcards/Mikrobiologi/Caseuge - børnesygdomme og meningitis/Mycoplasma pneumoniae.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/C. diphtheriae toksin (difteritoksin).md",
     "Externe dokumenter/MIkrobiologi/Virus/Slides - Virus struktur, genetik og klassifikation 2026.pdf",
     "Externe dokumenter/MIkrobiologi/Bakteriologi/Slides - Bakteriestruktur_2026.pdf",
     "Externe dokumenter/MIkrobiologi/Bakteriologi/Slides - Introduktion til Medicinsk Mikrobiologi.pdf",
@@ -311,7 +312,6 @@
     "Externe dokumenter/Statistik/Slides/Dag9_Krydstabeller_E26_uden_noter.pdf",
     "Billeder/Statistik/Kursusgang 8/Pasted image 20261217094405.png",
     "Externe dokumenter/Statistik/Slides/mso9973.tmp",
-    "Billeder/Statistik/Kursusgang 8/Pasted image 20261217105712.png",
     "Untitled.canvas"
   ]
 }
