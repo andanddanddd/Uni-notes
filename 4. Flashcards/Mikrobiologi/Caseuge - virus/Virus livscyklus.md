@@ -7,7 +7,7 @@
 - Hvad kan en virus bruge som ligand til receptormedieret endocytose?:: Glykoproteiner eller selve kapslen
 <!--SR:!2026-12-10,63,310-->
 - Hvordan kommer genomet ud af kapslen?:: Ofte sker der en konformitetsændring når virussen binder til værtcellen der tillader genomet i at slippe ud, andre gange kræver det enzymatisk hjælp fra værtscellen
-<!--SR:!2026-12-14,67,310-->
+<!--SR:!2027-10-13,294,330-->
 ## Replikation
 
 - Hvorfor behøves en RNA+ virus ikke at have RNA-afhængig-RNA-polymerase med sig?:: Den kan bare have et ORF til at kode det dvs enzymet ender med at være der når den skal bruge det (altså til selve RNA-replikation) Derimod skal en RNA- virus undergå replikation inden der kan ske nogen form for translation

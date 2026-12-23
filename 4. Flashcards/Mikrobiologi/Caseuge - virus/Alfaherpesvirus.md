@@ -2,8 +2,8 @@
 
 HSV 1 og 2
 
-- Hvad kendetegner forskellen på HPV-1 og 2?:: De kan give de samme infektioner den ene giver det bare hyppigere end den anden
-<!--SR:!2026-12-16,62,310-->
+- Hvad kendetegner forskellen på HSV-1 og 2?:: De kan give de samme infektioner den ene giver det bare hyppigere end den anden
+<!--SR:!2027-09-14,265,330-->
 
 - Hvad kendetegner $\alpha$-HPV?:: De er neurotrope (Inficere neuroner som sekundær infektion)
 <!--SR:!2027-08-07,228,330-->
@@ -12,11 +12,11 @@ HSV 1 og 2
 - Hvorfor smitter [[VZV+]] mere end [[HSV-1+]] og [[HSV-2+]]?:: Den kræver ikke direkte kontakt
 <!--SR:!2027-05-22,153,310-->
 - Hvornår smitter [[HSV-1+]] og [[HSV-2+]]?:: De kan godt smitte når de er asymptomatiske
-<!--SR:!2026-12-15,61,310-->
+<!--SR:!2027-09-08,259,330-->
 - Hvordan kan HSV-1/2 inficere mange forskellige typer celler?:: De har mange forskellige glykoproteiner på deres overflade
 <!--SR:!2026-12-21,67,310-->
 - Hvordan kommer $\alpha$-HPV ind i celler?:: Membranfusion
-<!--SR:!2026-11-25,43,290-->
+<!--SR:!2027-06-13,172,310-->
 - Hvornår bliver $\alpha$-HPVs DNA lavet om til et episom?:: I neuroner (hviket deaktivere det)
 <!--SR:!2027-09-10,263,330-->
 - Hvor i neuronerne ender $\alpha$-HPV?:: [[Soma (neuron)]] (i mange tilfælde vil det være sensoriske ganglier)

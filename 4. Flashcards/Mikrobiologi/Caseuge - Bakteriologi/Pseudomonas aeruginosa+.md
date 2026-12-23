@@ -24,7 +24,7 @@
 - Hvilken "normal" energikilde har P. aeruginosa svært ved at bruge?:: Den kan ikke nedbruge polysakarider (inkl sukrose og laktose)
 <!--SR:!2027-02-07,47,290-->
 - Hvilket eksotoksin producere P. aeruginosa?:: Eksotoksin a (det ligner toksinet dannet af [[Corynebacterium diphtheriae]])
-<!--SR:!2026-10-27,14,290-->
+<!--SR:!2026-12-30,7,270-->
 - Hvilken del af ECM nedbrydes af P. aeruginosa?:: Elastin
 <!--SR:!2026-10-29,16,290-->
 
@@ -43,7 +43,7 @@
 
 ## Symptomer og komplikationer
 - Hvilke infektioner giver P. aeruginosa?:: Der den lige kan komme til, hud, sår, ører, luftveje, blod
-<!--SR:!2026-10-27,14,290-->
+<!--SR:!2026-12-30,7,270-->
 - Hvad kendetegner infektionen af P. aeruginosa i personer med [[Cystisk fibrose]]?:: Den bliver kronisk
 <!--SR:!2026-10-28,15,290-->
 - Hvilken infektioner giver P. aeruginosa ofte ved svømmere?:: [[Otitis eksterna]]

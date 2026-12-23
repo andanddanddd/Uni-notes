@@ -36,7 +36,7 @@
 - Hvad gør proteinet VIF?:: Stopper en antiviral komponent der inducere fejl i revers transskribtion
 <!--SR:!2026-12-29,7,170-->
 - Hvad gør proteinert VPU?:: Inhibere tetherin der forhindre budding
-<!--SR:!2026-10-26,13,210-->
+<!--SR:!2026-12-30,7,190-->
 - Hvad gør proteinet NeF?:: Mindsker antallet ah [[MHC-I molekyler]] på overfladen
 <!--SR:!2027-01-02,13,250-->
 - Hvad gør Vpx?:: Stopper en antiviral protein der forhindre revers transskription ved at mindske mængden af dNTP

@@ -6,7 +6,7 @@
 - Hvilken type cellevæg har L. pneumophila?:: [[Gram-negative bakterier]]
 <!--SR:!2026-12-04,45,290-->
 - Hvilken form har L. pneumophila?:: Stav
-<!--SR:!2026-10-21,16,290-->
+<!--SR:!2027-02-26,65,310-->
 - Hvor lever L. pneumophila normalt?:: Vand (og intracellulært i ferskvandsamøber og [[Protozoa]])
 <!--SR:!2026-10-25,16,290-->
 - Hvilket oxidativt miljø lever L. pneumophila bedst i?:: Aerob

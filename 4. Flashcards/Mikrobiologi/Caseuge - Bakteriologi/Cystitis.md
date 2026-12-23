@@ -13,7 +13,7 @@
 ?
 - [[Escherichia coli+]] særligt [[Extraintestinal Pathogenic E. coli (ExPEC)+]]
 - [[Staphylococcus saprophyticus]]
-<!--SR:!2026-11-05,41,290-->
+<!--SR:!2027-04-21,119,290-->
 
 - Hvorfor får indlagte ofte cystitis?
 ?

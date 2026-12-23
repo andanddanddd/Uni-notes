@@ -10,7 +10,7 @@
 - Hvilken specifik patogen giver oftest øvre luftvejsinfektioner?:: [[Streptococcus pyogenes+]]
 <!--SR:!2026-11-08,26,270-->
 - Hvilken virus giver oftest "normal" forkølelse?:: [[Rhinovirus]]
-<!--SR:!2026-10-21,16,290-->
+<!--SR:!2027-02-25,64,310-->
 
 ## Klinisk præsentation
 

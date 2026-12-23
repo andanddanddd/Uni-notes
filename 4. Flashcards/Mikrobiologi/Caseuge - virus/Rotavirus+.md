@@ -10,7 +10,7 @@
 - Hvilken type arvematriale bruger rotavirus?:: dsRNA
 <!--SR:!2026-12-05,46,290-->
 - Hvilken struktur har rotavirus´ arvematriale?:: Segmentret (11 segmenter)
-<!--SR:!2026-11-05,16,230-->
+<!--SR:!2027-01-30,38,230-->
 ## Livscyklus
 - Hvilket glykoprotein bruger rotavirus til at komme ind i celler og hvordan aktiveres den?:: Hemagluttin (VP4), den aktiveres ved at proteolyse
 <!--SR:!2027-02-28,68,270-->

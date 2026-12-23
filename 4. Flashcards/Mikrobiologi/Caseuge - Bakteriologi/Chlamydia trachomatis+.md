@@ -60,7 +60,7 @@
 <!--SR:!2027-02-10,49,270-->
 - Hvorfor er det vigtigt at en clamydiabehandling varer "længe" clamydia deler sig langsomt
 - Hvilke særlige "krav" er der til antibiotika mod clamydia?:: Det skal kunne komme igennem vores egne celler
-<!--SR:!2026-12-01,57,310-->
+<!--SR:!2027-08-25,245,330-->
 
 Symptomer kommer langsomt eftersom det tager lang tid for bak at dele sig
 

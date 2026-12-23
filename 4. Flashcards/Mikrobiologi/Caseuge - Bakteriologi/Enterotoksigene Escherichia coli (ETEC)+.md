@@ -16,7 +16,7 @@
 - Hvad gør ST overordnet?:: Øger cGMP
 <!--SR:!2026-12-06,67,310-->
 - Hvordan håndtere LT varme?:: Den er varmelabil (heat-Labil-Toxin)
-<!--SR:!2026-12-06,67,310-->
+<!--SR:!2027-10-07,288,330-->
 - Hvordan håndtere ST varme?:: Den er varmestabil (heat-Stabil-Toxin)
 <!--SR:!2026-11-30,62,310-->
 - Hvilken effekt har det når cAMP øges?:: Der optages mindre Na og sekreres Cl (osmose resultere dermed i mere vand i lumen)

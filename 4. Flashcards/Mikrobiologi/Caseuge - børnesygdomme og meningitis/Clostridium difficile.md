@@ -38,7 +38,7 @@
 - Hvad er det mest almindelige symptom af C. difficile?:: Diarre
 <!--SR:!2026-12-13,61,310-->
 - Hvilken "sygdom" C. difficile?:: [[Pseudomembranøs collitis (PMC)]]
-<!--SR:!2026-10-24,18,250-->
+<!--SR:!2027-02-06,45,250-->
 - Hvilke infektioner giver C. difficile?
 - 
 

@@ -7,7 +7,7 @@
 - Hvilken type antibiotika er $\beta$-lactamere? (bakteriecidt vs bakteriestatisk):: [[Bakteriecider]]
 <!--SR:!2026-11-29,67,310-->
 - Hvilken polaritet har $\beta$-lactamere?:: Polære
-<!--SR:!2026-11-29,67,310-->
+<!--SR:!2027-10-12,293,330-->
 - Hvor godt optages $\beta$-lactamere generalt?:: Dårligt
 <!--SR:!2026-11-24,62,310-->
 - Hvordan er halveringstiden af $\beta$-lactamere generalt?:: Lav (0,5-2 timer)

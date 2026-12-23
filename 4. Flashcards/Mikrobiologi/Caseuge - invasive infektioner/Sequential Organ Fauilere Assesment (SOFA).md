@@ -36,4 +36,4 @@
 - Hvad sker med hjernen under sepsis?:: Den får ikke nok ilt hvilket leder til konfusion
 <!--SR:!2026-12-02,43,290-->
 - Hvad sker med nyrene under sepsis?:: Nekrose
-<!--SR:!2026-11-23,39,290-->
+<!--SR:!2027-04-15,113,290-->

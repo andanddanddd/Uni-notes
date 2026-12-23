@@ -7,7 +7,7 @@
 - Hvor bevægelig er salmonella?:: Bevægelig
 <!--SR:!2027-06-14,176,310-->
 - Hvordan overlever salmonella mavesyre?:: Det gør den slet heller ikke altid, den er mere syresensitiv end [[Shigella]], derfor er PPI en risikofaktor for salmonella ellers skal der virkelig mange bakterier til før der sker en infektion (dvs der skal mange til før nok af dem kommer igennem mavesyren)
-<!--SR:!2026-12-03,64,310-->
+<!--SR:!2027-07-11,200,310-->
 - Hvordan kommer salmonella ind i cellerne i tarmen?:: De kommer ind i [[M-celler]] via "ruffling" dvs de selv inducere fagocytose af dem selv
 <!--SR:!2027-08-17,237,290-->
 - Hvad sker ofte med salmonella når det kommer igennem M-cellerne?:: Det indtræder i blodbanen

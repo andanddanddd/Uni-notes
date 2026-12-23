@@ -1,7 +1,7 @@
 #flashcards/5/Mikrobiologi 
 
 - Hvordan ses staphylococcus epidermidis på en [[Koagulasetest]]?:: koagulase- (ligesom de fleste adnre staphylcoccer det er kun s. aureus der er koagulase+)
-<!--SR:!2026-11-28,60,310-->
+<!--SR:!2027-09-07,258,330-->
 - Hvor findes s. epidermidis normalt?:: Hud (det er den mest almindelige bakterie på huden)
 <!--SR:!2026-11-23,55,310-->
 - Hvad er staphylococcus epidermidis primære patogenesefaktor?:: Den danner [[Biofilm]]

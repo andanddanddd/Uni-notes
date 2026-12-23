@@ -5,7 +5,7 @@
 - Hvilken type protozoa er G. lamblia?:: [[Flagellata]]
 <!--SR:!2026-12-26,6,250-->
 - Hvad kendetegner afføringen ved G. lamblia-infektion?:: De variere meget den kan være vandig, løs, fedtet og eller ildelugtende
-<!--SR:!2026-12-02,43,290-->
+<!--SR:!2027-04-27,125,290-->
 - Hvor giver G. lamblia overordnet infektioner?:: Tarmen
 <!--SR:!2027-02-07,48,290-->
 - Hvilke symptomer giver G. lamblia?:: Diarre, træthed, mavekramper, kvalme og oppustethed

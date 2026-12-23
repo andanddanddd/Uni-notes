@@ -11,7 +11,7 @@
 - Hvordan kommer clamydia ind i celler?:: Ved at sætte sig på overlafden og injicere (med [[Type III Sekretion]]) toksiner ind  cellen der inducere "endocytose" (eller fagocytose)
 <!--SR:!2026-11-20,45,290-->
 - Hvordan undergår clamydia at blive dræbt at lysosomale stoffer?:: De ændre membranen af endosomet for at undgå fusion med lysosomet
-<!--SR:!2026-12-04,59,310-->
+<!--SR:!2027-09-01,252,330-->
 - Hvilken effekt har interferon-$\gamma$ på clamydia?:: Det inducere nedbrydning af tryptofan hvilket clamydia optager fra celler, dermed stoppes clmydias deling
 <!--SR:!2027-01-20,31,290-->
 

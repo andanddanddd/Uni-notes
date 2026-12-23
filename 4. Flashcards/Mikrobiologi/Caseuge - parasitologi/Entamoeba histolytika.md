@@ -5,7 +5,7 @@
 - Hvilken type protozoa er E. histolytika?:: [[Amoeba]]
 <!--SR:!2027-02-27,67,310-->
 - Hvordan smitter E. histolytika?:: Fæcal-oralt vira drikkevand eller mad'
-<!--SR:!2026-10-27,14,290-->
+<!--SR:!2027-02-04,43,290-->
 - Hvor giver E. histolytika overordnet infektioner?:: Tarmen
 <!--SR:!2026-10-30,15,290-->
 - Hvordan diagnosticeres E. histolytiks?:: Mikroskopi, (eller antistiftest eller PCR)
