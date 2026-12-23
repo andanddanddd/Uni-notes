@@ -67,5 +67,6 @@
 <!--SR:!2027-02-23,62,310-->
 - Hvad kendetegner [[Covid-19]]-vaccinen?:: mRNA-vaccine mod spike-proteiner
 <!--SR:!2027-02-24,66,310-->
+- Hvem vaccineres mod covis-19?:: Mennesker over 65 og immunkomprimenterede (eller på andenvis i risiko)
 
 

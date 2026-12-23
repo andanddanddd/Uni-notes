@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "4. Flashcards/Mikrobiologi/Caseuge - virus/Coronavirus+.md",
+                "file": "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Streptococcus pneumoniae+.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,7 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Coronavirus+"
+              "title": "Streptococcus pneumoniae+"
             }
           }
         ]
@@ -112,7 +112,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "coronavi",
+                "query": "pneumo",
                 "matchingCase": true,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -282,9 +282,10 @@
   },
   "active": "4cc1ebc42539beb0",
   "lastOpenFiles": [
-    "4. Flashcards/Mikrobiologi/Caseuge - virus/Respiratory sunctial virus (RSV)+.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - virus/Influenzavirus+.md",
     "1. Fag/Mikrobiologi.md",
     "4. Flashcards/Mikrobiologi/Caseuge - virus/Coronavirus+.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - virus/Respiratory sunctial virus (RSV)+.md",
     "4. Flashcards/Fordøjelse II/Hepatitis B.md",
     "4. Flashcards/Fordøjelse II/Hepatitis A.md",
     "4. Flashcards/Mikrobiologi/Caseuge - virus/VZV+.md",
@@ -311,7 +312,6 @@
     "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/C. diphtheriae toksin (difteritoksin).md",
     "4. Flashcards/Mikrobiologi/Caseuge - invasive infektioner/Epiglottitis.md",
     "Pasted image 20261222114627.png",
-    "4. Flashcards/Mikrobiologi/Caseuge - virus/Polio.md",
     "Externe dokumenter/MIkrobiologi/Virus/Slides - Virus struktur, genetik og klassifikation 2026.pdf",
     "Externe dokumenter/MIkrobiologi/Bakteriologi/Slides - Bakteriestruktur_2026.pdf",
     "Externe dokumenter/MIkrobiologi/Bakteriologi/Slides - Introduktion til Medicinsk Mikrobiologi.pdf",

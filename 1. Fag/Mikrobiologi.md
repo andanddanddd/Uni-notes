@@ -240,6 +240,6 @@ Voksen, risikogrupper og andre
 - [x] Vaccination mod helvedesild
 - [x] Hepatitis A, B
 - [x] RSV
-- [ ] Corona virus
+- [x] Corona virus
 - [ ] Influenza virus
 - [ ] PCV15

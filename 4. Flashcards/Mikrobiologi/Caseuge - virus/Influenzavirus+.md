@@ -77,9 +77,12 @@
 <!--SR:!2026-12-18,64,310-->
 - Hvordan forebygges influenza?:: Vacciner
 <!--SR:!2027-09-19,271,330-->
+- Hvad kendetegner influenzavaccinen?:: Subunitvaccine ([[Ikke-levende vacciner]])
+- Hvem vaccineres mod influenza?:: Ældre over 65 og udsatte (immunkomprimenterede, kronisk syge osv)
 - Hvordan virker antivirale lægemidler mod influenza?
 ?
 - Stopper M2 proteiner fra at tillade hydroner at komme ind til kapslen og dermed denaturere det ikke så RNAet ikke kommer ud i cytoplasmaet
 - RNA-replikation hæmmes
 - Stoppe Sialinsyrereceptorer fra at blive nedbrugt/internaliseret
 <!--SR:!2026-10-31,26,270-->
+

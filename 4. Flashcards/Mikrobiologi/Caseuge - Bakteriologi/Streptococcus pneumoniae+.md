@@ -91,3 +91,4 @@ Resistens
 <!--SR:!2026-12-11,57,310-->
 - Hvorfor kan man blive inficeret med S. pneumoniae selvom man er vaccineret?:: Der er ca 90 forskellige kapsler og vi vaccinere ikke mod dem allle
 <!--SR:!2027-09-27,279,330-->
+- Hvad kaldes pneumokokvaccinationen der gives i børnevaccinationsprogrammet?:: PVC 15 (OBS blev ændre i 2025)
