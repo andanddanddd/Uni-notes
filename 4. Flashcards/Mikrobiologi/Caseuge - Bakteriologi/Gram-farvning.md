@@ -11,12 +11,12 @@ Hvorfor skal vi varme dem op???? Ødelægger det ikke det vi skal teste for?
 <!--SR:!2027-01-27,104,290-->
 - Safranin er vandopløseligt
 - Hvilken type bakterier bliver røde ved gram-farvning?:: [[Gram-negative bakterier]]
-<!--SR:!2026-11-25,64,310-->
+<!--SR:!2027-09-23,274,330-->
 - Hvad bruges til at give den lilla farve i gram-farvning?:: Crystalviolet modificeret med jodjodkalium
 <!--SR:!2027-07-01,193,310-->
 
 - Hvorfor må man ikke blande bakterierne og vand for godt sammen når man laver gram-farvning?:: Det ødelægger lejring
-<!--SR:!2026-12-14,62,310-->
+<!--SR:!2027-09-09,260,330-->
 - Hvorfor skal vanddråben+bakterierne tørre helt fr man kan fiksere dem?:: Ellers risikoere man at der ker aerosoldannelse
 <!--SR:!2026-12-22,64,310-->
 - Hvorfor kan et præperat til tider ligne det både er rødt og blåt?:: Det ændre sin cellevæg gennem sin replikationscyklus
@@ -39,6 +39,6 @@ Hvorfor skal vi varme dem op???? Ødelægger det ikke det vi skal teste for?
 ![[Gram-inddeling]] C?:: Murein
 <!--SR:!2027-07-17,209,310-->
 ![[Gram-inddeling]] D?:: Det periplatiske rum
-<!--SR:!2026-11-26,65,310-->
+<!--SR:!2027-09-26,277,330-->
 ![[Gram-inddeling]] E?:: LPS
 <!--SR:!2026-11-26,65,310-->

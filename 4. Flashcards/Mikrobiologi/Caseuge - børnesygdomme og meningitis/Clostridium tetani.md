@@ -15,7 +15,7 @@
 
 ## Patogenese
 - Hvordan giver tetanospasmin overordnet symptomer?:: Stopper GABA fra at blive frigivet i synapsekløften
-<!--SR:!2026-12-23,65,310-->
+<!--SR:!2027-09-30,281,330-->
 - Hvordan kommer tetanospasmin hen til axonenden?:: Det bevæger dig retrograd (fra axonende til dendrit) herfra går det over synapsekløften og ender derfor i axonenden på 1. moterneuron
 <!--SR:!2027-08-29,250,330-->
 - Hvorfor er det særligt fødder (træde på et tøm) der giver tetanus?:: Der er typisk lidt værre blodforsyning i foden (c. tetani er obligat anerob)

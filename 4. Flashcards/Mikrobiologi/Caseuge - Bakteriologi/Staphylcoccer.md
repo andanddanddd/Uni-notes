@@ -5,7 +5,7 @@
 - Hvordan genkendes staphylcoccer på [[Peroxidasetest]]?:: De bobler (dvs den er positiv)
 <!--SR:!2026-11-30,63,310-->
 - Hvilken test laves for at identificere staphylcoccerne fra hinanden?:: [[Koagulasetest]]
-<!--SR:!2026-12-03,66,310-->
+<!--SR:!2027-10-06,287,330-->
 - Hvilken staphylcoc er koagulase+?:: [[Staphylococcus aureus+]]
 <!--SR:!2026-12-03,64,310-->
 - Hvilke(n) staphylcoc er koagulase-?:: [[Staphylococcus epidermidis]] og [[Staphylococcus saprophyticus]]

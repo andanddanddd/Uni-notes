@@ -18,7 +18,7 @@
 - Hvordan kommer morbilli virus ind i cellen?
 
 - Hvilket protein bruger morbilivirus til at binde til vores celler?:: Hemaglutin
-<!--SR:!2026-12-05,46,290-->
+<!--SR:!2027-01-16,24,270-->
 - Hvilke funktioner har F-protein?
 ?
 - Membranfusion
@@ -46,7 +46,7 @@
 - [[Encephalitis]]
 - [[Subakut skleroserende panencephalitis (SSPC)]] efter 6-8 år
 - Sekundære infektioner
-<!--SR:!2026-10-22,17,250-->
+<!--SR:!2027-01-02,10,230-->
 
 - Hvor mange dør af morbillivirus?:: 1/3000 smittede
 <!--SR:!2026-12-15,63,310-->

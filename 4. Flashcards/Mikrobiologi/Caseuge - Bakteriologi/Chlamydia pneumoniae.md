@@ -12,6 +12,6 @@
 - Hvilken cadiovaskulær sygdom har mennesker med høje niveuer af C. pneumoniae-antistoffer større risiko for at få?:: Sygdom o coronararterierne
 <!--SR:!2026-12-01,57,310-->
 - Hvordan behandles C. pneumoniae?:: [[Doxycyklin]] eller [[Makrolider]]
-<!--SR:!2026-11-13,39,290-->
+<!--SR:!2027-04-13,111,290-->
 
 

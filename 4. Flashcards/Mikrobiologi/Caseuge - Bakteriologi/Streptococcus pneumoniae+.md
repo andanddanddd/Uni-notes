@@ -54,7 +54,7 @@ Tendens
 - Hvad kendetegner den serøse fase af penumoni grundet s. pneumoniae?:: Væske i alveoler men få neutrofile granulocytter
 <!--SR:!2027-02-06,46,290-->
 - Hvorfor er der få neutrofile granulocytter i den serøse fase af pneumoni grundet s. pneumoniae?:: De bliver dræbt af [[Pneumolysin]]
-<!--SR:!2026-10-21,16,290-->
+<!--SR:!2027-02-09,48,290-->
 ###### Røde hepatisationsstadium
 - Hvor længe varer det røde hepatisationsstadium af pneumoni grundet s. pneumoniae?:: ca 3 dage (dag 2-4)
 <!--SR:!2027-02-27,67,310-->

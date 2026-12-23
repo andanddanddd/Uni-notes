@@ -6,7 +6,7 @@
 <!--SR:!2026-11-28,60,310-->
 - Hvad er symptomrene på non-tyfoid salmonella?: Akut feber, mavekramper og diarre
 - Hvordan behandles non-tyfoid salmonella?:: Væske (den er selvlimiterende)
-<!--SR:!2026-12-05,66,310-->
+<!--SR:!2027-10-05,286,330-->
 - Hvad hedder de 2 vigtigste non-tyfoide salmonellaer?
 ?
 - [[Salmonella Typhimurium]]

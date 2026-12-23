@@ -43,6 +43,7 @@
 <!--SR:!2027-07-18,210,310-->
 - Hvilken aminosyre kløves væk i transpeptidationen?:: D-alanin
 - Hvor sammensættes de modificerede monosakkarider til strenge?:: Udenfor cellen dvs i [[Det periplasitiske rum]] eller i selve peptidoglykanlaget
+<!--SR:!2026-12-27,4,270-->
 
 ## Antibiotikas påvirkning af bakterier peptidoglykanlag
 - Hvilken [[Antibiotika]] kan inhibere de modificerede monosakkariders transport ud af cellen?:: [[Bacitracin]]

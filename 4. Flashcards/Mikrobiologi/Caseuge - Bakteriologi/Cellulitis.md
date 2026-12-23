@@ -1,7 +1,7 @@
 #flashcards/5/Mikrobiologi 
 
 - Hvad er cellulotis overordnet?:: Infektion i subcutis
-<!--SR:!2026-12-04,67,310-->
+<!--SR:!2027-10-10,291,330-->
 - Hvilke bakterier kan give cellulitis?
 ?
 - [[Staphylococcus aureus+]]

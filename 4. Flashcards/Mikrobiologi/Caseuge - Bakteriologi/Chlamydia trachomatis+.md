@@ -23,7 +23,7 @@
 - [[Proctitis]]
 - [[Reaktiv arthritis]]
 - [[Conjunctivitis]]
-<!--SR:!2026-11-05,33,270-->
+<!--SR:!2027-01-09,17,250-->
 
 - Hvilke "sygdomme"/infektioner kan C. trachomatis give hos mænd? (5)
 ?

@@ -15,7 +15,7 @@ Ku celler der gar virus i sig kan phosporylere acyclovir (hvorfor rammer det ikk
 - Hvad bruger HHV som arvematriale?:: Linerært dsDNA
 <!--SR:!2027-06-22,182,310-->
 - Hvordan "slukkes" HHV?:: Dens DNA pakkes i nukleosomer
-<!--SR:!2026-12-10,58,310-->
+<!--SR:!2027-08-28,248,330-->
 - Har HHV en lipidmembran?:: Ja
 <!--SR:!2026-12-10,58,310-->
 ### Livscyklus

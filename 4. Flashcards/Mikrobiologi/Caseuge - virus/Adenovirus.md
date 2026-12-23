@@ -16,7 +16,7 @@
 ## Livscyklus
 - Hvilke celler inficere adenovirus
 - Hvordan kommer adenovirus ind i cellen? (mekanisme):: Endocytose
-<!--SR:!2026-10-24,16,290-->
+<!--SR:!2027-02-25,64,310-->
 - Replikation
 ## Smitte og epidemiologi
 - Tendens i tilfælde

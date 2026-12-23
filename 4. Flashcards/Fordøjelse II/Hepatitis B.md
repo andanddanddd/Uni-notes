@@ -33,7 +33,7 @@ Hvad kaldes hepatitis B også og hvorfor?:: Serum hepatitis da den kan overføre
 
 ## Diagonstik
 - Hvordan diagnosticeres hepatitis B?:: Påvisning af virusantigener
-<!--SR:!2026-10-30,11,270-->
+<!--SR:!2027-02-04,43,290-->
 ## Forebyggelse og behandling
 
 

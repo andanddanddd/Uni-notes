@@ -4,7 +4,7 @@
 
 ## Struktur
 - Hvilken form har kapslen på coronavirus?:: Rund
-<!--SR:!2026-10-17,12,270-->
+<!--SR:!2027-02-07,46,290-->
 - Har coronavirus en lipidmembran?:: Ja
 <!--SR:!2027-09-06,257,330-->
 - Hvilken type arvematriale bruger coronavirus?:: RNA+
@@ -40,7 +40,7 @@
 - Hvor lever $\delta$ og $\gamma$ coronavirus normalt?:: Fugle
 <!--SR:!2026-10-23,16,290-->
 - I hvilket dyr bor flest forskellige coronavirus og hvorfor?:: Flagermuse, det ligner ikke de bliver syge af det
-<!--SR:!2026-10-21,16,290-->
+<!--SR:!2027-02-27,66,310-->
 - Hvordan smitter coronavirus?:: Dråber eller aerosoler
 <!--SR:!2026-12-16,57,310-->
 - Hvad hedder de 3 nyeste epidemier forårsaget af coronavirus?

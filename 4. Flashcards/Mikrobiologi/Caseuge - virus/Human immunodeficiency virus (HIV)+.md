@@ -32,7 +32,7 @@
 
 ## Undvigelse af immunforsvaret og behandling
 - Hvorfor vil en person der har været i behandling i mange år udvikle AIDS hvis personen stopper behandling?:: En integreret provirus kan ligge latent og vil derfor ikke producere virale produkter og blive opdaget af immunforsvaret og behandlingen, de vil ofte tilfældigt blive reaktiveret
-<!--SR:!2026-12-20,66,310-->
+<!--SR:!2027-10-04,285,330-->
 - Hvad gør proteinet VIF?:: Stopper en antiviral komponent der inducere fejl i revers transskribtion
 <!--SR:!2026-12-29,7,170-->
 - Hvad gør proteinert VPU?:: Inhibere tetherin der forhindre budding
@@ -68,7 +68,7 @@
 - Hovedpine
 - Utilpashed
 - Udslet
-<!--SR:!2026-12-20,66,310-->
+<!--SR:!2027-07-16,205,310-->
 
 - Hvor længe går der fra infektion af HIV til [[AIDS]] indtræder?:: Omkring 10 år
 <!--SR:!2026-12-07,55,310-->

@@ -7,7 +7,7 @@
 - Svampe
 - Bakterier
 - Virus
-<!--SR:!2026-11-20,44,290-->
+<!--SR:!2027-06-16,175,310-->
 
 - Hvorfor er zoonotisk virusinfektioner typisk slemme?:: De er typisk helt nye for os og vi har derfor intet immunsystem til dem
 <!--SR:!2027-09-21,275,330-->

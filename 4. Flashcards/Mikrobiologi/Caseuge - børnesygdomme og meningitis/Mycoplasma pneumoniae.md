@@ -9,7 +9,7 @@
 <!--SR:!2026-10-23,16,290-->
 - Hvordan lejres M. pneumoniae?
 - Hvor lever M. pneumoniae normalt?:: Kun i mennesker
-<!--SR:!2026-10-17,12,270-->
+<!--SR:!2027-02-06,45,290-->
 - Hvilket oxidativt miljø lever M. pneumoniae bedst i?
 
 ## Patogenese

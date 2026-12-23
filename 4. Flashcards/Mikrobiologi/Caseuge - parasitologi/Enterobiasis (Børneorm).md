@@ -15,7 +15,7 @@
 - Hvordan diagnosticeres børneorm?:: Mikroskopi af æg eller ved fund af orme
 <!--SR:!2026-10-27,14,290-->
 - Hvor store er ormene i børneorm?:: 1 cm lange
-<!--SR:!2026-10-29,16,290-->
+<!--SR:!2027-02-26,65,310-->
 - Hvordan undgås re/autoinfektion?
 ?
 - Korte negle

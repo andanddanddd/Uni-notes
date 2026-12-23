@@ -1,7 +1,7 @@
 #flashcards/5/Mikrobiologi 
 
 - Hvad kaldes transportproteinerne i bakteriernes cellemembran der transpotere næringsstoffer ind i cellen?:: Permeaser
-<!--SR:!2026-12-13,59,270-->
+<!--SR:!2027-08-02,222,290-->
 - Hvilken transportmekanisme bruges til at få næringstoffer ind gennem bakteriernes cellemembran?:: Faciliteret diffusion, aktiv transport eller gruppetransport
 <!--SR:!2026-11-23,63,310-->
 - Hvad er gruppetransport?:: Aktiv transport hvor stoffet der transporteres ændres undervejs

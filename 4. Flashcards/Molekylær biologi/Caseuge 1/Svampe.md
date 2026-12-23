@@ -1,7 +1,7 @@
 #flashcards/Molekulær-biologi #flashcards/5/Mikrobiologi 
 
 - Hvilket organel er kendetegnet for svampe i forhold til andre eukaryoter?:: Cellevæg
-<!--SR:!2026-11-24,57,310-->
+<!--SR:!2027-08-22,242,330-->
 - Hvad er svampes cellevæg lavet af?:: Glukoproteiner, glucaner og chitin
 <!--SR:!2027-03-04,73,270-->
 - Hvilken forskel er der på svampes og menneskers cellemembran?:: Svampe har ergosterol deri i stedet for cholesterol

@@ -11,7 +11,7 @@
 - Hvilken form har retroviras kapsel?:: Nærmest rund
 <!--SR:!2026-12-25,66,310-->
 - Hvad består retroviras arvematriale af?:: 2 stykker RNA der minder meget om mRNA (den har cap og poly-A-hale)
-<!--SR:!2026-12-12,60,310-->
+<!--SR:!2027-08-31,251,330-->
 
 ## Karakteristiske gener/proteiner
 - Hvad koder *pol* for?:: Revers transkripase og integrase (precursers)

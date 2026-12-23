@@ -33,11 +33,11 @@
 - Hvad hedder toxinet fra s. aureus der giver madforgiftning?:: [[S. aureus enterotoxin]]
 <!--SR:!2027-09-01,254,330-->
 - Hvad kaldes sygdommen forårsaget af s. aureus som oftest optræder ved forlænget brug af en tampon?:: [[Toxic shock syndrome (TSS)]]
-<!--SR:!2026-12-03,66,310-->
+<!--SR:!2027-10-01,282,330-->
 
 
 - Hvad menes med at s. aureus er pyogenisk?:: Den danner pus (abcesser)
-<!--SR:!2026-11-28,60,310-->
+<!--SR:!2027-06-26,185,310-->
 - Hvordan "vælger" s. aureus hvor den danner abcesser?:: De ender steder hvor der i forvejen er en skade eller i de højt-vasculiserede organer
 <!--SR:!2027-09-17,268,330-->
 - Hvilken resistensmekanisme har de fleste s. aureus?:: Dannelse af $\beta$-lactamase
