@@ -30,7 +30,7 @@
 - [[Syfilis]]
 - [[Human immunodeficiency virus (HIV)+]]
 - [[Viral hepatitis]] (A,B,C)
-<!--SR:!2026-12-12,65,310-->
+<!--SR:!2027-07-18,207,310-->
 
 - Hvorfor stiger incidensen af STDer?
 ?

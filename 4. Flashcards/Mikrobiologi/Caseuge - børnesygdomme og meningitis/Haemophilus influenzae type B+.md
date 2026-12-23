@@ -12,6 +12,7 @@ Gram-farvning
 - Hvor mobil er h. influenza?:: Non motil
 <!--SR:!2026-12-26,4,270-->
 - Hvad H. influenza en kapsel?:: Nogle har, men eftersom vi vaccinere imod kapslen har dem giver sygdom i dag sjældent en kapsel
+<!--SR:!2026-12-27,4,270-->
 - Hvor har H. influenza fået sit navn fra?:: Den blev fundet under en influenzza pandemi og man troede derfor den gav infuenza
 ## Patogenese
 Celler inficeret

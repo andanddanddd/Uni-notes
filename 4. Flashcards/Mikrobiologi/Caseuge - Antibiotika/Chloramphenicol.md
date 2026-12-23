@@ -9,6 +9,6 @@
 - Hvad er chloramphenicols målstruktur?:: 50S subunit af bakteriernes ribosom
 <!--SR:!2027-04-26,127,290-->
 - Hvor bruges der meget chloramphenicol henne?:: Asien
-<!--SR:!2026-11-24,57,310-->
+<!--SR:!2027-06-18,177,310-->
 - Hvorfor bruges der ikke meget chloramphenicol i Europa?:: 1/5000 kaukasiske mennesker får knoglemarvstoksisitet (ved systematisk brug ikke øjendråber)
 <!--SR:!2027-04-21,122,290-->

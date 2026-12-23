@@ -10,7 +10,7 @@
 
 ## Livscyklus
 - Hvilke celler inficere HIV?:: Cd4+ [[T-celler]] og [[Monocytter]]
-<!--SR:!2026-12-10,56,310-->
+<!--SR:!2027-08-20,240,330-->
 - Hvilken receptor binder HIV til?:: Cd4 (og 2 chemokinreceptorer, CCR5 og CxCR4)
 <!--SR:!2027-09-23,277,330-->
 - Hvordan kommer HIV ind i celler?:: Membranfusion med cellemembranen
