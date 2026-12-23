@@ -236,10 +236,10 @@ Børnevaccinationsprogram
 
 Voksen, risikogrupper og andre
 
-- [ ] TBE
-- [ ] Vaccination mod helvedesild
-- [ ] Hepatitis A, B
-- [ ] RSV
+- [x] TBE
+- [x] Vaccination mod helvedesild
+- [x] Hepatitis A, B
+- [x] RSV
 - [ ] Corona virus
 - [ ] Influenza virus
 - [ ] PCV15

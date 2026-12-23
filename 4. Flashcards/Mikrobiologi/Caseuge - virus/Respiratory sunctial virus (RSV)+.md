@@ -40,6 +40,9 @@
 <!--SR:!2026-10-20,15,290-->
 - Hvordan behandles RS-virus?:: Symptombehandling
 <!--SR:!2026-10-25,16,290-->
-
+- Hvordan forebygges RSV?:: Vaccination
+- Hvad kendetegner RSV-vaccinationen?:: Rekombineret proteinvaccine ([[Ikke-levende vacciner]])
+- Hvem vaccineres mod RSV?:: Gravide, ældre og immunkomprimenterede
+- Hvorfor vaccineres gravide mod RSV?:: Det er en af de hyppigste indlæggelsesårsager hos spædbørn, ved at vaccinere gravide får de noget mere passiv immunisering
 
 

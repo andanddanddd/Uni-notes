@@ -37,7 +37,14 @@ Hvad kaldes hepatitis B også og hvorfor?:: Serum hepatitis da den kan overføre
 ## Forebyggelse og behandling
 
 - Hvordan forebygges hepatitis B?:: Vaccination og god hygiejne
-- Hvad kendetegner hepatitis B-vaccinationen?:: Inaktiveret virus ([[Ikke-levende vacciner]])
-- Hvem får hepatitis B vaccine?:: Det er en god ide til mange rejsedestinationer udenfor EU, derudover gives det til stofmisbrugere, homoseksuelle og folk inficeret med [[Hepatitis C]]
+- Hvad kendetegner hepatitis B-vaccinationen?:: Subunit vaccine ([[Ikke-levende vacciner]])
+- Hvem får hepatitis B vaccine?
+?
+- Det er en god ide til mange rejsedestinationer udenfor EU
+- Stofmisbrugere
+- Homoseksuelle 
+- Folk inficeret med [[Hepatitis C]]
+- Folk med tæt kontakt til mennesker med hepatitis B (bofælle, sundhedspersonale)
+
 - Beskriv dosering af hepatitis B-vacinen?:: 2 doser (giver minimum 40 års immunitet)
 - Hvilken vaccine er typisk kombineret med hepatitis B?:: [[Hepatitis A]]

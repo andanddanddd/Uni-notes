@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "4. Flashcards/Fordøjelse II/Hepatitis B.md",
+                "file": "4. Flashcards/Mikrobiologi/Caseuge - virus/Coronavirus+.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,7 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Hepatitis B"
+              "title": "Coronavirus+"
             }
           }
         ]
@@ -112,12 +112,12 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "hepatitis B",
+                "query": "coronavi",
                 "matchingCase": true,
                 "explainSearch": false,
                 "collapseAll": false,
                 "extraContext": false,
-                "sortOrder": "alphabetical"
+                "sortOrder": "byRelevance"
               },
               "icon": "lucide-search",
               "title": "Search"
@@ -282,12 +282,15 @@
   },
   "active": "4cc1ebc42539beb0",
   "lastOpenFiles": [
+    "4. Flashcards/Mikrobiologi/Caseuge - virus/Respiratory sunctial virus (RSV)+.md",
+    "1. Fag/Mikrobiologi.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - virus/Coronavirus+.md",
+    "4. Flashcards/Fordøjelse II/Hepatitis B.md",
     "4. Flashcards/Fordøjelse II/Hepatitis A.md",
     "4. Flashcards/Mikrobiologi/Caseuge - virus/VZV+.md",
     "4. Flashcards/Mikrobiologi/Caseuge - børnesygdomme og meningitis/Encephalitis.md",
     "4. Flashcards/Mikrobiologi/Caseuge - virus/Arboviruses.md",
     "Tick born encephalitis.md",
-    "1. Fag/Mikrobiologi.md",
     "Externe dokumenter/MIkrobiologi/Børnesygdomme og meningitis/Slides - Bakterier_børnesygdomme.pdf",
     "4. Flashcards/Mikrobiologi/Caseuge - børnesygdomme og meningitis/Borrelia burgdorferi+.md",
     "3. Forelæsninger/Mikrobiologi/Caseuge - Børnesygdomme og Meningitis/Forelæsning - Børnesygdomme.md",
@@ -309,9 +312,6 @@
     "4. Flashcards/Mikrobiologi/Caseuge - invasive infektioner/Epiglottitis.md",
     "Pasted image 20261222114627.png",
     "4. Flashcards/Mikrobiologi/Caseuge - virus/Polio.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - børnesygdomme og meningitis/Ikke-levende vacciner.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - børnesygdomme og meningitis/Subunitvacciner.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Tetanospasmin.md",
     "Externe dokumenter/MIkrobiologi/Virus/Slides - Virus struktur, genetik og klassifikation 2026.pdf",
     "Externe dokumenter/MIkrobiologi/Bakteriologi/Slides - Bakteriestruktur_2026.pdf",
     "Externe dokumenter/MIkrobiologi/Bakteriologi/Slides - Introduktion til Medicinsk Mikrobiologi.pdf",
