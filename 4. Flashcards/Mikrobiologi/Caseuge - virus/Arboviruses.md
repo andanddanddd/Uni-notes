@@ -40,4 +40,5 @@
 
 ![[Buniavirus]]
 
+![[Tick born encephalitis]]
 ![[Pasted image 20260929095052.png]]

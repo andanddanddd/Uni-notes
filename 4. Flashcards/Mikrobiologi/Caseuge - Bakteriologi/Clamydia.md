@@ -20,7 +20,7 @@
 - Hvad kaldes en clamydia når den er intracellulær?:: Retikulærlegeme'
 <!--SR:!2026-12-10,64,310-->
 - Hvad er forskellen på elementarlegeme og retikularlegeme?:: Retikularlegemet har et mere løst kromosom så der kan ske traskribtion/DNA-replikation, elementarlegemet har krydsbundet nogle proteiner i sin membran der gør den mere osmotisk stabil og muliggør fastgørelse til en ny epitelcelle
-<!--SR:!2026-11-17,42,290-->
+<!--SR:!2027-06-08,167,310-->
 - Hvorfor er det ikke smart at have en extracellulær retikularlgeme? (fra bakteriens synspunkt):: Den er ikke osmotisk stabil nok og den kan ikke binde til celler
 <!--SR:!2026-12-08,63,310-->
 - Hvordan omdannes et retikularlegeme til et elementarlegeme?:: Hver gang en clamydia deler sig bliver de lidt mindre, når de er små nok begynder de at omdanne sig

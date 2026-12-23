@@ -17,7 +17,7 @@
 - Tendens i tilfælde
 - Hvor "lever" flavivirus normalt
 - Hvordan smitter flavivirus?:: Oftest myg men det kan også være flåter
-<!--SR:!2026-12-14,55,310-->
+<!--SR:!2027-08-13,233,330-->
 
 ## Symptomer og komplikationer
 - Hvilke infektioner giver flavivirus?:: Enten [[Encephalitis]] eller hemoratisk feber evt også udslet (afhængig af subtypen)

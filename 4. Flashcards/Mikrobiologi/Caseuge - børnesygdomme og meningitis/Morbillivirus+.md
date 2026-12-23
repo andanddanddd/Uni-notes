@@ -34,7 +34,7 @@
 - Hvad er inkubationstiden af morbillivirus?:: 10-14 dage
 <!--SR:!2026-10-22,16,290-->
 - Hvorfor er inkubationstiden af morbillivirus så lang?:: Efter den har inficeret luftvejsepitelet spreder den sig i blodet, herefter går der et par dage til der igen ses store mængder virus i blodet, først anden gang der er virus i blodet kommer symptomerne
-<!--SR:!2026-10-21,16,290-->
+<!--SR:!2027-02-27,66,310-->
 - Hvordan gør morbillivirus os syge?:: Det dræber epitelceller men mange af symptomerne kommer fra immunresponset
 <!--SR:!2026-10-18,10,270-->
 - Hvilken sygdom giver morbillivirus?:: [[Mæslinger]]

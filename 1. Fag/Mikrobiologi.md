@@ -229,10 +229,10 @@ Vacciner
 
 Børnevaccinationsprogram
 
-- [ ] DiTeKiPol Hib PCV13
-- [ ] MFR
-- [ ] DiTeKiPol Booster
-- [ ] HPV
+- [x] DiTeKiPol Hib PCV13
+- [x] MFR
+- [x] DiTeKiPol Booster
+- [x] HPV
 
 Voksen, risikogrupper og andre
 

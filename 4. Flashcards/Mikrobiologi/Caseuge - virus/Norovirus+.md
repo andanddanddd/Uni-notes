@@ -30,7 +30,7 @@
 
 ## Symptomer og komplikationer
 - Hvad er inkubationstiden af norovirus?:: 12-48 timer
-<!--SR:!2026-11-05,41,290-->
+<!--SR:!2027-06-06,165,310-->
 - Hvor længe varer en norovirusinfektion?:: 1-3 døgn
 <!--SR:!2026-12-07,67,310-->
 - Hvor uniformt er sygdomsbilledet af norovirus?:: Det varierer meget selv indefor en enkel type virus, nogle får opkast + diarre mens andre kun får en af dem

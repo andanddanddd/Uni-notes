@@ -64,4 +64,4 @@ Smitevej
 - Hvad kendetegner HIB vccinationen?:: konjugatvaccine mod kapslen ([[Subunitvacciner]])
 <!--SR:!2026-12-07,55,310-->
 - Hvornår gives HIB vaccinationen?:: 3,5 og 12 mdr
-<!--SR:!2026-12-15,63,310-->
+<!--SR:!2027-07-06,195,310-->

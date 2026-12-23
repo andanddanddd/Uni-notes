@@ -1,7 +1,7 @@
 #flashcards/5/Mikrobiologi 
 
 - Hvad er en flagel overordnet?:: Hale
-<!--SR:!2026-11-15,55,310-->
+<!--SR:!2027-08-12,232,330-->
 - Hvilken funktion har bakteriers flagel?:: Bevægelse
 <!--SR:!2026-11-28,67,310-->
 - Hvordan er strukturen af en flaggel overordnet?

@@ -6,7 +6,7 @@
 - Hvilken form har kapslen på rotavirus?:: Icosadral (den har en indre og ydre kapsel)
 <!--SR:!2026-10-21,16,290-->
 - Har rotavirus en lipidmembran?:: nej, men den har en indre og ydre kapsel
-<!--SR:!2026-10-19,14,290-->
+<!--SR:!2027-02-04,43,290-->
 - Hvilken type arvematriale bruger rotavirus?:: dsRNA
 <!--SR:!2026-12-05,46,290-->
 - Hvilken struktur har rotavirus´ arvematriale?:: Segmentret (11 segmenter)

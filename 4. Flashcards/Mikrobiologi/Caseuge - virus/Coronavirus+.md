@@ -64,7 +64,7 @@
 - Hvordan behandles coronavirus?:: Symptombehandling
 <!--SR:!2027-06-21,181,310-->
 - Hvordan forebygges coronaviris?:: Vaccine (mod [[Covid-19]])
-<!--SR:!2026-10-20,15,290-->
+<!--SR:!2027-02-23,62,310-->
 - Hvad kendetegner [[Covid-19]]-vaccinen?:: mRNA-vaccine mod spike-proteiner
 <!--SR:!2027-02-24,66,310-->
 

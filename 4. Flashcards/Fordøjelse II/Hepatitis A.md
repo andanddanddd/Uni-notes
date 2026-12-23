@@ -38,7 +38,7 @@
 - Hvad kendetegner leversygdommen der kommer af hepatitis A?:: [[Akut leversygdom]]
 <!--SR:!2026-12-28,67,310-->
 - Hvilken komplikation kan hepatitis A have?:: Akut [[Leverinsufficiens]]
-<!--SR:!2026-10-30,11,270-->
+<!--SR:!2027-02-04,43,290-->
 - Hvad kendetegner symptomer og komplikation på hepatitis i børn der fik det vertikalt?:: De får ikke symptomer men det bliver kronisk
 <!--SR:!2027-02-23,63,310-->
 

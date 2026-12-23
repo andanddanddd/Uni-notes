@@ -9,4 +9,4 @@
 - Hvor giver E. histolytika overordnet infektioner?:: Tarmen
 <!--SR:!2026-10-30,15,290-->
 - Hvordan diagnosticeres E. histolytiks?:: Mikroskopi, (eller antistiftest eller PCR)
-<!--SR:!2026-11-26,37,290-->
+<!--SR:!2027-05-21,149,310-->

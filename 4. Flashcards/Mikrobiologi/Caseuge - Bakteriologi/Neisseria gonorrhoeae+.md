@@ -70,7 +70,7 @@ Kan give blivende bruskskade
 ![[Ophthalmia neonatorum]]
 ## Diagnostik og behandling
 - Hvordan tester man typisk for gonorré?:: PCR-test
-<!--SR:!2026-12-05,60,310-->
+<!--SR:!2027-09-04,255,330-->
 - Hvilken bakterier tester man for samtidig test for N. gonorrhoeae?:: [[Chlamydia trachomatis+]]
 <!--SR:!2027-08-11,232,330-->
 - Hvorfor poder man mange steder fra når man skla dyrke N. gonorrhoeae?:: Den er svær at dyrke
