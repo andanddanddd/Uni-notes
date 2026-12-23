@@ -48,5 +48,8 @@
 
 ## Forebyggelse og behandling
 
-
-
+- Hvordan forebygges hepatitis A?:: Vaccination og god hygiejne
+- Hvad kendetegner hepatitis A-vaccinationen?:: Inaktiveret virus ([[Ikke-levende vacciner]])
+- Hvem får hepatitis A vaccine?:: Det er en god ide til mange rejsedestinationer udenfor EU
+- Beskriv dosering af hepatitis A-vacinen?:: 2 doser (giver minimum 40 års immunitet)
+- Hvilken vaccine er typisk kombineret med hepatitis A?:: [[Hepatitis B]]
