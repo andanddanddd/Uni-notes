@@ -15,7 +15,7 @@
 
 ## Subtyper
 - Hvad hedder de 4 subtyper af coronavirus?:: $\alpha$-, $\beta$-, $\delta$- $\gamma$-coronavirus
-<!--SR:!2026-12-03,45,290-->
+<!--SR:!2027-01-15,23,270-->
 - Hvad er forskellen i sværhedsgrad mellem $\alpha$ og $\beta$ coronavirus?:: $\alpha$ coronavirus giver bare normal forkølelse mens $\beta$-coronavirus også giver alvorlige nedre luftvejsinfektioner (det er altid $\beta$-coronavirus der giver de slemme epidemier)
 <!--SR:!2026-10-22,16,290-->
 

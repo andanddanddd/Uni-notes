@@ -7,7 +7,7 @@
 - Hvordan smitter spoleorm?:: Indtagelse af dens æg
 <!--SR:!2026-10-29,16,290-->
 - Hvad er forskellen på ascaris lumbricoide og ascaris suum?:: A. lumbricoide er i menneske mens A. suum er i grise
-<!--SR:!2026-10-30,15,290-->
+<!--SR:!2027-02-22,61,310-->
 - Hvor mange grise er inficeret med spoleorm?:: 20%
 <!--SR:!2027-02-03,43,290-->
 - På hvilket organ kan ses hvide pletter ved massiv infektion af spoleorm?:: Lever

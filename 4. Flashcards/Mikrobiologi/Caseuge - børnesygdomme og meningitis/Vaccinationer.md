@@ -32,7 +32,7 @@
 - Antistoffer der forhindre tilhæftning
 - Opsoiniserende antistoffer
 - Antistoffer til neutralisering af toksiner
-<!--SR:!2026-12-16,62,310-->
+<!--SR:!2027-09-12,263,330-->
 
 ![[Vaccinetiming]]
 

@@ -12,7 +12,7 @@
 - Der er mange antigener
 - Ikke brug for adjuvans
 - Maget langtidsholdbar
-<!--SR:!2026-11-25,65,310-->
+<!--SR:!2027-09-29,280,330-->
 
 - Hvilke ulemper har levende svækkede vacciner?
 ?

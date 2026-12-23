@@ -11,7 +11,7 @@
 - Hvorfor var penicil svært at fremstille syntetisk?:: Det nedbrydes nemt
 <!--SR:!2026-11-30,67,310-->
 - Hvad sker med penicilins effekt når concentrationen øges?:: Penicilin skal bare være over en hvis concentration for det virker, det virker ikke bedre over den concentration
-<!--SR:!2026-11-27,65,310-->
+<!--SR:!2027-09-27,278,330-->
 
 ![[Penicilinresistens]]
 

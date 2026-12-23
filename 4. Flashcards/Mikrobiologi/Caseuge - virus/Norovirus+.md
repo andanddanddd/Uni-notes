@@ -2,7 +2,7 @@
 
 
 - Hvad kaldes norovirus også?:: Roskildesyge
-<!--SR:!2026-12-02,63,310-->
+<!--SR:!2027-09-18,269,330-->
 
 
 ## Struktur

@@ -29,7 +29,7 @@
 - Hvor længe er kan en person inficeret med morbillivirus smitte?:: 2-3 dage før udslettet kommer og 4 dage efter det forsvinder
 <!--SR:!2027-08-14,235,330-->
 - Hvor "lever" morbillivirus normalt?:: Kun i mennesker
-<!--SR:!2026-10-20,15,290-->
+<!--SR:!2027-02-05,44,290-->
 ## Symptomer og komplikationer
 - Hvad er inkubationstiden af morbillivirus?:: 10-14 dage
 <!--SR:!2026-10-22,16,290-->
@@ -38,7 +38,7 @@
 - Hvordan gør morbillivirus os syge?:: Det dræber epitelceller men mange af symptomerne kommer fra immunresponset
 <!--SR:!2026-10-18,10,270-->
 - Hvilken sygdom giver morbillivirus?:: [[Mæslinger]]
-<!--SR:!2026-12-20,66,310-->
+<!--SR:!2027-10-06,287,330-->
 - Hvordan er sygdomsforløbet af morbillivirus overordnet?:: 2-3 dage med feber før der kommer et karakteristisk udslet
 <!--SR:!2027-02-08,47,290-->
 - Hvilke komplikation har morbilli virus give?

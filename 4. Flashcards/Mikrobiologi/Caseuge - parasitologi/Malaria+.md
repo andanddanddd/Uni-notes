@@ -6,7 +6,7 @@
 - Hvilken type parasit er malaria?:: [[Protozoa]] specifikt [[Sporozoa]]
 <!--SR:!2027-02-25,65,310-->
 - Hvilket "genus" har malaria?:: Plasmodium
-<!--SR:!2026-11-12,24,270-->
+<!--SR:!2027-01-04,12,250-->
 ## Smitte
 - Hvor forekommer malaria?:: Primært Afrika men også det norlige Sydamerika, Asien og nordlige Oceanien
 <!--SR:!2026-10-29,16,290-->

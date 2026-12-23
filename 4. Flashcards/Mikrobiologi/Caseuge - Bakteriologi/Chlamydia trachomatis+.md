@@ -57,7 +57,7 @@
 <!--SR:!2026-12-12,65,310-->
 
 - Hvordan behandles en infektion med C. trachomatis?:: [[Doxycyklin]] eller [[Azithromycin]] (eller andre [[Makrolider]])
-<!--SR:!2026-10-16,18,270-->
+<!--SR:!2027-02-10,49,270-->
 - Hvorfor er det vigtigt at en clamydiabehandling varer "længe" clamydia deler sig langsomt
 - Hvilke særlige "krav" er der til antibiotika mod clamydia?:: Det skal kunne komme igennem vores egne celler
 <!--SR:!2026-12-01,57,310-->

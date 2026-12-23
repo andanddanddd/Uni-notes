@@ -2,7 +2,7 @@
 
 
 - Hvor findes E. faecalis normalt?:: Tarm og urinveje
-<!--SR:!2026-10-25,32,270-->
+<!--SR:!2027-04-23,121,290-->
 - Hvordan spreder E. faecalis sig?:: Typisk igennem hænder (men det kan også være objekter)
 <!--SR:!2027-07-13,202,310-->
 - Hvor sker de fleste tilfælde af E. faecalis henne?:: Hospitaler

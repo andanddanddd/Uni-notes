@@ -3,7 +3,7 @@
 - Hvilken bakterie secenere TCT?:: [[Bordetella pertussis+]]
 <!--SR:!2027-01-19,30,290-->
 - Hvad gør TCT molekylært?:: Stimulere NO produktion
-<!--SR:!2026-11-27,43,290-->
+<!--SR:!2027-01-14,22,270-->
 - Hvilken effekt har TCT for kighoste?:: Det paralysere cilia i luftvene
 <!--SR:!2026-12-23,1,230-->
 - Hvorfor er det smart for B. pertussis at paralysere cilia?:: Så bliver den ikke skubbet væk

@@ -17,7 +17,7 @@
 - Hvor formere virus sig?:: Altíd intracellulært
 <!--SR:!2026-12-10,64,310-->
 - Når en virus er kommet ind i en celle hvordan deler den sig så overordnet?:: Den bruger cellens egne mekanismer til at replikere dens genom og syntetisere dens kapsel
-<!--SR:!2026-12-13,66,310-->
+<!--SR:!2027-10-05,286,330-->
 #### Replikation af genom
 
 - Hvordan replikeres RNA på en RNA+ virus?:: Den laver replikation i 2 steps dvs først syntetiseres en RNA- streng som kan bruges som template til en ny RNA+ streng

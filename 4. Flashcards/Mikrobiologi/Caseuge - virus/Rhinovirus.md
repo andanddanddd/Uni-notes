@@ -39,7 +39,7 @@
 
 ## Diagonstik
 - Hvordan diagnosticeres rhinovirus?:: Dyrkning, men oftest bliver det ikke diagnosticeret
-<!--SR:!2026-12-05,47,290-->
+<!--SR:!2027-07-01,190,310-->
 
 ## Forebyggelse og behandling
 - Hvorfor er det svært at lave en vaccine mod rhinovirus?:: Der er mange forskellige serotyper
