@@ -3,7 +3,7 @@
 - Hvorfor virker penicilin dårligt mod bakterier der ikke vokser?:: Penicilin hæmmer kun dannelsen af nye krydsbindinger i murein, hvis den ikke vokser skal der ikke laves mange nye krydsbindinger, penicilin har derfor kun en lille effet
 <!--SR:!2026-11-18,58,310-->
 - Hvorfor virker penicilin dårligt mod bakterier der mangler autolysin?:: Autolysin nedbryder peptidbroerne i murein, hvis det mangler skal der laves færre nye peptidbroer og dermed er der færre angrebspunkter for penicilin
-<!--SR:!2026-11-14,54,310-->
+<!--SR:!2027-08-12,232,330-->
 - Hvorfor virker penicilin ikke mod [[Mycoplasma]]?:: De har ingen murein
 <!--SR:!2027-09-18,270,330-->
 - Hvad hedder svampen der først producerede penicilin?:: Penicillium

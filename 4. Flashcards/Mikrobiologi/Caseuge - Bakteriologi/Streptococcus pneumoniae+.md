@@ -5,7 +5,7 @@
 - Hvilken type cellevæg har S. pneumoniae?:: [[Gram-positive bakterier]]
 <!--SR:!2026-12-18,64,310-->
 - Hvilken form har S. pneumoniae?:: Kokker
-<!--SR:!2026-10-16,16,290-->
+<!--SR:!2027-02-28,67,310-->
 - Hvordan lejres S. pneumoniae?:: Diplokok (end to end)
 <!--SR:!2026-12-17,63,310-->
 Normal levested
@@ -50,7 +50,7 @@ Tendens
 
 ###### Serøse fase
 - Hvor længe varer den serøse fase af pnuemoni grundet s. pneumoniae?:: 1 dag (dag 1)
-<!--SR:!2026-10-21,16,290-->
+<!--SR:!2027-02-09,48,290-->
 - Hvad kendetegner den serøse fase af penumoni grundet s. pneumoniae?:: Væske i alveoler men få neutrofile granulocytter
 <!--SR:!2027-02-06,46,290-->
 - Hvorfor er der få neutrofile granulocytter i den serøse fase af pneumoni grundet s. pneumoniae?:: De bliver dræbt af [[Pneumolysin]]
@@ -80,7 +80,7 @@ Tendens
 ## Forebyggelse og behandling
 Resistens
 - Hvordan behandles S. pneumoniae?:: [[Penicilin]]
-<!--SR:!2026-10-23,18,250-->
+<!--SR:!2027-02-24,63,270-->
 - Hvordan forebygges S. pneumoniae?:: Vaccination
 <!--SR:!2026-12-14,60,310-->
 

@@ -22,15 +22,15 @@
 - [[Tracheal cytotoxin (TCT)]]
 - [[Lipooligosaccharide (LOS)]]
 - [[Biofilm]]
-<!--SR:!2026-11-01,19,210-->
+<!--SR:!2027-01-03,11,190-->
 
 - Hvilke mekanismer giver den karakteristisek hoste fra B. pertussis?:: Der er meget mucus samtidig med at hostereceptorer bliver mere følsomme og cillierne bliver ødelagt så de nedre luftveje er generalt dårligere til at komme af med mucus
 <!--SR:!2027-07-08,199,310-->
 ## Smitte og epidimologi
 - Hvor smitsom er B. pertussis?:: MEGET smitsom
-<!--SR:!2026-12-14,60,310-->
+<!--SR:!2027-09-04,255,330-->
 - Hvilken smittevej har B. pertussis?:: Inhalation (den kan overleve i er par dage på overflader så den kan smitte derigennem)
-<!--SR:!2026-12-21,67,310-->
+<!--SR:!2027-07-23,212,310-->
 - Hvornår er B. pertussis mest smitsom?:: Kateralstadie (stadie 1) da der er her der er flest bakterier i snot etc
 <!--SR:!2026-12-26,4,270-->
 

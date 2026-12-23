@@ -18,7 +18,7 @@
 - Hvilken effekt har makrofagerne i alveolerne på væksten af L. pneumophilia?:: De forhindre ikke vækst (eller dræber) før de bliver aktiveret af cytokiner
 <!--SR:!2026-10-22,16,290-->
 - Hvordan undgår L. pneumophila at dø intracellulært?:: Forhindre fusion af fagosom og lysosom
-<!--SR:!2026-10-21,16,290-->
+<!--SR:!2027-02-28,67,310-->
 - Hvordan forhindre L. pneumophilia fagosom og lysosom i at fusionere?:: Injicere proteiner (>300) ind i cytoplasmaet af hvertcellen, den bruger [[Type II sekretion]] og [[Type IV secretion]]
 <!--SR:!2026-10-23,16,290-->
 - Hvad sker med fagosomet som indeholder L. pneumophilia?:: Det bliver omkranset af ruER (of fusionere ikke med et lysosom)
@@ -28,7 +28,7 @@
 - Hvilke patogenesefaktorer har L. pneumophila?:: [[Biofilm]]
 <!--SR:!2027-05-03,132,290-->
 - Hvad kendetegner L. pneumophilas emperaturtolerance/preferance?:: Den kan vækste i temperaturer op mod 45 grader C og dør ikke før meget højere temperaturer
-<!--SR:!2026-10-23,16,290-->
+<!--SR:!2027-02-07,46,290-->
 - Hvornår skifter L. pneumophilia phenotype?:: Når der mangler næring særligt nukleisyre
 <!--SR:!2026-10-22,16,290-->
 - Hvad kendetegner L. pneumophilias 2 phenotyper?

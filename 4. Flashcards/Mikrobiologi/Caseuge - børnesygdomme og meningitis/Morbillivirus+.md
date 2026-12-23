@@ -40,7 +40,7 @@
 - Hvilken sygdom giver morbillivirus?:: [[Mæslinger]]
 <!--SR:!2026-12-20,66,310-->
 - Hvordan er sygdomsforløbet af morbillivirus overordnet?:: 2-3 dage med feber før der kommer et karakteristisk udslet
-<!--SR:!2026-10-23,16,290-->
+<!--SR:!2027-02-08,47,290-->
 - Hvilke komplikation har morbilli virus give?
 ?
 - [[Encephalitis]]
@@ -51,7 +51,7 @@
 - Hvor mange dør af morbillivirus?:: 1/3000 smittede
 <!--SR:!2026-12-15,63,310-->
 - Hvad sker ofte efter endt morbillivirusinfektion?:: Sekundær infektion (særligt pneumonier)
-<!--SR:!2026-10-22,16,290-->
+<!--SR:!2027-02-28,67,310-->
 - Hvilken næringsmangel gør morbillivirus infektion markant værre?:: [[A-vitamin]]-mangel
 <!--SR:!2026-10-20,15,290-->
 - Hvilken infektioner giver morbillivirus ofte i patienter der mangelr [[A-vitamin]]?:: Infektioner i øjet

@@ -8,24 +8,24 @@ Nogle herpesvirus reaktiveres flere end andre
 
 Ku celler der gar virus i sig kan phosporylere acyclovir (hvorfor rammer det ikke andre celler med anden random virus i sig?)
 ### Struktur
-- Hvilken form har kapslen på HPV?:: Ikosadral
+- Hvilken form har kapslen på HHV?:: Ikosadral
 <!--SR:!2026-11-28,46,290-->
-- Hvor stor er HPV?:: Stor (150-200 nm)
+- Hvor stor er HHV?:: Stor (150-200 nm)
 <!--SR:!2026-12-25,67,310-->
-- Hvad bruger HPV som arvematriale?:: Linerært dsDNA
+- Hvad bruger HHV som arvematriale?:: Linerært dsDNA
 <!--SR:!2027-06-22,182,310-->
-- Hvordan "slukkes" HPV?:: Dens DNA pakkes i nukleosomer
+- Hvordan "slukkes" HHV?:: Dens DNA pakkes i nukleosomer
 <!--SR:!2026-12-10,58,310-->
-- Har HPV en lipidmembran?:: Ja
+- Har HHV en lipidmembran?:: Ja
 <!--SR:!2026-12-10,58,310-->
 ### Livscyklus
-- Hvordan er infektionsforløbet overordnet af HPV?:: Primær infektion -> replikation -> latens -> reaktivering
+- Hvordan er infektionsforløbet overordnet af HHV?:: Primær infektion -> replikation -> latens -> reaktivering
 <!--SR:!2026-12-02,48,290-->
-- Hvordan kommer HPV ud af cellen?:: Den får sin lipidmembran i golgi, herfra får den også en vesikel så den kan lave exodytose
+- Hvordan kommer HHV ud af cellen?:: Den får sin lipidmembran i golgi, herfra får den også en vesikel så den kan lave exodytose
 <!--SR:!2027-03-07,75,270-->
-- Hvor ofte reaktiveres HPV
+- Hvor ofte reaktiveres HHV
 
-- Hvad gør HPV for at undgå immunforsvaret? (6)
+- Hvad gør HHV for at undgå immunforsvaret? (6)
 ?
 - Inkoperere CD45 i sin cellemembran
 - Inkoperere FC$\gamma$R i sin cellemembran

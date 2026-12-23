@@ -17,7 +17,7 @@ Konjuktioner e rvigtigt så der er en T-celleepitop så der er en T-celle til at
 - Hvorfor er det til tider nødvendigt at kunjugere epitopet fra patogenet?:: Hvis det er et kulhydrat skal det sættes sammen med et protein for at det kan give et T-celle-respons (memory-B-celler kan ikke laves uden T-celler)
 <!--SR:!2027-06-13,173,310-->
 - I hvilken type vaccine er kunjuktion ofte nødvednigt?:: Vacciner rettet mod [[Bakteriens kapsel]]
-<!--SR:!2026-12-19,65,310-->
+<!--SR:!2027-10-04,285,330-->
 - Hvad bruges ikke-levende vacciner til? - Bakterieangreb
 <!--SR:!2026-09-02,1,230-->
 - Hvilke vacciner bruger proteiner fra patogener:: [[Influenzavirus+]]-vaccine (Nej? ifølge trine)

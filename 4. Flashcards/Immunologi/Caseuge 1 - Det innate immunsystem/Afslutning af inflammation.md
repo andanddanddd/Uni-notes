@@ -6,6 +6,7 @@
 ?
 - Resolvin
 - Protectin
+<!--SR:!2026-12-26,3,250-->
 
 - Hvad sker med [[Makrofager]] når inflamationsprocessen skal stoppes?:: De går fra at være M1 til at være M2 makrofager
 - Hvilke stoffer stimulere phenotypeændringen af makrofager fra M1-> M2?

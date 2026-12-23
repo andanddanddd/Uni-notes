@@ -1,7 +1,7 @@
 #flashcards/5/Mikrobiologi 
 
 - Hvad består bakteriens kapsel af?:: Store polysakkarider
-<!--SR:!2026-11-14,54,310-->
+<!--SR:!2027-08-10,230,330-->
 - Hvordan er forskellen i strukturen af kapslen og slimlaget (glykokalyx)?:: I selve kapslen er polysakkariderne organiseret hvilket det ikke er i slimlaget
 <!--SR:!2026-12-26,4,270-->
 - Hvad er formålet med kapslens slimlag?:: Side fast på overflader

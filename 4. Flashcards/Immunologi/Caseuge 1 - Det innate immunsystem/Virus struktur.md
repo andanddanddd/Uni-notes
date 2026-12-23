@@ -29,7 +29,7 @@
 
 #### Occlusion
 ![[Excalidraw/Mikrobiologi/Virus struktur|Virus struktur]] A?:: Glukoproteiner
-<!--SR:!2026-12-05,60,310-->
+<!--SR:!2027-09-03,254,330-->
 ![[Excalidraw/Mikrobiologi/Virus struktur|Virus struktur]] B?:: Nukleotid (genom)
 <!--SR:!2026-12-05,60,310-->
 ![[Excalidraw/Mikrobiologi/Virus struktur|Virus struktur]] C?:: Protein kapsel

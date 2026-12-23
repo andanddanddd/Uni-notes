@@ -24,7 +24,7 @@
 <!--SR:!2026-11-18,30,230-->
 
 - Hvorfor skal man være særlig opmærksom på feber ved små børn?:: De er generalt dårlige til at lave feber
-<!--SR:!2026-12-16,62,310-->
+<!--SR:!2027-09-15,266,330-->
 
 Aplastisk krise er noget med at dæmpe knolgemarven
 Hvis modereren giver lussingesyg evidere til barnet kan abrnet ikek længere lave røde blodlegemer

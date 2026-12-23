@@ -14,7 +14,7 @@
 - [[Levende svækkede vacciner]]
 - [[Ikke-levende vacciner]]
 - [[DNA og mRNA-baseret vacciner (tjek)]]
-<!--SR:!2026-12-21,67,310-->
+<!--SR:!2027-10-13,294,330-->
 
 
 - Hvad er en cocktailvaccine?:: Når en sprøjte indeholder flere vacciner på en gang

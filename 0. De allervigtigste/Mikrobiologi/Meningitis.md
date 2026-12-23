@@ -45,7 +45,7 @@
 - Hvilke patogene giver oftest Aseptisk meningitis?:: Vira
 <!--SR:!2026-12-21,67,310-->
 - Hvilken patogen giver oftest de værste sygdomstilfælde af meningitis?:: Bakterier
-<!--SR:!2026-12-10,58,310-->
+<!--SR:!2027-06-22,181,310-->
 - Hvilken bakterie kan give kronisk meningitis?:: [[Mycobacterium tuberculosis+]]
 <!--SR:!2026-11-24,40,290-->
 - Hvorfor kan tuberculose i hjernen pludselig aktiveres til en meningitis?:: Ved anden sygdom (særligt skoldkopper virker det til)
@@ -54,7 +54,7 @@
 
 ## Diagnostik
 - Hvordan diagnosticeres meningitis overordnet?:: Lumbalpunktur og bloddyrkning
-<!--SR:!2026-12-21,67,310-->
+<!--SR:!2027-10-13,294,330-->
 - Hvad undersøges for i [[Cerebrospinalvæsken (CSF)]] ved mistanke om meningitis?
 ?
 - Leukocytter (med noget der ligner differentialtælling)

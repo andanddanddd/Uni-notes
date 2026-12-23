@@ -24,4 +24,5 @@
 
 - Hvornår gived rubulavirusvaccinen?:: 15 mdr og 4 år
 - Hvilken type vaccine er rubulavirusvaccinen?:: Levende svækket
+<!--SR:!2026-12-26,3,250-->
 

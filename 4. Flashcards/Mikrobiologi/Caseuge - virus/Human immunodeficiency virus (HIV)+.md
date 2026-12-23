@@ -88,7 +88,7 @@
 - Hvordan forebygges vertikal smitte af HIV?:: Hvis moderen er behandlet er der en <2% risiko for at barnet bliver inficeret
 <!--SR:!2026-12-08,54,310-->
 - Hvordan undgås at HIV smitter i befolkning?:: Generalt undgå risikoadfærd og hvis dem med HIV er i behandling vil de have mindre vira i deres blod (og andre væsker) så de har sværre ved at smitte
-<!--SR:!2026-12-18,64,310-->
+<!--SR:!2027-09-29,280,330-->
 - Hvor længe skal en person med HIV være i behandling?:: Altid (pga latente vira)
 <!--SR:!2026-12-18,64,310-->
 - Hvilket angrebspunkt har de fest behandlinger mod HIV?

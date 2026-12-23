@@ -6,7 +6,7 @@
 - Hvilken form har kapslen på coronavirus?:: Rund
 <!--SR:!2026-10-17,12,270-->
 - Har coronavirus en lipidmembran?:: Ja
-<!--SR:!2026-12-20,61,310-->
+<!--SR:!2027-09-06,257,330-->
 - Hvilken type arvematriale bruger coronavirus?:: RNA+
 <!--SR:!2027-01-28,37,290-->
 - Hvilken struktur har coronavirus´ arvematriale

@@ -33,7 +33,7 @@ Overlever godt i neutrofile granulocytter
 - Pili
 - [[Opa-proteiner]]
 - IgA protease
-<!--SR:!2026-11-16,38,270-->
+<!--SR:!2027-04-04,102,270-->
 
 ![[Pasted image 20260915094444.png]]
 

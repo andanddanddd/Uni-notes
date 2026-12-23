@@ -9,4 +9,4 @@
 - Hvilket patogen giver erythema infectionsum?:: [[parvovirus]]
 <!--SR:!2027-01-12,68,230-->
 - Hvordan smitter erythema infectionsum?:: Vertikalt, blod, dråber
-<!--SR:!2026-11-03,28,270-->
+<!--SR:!2027-04-09,107,290-->

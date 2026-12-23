@@ -10,4 +10,4 @@
 - Hvordan behandles sepsis?:: Antibiotika IV, evt ilt og [[Volumenterapi]]
 <!--SR:!2027-01-07,63,310-->
 - Hvilke antibiotika bruges til sepsis med ukendt etiologi?:: [[Ampicillin]] + [[Gentamicin]]
-<!--SR:!2026-10-30,17,250-->
+<!--SR:!2027-01-02,10,230-->

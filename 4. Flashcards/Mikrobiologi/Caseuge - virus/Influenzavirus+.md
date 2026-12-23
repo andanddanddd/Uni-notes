@@ -6,7 +6,7 @@
 - Hvordan er strukturen af influenzavirus arvematriale?:: 8 lineære segmenter (kun 7 ved influenza C)
 <!--SR:!2026-12-10,58,310-->
 - Hvilken form har proteinkapslen på influenzavirus?:: Hver RNA har en helikalligenende kapsel omkring sig
-<!--SR:!2026-12-19,65,310-->
+<!--SR:!2027-09-28,279,330-->
 - Har influenzavirus en lipidmembran?:: Ja
 <!--SR:!2026-12-26,67,310-->
 - Hvad hedder influenza 2 typer glykoproteiner?:: Hemaggutinin (HA) og Neuraminidase (NA)
@@ -41,7 +41,7 @@
 
 ## Epidimologi
 - Hvorfor har influenza mulighed for at give gentagne pandemier?:: Eftersom det består af 8 seperate stykker RNA er der mulighed for [[Antigenskift]], dette er særligt muligt da der findes mange influenzavarianter i dyr
-<!--SR:!2026-12-23,65,310-->
+<!--SR:!2027-10-03,284,330-->
 - Hvor længe tager det for [[Genetisk drift]] at "lave" en virus som igen kan smitte et tidligere inficeret menneske?:: 3-5 år
 <!--SR:!2027-09-11,265,330-->
 - Hvornår er der flest tilfælde af influenza A+B?:: Vinterhalvåretet (Oktober til april i den norlige hemisphere)

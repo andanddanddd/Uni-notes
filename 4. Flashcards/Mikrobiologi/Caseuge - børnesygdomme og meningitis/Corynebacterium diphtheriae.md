@@ -13,7 +13,9 @@
 <!--SR:!2026-11-15,31,270-->
 - Danner C. diphtheriae spore?:: Nej
 - Hvor motile er cornybacterium diphtheriae?:: Imobile
+<!--SR:!2026-12-27,4,270-->
 - Hvilken type hæmolyse kan C. diphteriae lave på blod-ager-plader?:: $\beta$-hæmolyse
+<!--SR:!2026-12-27,4,270-->
 
 ## Patogenese
 - Hvilke celler inficere C. diphtheriae?
