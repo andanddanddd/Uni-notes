@@ -19,5 +19,5 @@
 - [[Rubulavirus+]]
 <!--SR:!2026-12-26,4,270-->
 
-- Hvilken virus vaccineres imod i 12-års alderen?:: [[Humane Herpes Virus (HPV)]]
+- Hvilken virus vaccineres imod i 12-års alderen?:: [[Humane Herpes Virus (HHV)]]
 <!--SR:!2026-12-26,4,270-->
