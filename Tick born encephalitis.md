@@ -23,7 +23,9 @@
 ### Forebyggelse og behandling
 
 - Hvordan forebygges TBE?:: Vaccination
-- Hvad karakteriserer TBE-vaccinationen?:: 
+- Hvad karakteriserer TBE-vaccinationen?:: Inaktiveret virus ([[Ikke-levende vacciner]])
+- Hvornår gived TBE-vaccinen?:: Til folk der er meget "ude i naturen" i fx Sverige, Baltikum eller Central Europa
+- Beskriv dosering af TBE-vaccinen:: Der gived 3 initielle doser (over ca 1,5 år) hvorefter en booster bør gived en gang hver 5. år
 
 
 

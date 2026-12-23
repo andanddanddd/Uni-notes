@@ -11,3 +11,5 @@
 <!--SR:!2026-12-09,57,310-->
 - Hvor dybt går infektioner med VZV?:: Dermis
 <!--SR:!2026-12-09,55,310-->
+- Hvad karakterisere VZV-vaccinen mod helvedesild?:: Sub-unit-vaccine (overfladeprotein, se [[Ikke-levende vacciner]])
+- Hvem får VZV-vaccinen mod helvedesild?:: Mennesker over 50

@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Tick born encephalitis.md",
+                "file": "4. Flashcards/Mikrobiologi/Caseuge - virus/VZV+.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,7 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Tick born encephalitis"
+              "title": "VZV+"
             }
           }
         ]
@@ -112,7 +112,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "arbovi",
+                "query": "VZV",
                 "matchingCase": true,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -136,7 +136,8 @@
               "title": "Bookmarks"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -281,10 +282,11 @@
   },
   "active": "4cc1ebc42539beb0",
   "lastOpenFiles": [
+    "4. Flashcards/Mikrobiologi/Caseuge - børnesygdomme og meningitis/Encephalitis.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - virus/Arboviruses.md",
+    "Tick born encephalitis.md",
     "1. Fag/Mikrobiologi.md",
     "Externe dokumenter/MIkrobiologi/Børnesygdomme og meningitis/Slides - Bakterier_børnesygdomme.pdf",
-    "Tick born encephalitis.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - virus/Arboviruses.md",
     "4. Flashcards/Mikrobiologi/Caseuge - børnesygdomme og meningitis/Borrelia burgdorferi+.md",
     "3. Forelæsninger/Mikrobiologi/Caseuge - Børnesygdomme og Meningitis/Forelæsning - Børnesygdomme.md",
     "0. De allervigtigste/Eksamensplan 5 sem.md",
