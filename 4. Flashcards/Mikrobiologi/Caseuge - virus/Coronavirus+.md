@@ -34,7 +34,7 @@
 - Hvornår ses flest tilfælde af coronavirus?:: Vinter og tidlig forår
 <!--SR:!2027-06-29,189,310-->
 - Hvad kendetegner smittetilfælde af coronavira?:: De har flere gange givet store epidemier/pandemier når en ny zoonose sker
-<!--SR:!2026-10-22,16,290-->
+<!--SR:!2027-02-28,67,310-->
 - Hvor "lever" $\alpha$ og $\beta$ coronavirus normalt?:: Pattedyr (inkl mennesker)
 <!--SR:!2026-11-09,25,270-->
 - Hvor lever $\delta$ og $\gamma$ coronavirus normalt?:: Fugle

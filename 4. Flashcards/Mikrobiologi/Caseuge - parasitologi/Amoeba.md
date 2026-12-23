@@ -7,7 +7,7 @@
 - Eksempel på amoeba?:: [[Entamoeba histolytika]]
 <!--SR:!2026-12-23,2,210-->
 - Hvordan bevæger amoeba sig?:: De skyder en pseudopo frem og bevæger derefter resten af cit cytoplasma derhen![[Pasted image 20261006114344.png]]
-<!--SR:!2026-10-30,15,290-->
+<!--SR:!2027-02-05,44,290-->
 - Hvilke infektioner giver amoeba typisk?:: Tarminfektioner
 <!--SR:!2026-10-29,16,290-->
 - ![[Pasted image 20261005131321.png]]

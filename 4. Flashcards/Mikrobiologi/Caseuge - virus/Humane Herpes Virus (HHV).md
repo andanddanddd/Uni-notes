@@ -20,7 +20,7 @@ Ku celler der gar virus i sig kan phosporylere acyclovir (hvorfor rammer det ikk
 <!--SR:!2026-12-10,58,310-->
 ### Livscyklus
 - Hvordan er infektionsforløbet overordnet af HHV?:: Primær infektion -> replikation -> latens -> reaktivering
-<!--SR:!2026-12-02,48,290-->
+<!--SR:!2027-07-04,193,310-->
 - Hvordan kommer HHV ud af cellen?:: Den får sin lipidmembran i golgi, herfra får den også en vesikel så den kan lave exodytose
 <!--SR:!2027-03-07,75,270-->
 - Hvor ofte reaktiveres HHV

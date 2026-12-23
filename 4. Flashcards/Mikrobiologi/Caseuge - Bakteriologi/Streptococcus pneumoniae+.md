@@ -87,8 +87,8 @@ Resistens
 #### Vaccination
 - Hvad kendetegner S. pneumoniae vaccinationen?:: Kapsidvaccine ([[Subunitvacciner]])
 <!--SR:!2026-12-15,63,310-->
-- Hvornår vaccineres man mod S. pneumoniae?:: 3,5,12 mdr
+- Hvornår vaccineres man mod S. pneumoniae?:: 3,5,12 mdr (og udsatte voksne)
 <!--SR:!2026-12-11,57,310-->
 - Hvorfor kan man blive inficeret med S. pneumoniae selvom man er vaccineret?:: Der er ca 90 forskellige kapsler og vi vaccinere ikke mod dem allle
 <!--SR:!2027-09-27,279,330-->
-- Hvad kaldes pneumokokvaccinationen der gives i børnevaccinationsprogrammet?:: PVC 15 (OBS blev ændre i 2025)
+- Hvad kaldes pneumokokvaccinationen der gives i børnevaccinationsprogrammet og hvad betdyer det?:: PCV 15 dvs 15 serotyper altså 15 forskellige kapsler(OBS blev ændre i 2025)

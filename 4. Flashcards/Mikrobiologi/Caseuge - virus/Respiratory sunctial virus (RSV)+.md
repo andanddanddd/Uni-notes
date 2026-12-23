@@ -44,5 +44,6 @@
 - Hvad kendetegner RSV-vaccinationen?:: Rekombineret proteinvaccine ([[Ikke-levende vacciner]])
 - Hvem vaccineres mod RSV?:: Gravide, ældre og immunkomprimenterede
 - Hvorfor vaccineres gravide mod RSV?:: Det er en af de hyppigste indlæggelsesårsager hos spædbørn, ved at vaccinere gravide får de noget mere passiv immunisering
+<!--SR:!2026-12-27,4,270-->
 
 

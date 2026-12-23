@@ -241,5 +241,5 @@ Voksen, risikogrupper og andre
 - [x] Hepatitis A, B
 - [x] RSV
 - [x] Corona virus
-- [ ] Influenza virus
-- [ ] PCV15
+- [x] Influenza virus
+- [x] PCV15
