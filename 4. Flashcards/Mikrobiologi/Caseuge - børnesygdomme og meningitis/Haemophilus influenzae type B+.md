@@ -37,7 +37,7 @@ Smitevej
 - [[Pneumoni]]
 - [[Epiglottitis]]
 - [[Meningitis]]
-<!--SR:!2026-11-17,39,290-->
+<!--SR:!2027-05-30,158,310-->
 
 - Hvilke(n) type pneumoni giver H. influenzae?:: Både [[Bronkopneumoni]], [[Lobær pneumoni]] og [[Atypisk pneumoni]]
 <!--SR:!2027-02-27,67,310-->

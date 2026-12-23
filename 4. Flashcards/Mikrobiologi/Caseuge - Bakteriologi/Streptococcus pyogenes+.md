@@ -30,7 +30,7 @@
 - Fibronectin bindende protein
 - Streptokinase
 - SpeB-cystein protease
-<!--SR:!2026-10-23,25,230-->
+<!--SR:!2027-01-04,12,210-->
 
 - Hvilken effekt har det at S. pyogenes har C5a-peptidase?::Der sker mindre inflammation
 <!--SR:!2027-09-25,279,330-->
@@ -64,6 +64,6 @@
 
 ## Behandling
 - Hvordan behandles pharyngitis forårsaget af S. pyogenes?:: [[Penicilin]] (PO)
-<!--SR:!2026-11-23,56,310-->
+<!--SR:!2027-08-21,241,330-->
 - Hvorfor er det vigtigt at fortsætte en antibiotikakur imod S. pyogenes?:: Ellers er der risiko for komplikationer ([[Reumatisk feber]] og [[Glomerulonephritis]])
 <!--SR:!2026-12-06,67,310-->

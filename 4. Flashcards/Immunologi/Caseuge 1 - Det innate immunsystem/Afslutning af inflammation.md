@@ -13,6 +13,7 @@
 ?
 - [[IL-4]]
 - [[IL-13]]
+<!--SR:!2026-12-24,1,230-->
 
 - Hvilke antiinflamatoriske stoffer producere M2-makrofager?
 - [[IL-10]]

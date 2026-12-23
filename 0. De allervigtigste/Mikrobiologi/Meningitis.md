@@ -19,7 +19,7 @@
 ?
 - [[Streptococcus agalactiae]]
 - [[Escherichia coli+]]
-<!--SR:!2026-11-15,27,230-->
+<!--SR:!2027-01-05,13,210-->
 
 - Hvilken virus giver oftest meningitis?:: [[Enterovirus]]
 <!--SR:!2026-11-28,39,270-->

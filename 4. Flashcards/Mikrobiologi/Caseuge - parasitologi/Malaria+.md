@@ -70,7 +70,7 @@
 - Hvordan diagnosticeres malaria overordnet?:: Blodudstryg + bloddyrkning eller PCR
 <!--SR:!2026-10-30,15,290-->
 - Hvornår mistænkes malaria?:: Feber på personer der for nyligt har været i en malariaområde
-<!--SR:!2026-10-30,15,290-->
+<!--SR:!2027-02-05,44,290-->
 - Hvad kendetegner sesitivitet og fejl på hurtigttest mod malaria?:: De er meget sensitive men kan give falsk-negative (fanger 85% af tilfælde)
 <!--SR:!2026-10-30,15,290-->
 

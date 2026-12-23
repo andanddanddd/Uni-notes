@@ -15,7 +15,7 @@
 - Hvad kendetegner smitte med shigella?:: Der skal meget få bakterier til at inficere et menneske (hundrede til et par tusind)
 <!--SR:!2027-07-02,192,310-->
 - Hvad sker men shigella i mavesækken?:: De stopper med at replicere med de dør ikke
-<!--SR:!2026-10-24,29,270-->
+<!--SR:!2027-03-10,77,270-->
 - Hvordan kommer shigella fra en celle til en anden?:: Den udskiller IcsA hvilket rearrangere aktin bag bakterien, det får aktin til aggere moter der skubber shigella ind i nabocellen (dvs shigella ender inde i 2 membraner i den nye celle, 1 fra den gamle og 1 fra den nye celle
 <!--SR:!2026-12-01,63,310-->
 - Hvordan kan shigella komme ind i entercytter?:: Igennem den basolaterale side eller fra en anden enterocyt af

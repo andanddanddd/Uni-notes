@@ -62,9 +62,7 @@
 	- [ ] **Salmonella**
 	- [ ] **Campylobactor**
 - [ ] **3/1-27** (Virus)
-	- [ ] Tuberculose
 	- [ ] Proteus miribalis
-	- [ ] Pseudomonas aeruginosa
 	- [ ] **Rubulavirus**  
 	- [ ] **Morbillivirus**  
 	- [ ] **Respiratory sunctial virus (RSV)**

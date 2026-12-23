@@ -10,7 +10,7 @@
 - Hvor lever L. pneumophila normalt?:: Vand (og intracellulært i ferskvandsamøber og [[Protozoa]])
 <!--SR:!2026-10-25,16,290-->
 - Hvilket oxidativt miljø lever L. pneumophila bedst i?:: Aerob
-<!--SR:!2026-12-05,46,290-->
+<!--SR:!2027-06-26,185,310-->
 
 ## Patogenese
 - Hvilke celler inficere L. pneumophila?:: Makrofager i [[Alveoler]]ne
@@ -54,7 +54,7 @@
 - Hvordan smitter L. pneumophila?:: Gennem vand særligt vandbeholdere, men det kan også smitte fra menneske til menenske gennem dråber (det er den bakterie der hyppigst smitter fra vand i USA)
 <!--SR:!2026-12-19,60,310-->
 - Hvem smittes ofte af L. pneumophila?:: Ældre
-<!--SR:!2026-11-30,42,290-->
+<!--SR:!2027-04-24,122,290-->
 
 ## Symptomer og komplikationer
 - Hvilke infektioner giver L. pneumophila?:: [[Atypisk pneumoni]] (men alvorligt)

@@ -7,7 +7,7 @@
 - Hvilken form har B. pertussis?:: Kokker (kan ligne korte )
 <!--SR:!2026-11-01,25,290-->
 - Hvor lever B. pertussis normalt?:: I mennesker (den giver forkølelse i ellers raske voksne dermed kan de smitte til børn der bliver meget syge)
-<!--SR:!2026-11-25,43,290-->
+<!--SR:!2027-06-14,173,310-->
 - Hvilket oxidativt miljø lever B. pertussis bedst i?:: Den er aerob
 <!--SR:!2026-10-31,24,270-->
 

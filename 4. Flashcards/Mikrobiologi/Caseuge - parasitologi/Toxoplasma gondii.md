@@ -11,7 +11,7 @@
 - Hvilke dyr inficere T. gondii?:: De fleste varmblodede dyr (særligt katte)
 <!--SR:!2026-11-13,24,270-->
 - Hvilken effekt har T. gondii på gnavere?:: De bliver mere risikovillige
-<!--SR:!2026-10-30,15,290-->
+<!--SR:!2027-02-24,63,310-->
 - Hvor "normal" er T. gondii i DK?:: 26% af bloddonere har antistoffer imod det
 <!--SR:!2026-11-19,31,270-->
 - Hvilke symptomer giver T. gondii?:: Ofte asymptomatisk  eller giver det cervical lymfadenitis med influanza-lignende symptomer

@@ -11,7 +11,7 @@
 - Hvor ofte fører H. pylori til en ulcussygedom?:: I 10-15% af smittede
 <!--SR:!2026-11-14,44,290-->
 - Hvordan overlever helicobakter pylori i mavesækken?:: Den har urease ([[Ureasetest]])
-<!--SR:!2026-12-17,63,310-->
+<!--SR:!2027-09-21,272,330-->
 
 ### Behandling
 - Hvad består tripelterapi mod H. pylori overodnet af?:: [[Syrepumpehæmmer]] + 2 antibiotika

@@ -10,7 +10,7 @@
 - [[Haemophilus influenzae type B+]]
 - [[Streptococcus pneumoniae+]]
 - [[Polio]]
-<!--SR:!2026-12-20,66,310-->
+<!--SR:!2027-10-09,290,330-->
 
 - Hvilke patogener vaccineres imod ved 15 mdr og 4 år?
 ?
