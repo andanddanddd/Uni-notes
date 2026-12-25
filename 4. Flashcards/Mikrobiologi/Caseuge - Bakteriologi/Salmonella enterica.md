@@ -1,7 +1,7 @@
 #flashcards/5/Mikrobiologi 
 
 - Hvilken type cellevæg har salmonella?:: Gram negativ
-<!--SR:!2026-12-05,66,310-->
+<!--SR:!2027-10-07,286,330-->
 - Hvilken form har salmonella?:: Stav
 <!--SR:!2027-09-25,276,330-->
 - Hvor bevægelig er salmonella?:: Bevægelig

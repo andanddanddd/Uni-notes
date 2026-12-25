@@ -5,7 +5,7 @@
 - Hvordan kommer virus ind i en celle?:: Enten receptormedieret endocytose eller fusion med cellemembranen
 <!--SR:!2027-09-22,271,330-->
 - Hvad kan en virus bruge som ligand til receptormedieret endocytose?:: Glykoproteiner eller selve kapslen
-<!--SR:!2026-12-10,63,310-->
+<!--SR:!2027-09-19,268,330-->
 - Hvordan kommer genomet ud af kapslen?:: Ofte sker der en konformitetsændring når virussen binder til værtcellen der tillader genomet i at slippe ud, andre gange kræver det enzymatisk hjælp fra værtscellen
 <!--SR:!2027-10-13,294,330-->
 ## Replikation

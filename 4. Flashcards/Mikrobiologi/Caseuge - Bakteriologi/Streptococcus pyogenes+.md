@@ -12,7 +12,7 @@
 - Hvad sker med streptococcus pyogenes når den udtørre?:: Den dør (i modsætning til [[Staphylococcus aureus+]])
 <!--SR:!2027-07-04,195,310-->
 - Hvordan smitter streptococcus pyogenes?:: Dråber (eller når man deler mad)
-<!--SR:!2026-12-02,65,310-->
+<!--SR:!2027-09-29,278,330-->
 
 ## Patogenese
 - Hvorfor bliver S. pyogenes ikke "skyldes" væk i pharynx?

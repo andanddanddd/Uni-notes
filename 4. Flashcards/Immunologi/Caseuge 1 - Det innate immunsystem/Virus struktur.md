@@ -5,7 +5,7 @@
 - Hvad kaldes viruskaplsen?:: Kapsid
 <!--SR:!2027-08-14,234,330-->
 - Hvad består en virus overordnet af?:: Nukleinsyre inde i en proteinkapsel
-<!--SR:!2026-12-07,62,310-->
+<!--SR:!2027-09-11,260,330-->
 - Hvor i virus findes glukoproteiner?:: Udenpå kapslen eller lipidmembranen hvis den har sådan en (de er ikke begge steder på en gang)
 <!--SR:!2027-09-29,283,330-->
 - Hvad er viras kappe lavet af?:: Fedt fra humane celler, når de bevæger sig ud af cellen

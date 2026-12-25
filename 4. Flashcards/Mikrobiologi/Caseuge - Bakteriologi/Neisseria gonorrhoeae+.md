@@ -25,7 +25,7 @@ Methylblot på slide 8
 - Hvorfor er N. gonorrhoeae ikke en større epidemi end det er når det smitter så hyppigt ved samleje?:: Det giver hurtigt symptomer og man kan derfor behandle det hurtigt
 <!--SR:!2026-11-30,56,310-->
 - Hvad er sandsynligheden for at en person inficeret med N. gonorrhoeae smitter?:: 50% pr samleje
-<!--SR:!2026-12-12,65,310-->
+<!--SR:!2027-10-01,280,330-->
 ## Patogenese
 Overlever godt i neutrofile granulocytter
 - Hvilke patogenesefaktorer har N. gonorrhoaea?

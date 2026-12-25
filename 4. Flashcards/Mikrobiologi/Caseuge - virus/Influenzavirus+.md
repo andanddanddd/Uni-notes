@@ -74,7 +74,7 @@
 <!--SR:!2027-06-15,176,310-->
 ## Forebyggelse og behandling
 - Hvordan behandles influenza oftest?:: Symptombehandling
-<!--SR:!2026-12-18,64,310-->
+<!--SR:!2027-09-26,275,330-->
 - Hvordan forebygges influenza?:: Vacciner
 <!--SR:!2027-09-19,271,330-->
 - Hvad kendetegner influenzavaccinen?:: Subunitvaccine ([[Ikke-levende vacciner]])

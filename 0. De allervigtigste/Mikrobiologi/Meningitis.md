@@ -47,7 +47,7 @@
 - Hvilken patogen giver oftest de værste sygdomstilfælde af meningitis?:: Bakterier
 <!--SR:!2027-06-22,181,310-->
 - Hvilken bakterie kan give kronisk meningitis?:: [[Mycobacterium tuberculosis+]]
-<!--SR:!2026-11-24,40,290-->
+<!--SR:!2027-06-01,158,310-->
 - Hvorfor kan tuberculose i hjernen pludselig aktiveres til en meningitis?:: Ved anden sygdom (særligt skoldkopper virker det til)
 <!--SR:!2027-07-06,198,310-->
 ![[Pasted image 20260924115519.png]]

@@ -2,7 +2,7 @@
 
 
 - Hvad kaldes hepatitis A også og hvorfor?:: Infektion hepatitis da det forekommer i epidemier (også HAV)
-<!--SR:!2026-10-26,7,250-->
+<!--SR:!2027-01-19,25,270-->
 ## Struktur
 - Hvilken form har kapslen på hepatitis A
 - Har hepatitis A en lipidmembran?:: Nej

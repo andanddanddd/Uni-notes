@@ -9,7 +9,7 @@
 - Hvad kaldes type I eksotoksiner også?:: [[Superantigener]]
 <!--SR:!2027-07-08,198,310-->
 - Hvad gør type II eksotoksiner?:: Danner pore og lysere celler
-<!--SR:!2026-11-02,45,290-->
+<!--SR:!2027-05-05,131,290-->
 - Hvad gør type III eksotoksiner?:: Bliver transporteret ind i cellen via receptormedieret endocytose, her ændre den cellens virkningsmekanismer
 <!--SR:!2027-09-09,263,330-->
 - Hvad gør immunforsvaret mod eksotoksiner?:: Neutralisere dem med [[Antistoffer]]

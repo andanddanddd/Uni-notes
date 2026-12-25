@@ -5,7 +5,7 @@
 - Tid før virkning
 - Bakteriers følsomhed
 - Bivirkninger
-<!--SR:!2026-11-18,58,310-->
+<!--SR:!2027-06-23,180,310-->
 
 ![[Bakteriecider vs bakteriestatiske midler]]
 

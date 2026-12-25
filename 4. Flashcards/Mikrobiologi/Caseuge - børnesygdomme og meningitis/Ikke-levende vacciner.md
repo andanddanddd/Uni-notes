@@ -20,4 +20,4 @@
 <!--SR:!2027-06-10,170,310-->
 
 - Hvilken vaccine indeholder patogener som ikke kan replikere?:: [[Polio]]
-<!--SR:!2026-11-25,65,310-->
+<!--SR:!2027-09-30,279,330-->

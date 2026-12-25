@@ -10,7 +10,7 @@
 - Hvilken sygdom giver VZV ved reaktivering?:: [[Helvedes ild]]
 <!--SR:!2026-12-09,57,310-->
 - Hvor dybt går infektioner med VZV?:: Dermis
-<!--SR:!2026-12-09,55,310-->
+<!--SR:!2027-08-18,236,330-->
 - Hvad karakterisere VZV-vaccinen mod helvedesild?:: Sub-unit-vaccine (overfladeprotein, se [[Ikke-levende vacciner]])
 <!--SR:!2026-12-27,4,270-->
 - Hvem får VZV-vaccinen mod helvedesild?:: Mennesker over 50 (særligt immunkomprimenterede)

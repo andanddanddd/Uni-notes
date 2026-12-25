@@ -11,7 +11,7 @@ Ku celler der gar virus i sig kan phosporylere acyclovir (hvorfor rammer det ikk
 - Hvilken form har kapslen på HHV?:: Ikosadral
 <!--SR:!2026-11-28,46,290-->
 - Hvor stor er HHV?:: Stor (150-200 nm)
-<!--SR:!2026-12-25,67,310-->
+<!--SR:!2027-10-14,293,330-->
 - Hvad bruger HHV som arvematriale?:: Linerært dsDNA
 <!--SR:!2027-06-22,182,310-->
 - Hvordan "slukkes" HHV?:: Dens DNA pakkes i nukleosomer
