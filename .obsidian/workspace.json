@@ -17,6 +17,8 @@
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
+                "propertiesDisplay": null,
+                "inlineTitle": null,
                 "backlinkOpts": {
                   "collapseAll": false,
                   "extraContext": false,
@@ -71,7 +73,10 @@
               "state": {
                 "file": "1. Fag/Mikrobiologi.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "Mikrobiologi"
@@ -275,11 +280,10 @@
       "bases:Create new base": false,
       "obsidian-excalidraw-plugin:New drawing": false,
       "obsidian-git:Open Git source control": false,
-      "table-editor-obsidian:Advanced Tables Toolbar": false,
-      "obsidian-spaced-repetition:Review flashcards": false
+      "table-editor-obsidian:Advanced Tables Toolbar": false
     }
   },
-  "active": "750616f935318b58",
+  "active": "0620d66ef0f3a4b2",
   "lastOpenFiles": [
     "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Streptococcus pneumoniae+.md",
     "4. Flashcards/Mikrobiologi/Caseuge - virus/Influenzavirus+.md",

@@ -11,4 +11,4 @@
 - Hvordan behandles EHEC?:: KUN væsker og elektrolytter IKKE antibiotika
 <!--SR:!2026-12-03,64,310-->
 - Hvorfor giver man ikke antibiotika til EHEC?:: Det øger risikoen for [[Hæmolytisk uræmisk syndrom (HUS)]]
-<!--SR:!2026-12-01,63,310-->
+<!--SR:!2027-01-24,32,290-->

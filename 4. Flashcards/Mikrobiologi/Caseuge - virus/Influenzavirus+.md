@@ -26,7 +26,7 @@
 - Hvilke(n) undertype af influenza giver de værste infektioner?:: A (og B)
 <!--SR:!2027-09-05,257,330-->
 - Hvilken undertype af influenza ses oftest?:: A
-<!--SR:!2026-12-19,65,310-->
+<!--SR:!2027-09-23,274,330-->
 ## Livscyklus
 - Hvordan smitter influenza?:: Dråber
 <!--SR:!2027-09-18,269,330-->
@@ -47,7 +47,7 @@
 - Hvornår er der flest tilfælde af influenza A+B?:: Vinterhalvåretet (Oktober til april i den norlige hemisphere)
 <!--SR:!2026-12-12,58,310-->
 - Hvornår er der flest tilfælde af influenza C?:: Den er ikke sæsonafhængig men smitter primært børn under 4 år
-<!--SR:!2026-12-17,63,310-->
+<!--SR:!2027-09-16,267,330-->
 
 ## Sygdomme og komplikationer
 - Hvilke symptomer giver influenzavirus oftest?

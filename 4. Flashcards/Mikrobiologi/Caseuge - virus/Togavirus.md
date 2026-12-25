@@ -8,7 +8,7 @@
 - Har togavirus en lipidmembran?:: Ja
 <!--SR:!2026-10-18,12,270-->
 - Hvilken type arvematriale bruger togavirus?:: RNA+
-<!--SR:!2026-12-06,47,290-->
+<!--SR:!2027-06-30,189,310-->
 - Hvilken struktur har togavirus´ arvematriale
 ## Livscyklus
 - Hvilke celler inficere togavirus

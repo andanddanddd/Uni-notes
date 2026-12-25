@@ -10,7 +10,7 @@
 - Hvilken type arvematriale bruger rhinovirus?:: RNA+
 <!--SR:!2027-01-11,67,310-->
 - Hvilken struktur har rhinovirus´ arvematriale?:: 1 RNAmolekyle
-<!--SR:!2026-10-25,16,290-->
+<!--SR:!2027-02-26,65,310-->
 ## Livscyklus
 - Hvilke celler inficere rhinovirus?:: Epitelceller i næsen og nasopharynx
 <!--SR:!2027-02-23,63,310-->

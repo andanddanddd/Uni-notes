@@ -13,7 +13,7 @@
 - Hvilken funktion har glykoproteinerne på virus?:: Komme ind i celler
 <!--SR:!2027-10-07,291,330-->
 - Hvad kaldes viruses genom + dens kapsel?:: Nukleokapsid
-<!--SR:!2026-110-04,12,12,270-->
+<!--SR:!2026-12-28,5,32-->
 - Hvad er funktionen af M-proteiner?:: Hjælpe med budding og stabilisere kontakten mellem glykoprotein og værtscelle
 <!--SR:!2026-11-17,43,290-->
 ![[Pasted image 20260917095932.png|429]]

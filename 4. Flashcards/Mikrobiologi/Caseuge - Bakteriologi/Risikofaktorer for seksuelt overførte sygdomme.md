@@ -23,7 +23,7 @@
 - Herpes
 - [[Neisseria gonorrhoeae+]]
 - [[HPV]]
-<!--SR:!2026-11-15,43,290-->
+<!--SR:!2027-06-12,171,310-->
 
 - Hvilke seksuelt overførte sygdomme får kun dem der udøver høj-risiko adfærd?
 ?

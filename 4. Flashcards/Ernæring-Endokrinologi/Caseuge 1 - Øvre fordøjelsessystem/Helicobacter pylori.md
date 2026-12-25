@@ -9,7 +9,7 @@
 - Hvornår bliver man oftest smittet med H. pylori?:: I barndommen
 <!--SR:!2027-08-08,231,330-->
 - Hvor ofte fører H. pylori til en ulcussygedom?:: I 10-15% af smittede
-<!--SR:!2026-11-14,44,290-->
+<!--SR:!2027-06-19,178,310-->
 - Hvordan overlever helicobakter pylori i mavesækken?:: Den har urease ([[Ureasetest]])
 <!--SR:!2027-09-21,272,330-->
 

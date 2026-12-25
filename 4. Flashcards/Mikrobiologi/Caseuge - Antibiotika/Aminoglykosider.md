@@ -9,7 +9,7 @@
 - Hvordan opnås resistense mod aminoglykosider?:: Enzymatisk nedbrydning
 <!--SR:!2026-10-31,43,290-->
 - Hvilke bakterier kan opnå resistens mod aminoglykosider ved at forhindre transport ind i cellen?:: Anerobe (stadig gram-negative)
-<!--SR:!2026-11-07,45,290-->
+<!--SR:!2027-01-15,23,270-->
 - Hvilken patientgruppe skal være påpaselig med aminoglykosider?:: Mennesker med nedsat nyrefunktion
 <!--SR:!2026-11-18,58,310-->
 - Hvordan administreres aminoglykosider?:: IV (til tider intrathekalt)

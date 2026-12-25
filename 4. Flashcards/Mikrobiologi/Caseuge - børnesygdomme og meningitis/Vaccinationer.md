@@ -20,7 +20,7 @@
 - Hvad er en cocktailvaccine?:: Når en sprøjte indeholder flere vacciner på en gang
 <!--SR:!2026-11-27,67,310-->
 - Hvorfor er flokimmunitet smart?:: Det giver beskyttelse til uvaccinerede mennesker
-<!--SR:!2026-11-27,67,310-->
+<!--SR:!2027-10-12,293,330-->
 - Hvad er målet at immunsystemet gør når vi vaccinere mod en virus?
 ?
 - Antistoffer der forhindre virusens tilhæftning

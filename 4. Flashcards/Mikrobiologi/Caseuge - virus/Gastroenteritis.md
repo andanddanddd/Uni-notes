@@ -7,4 +7,4 @@
 - [[Præformeret toksin (gastroenteritis)]]
 - [[Sekretorisk enteritis]]
 - [[Inflammatorisk enterocolitis]]
-<!--SR:!2026-12-04,65,310-->
+<!--SR:!2027-10-01,282,330-->

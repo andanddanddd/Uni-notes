@@ -9,7 +9,7 @@
 <!--SR:!2027-02-25,65,310-->
 - Hvordan lejres P. aeruginosa?
 - Hvor lever P. aeruginosa normalt?:: Vand (eller våde overflader) og grøntsager
-<!--SR:!2026-10-31,16,290-->
+<!--SR:!2027-02-25,64,310-->
 - Hvilket oxidativt miljø lever P. aeruginosa bedst i?:: Mange er obligat aerobe men nogle kan bruge nitrat som elektronacceptor
 <!--SR:!2027-02-03,43,290-->
 - Hvad kendetegner mobiliteten af P. aeruginosa?:: Den er motil (både ved hjælp af [[Flagel]]ler, men også [[Twiching]]
