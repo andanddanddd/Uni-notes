@@ -2,7 +2,7 @@
 
 - Hvilken bakterie giver oftest infektioner i og omkring hårsækkene?: [[Staphylococcus aureus+]]
 - Hvad kaldes en infektion i hårsækken der ikke udstråler andre steder?:: [[Foliculitis]]
-<!--SR:!2026-11-29,62,310-->
+<!--SR:!2027-09-12,261,330-->
 - Hvad kaldes en infektion i hårsækken der udstråler til dermis?:: [[Furuncle]]
 <!--SR:!2027-09-19,270,330-->
 - Hvad kaldes en infektioner i hårsækken der udstråler dermis og subcutis?:: [[Carpuncle]]

@@ -61,7 +61,7 @@ Kan give blivende bruskskade
 - Hvad kendetegner det udflåd der kan komme fra penis ved en N. gonorrhoeae infektion?:: Det er tykt
 <!--SR:!2026-12-03,58,310-->
 - Hvad kaldes tilstanden når N. gonorrhoeae når adnexa?:: [[Pelvic inflammatory disease (PID)]]
-<!--SR:!2026-11-05,33,270-->
+<!--SR:!2027-03-23,88,270-->
 - Hvilken tilstand kan det give hvis N. gonorrhoeae bevæger sig "dybere" i en mand:: [[Epididymidis]]
 <!--SR:!2027-01-23,34,290-->
 - Hvad sker overordnet hvis man for N. gonorrhoeae fra oralsex?:: Det giver usymptomatisk pharyngitis

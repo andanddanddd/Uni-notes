@@ -9,7 +9,7 @@ mRNA er en damp
 - Hvordan undgås at arvematrialet i vacciner med mRNA/DNA ender i genomet?:: Laver det til et plasmid (circulært DNA)
 <!--SR:!2027-09-19,273,330-->
 - Eksempel på mRNA-vaccine?:: Covid-19-vaccine
-<!--SR:!2026-11-26,66,310-->
+<!--SR:!2027-10-06,285,330-->
 - Hvilken ulempe kan mRNA/DNA-vacciner have?:: Der er ofte kun få antigener (man skal sikre sig at man ikke kan have "de forkerte" HLA-molekyler)
 <!--SR:!2027-09-01,253,330-->
 - Hvordan kommer arvematrialet ind i cellerne?:: Man bruger en deaktiveret virus eller nanopartikkel som vektor

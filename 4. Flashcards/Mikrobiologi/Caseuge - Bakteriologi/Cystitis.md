@@ -33,7 +33,7 @@
 - Hvilke præventionstype giver øget risiko for cystitis og hvorfor?:: Spermacider dræber normalfloraen og pessar kan forhindre blæren i at blive tømt helt (de bliver ofte brugt sammen)
 <!--SR:!2026-12-08,67,310-->
 - Hvilke risikofaktorer har mænd for at få cystitis?:: Ny sexuel partner og analsex
-<!--SR:!2026-12-08,67,310-->
+<!--SR:!2027-10-15,294,330-->
 ## Symptomer
 - Hvilke symptomer har cystitis?
 ?

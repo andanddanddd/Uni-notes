@@ -28,6 +28,7 @@
 	Hvordan modificeres NAM og NAG så de kan indgå i murein?:: Der tilføjes først UDP der efterfølegnde fjernes ved tilføjes den kyrdsbindende peptidkæde (alt sammen i cytoplasma)
 - Hvordan kommer de modificerede monosakkarider ud af cellen?:: En "lipid-carrier" (bactoprenol) sættes fast på polysakkariden med peptidkæden derpå, hvorefter den flipper ud på ydsersiden
 - Hvad er en unit der transporetres ud af bakteriens til brug i peptidoglykanlaget?:: En unit består af både NAM og NAG med påsat peptidkæde
+<!--SR:!2026-12-29,4,270-->
 - Hvornår sammenslttes NAM og NAG?:: I cytoplasma efter peptidkæden er påsat NAM (og så selvfølgelig igen ektracellulært med en anden unit)
 - I hvilken rækkefølge sker den ekstracellulære samling af murein?:: Først sammensættes sukkerklderne og derefter sker krydsbindingerne
 <!--SR:!2027-07-14,206,310-->
@@ -37,7 +38,7 @@
 ?
 - D-alanin
 - Lysin (eller modificeret lysin)
-<!--SR:!2026-11-28,67,310-->
+<!--SR:!2027-10-14,293,330-->
 
 - Hvilken modificering kan ske til lysin i de krydsbindende peptidkæder?:: Carboxylering af sidekæden
 <!--SR:!2027-07-18,210,310-->

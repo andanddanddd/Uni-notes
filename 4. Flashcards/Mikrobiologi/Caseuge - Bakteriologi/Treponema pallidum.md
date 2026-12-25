@@ -8,7 +8,7 @@
 
 ## Smitte
 - Hvad er sandsynligheden for at en person med T. pallidum giver det videre?:: 30% pr samleje
-<!--SR:!2026-12-09,63,310-->
+<!--SR:!2027-07-08,195,310-->
 - Hvordan smitter treponema pallidum?:: Ved samleje (særlig anal eller oralsex) eller potentielt fra mor til barn (det kan også smittes gennem blodtransfusioner men det screenes der for)
 <!--SR:!2027-06-23,182,310-->
 - Hvor "bor" syfilis normalt?:: Kun mennesker

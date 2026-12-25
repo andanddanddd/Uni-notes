@@ -95,7 +95,7 @@
 ?
 - Revers transkripase (ofte ved at være en nukleotid der ikke kan forlænges på)
 - Inhibase inhibitor
-<!--SR:!2026-12-06,54,310-->
+<!--SR:!2027-08-09,227,330-->
 
 
 

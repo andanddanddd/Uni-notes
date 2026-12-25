@@ -9,7 +9,7 @@
 - Hvor i virus findes glukoproteiner?:: Udenpå kapslen eller lipidmembranen hvis den har sådan en (de er ikke begge steder på en gang)
 <!--SR:!2027-09-29,283,330-->
 - Hvad er viras kappe lavet af?:: Fedt fra humane celler, når de bevæger sig ud af cellen
-<!--SR:!2026-12-10,63,310-->
+<!--SR:!2027-09-20,269,330-->
 - Hvilken funktion har glykoproteinerne på virus?:: Komme ind i celler
 <!--SR:!2027-10-07,291,330-->
 - Hvad kaldes viruses genom + dens kapsel?:: Nukleokapsid

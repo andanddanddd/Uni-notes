@@ -15,4 +15,4 @@
 - Hvad gør immunforsvaret mod eksotoksiner?:: Neutralisere dem med [[Antistoffer]]
 <!--SR:!2027-09-22,276,330-->
 - Hvorfor vaccinere man til tider imod bakteriers toksin og ikke selve bakterien?:: Fordi det stadig tager tid at dræbe bakterierne efter en vaccine så de vil have tid til at udskille deres toksiner
-<!--SR:!2026-11-22,62,310-->
+<!--SR:!2027-09-13,262,330-->

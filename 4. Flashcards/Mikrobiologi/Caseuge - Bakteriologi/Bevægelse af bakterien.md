@@ -9,7 +9,7 @@
 - Hvad skal [[Flagel]]en gøre for at få bakterien til at tumble?:: Bevæge sig med uret
 <!--SR:!2026-11-20,60,310-->
 - Hvorfor sker tumbling?:: Fordi flagellerne bliver viklet ind i hinanden
-<!--SR:!2026-11-28,67,310-->
+<!--SR:!2027-07-24,211,310-->
 - I hvilken situration svømmer bakterien?:: Når den er tiltrukket af noget
 <!--SR:!2026-11-21,60,310-->
 - I hvilken situration tumbler bakterien?:: Når den vil væk fra noget

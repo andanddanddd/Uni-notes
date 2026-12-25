@@ -11,7 +11,7 @@
 - Hvordan er patogenesen af shigella overordnet?:: Invadere colon igennem [[M-celler]], her undslipper den vakuolen og deler sig intracellulært før den bevæger sig ind i naboceller
 <!--SR:!2026-11-07,43,290-->
 - Hvordan smitter shigella?:: Fækal-oralt mellem mennesker (typisk via kontaminere mad eller vand)
-<!--SR:!2026-11-27,59,310-->
+<!--SR:!2027-09-04,253,330-->
 - Hvad kendetegner smitte med shigella?:: Der skal meget få bakterier til at inficere et menneske (hundrede til et par tusind)
 <!--SR:!2027-07-02,192,310-->
 - Hvad sker men shigella i mavesækken?:: De stopper med at replicere med de dør ikke

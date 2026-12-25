@@ -1,7 +1,7 @@
 #flashcards/5/Mikrobiologi 
 
 - Hvilken type bakterier bruges tetracykliner imod?:: Nærmest alle bakterier (de er meget bredspektret), men scheaters agde [[Gram-negative bakterier]]
-<!--SR:!2026-11-22,61,310-->
+<!--SR:!2027-09-10,259,330-->
 - Hvordan opnås resistense mod tetracykliner?:: De transporteres ud af cellen
 <!--SR:!2026-11-23,61,310-->
 - Hvad er målstrukturen for tetracykliner?:: 30S subuniten af de bakterielle ribosomer

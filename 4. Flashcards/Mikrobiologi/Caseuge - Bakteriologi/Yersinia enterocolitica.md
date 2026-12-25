@@ -7,7 +7,7 @@
 - I hvilket oxidativt miljø lever Y. enterocolitica?:: Den er fakultativ anaerob
 <!--SR:!2027-06-21,180,310-->
 - Hvordan smitter Y. enterocolitica?:: Zoonose (særligt gennem svin)
-<!--SR:!2026-10-27,33,270-->
+<!--SR:!2027-01-10,16,250-->
 - Hvilken del af tarmen inficere Y. enterocolitica?:: Terminal ileum
 <!--SR:!2026-12-02,63,310-->
 - Hvad er inkubationstiden af Y. enterocolitica?:: 4-6 dage

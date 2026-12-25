@@ -1,7 +1,7 @@
 #flashcards/5/Mikrobiologi 
 
 - Hvad er en typisk komplikation af EHEC?:: [[Hæmolytisk uræmisk syndrom (HUS)]]
-<!--SR:!2026-12-06,67,310-->
+<!--SR:!2027-01-27,33,290-->
 - Hvilket toksin producere EHEC?:: Et toksin der minder meget om [[Shiga toksin]]
 <!--SR:!2026-12-03,64,310-->
 - Hvor inficere EHEC?:: Slutningen af colon

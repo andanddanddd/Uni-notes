@@ -7,7 +7,7 @@
 - Hvilken form har S. pneumoniae?:: Kokker
 <!--SR:!2027-02-28,67,310-->
 - Hvordan lejres S. pneumoniae?:: Diplokok (end to end)
-<!--SR:!2026-12-17,63,310-->
+<!--SR:!2027-09-15,264,330-->
 Normal levested
 
 ## Patogenese

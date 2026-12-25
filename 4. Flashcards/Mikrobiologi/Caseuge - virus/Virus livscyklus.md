@@ -3,7 +3,7 @@
 - Hvad kaldes en ekstracellulær virus?:: Virion
 ## Ankomst til cellen
 - Hvordan kommer virus ind i en celle?:: Enten receptormedieret endocytose eller fusion med cellemembranen
-<!--SR:!2026-12-08,63,310-->
+<!--SR:!2027-09-22,271,330-->
 - Hvad kan en virus bruge som ligand til receptormedieret endocytose?:: Glykoproteiner eller selve kapslen
 <!--SR:!2026-12-10,63,310-->
 - Hvordan kommer genomet ud af kapslen?:: Ofte sker der en konformitetsændring når virussen binder til værtcellen der tillader genomet i at slippe ud, andre gange kræver det enzymatisk hjælp fra værtscellen
@@ -21,7 +21,7 @@
 #### Replikation af genom
 
 - Hvordan replikeres RNA på en RNA+ virus?:: Den laver replikation i 2 steps dvs først syntetiseres en RNA- streng som kan bruges som template til en ny RNA+ streng
-<!--SR:!2026-12-09,62,310-->
+<!--SR:!2027-09-12,261,330-->
 - Hvornår sker replikation af det virale genom?:: Ligesåsnart det kan dvs når de rigtige early gener er lavet
 <!--SR:!2026-12-09,63,310-->
 - Ved hvilke vira sker flest mutationer?:: Dem der bruger RNA som genom

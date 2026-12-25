@@ -34,7 +34,7 @@
 - Hvilke celler inficere malaria først i mennesker?:: Leverceller
 <!--SR:!2026-10-31,16,290-->
 - Hvor længe er malaria i leverceller?:: 1-2 uger
-<!--SR:!2026-10-27,14,290-->
+<!--SR:!2027-02-21,58,310-->
 - Hvad kaldes malaria når de frigives fra leverecellerne?:: Merozoitter
 <!--SR:!2026-12-24,2,150-->
 - Hvilke typer af malaria producere [[Hypnozoiter]]?:: [[Plasmodium vivax]] og [[Plasmodium ovale]]

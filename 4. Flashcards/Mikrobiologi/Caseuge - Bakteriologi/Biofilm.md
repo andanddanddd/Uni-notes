@@ -5,4 +5,4 @@
 - Hvad bruges til at holde bakterierne sammen i biofilm?:: Polysakkarider
 <!--SR:!2027-01-23,102,290-->
 - Hvor i kroppen dannes biofilm ofte?:: Tænder
-<!--SR:!2026-11-22,62,310-->
+<!--SR:!2027-09-14,263,330-->

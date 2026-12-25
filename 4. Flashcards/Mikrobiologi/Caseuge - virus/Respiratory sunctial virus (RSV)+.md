@@ -11,7 +11,7 @@
 - Hvilken struktur har RS-virus´ arvematriale
 ## Livscyklus
 - Hvilke celler inficere RS-virus?:: EPitelceller i luftveje (det spreder sig ikke væk derfra)
-<!--SR:!2026-12-22,63,310-->
+<!--SR:!2027-09-21,270,330-->
 - Hvordan kommer RS-virus ind i cellen? (mekanisme)
 - Replikation
 - Hvordan gør RS-virus os syge?:: Det er cytotoksisk og det ødelægger cillier
