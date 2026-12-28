@@ -7,6 +7,13 @@
 <!--SR:!2027-02-25,65,310-->
 - Hvilket "genus" har malaria?:: Plasmodium
 <!--SR:!2027-01-04,12,250-->
+- Hvad hedder de 5 arter af malaria der smitter mennesker?
+?
+- [[Plasmodium falciparum]]
+- [[Plasmodium vivax]]
+- [[Plasmodium ovale]]
+- [[Plasmodium malariae]]
+- [[Plasmodium knowlesi]]
 ## Smitte
 - Hvor forekommer malaria?:: Primært Afrika men også det norlige Sydamerika, Asien og nordlige Oceanien
 <!--SR:!2026-10-29,16,290-->
@@ -48,10 +55,12 @@
 <!--SR:!2026-12-28,8,270-->
 - Hvordan kommer malaria ud af erytrocytter?:: Lyse
 <!--SR:!2026-10-31,16,290-->
+- Hvad kaldes malaria når de frigives fra røde blodceller?:: Merozoitter
 - Hvordan reproducere malaria?:: Typisk haploid (celledeling), men i blodlumen kan de udvikle sig til at dele sig sexuelt
 <!--SR:!2027-02-13,54,310-->
 - Hvad kaldes cellerne der kommer fra sexuel deling af malaria?::  [[Sporozoitter]]
 <!--SR:!2026-10-25,12,270-->
+- Hvilke malariaceller optages i myg?:: Gametocytter (kønnet), de omdannes til sporozoitter i myggen
 - Hvorfor sker cyklisk feber ved malaria?:: Alle blodceller lyseres på en gang, dermed udsendes mange parasitter og dermed mange PAMPs
 <!--SR:!2026-10-30,15,290-->
 - Hvordan beskytter genet for [[Seglcelleanæmi]] mod malaria?:: Det bidrager til at inficerede celler opdages og dræbes
@@ -71,6 +80,9 @@
 ## Diagnostik
 - Hvordan diagnosticeres malaria overordnet?:: Blodudstryg + bloddyrkning eller PCR
 <!--SR:!2026-10-30,15,290-->
+	- Hvordan ses malaria på en blodytrykgning i stadie 1 og 2?:: Lilla ring i erytrocytterne (større i stadie 2)
+	- Hvordan ses malaria på en blodudstrykgning i stadie 3?:: Brune prikker
+		- Hvorfor kan malaria giev bruge prikker i erytrocytterne?:: De omdanner [[Hæmoglobin]] til Hæmozoin
 - Hvornår mistænkes malaria?:: Feber på personer der for nyligt har været i en malariaområde
 <!--SR:!2027-02-05,44,290-->
 - Hvad kendetegner sesitivitet og fejl på hurtigttest mod malaria?:: De er meget sensitive men kan give falsk-negative (fanger 85% af tilfælde)
