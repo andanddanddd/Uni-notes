@@ -176,14 +176,14 @@ Protozoa
 - [x] Malaria
 - [x] Entamoeba
 - [x] Giardia
-- [ ] Toxoplasma gondii
+- [x] Toxoplasma gondii
 
 Helminther
 
-- [ ] Cestodes (Bændelorm)
-- [ ] Ascaris (Spolorm)
-- [ ] Enterobiasis (Børneorm)
-- [ ] Schistosomiasis (sneglefeber/Bilharziose)
+- [x] Cestodes (Bændelorm)
+- [x] Ascaris (Spolorm)
+- [x] Enterobiasis (Børneorm)
+- [x] Schistosomiasis (sneglefeber/Bilharziose)
 
 Opportunistiske svampe
 

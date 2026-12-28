@@ -9,29 +9,13 @@
         "dimension": 42.961165048543684,
         "children": [
           {
-            "id": "4cc1ebc42539beb0",
+            "id": "c952ac84299fc518",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "4. Flashcards/Mikrobiologi/Caseuge - parasitologi/Enterobiasis (Børneorm).md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "propertiesDisplay": null,
-                "inlineTitle": null,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Enterobiasis (Børneorm)"
+              "title": "New tab"
             }
           }
         ]
@@ -86,21 +70,9 @@
               "icon": "lucide-file",
               "title": "Mikrobiologi"
             }
-          },
-          {
-            "id": "f52243de888bcee2",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "Externe dokumenter/MIkrobiologi/Parasitologi/Slides - Børneorm, Spoleorm og andre Metazoa.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "Slides - Børneorm, Spoleorm og andre Metazoa"
-            }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -301,15 +273,17 @@
       "obsidian-spaced-repetition:Review flashcards": false
     }
   },
-  "active": "4cc1ebc42539beb0",
+  "active": "942ca3a833743c09",
   "lastOpenFiles": [
+    "1. Fag/Mikrobiologi.md",
+    "Externe dokumenter/MIkrobiologi/Parasitologi/Slides - Børneorm, Spoleorm og andre Metazoa.pdf",
+    "4. Flashcards/Mikrobiologi/Caseuge - parasitologi/Enterobiasis (Børneorm).md",
     "3. Forelæsninger/Mikrobiologi/Caseuge - Parasitologi/Forelæsning - Børneorm, spoleorm og andre metazoa.md",
     "4. Flashcards/Mikrobiologi/Caseuge - parasitologi/Ascaris lumbricoide(Spoleorm).md",
     "4. Flashcards/Mikrobiologi/Caseuge - parasitologi/Schistosomiasis (sneglefeber-Bilharziose).md",
     "4. Flashcards/Mikrobiologi/Caseuge - parasitologi/Cestodes (Bændelorm).md",
     "0. De allervigtigste/Eksamensplan 5 sem.md",
     "Externe dokumenter/Studieordning for bacheloruddannelsen i medicin 2024.pdf",
-    "Externe dokumenter/MIkrobiologi/Parasitologi/Slides - Børneorm, Spoleorm og andre Metazoa.pdf",
     "Externe dokumenter/MIkrobiologi/Parasitologi/Slides - Malaria og andre protozoer.pdf",
     "3. Forelæsninger/Mikrobiologi/Caseuge - Parasitologi/Forelæsning - Malaria og andre protozoa.md",
     "4. Flashcards/Mikrobiologi/Caseuge - parasitologi/Fladorm.md",
@@ -320,7 +294,6 @@
     "Toxoplasmose/Haresyge.md",
     "Toxoplasmose",
     "4. Flashcards/Mikrobiologi/Caseuge - parasitologi/Giardia lamblia (Giadiasis).md",
-    "1. Fag/Mikrobiologi.md",
     "4. Flashcards/Mikrobiologi/Caseuge - parasitologi/Entamoeba histolytika.md",
     "4. Flashcards/Mikrobiologi/Caseuge - parasitologi/Malaria+.md",
     "4. Flashcards/Mikrobiologi/Caseuge - parasitologi/Plasmodium falciparum.md",
@@ -331,8 +304,6 @@
     "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Sporozoitter.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Streptococcus pneumoniae+.md",
     "4. Flashcards/Mikrobiologi/Caseuge - virus/Influenzavirus+.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - virus/Coronavirus+.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - virus/Respiratory sunctial virus (RSV)+.md",
     "Externe dokumenter/MIkrobiologi/Børnesygdomme og meningitis/Slides - Bakterier_børnesygdomme.pdf",
     "Unavngivet.base",
     "Externe dokumenter/MIkrobiologi/Børnesygdomme og meningitis/Slides - Vaccinationsimmunologi.pdf",
