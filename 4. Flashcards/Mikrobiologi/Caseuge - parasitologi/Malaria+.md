@@ -87,6 +87,12 @@
 <!--SR:!2027-02-05,44,290-->
 - Hvad kendetegner sesitivitet og fejl på hurtigttest mod malaria?:: De er meget sensitive men kan give falsk-negative (fanger 85% af tilfælde)
 <!--SR:!2026-10-30,15,290-->
+- Hvad kan ses på en blodprøve af en person med malaria?
+?
+- Thrombocypeni
+- Forhøjes lactate dehydrogenase
+- Normochromatisk normocytær anæmi
+- (Malara på blodudstrygning)
 
 ## Forebyggelse og behandling
 - Hvordan forebygges malaria?:: Lange bukser + ærmer eller andre måder at holde myg væk
