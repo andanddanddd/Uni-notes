@@ -14,7 +14,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "3. Forelæsninger/Mikrobiologi/Caseuge - Parasitologi/Forelæsning - Malaria og andre protozoa.md",
+                "file": "4. Flashcards/Mikrobiologi/Caseuge - parasitologi/Schistosomiasis (sneglefeber-Bilharziose).md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -31,7 +31,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Forelæsning - Malaria og andre protozoa"
+              "title": "Schistosomiasis (sneglefeber-Bilharziose)"
             }
           }
         ]
@@ -88,6 +88,18 @@
             }
           },
           {
+            "id": "f52243de888bcee2",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "Externe dokumenter/MIkrobiologi/Parasitologi/Slides - Børneorm, Spoleorm og andre Metazoa.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "Slides - Børneorm, Spoleorm og andre Metazoa"
+            }
+          },
+          {
             "id": "55b84dc144d2c9d9",
             "type": "leaf",
             "state": {
@@ -100,7 +112,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -134,7 +146,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "malar",
+                "query": "helmi",
                 "matchingCase": true,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -158,8 +170,7 @@
               "title": "Bookmarks"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -305,11 +316,17 @@
   },
   "active": "4cc1ebc42539beb0",
   "lastOpenFiles": [
+    "3. Forelæsninger/Mikrobiologi/Caseuge - Parasitologi/Forelæsning - Børneorm, spoleorm og andre metazoa.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - parasitologi/Schistosomiasis (sneglefeber-Bilharziose).md",
+    "Externe dokumenter/MIkrobiologi/Parasitologi/Slides - Børneorm, Spoleorm og andre Metazoa.pdf",
+    "3. Forelæsninger/Mikrobiologi/Caseuge - Parasitologi/Forelæsning - Malaria og andre protozoa.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - parasitologi/Fladorm.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - parasitologi/Metazoa (Helminter).md",
+    "4. Flashcards/Mikrobiologi/Caseuge - parasitologi/Rundorm.md",
     "4. Flashcards/Mikrobiologi/Caseuge - parasitologi/Toxoplasma gondii.md",
     "Toxoplasmose (Haresyge).md",
     "Toxoplasmose/Haresyge.md",
     "Toxoplasmose",
-    "3. Forelæsninger/Mikrobiologi/Caseuge - Parasitologi/Forelæsning - Malaria og andre protozoa.md",
     "4. Flashcards/Mikrobiologi/Caseuge - parasitologi/Giardia lamblia (Giadiasis).md",
     "1. Fag/Mikrobiologi.md",
     "4. Flashcards/Mikrobiologi/Caseuge - parasitologi/Entamoeba histolytika.md",
@@ -328,12 +345,7 @@
     "4. Flashcards/Mikrobiologi/Caseuge - virus/Respiratory sunctial virus (RSV)+.md",
     "4. Flashcards/Fordøjelse II/Hepatitis B.md",
     "4. Flashcards/Fordøjelse II/Hepatitis A.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - virus/VZV+.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - børnesygdomme og meningitis/Encephalitis.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - virus/Arboviruses.md",
-    "Tick born encephalitis.md",
     "Externe dokumenter/MIkrobiologi/Børnesygdomme og meningitis/Slides - Bakterier_børnesygdomme.pdf",
-    "4. Flashcards/Mikrobiologi/Caseuge - børnesygdomme og meningitis/Borrelia burgdorferi+.md",
     "Unavngivet.base",
     "Externe dokumenter/MIkrobiologi/Børnesygdomme og meningitis/Slides - Vaccinationsimmunologi.pdf",
     "Pasted image 20261222114627.png",
@@ -345,7 +357,6 @@
     "Externe dokumenter/Statistik/Slides/styrkeberegning E26.pdf",
     "Billeder/Statistik/Kursusgang 10/Pasted image 20261218125414.png",
     "Billeder/Statistik/Kursusgang 10/Pasted image 20261218125228.png",
-    "Externe dokumenter/Statistik/Opgaver/opgaver statistik 10.pdf",
     "Billeder/Statistik/Kursusgang 10/Pasted image 20261218124454.png",
     "Billeder/Statistik/Kursusgang 10/Pasted image 20261218124203.png",
     "Billeder/Statistik/Kursusgang 10/Pasted image 20261218123919.png",
