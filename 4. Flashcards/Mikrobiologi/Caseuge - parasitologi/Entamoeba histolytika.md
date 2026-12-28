@@ -10,3 +10,7 @@
 <!--SR:!2026-10-30,15,290-->
 - Hvordan diagnosticeres E. histolytiks?:: Mikroskopi, (eller antistiftest eller PCR)
 <!--SR:!2027-05-21,149,310-->
+- Hvad hedder e. histolytikas 2 former? beskriv dem?
+?
+- Cyster (findes i naturen, formen vi indtager)
+- tropozoitter (den aktive ww)

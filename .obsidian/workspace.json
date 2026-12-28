@@ -14,7 +14,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "4. Flashcards/Mikrobiologi/Caseuge - parasitologi/Malaria+.md",
+                "file": "4. Flashcards/Mikrobiologi/Caseuge - parasitologi/Entamoeba histolytika.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -31,7 +31,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Malaria+"
+              "title": "Entamoeba histolytika"
             }
           }
         ]
@@ -303,12 +303,12 @@
       "obsidian-spaced-repetition:Review flashcards": false
     }
   },
-  "active": "81448c0c0dac6c04",
+  "active": "4cc1ebc42539beb0",
   "lastOpenFiles": [
-    "4. Flashcards/Mikrobiologi/Caseuge - parasitologi/Malaria+.md",
     "3. Forelæsninger/Mikrobiologi/Caseuge - Parasitologi/Forelæsning - Malaria og andre protozoa.md",
-    "Externe dokumenter/MIkrobiologi/Parasitologi/Slides - Malaria og andre protozoer.pdf",
+    "4. Flashcards/Mikrobiologi/Caseuge - parasitologi/Malaria+.md",
     "0. De allervigtigste/Eksamensplan 5 sem.md",
+    "Externe dokumenter/MIkrobiologi/Parasitologi/Slides - Malaria og andre protozoer.pdf",
     "4. Flashcards/Mikrobiologi/Caseuge - parasitologi/Plasmodium falciparum.md",
     "Plasmodium knowlesi.md",
     "Plasmodium malariae.md",
