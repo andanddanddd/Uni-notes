@@ -13,4 +13,8 @@
 - Hvad hedder e. histolytikas 2 former? beskriv dem?
 ?
 - Cyster (findes i naturen, formen vi indtager)
-- tropozoitter (den aktive ww)
+- tropozoitter (den aktive form der inficere tarmen)
+
+- Hvor i tarmen omdannes cyster til tropozoitter
+- Hvilken del af tarmen inficeres af E. histolytika?:: Colon
+- Hvad menes med invasiv og non-invasiv entamoeba histolytika infektion?:: Hvorvidt parasitterne ender i eller udenfor enterocytterne
