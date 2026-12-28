@@ -98,21 +98,9 @@
               "icon": "lucide-file-text",
               "title": "Slides - Børneorm, Spoleorm og andre Metazoa"
             }
-          },
-          {
-            "id": "55b84dc144d2c9d9",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "Externe dokumenter/MIkrobiologi/Parasitologi/Slides - Malaria og andre protozoer.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "Slides - Malaria og andre protozoer"
-            }
           }
         ],
-        "currentTab": 3
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -174,8 +162,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 308.05348205566406,
-    "collapsed": true
+    "width": 308.05348205566406
   },
   "right": {
     "id": "7b58e3336d696721",
@@ -317,8 +304,12 @@
   "active": "4cc1ebc42539beb0",
   "lastOpenFiles": [
     "3. Forelæsninger/Mikrobiologi/Caseuge - Parasitologi/Forelæsning - Børneorm, spoleorm og andre metazoa.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - parasitologi/Schistosomiasis (sneglefeber-Bilharziose).md",
+    "4. Flashcards/Mikrobiologi/Caseuge - parasitologi/Cestodes (Bændelorm).md",
+    "0. De allervigtigste/Eksamensplan 5 sem.md",
+    "Externe dokumenter/Studieordning for bacheloruddannelsen i medicin 2024.pdf",
     "Externe dokumenter/MIkrobiologi/Parasitologi/Slides - Børneorm, Spoleorm og andre Metazoa.pdf",
+    "Externe dokumenter/MIkrobiologi/Parasitologi/Slides - Malaria og andre protozoer.pdf",
+    "4. Flashcards/Mikrobiologi/Caseuge - parasitologi/Schistosomiasis (sneglefeber-Bilharziose).md",
     "3. Forelæsninger/Mikrobiologi/Caseuge - Parasitologi/Forelæsning - Malaria og andre protozoa.md",
     "4. Flashcards/Mikrobiologi/Caseuge - parasitologi/Fladorm.md",
     "4. Flashcards/Mikrobiologi/Caseuge - parasitologi/Metazoa (Helminter).md",
@@ -331,8 +322,6 @@
     "1. Fag/Mikrobiologi.md",
     "4. Flashcards/Mikrobiologi/Caseuge - parasitologi/Entamoeba histolytika.md",
     "4. Flashcards/Mikrobiologi/Caseuge - parasitologi/Malaria+.md",
-    "0. De allervigtigste/Eksamensplan 5 sem.md",
-    "Externe dokumenter/MIkrobiologi/Parasitologi/Slides - Malaria og andre protozoer.pdf",
     "4. Flashcards/Mikrobiologi/Caseuge - parasitologi/Plasmodium falciparum.md",
     "Plasmodium knowlesi.md",
     "Plasmodium malariae.md",
@@ -343,8 +332,6 @@
     "4. Flashcards/Mikrobiologi/Caseuge - virus/Influenzavirus+.md",
     "4. Flashcards/Mikrobiologi/Caseuge - virus/Coronavirus+.md",
     "4. Flashcards/Mikrobiologi/Caseuge - virus/Respiratory sunctial virus (RSV)+.md",
-    "4. Flashcards/Fordøjelse II/Hepatitis B.md",
-    "4. Flashcards/Fordøjelse II/Hepatitis A.md",
     "Externe dokumenter/MIkrobiologi/Børnesygdomme og meningitis/Slides - Bakterier_børnesygdomme.pdf",
     "Unavngivet.base",
     "Externe dokumenter/MIkrobiologi/Børnesygdomme og meningitis/Slides - Vaccinationsimmunologi.pdf",
@@ -354,7 +341,6 @@
     "Externe dokumenter/MIkrobiologi/Bakteriologi/Slides - Introduktion til Medicinsk Mikrobiologi.pdf",
     "Billeder/Statistik/Kursusgang 10/Pasted image 20261218123425.png",
     "Billeder/Statistik/Kursusgang 10/Pasted image 20261218125513.png",
-    "Externe dokumenter/Statistik/Slides/styrkeberegning E26.pdf",
     "Billeder/Statistik/Kursusgang 10/Pasted image 20261218125414.png",
     "Billeder/Statistik/Kursusgang 10/Pasted image 20261218125228.png",
     "Billeder/Statistik/Kursusgang 10/Pasted image 20261218124454.png",

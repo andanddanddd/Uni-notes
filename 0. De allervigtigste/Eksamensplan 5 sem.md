@@ -37,7 +37,7 @@
 	- [x] Malaria
 	- [ ] Protozoer (fra listen)
 	- [ ] Helminter (fra listen)
-	- [ ] Herpesvirus
+	- [ ] Herpesvirus (+ slides)
 - [ ] **29/12-26** (Svampe mm)
 	- [ ] Svampe slides
 	- [ ] Oppertunistiske svampe (fra listen)
