@@ -155,7 +155,7 @@ Virus
 
 - [x] Generel virusstruktur, opbygning og livscyklus
 - [x] Overordnet beskrive forløbet ved en zoonotisk event
-- [ ] Herpesviruses (HSV-1, HSV-2, EBV, CMV, VZV, HHV-6)
+- [x] Herpesviruses (HSV-1, HSV-2, EBV, CMV, VZV, HHV-6)
 - [ ] Adenovirus
 - [ ] Rhinovirus
 - [ ] Coronaviridae (COVID.-19)

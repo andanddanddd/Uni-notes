@@ -6,6 +6,7 @@
 <!--SR:!2026-12-24,66,310-->
 - Hvilke celler inficere EBV?:: [[B-celler]] og epitelceller
 <!--SR:!2027-06-17,176,310-->
+- I hvilke celler ligger EBV latent?:: [[B-celler]]
 - Hvorfor bliver teeangere syge med EBV?:: Det er der de begynder at dele spyt igen (dvs dem der ikke fik den dom lille får den der)
 <!--SR:!2026-12-16,62,310-->
 - Hvor mange voksne er smittet med EBV?:: Nærmest alle

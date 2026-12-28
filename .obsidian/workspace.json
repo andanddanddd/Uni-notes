@@ -14,7 +14,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "4. Flashcards/Mikrobiologi/Caseuge - virus/Humane Herpes Virus (HHV).md",
+                "file": "4. Flashcards/Mikrobiologi/Caseuge - virus/EBV+.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -22,7 +22,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Humane Herpes Virus (HHV)"
+              "title": "EBV+"
             }
           }
         ]
@@ -91,7 +91,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -293,13 +293,15 @@
       "obsidian-spaced-repetition:Review flashcards": false
     }
   },
-  "active": "c952ac84299fc518",
+  "active": "81448c0c0dac6c04",
   "lastOpenFiles": [
+    "1. Fag/Mikrobiologi.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - virus/EBV+.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - virus/Humane Herpes Virus (HHV).md",
+    "Acyclorvir.md",
     "Externe dokumenter/MIkrobiologi/Virus/Slides - Herpesvirus forelæsning 2026.pdf",
     "3. Forelæsninger/Mikrobiologi/Caseuge - Virus/Forelæsning - Herpesvirus.md",
     "2. Caseuger/MIkrobiologi/Caseuge - Virus.md",
-    "1. Fag/Mikrobiologi.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - virus/Humane Herpes Virus (HHV).md",
     "4. Flashcards/Mikrobiologi/Caseuge - virus/Alfaherpesvirus.md",
     "4. Flashcards/Mikrobiologi/Caseuge - virus/VZV+.md",
     "4. Flashcards/Mikrobiologi/Caseuge - virus/HSV-1+.md",
@@ -324,14 +326,12 @@
     "4. Flashcards/Mikrobiologi/Caseuge - parasitologi/Giardia lamblia (Giadiasis).md",
     "4. Flashcards/Mikrobiologi/Caseuge - parasitologi/Entamoeba histolytika.md",
     "4. Flashcards/Mikrobiologi/Caseuge - parasitologi/Malaria+.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - parasitologi/Plasmodium falciparum.md",
     "Externe dokumenter/MIkrobiologi/Børnesygdomme og meningitis/Slides - Bakterier_børnesygdomme.pdf",
     "Unavngivet.base",
     "Externe dokumenter/MIkrobiologi/Børnesygdomme og meningitis/Slides - Vaccinationsimmunologi.pdf",
     "Pasted image 20261222114627.png",
     "Externe dokumenter/MIkrobiologi/Virus/Slides - Virus struktur, genetik og klassifikation 2026.pdf",
     "Externe dokumenter/MIkrobiologi/Bakteriologi/Slides - Bakteriestruktur_2026.pdf",
-    "Externe dokumenter/MIkrobiologi/Bakteriologi/Slides - Introduktion til Medicinsk Mikrobiologi.pdf",
     "Billeder/Statistik/Kursusgang 10/Pasted image 20261218123425.png",
     "Billeder/Statistik/Kursusgang 10/Pasted image 20261218125513.png",
     "Billeder/Statistik/Kursusgang 10/Pasted image 20261218125414.png",

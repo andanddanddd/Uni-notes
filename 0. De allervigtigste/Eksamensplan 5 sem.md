@@ -31,13 +31,13 @@
 	- [ ] 300 flashcards
 - [x] **27/12-26** (Julefrokost + til Støvring)
 	- [ ] 100 flashcards
-- [ ] **28/12-26** (Parasitter)
+- [x] **28/12-26** (Parasitter)
 	- [x] Protozoa slides
-	- [ ] Helminter slides
+	- [x] Helminter slides
 	- [x] Malaria
-	- [ ] Protozoer (fra listen)
-	- [ ] Helminter (fra listen)
-	- [ ] Herpesvirus (+ slides)
+	- [x] Protozoer (fra listen)
+	- [x] Helminter (fra listen)
+	- [x] Herpesvirus (+ slides)
 - [ ] **29/12-26** (Svampe mm)
 	- [ ] Svampe slides
 	- [ ] Oppertunistiske svampe (fra listen)
