@@ -43,7 +43,7 @@ Smitevej
 - Hvilke(n) type pneumoni giver H. influenzae?:: Både [[Bronkopneumoni]], [[Lobær pneumoni]] og [[Atypisk pneumoni]]
 <!--SR:!2027-02-27,67,310-->
 - Hvilken tilstand giver øget risiko for h. influenza?:: Manglende milt (den har kapsel)
-<!--SR:!2026-12-26,4,270-->
+<!--SR:!2027-01-11,14,290-->
 
 
 ## Diagnostik

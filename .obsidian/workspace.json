@@ -6,7 +6,7 @@
       {
         "id": "da5342555c0a1f56",
         "type": "tabs",
-        "dimension": 80.15873015873017,
+        "dimension": 42.961165048543684,
         "children": [
           {
             "id": "4cc1ebc42539beb0",
@@ -39,7 +39,7 @@
       {
         "id": "0cb335fa4bd2962c",
         "type": "tabs",
-        "dimension": 19.841269841269842,
+        "dimension": 57.03883495145631,
         "children": [
           {
             "id": "714fcb5e056f2a6d",
@@ -291,10 +291,10 @@
       "obsidian-spaced-repetition:Review flashcards": false
     }
   },
-  "active": "4cc1ebc42539beb0",
+  "active": "81448c0c0dac6c04",
   "lastOpenFiles": [
-    "4. Flashcards/Mikrobiologi/Caseuge - parasitologi/Plasmodium falciparum.md",
     "4. Flashcards/Mikrobiologi/Caseuge - parasitologi/Malaria+.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - parasitologi/Plasmodium falciparum.md",
     "Plasmodium knowlesi.md",
     "Plasmodium malariae.md",
     "Plasmodium ovale.md",

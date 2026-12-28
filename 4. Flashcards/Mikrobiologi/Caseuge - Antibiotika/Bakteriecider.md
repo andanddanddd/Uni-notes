@@ -1,4 +1,4 @@
 #flashcards/5/Mikrobiologi 
 
 - Ved hvilken patientgruppe vælger man næsten altid bakteriecider?:: Immunkompromitterede
-<!--SR:!2026-11-29,67,310-->
+<!--SR:!2027-10-16,292,330-->

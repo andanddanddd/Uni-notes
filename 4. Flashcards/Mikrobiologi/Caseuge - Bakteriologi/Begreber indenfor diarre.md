@@ -16,5 +16,5 @@
 - Hvad betyder det at diarre er selvlimiterende?:: Det kræver ikke behandling
 <!--SR:!2027-09-17,270,330-->
 - Hvad er dysenteri?:: Hyppige afføringer (mere end 30 på en dag)
-<!--SR:!2026-11-03,39,290-->
+<!--SR:!2027-01-17,20,270-->
 

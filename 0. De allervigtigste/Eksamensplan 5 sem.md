@@ -33,7 +33,7 @@
 	- [ ] 100 flashcards
 - [ ] **28/12-26** (Parasitter)
 	- [ ] Parasitter slides
-	- [ ] Malaria
+	- [x] Malaria
 	- [ ] Protozoer (fra listen)
 	- [ ] Helminter (fra listen)
 	- [ ] Herpesvirus
