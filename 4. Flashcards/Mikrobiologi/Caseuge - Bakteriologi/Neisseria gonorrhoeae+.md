@@ -59,7 +59,7 @@ Kan give blivende bruskskade
 - Hvad sker når N. gonorrhoae går i blodbanen?:: Det giver bakteriæmi men ikke sepsis
 <!--SR:!2026-12-13,66,310-->
 - Hvad kendetegner det udflåd der kan komme fra penis ved en N. gonorrhoeae infektion?:: Det er tykt
-<!--SR:!2026-12-03,58,310-->
+<!--SR:!2027-09-02,248,330-->
 - Hvad kaldes tilstanden når N. gonorrhoeae når adnexa?:: [[Pelvic inflammatory disease (PID)]]
 <!--SR:!2027-03-23,88,270-->
 - Hvilken tilstand kan det give hvis N. gonorrhoeae bevæger sig "dybere" i en mand:: [[Epididymidis]]

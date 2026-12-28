@@ -24,7 +24,7 @@
 - Hvilken tendens har smittetilfælde med C. botulinum?:: Faldende grundet mere monitorering og vi er ebdre til at lave dåsemad
 <!--SR:!2026-11-30,46,290-->
 - Hvordan smitter C. botulinum?:: Indtagelse af dens toksin eller spore gennem mad eller vand
-<!--SR:!2026-12-15,63,310-->
+<!--SR:!2027-09-24,270,330-->
 - Hvilken madvarer bliver "ofte" kontamineret med C. botulinum?:: Dåsemad
 <!--SR:!2026-12-20,66,310-->
 

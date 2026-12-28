@@ -9,7 +9,7 @@
 - Har retrovira en lipidmembran?:: Ja
 <!--SR:!2026-12-20,66,310-->
 - Hvilken form har retroviras kapsel?:: Nærmest rund
-<!--SR:!2026-12-25,66,310-->
+<!--SR:!2027-07-25,209,310-->
 - Hvad består retroviras arvematriale af?:: 2 stykker RNA der minder meget om mRNA (den har cap og poly-A-hale)
 <!--SR:!2027-08-31,251,330-->
 

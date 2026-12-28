@@ -28,7 +28,7 @@
 - Hvorfor "dør" en lokal infektion typisk?:: HIV løb tør for celler
 <!--SR:!2026-12-20,66,310-->
 - Hvorfor "løber HIV ikke altid tør for celler at inficere" når den kun er lokalt i starten?:: Den inducere inflammation og der tilkaldes derfor flere immunceller og dermed flere celler den kan inficere
-<!--SR:!2026-12-15,63,310-->
+<!--SR:!2027-09-23,269,330-->
 
 ## Undvigelse af immunforsvaret og behandling
 - Hvorfor vil en person der har været i behandling i mange år udvikle AIDS hvis personen stopper behandling?:: En integreret provirus kan ligge latent og vil derfor ikke producere virale produkter og blive opdaget af immunforsvaret og behandlingen, de vil ofte tilfældigt blive reaktiveret
@@ -71,7 +71,7 @@
 <!--SR:!2027-07-16,205,310-->
 
 - Hvor længe går der fra infektion af HIV til [[AIDS]] indtræder?:: Omkring 10 år
-<!--SR:!2026-12-07,55,310-->
+<!--SR:!2027-08-16,231,330-->
 - Hvilken type infektioner får mennesker med AIDS ofte?:: Opportunistiske infektioner
 <!--SR:!2027-09-15,269,330-->
 - Hvilken effekt har HIV på [[B-celler]]?:: Eftersom T-celler hjælper med modning af B-celler er det til tider svært at lave de rigtige antistofresponser

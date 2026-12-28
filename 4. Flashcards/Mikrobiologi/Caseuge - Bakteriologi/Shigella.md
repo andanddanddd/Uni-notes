@@ -25,7 +25,7 @@
 - Hvad kendetegner tilstanden af shigella når den udskilles via afføring?:: Den er i sin syreresistente tilstand så den nemmere kan inficere en ny person
 <!--SR:!2026-11-25,56,310-->
 - Hvilke 2 måder kan shigella nå hen til den basolaterale side af enterocytter?:: Igennem [[M-celler]] eller ved at slippe mellem enterocytterne når inflammation er sket
-<!--SR:!2026-12-03,64,310-->
+<!--SR:!2027-10-03,279,330-->
 ![[Pasted image 20260909114924.png]]
 ## Symptomer og behandling
 - Hvordan behandles shigella?:: Typisk væske og elektrolytter men til tider antibiotika

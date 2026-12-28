@@ -20,7 +20,7 @@ Hvorfor skal vi varme dem op???? Ødelægger det ikke det vi skal teste for?
 - Hvorfor skal vanddråben+bakterierne tørre helt fr man kan fiksere dem?:: Ellers risikoere man at der ker aerosoldannelse
 <!--SR:!2026-12-22,64,310-->
 - Hvorfor kan et præperat til tider ligne det både er rødt og blåt?:: Det ændre sin cellevæg gennem sin replikationscyklus
-<!--SR:!2026-12-20,66,310-->
+<!--SR:!2027-10-10,286,330-->
 - Hvilken del af bakterien farves ved gram-farvning?:: [[Bakterier peptidoglykanlag]] (både den røre og blå farve)
 <!--SR:!2027-01-11,14,290-->
 

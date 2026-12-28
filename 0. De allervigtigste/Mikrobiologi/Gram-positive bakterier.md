@@ -1,7 +1,7 @@
 #flashcards/5/Mikrobiologi 
 
 - Hvordan kendetegnes opbygningen af gram-positive bakterier overordnet?:: Tykt lag peptidoglykan
-<!--SR:!2026-11-21,61,310-->
+<!--SR:!2027-09-12,258,330-->
 - Hvilken farve bliver gram-positive bakterier ved [[Gram-farvning]]?:: Lilla
 <!--SR:!2027-08-25,246,330-->
 

@@ -42,7 +42,7 @@
 - Hvilken patientgruppe bliver mest syg af B. pertussis?:: Børn
 <!--SR:!2027-01-22,33,290-->
 - Hvorfor kan B. pertussis lede til dehydrering?:: At synke kan give et hosteadfærd derfor prøver børn at undgå det
-<!--SR:!2026-12-12,58,310-->
+<!--SR:!2027-09-03,249,330-->
 
 ## Diagnostik
 - Hvornår er det nemmeste at dyrke B. pertussis?:: Den første uge af infektion (stadie 1) herefter er bakterien måske død ellers har den bare bevæget sig ned i dybere lag

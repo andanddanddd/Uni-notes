@@ -6,7 +6,7 @@
 ## Struktur
 - Hvilken form har kapslen på togavirus
 - Har togavirus en lipidmembran?:: Ja
-<!--SR:!2026-10-18,12,270-->
+<!--SR:!2027-01-03,6,250-->
 - Hvilken type arvematriale bruger togavirus?:: RNA+
 <!--SR:!2027-06-30,189,310-->
 - Hvilken struktur har togavirus´ arvematriale

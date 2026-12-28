@@ -15,7 +15,7 @@
 - Hvilke celler inficere C. difficile?:: Den kolonisere colon og udskiller toksiner
 <!--SR:!2026-12-17,63,310-->
 - Hvordan skader C. difficile tarmvæggen?:: Dens toksiner gør
-<!--SR:!2026-12-16,62,310-->
+<!--SR:!2027-07-08,192,310-->
 - Hvad gør C. difficile toksin A?:: Øger permabilitet af enterocytter (forårsager diarre)
 <!--SR:!2026-11-18,40,290-->
 - Hvad gør C. difficile toksin B?:: Ødelægger cytoskelet af enterocytter
