@@ -22,7 +22,7 @@
 - Hvilke arter kan influenza C infivere?:: Kun mennesker
 <!--SR:!2026-12-18,64,310-->
 - Hvilke arter kan influenza D inficere?:: Køer og grise
-<!--SR:!2026-12-09,57,310-->
+<!--SR:!2027-08-29,244,330-->
 - Hvilke(n) undertype af influenza giver de værste infektioner?:: A (og B)
 <!--SR:!2027-09-05,257,330-->
 - Hvilken undertype af influenza ses oftest?:: A

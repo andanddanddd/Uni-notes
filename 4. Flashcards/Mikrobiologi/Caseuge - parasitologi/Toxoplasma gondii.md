@@ -1,11 +1,11 @@
 #flashcards/5/Mikrobiologi 
 
 - Hvilken sygdom giver T. gondii?:: [[Toxoplasmose]]
-<!--SR:!2026-10-25,12,270-->
+<!--SR:!2027-02-11,45,290-->
 - Hvilken sygdom giver toxoplasma gondii?:: [[Haresyge]]
 <!--SR:!2027-04-20,120,290-->
 - Hvilken type patogen er T. gondii?:: [[Protozoa]]
-<!--SR:!2026-10-27,14,290-->
+<!--SR:!2027-02-22,56,310-->
 - Hvilken type [[Protozoa]] er T. gondii?:: [[Sporozoa]]
 <!--SR:!2026-12-28,8,270-->
 - Hvilke dyr inficere T. gondii?:: De fleste varmblodede dyr (særligt katte)

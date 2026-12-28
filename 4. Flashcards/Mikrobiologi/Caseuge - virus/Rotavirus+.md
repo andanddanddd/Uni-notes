@@ -23,7 +23,7 @@
 - Hvor får rotavirus sin lipidmembran?:: Den har ikke en lipidmembran men den får sin ydre skal i ruER
 <!--SR:!2026-10-22,16,290-->
 - Hvordan kommer rotavirus ud af cellen?:: Lysis
-<!--SR:!2026-12-18,59,310-->
+<!--SR:!2027-09-07,253,330-->
 - Hvordan giver rotavirus diarre?
 ?
 - Dræber absorptive celler 

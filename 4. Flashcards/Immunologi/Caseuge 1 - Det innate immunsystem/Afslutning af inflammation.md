@@ -1,7 +1,7 @@
 #flashcards/3/Immunologi #flashcards/5/Mikrobiologi 
 
 - Hvorfor afsluttes inflamation passivt?:: Fordi fagocytter dør og hvis ikke der er flere PAMPs vil der ikke produceres nye kemokiner
-<!--SR:!2026-12-26,4,270-->
+<!--SR:!2027-01-11,14,290-->
 - Hvad hedder de 2 aktive inflamationsdæmpnede lipider?
 ?
 - Resolvin
@@ -13,7 +13,7 @@
 ?
 - [[IL-4]]
 - [[IL-13]]
-<!--SR:!2026-12-24,1,230-->
+<!--SR:!2026-12-29,1,210-->
 
 - Hvilke antiinflamatoriske stoffer producere M2-makrofager?
 - [[IL-10]]

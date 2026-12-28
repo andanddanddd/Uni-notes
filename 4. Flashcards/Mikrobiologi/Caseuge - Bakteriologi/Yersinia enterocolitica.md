@@ -3,7 +3,7 @@
 - Hvilken form har Y. enterocolitica?:: Stav
 <!--SR:!2026-11-26,58,310-->
 - Hvilken type cellevæg har Y. enterocolitica?:: Gram negativ [[Gram-negative bakterier]]
-<!--SR:!2026-12-19,67,270-->
+<!--SR:!2027-09-06,252,290-->
 - I hvilket oxidativt miljø lever Y. enterocolitica?:: Den er fakultativ anaerob
 <!--SR:!2027-06-21,180,310-->
 - Hvordan smitter Y. enterocolitica?:: Zoonose (særligt gennem svin)

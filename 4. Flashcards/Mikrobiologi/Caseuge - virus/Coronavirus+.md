@@ -27,7 +27,7 @@
 - Hvordan kommer coronavirus ind i cellen? (mekanisme):: Membranfusion
 <!--SR:!2027-06-18,179,310-->
 - Hvad er specielt ved coronavirus RNA-polymerase?:: Den kan "hoppe" mellem forskelige steder på RNA og mellem forskellige stykker RNA hvilket resultere i rekombination, derudover har den en høj fejlrate
-<!--SR:!2026-10-21,16,290-->
+<!--SR:!2027-01-05,8,270-->
 - Hvordan kommer coronavirus ud af cellen?:: Den får en lipidmembran og kommer ind i en vesikel i golgi herefter sker exocytose
 <!--SR:!2027-02-26,67,310-->
 ## Smitte og epidemiologi

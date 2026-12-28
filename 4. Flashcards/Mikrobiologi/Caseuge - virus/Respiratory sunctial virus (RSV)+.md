@@ -39,7 +39,7 @@
 - Giver det immunitet at være smittet tidligere?:: Det gør senere infektioner mildere
 <!--SR:!2026-10-20,15,290-->
 - Hvordan behandles RS-virus?:: Symptombehandling
-<!--SR:!2026-10-25,16,290-->
+<!--SR:!2027-03-03,65,310-->
 - Hvordan forebygges RSV?:: Vaccination
 - Hvad kendetegner RSV-vaccinationen?:: Rekombineret proteinvaccine ([[Ikke-levende vacciner]])
 - Hvem vaccineres mod RSV?:: Gravide, ældre og immunkomprimenterede

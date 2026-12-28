@@ -1,13 +1,13 @@
 #flashcards/5/Mikrobiologi 
 
 - Hvad menes med at bakterien "svømmer"?:: Den bevæger sig lige ud i en retning
-<!--SR:!2026-11-26,65,310-->
+<!--SR:!2027-10-09,285,330-->
 - Hvad menes med at bakterien "tumbler"?:: Den drejer lidt tilfældigt rundt på stedet
 <!--SR:!2026-11-23,63,310-->
 - Hvad skal [[Flagel]]en gøre for at få bakterien til at svømme?:: Bevæge sig mod uret
 <!--SR:!2027-06-19,180,310-->
 - Hvad skal [[Flagel]]en gøre for at få bakterien til at tumble?:: Bevæge sig med uret
-<!--SR:!2026-11-20,60,310-->
+<!--SR:!2027-09-08,254,330-->
 - Hvorfor sker tumbling?:: Fordi flagellerne bliver viklet ind i hinanden
 <!--SR:!2027-07-24,211,310-->
 - I hvilken situration svømmer bakterien?:: Når den er tiltrukket af noget

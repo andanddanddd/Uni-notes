@@ -9,7 +9,7 @@ Nogle herpesvirus reaktiveres flere end andre
 Ku celler der gar virus i sig kan phosporylere acyclovir (hvorfor rammer det ikke andre celler med anden random virus i sig?)
 ### Struktur
 - Hvilken form har kapslen på HHV?:: Ikosadral
-<!--SR:!2026-11-28,46,290-->
+<!--SR:!2027-07-01,185,310-->
 - Hvor stor er HHV?:: Stor (150-200 nm)
 <!--SR:!2027-10-14,293,330-->
 - Hvad bruger HHV som arvematriale?:: Linerært dsDNA

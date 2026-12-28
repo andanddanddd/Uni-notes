@@ -17,7 +17,7 @@
 - Hvordan kommer rhinovirus ind i cellen?:: Micropinocytose eller endocytose
 <!--SR:!2027-01-20,31,270-->
 - Hvilken receptor bruger rhinovirus til at komme ind i celler med?:: ICAM-1 eller LDLr
-<!--SR:!2026-10-21,16,290-->
+<!--SR:!2027-01-04,7,270-->
 - Hvornår/hvordan slipper RNAet ud af kapslen?:: I endosomet
 <!--SR:!2027-02-23,65,270-->
 - Replikation

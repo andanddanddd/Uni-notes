@@ -58,7 +58,7 @@
 
 ## Symptomer og komplikationer
 - Hvilke infektioner giver L. pneumophila?:: [[Atypisk pneumoni]] (men alvorligt)
-<!--SR:!2026-10-22,16,290-->
+<!--SR:!2027-02-10,44,290-->
 - Hvilke symptomer kommer først i en infektion med L. pneumophilia?:: [[Forkølelse]]
 <!--SR:!2027-03-02,67,310-->
 - Hvilke symptomer giver L. pneumophilia?

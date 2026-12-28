@@ -62,7 +62,7 @@ Hvordan genkendes den?
 - Hvordan behandles C. diphtheriae?:: [[Benzylpenicillin]] eller [[Makrolider]] ved allergi (evt antitoksin)
 - Hvordan forebygges C. diphtheriae overordnet?
 - Hvordan testes om en stamme af C. diphtheriae kan producere toksid?:: Eleks test (agar plade med antitoksin)
-<!--SR:!2026-12-26,4,270-->
+<!--SR:!2027-01-12,15,290-->
 - Hvad sker der hvis belægningerne i difteri hives af?:: Blødning
 <!--SR:!2026-12-27,4,270-->
 #### Vaccine

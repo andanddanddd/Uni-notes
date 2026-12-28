@@ -10,7 +10,7 @@
 - Hvor lever C. tetani normalt?:: Jord, og GI af mennesker
 <!--SR:!2027-09-11,263,330-->
 - Hvordan smittes man typisk med C. tetani?:: Stiksår (kan ske uden man har ste såret)
-<!--SR:!2026-12-17,63,310-->
+<!--SR:!2027-09-25,271,330-->
 - Laver C. tetani spore?:: Ja
 
 ## Patogenese
@@ -32,7 +32,7 @@
 <!--SR:!2027-08-20,241,330-->
 ## Forebyggelse og behandling
 - Hvordan forebygges infektion med C. tetani overordnet?:: Vaccine
-<!--SR:!2026-12-15,63,310-->
+<!--SR:!2027-09-28,274,330-->
 - Hvad kendetegner C. tetani vaccinen?:: Toksidvaccine ([[Subunitvacciner]])
 <!--SR:!2026-12-18,64,310-->
 - Hvordan behandles en infektion med C. tetani?:: [[Passiv immunisering]], antitoksin, [[Benzylpenicillin]] og evt muskel relaksantia (kan føre til respiratorbehandling), derudover skal et evt sår rengøres

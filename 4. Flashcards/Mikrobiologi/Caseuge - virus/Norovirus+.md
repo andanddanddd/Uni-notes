@@ -8,7 +8,7 @@
 ## Struktur
 - Hvilken form har kapslen på norovirus
 - Har norovirus en lipidmembran?:: Nej
-<!--SR:!2026-10-25,16,290-->
+<!--SR:!2027-03-04,66,310-->
 - Hvilken type arvematriale bruger norovirus?:: RNA+
 <!--SR:!2027-06-24,184,310-->
 - Hvilken struktur har norovirus´ arvematriale

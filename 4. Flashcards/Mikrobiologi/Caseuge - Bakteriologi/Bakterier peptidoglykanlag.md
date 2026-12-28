@@ -27,6 +27,7 @@
 <!--SR:!2026-11-22,61,310-->
 	Hvordan modificeres NAM og NAG så de kan indgå i murein?:: Der tilføjes først UDP der efterfølegnde fjernes ved tilføjes den kyrdsbindende peptidkæde (alt sammen i cytoplasma)
 - Hvordan kommer de modificerede monosakkarider ud af cellen?:: En "lipid-carrier" (bactoprenol) sættes fast på polysakkariden med peptidkæden derpå, hvorefter den flipper ud på ydsersiden
+<!--SR:!2027-01-01,4,270-->
 - Hvad er en unit der transporetres ud af bakteriens til brug i peptidoglykanlaget?:: En unit består af både NAM og NAG med påsat peptidkæde
 <!--SR:!2026-12-29,4,270-->
 - Hvornår sammenslttes NAM og NAG?:: I cytoplasma efter peptidkæden er påsat NAM (og så selvfølgelig igen ektracellulært med en anden unit)

@@ -32,7 +32,7 @@
 - [x] **27/12-26** (Julefrokost + til Støvring)
 	- [ ] 100 flashcards
 - [ ] **28/12-26** (Parasitter)
-	- [ ] Protozoa slides
+	- [x] Protozoa slides
 	- [ ] Helminter slides
 	- [x] Malaria
 	- [ ] Protozoer (fra listen)

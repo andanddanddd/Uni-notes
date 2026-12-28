@@ -6,7 +6,7 @@
 ## Struktur
 - Hvilken form har kapslen på hepatitis A
 - Har hepatitis A en lipidmembran?:: Nej
-<!--SR:!2026-12-16,57,310-->
+<!--SR:!2027-08-30,245,330-->
 - Hvilken type arvematriale bruger hepatitis A?:: RNA+
 <!--SR:!2027-09-12,264,330-->
 - Hvilken struktur har hepatitis A´ arvematriale

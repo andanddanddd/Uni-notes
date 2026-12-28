@@ -17,7 +17,7 @@
 - Hvad koder *pol* for?:: Revers transkripase og integrase (precursers)
 <!--SR:!2026-12-30,10,250-->
 - Hvad gør integrase?:: Inkoperere provirus i genomet
-<!--SR:!2026-12-26,67,310-->
+<!--SR:!2027-10-15,291,330-->
 - Hvilket enzym bruger retrovirus til at lave RNA om til DNA?:: Revers transskripase
 <!--SR:!2026-12-17,63,310-->
 - Hvad koder *pro* for?:: En protease til at kløve *gag* og *pol*

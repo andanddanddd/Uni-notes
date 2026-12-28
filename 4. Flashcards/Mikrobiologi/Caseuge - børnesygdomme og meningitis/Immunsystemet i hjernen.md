@@ -5,5 +5,5 @@
 - Hvad hedder cellen der agere makrofag i hjernen?:: [[Mikroglia]]
 <!--SR:!2027-10-02,284,330-->
 - Hvor kommer makrofager og lymfocytter ind i hjernehinderne hene?:: [[Virchow robin]]-spaces
-<!--SR:!2026-11-19,37,290-->
+<!--SR:!2027-05-26,149,310-->
 - 

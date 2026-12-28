@@ -10,7 +10,7 @@
 - Hvad er kronisk diarre?:: Diarre i mere end 4 uger
 <!--SR:!2027-10-05,284,330-->
 - Hvad er samfundserhvervet diarre?:: Diarre, hvis smitte er fra noget i verden, eks mad (dette involvere også rejsereleteret diarre
-<!--SR:!2026-12-04,65,310-->
+<!--SR:!2027-10-08,284,330-->
 - Hvad er nosokomiel diarre?:: Diarre der kommer fra et hospital
 <!--SR:!2027-01-25,34,290-->
 - Hvad betyder det at diarre er selvlimiterende?:: Det kræver ikke behandling

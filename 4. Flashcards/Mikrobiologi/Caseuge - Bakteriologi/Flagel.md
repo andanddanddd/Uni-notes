@@ -3,7 +3,7 @@
 - Hvad er en flagel overordnet?:: Hale
 <!--SR:!2027-08-12,232,330-->
 - Hvilken funktion har bakteriers flagel?:: Bevægelse
-<!--SR:!2026-11-28,67,310-->
+<!--SR:!2027-10-17,293,330-->
 - Hvordan er strukturen af en flaggel overordnet?
 ?
 - Basallegemet (delen der foankre den i cellemembranen)

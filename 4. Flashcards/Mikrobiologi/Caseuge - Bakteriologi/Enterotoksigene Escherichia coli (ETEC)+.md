@@ -5,11 +5,11 @@
 - Hvornår sker smitte med ETEC typisk?:: På rejser (og tilfældige andre udbrud)
 <!--SR:!2026-12-06,67,310-->
 - Hvilke 2 enterotoksiner kan ETEC producere?:: LT og ST
-<!--SR:!2026-11-29,61,310-->
+<!--SR:!2027-01-27,30,290-->
 - Hvilken type diarre giver ETEC?:: [[Sekretorisk enteritis]]
 <!--SR:!2026-11-13,44,290-->
 - Hvordan behandles ETEC?:: Væske og elektrolytter
-<!--SR:!2026-11-23,55,310-->
+<!--SR:!2027-08-22,237,330-->
 ## Toksinerne
 - Hvad gør LT overordnet?:: Øger cAMP
 <!--SR:!2026-11-12,44,290-->
