@@ -20,16 +20,16 @@
 	- [x] Bortadella persuttis
 	- [x] Clostrium tetani
 - [ ] **23/12-26** (Til Skødstrup)
-	- [ ] 300 flashcards
-	- [ ] Vaccinationerne til vokse og andre risikogrupper på listen
+	- [x] 300 flashcards
+	- [x] Vaccinationerne til vokse og andre risikogrupper på listen
 	- [ ] TBE
-- [ ] **24/12-26** (Jul)
+- [x] **24/12-26** (Jul)
 	- [ ] 300 flashcards
-- [ ] **25/12-26** (Til Kolding)
+- [x] **25/12-26** (Til Kolding)
 	- [ ] 300 flashcards
-- [ ] **26/12-26** (Juleforkost)
+- [x] **26/12-26** (Juleforkost)
 	- [ ] 300 flashcards
-- [ ] **27/12-26** (Julefrokost + til Støvring)
+- [x] **27/12-26** (Julefrokost + til Støvring)
 	- [ ] 100 flashcards
 - [ ] **28/12-26** (Parasitter)
 	- [ ] Parasitter slides
