@@ -59,7 +59,10 @@
               "state": {
                 "file": "0. De allervigtigste/Eksamensplan 5 sem.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "Eksamensplan 5 sem"
@@ -83,7 +86,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -280,11 +283,10 @@
       "bases:Create new base": false,
       "obsidian-excalidraw-plugin:New drawing": false,
       "obsidian-git:Open Git source control": false,
-      "table-editor-obsidian:Advanced Tables Toolbar": false,
-      "obsidian-spaced-repetition:Review flashcards": false
+      "table-editor-obsidian:Advanced Tables Toolbar": false
     }
   },
-  "active": "0620d66ef0f3a4b2",
+  "active": "81448c0c0dac6c04",
   "lastOpenFiles": [
     "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Streptococcus pneumoniae+.md",
     "4. Flashcards/Mikrobiologi/Caseuge - virus/Influenzavirus+.md",
