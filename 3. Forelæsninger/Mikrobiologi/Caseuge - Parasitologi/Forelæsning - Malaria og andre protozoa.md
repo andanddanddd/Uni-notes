@@ -7,5 +7,5 @@
 
 [[Malaria+]]
 [[Entamoeba histolytika]]
-[[Giardia lamblia]]
+[[Giardia lamblia (Giadiasis)]]
 [[Toxoplasma gondii]]
