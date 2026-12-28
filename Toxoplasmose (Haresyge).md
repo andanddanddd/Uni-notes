@@ -5,3 +5,12 @@
 - [[Chriortinitis]]
 - [[Hydrochephalus]]
 - Intracraniel calcifikationer
+
+- Hvornår ses kognetik toksoplasmosis oftest?:: Ved primær infektion af moderen
+
+- Hvilke symptomer har toxoplasmosis? (acuired)
+?
+- Hævede lymfeknuder (særligt på halsen)
+- Hovedpine
+- Pharyngitis
+- Hepatosplenomegali
