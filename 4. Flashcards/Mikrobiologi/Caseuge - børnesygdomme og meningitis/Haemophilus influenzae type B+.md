@@ -9,6 +9,7 @@ Gram-farvning
 - Hvor lever H. influenzae normalt?:: Normalflora i øvre luftveje
 <!--SR:!2027-07-02,194,310-->
 - Hvilket oxidativt miljø lever H. influenza i?:: Facultativt anaerob
+<!--SR:!2027-01-01,4,270-->
 - Hvor mobil er h. influenza?:: Non motil
 <!--SR:!2026-12-26,4,270-->
 - Hvad H. influenza en kapsel?:: Nogle har, men eftersom vi vaccinere imod kapslen har dem giver sygdom i dag sjældent en kapsel

@@ -56,10 +56,10 @@
 - Hvordan kommer malaria ud af erytrocytter?:: Lyse
 <!--SR:!2026-10-31,16,290-->
 - Hvad kaldes malaria når de frigives fra røde blodceller?:: Merozoitter
-- Hvordan reproducere malaria?:: Typisk haploid (celledeling), men i blodlumen kan de udvikle sig til at dele sig sexuelt
+- Hvordan reproducere malaria?:: Typisk haploid (celledeling), men i blodlumen kan de udvikle køn hvorefter de kan dele sig sexuelt i myggen
 <!--SR:!2027-02-13,54,310-->
 - Hvad kaldes cellerne der kommer fra sexuel deling af malaria?::  [[Sporozoitter]]
-<!--SR:!2026-10-25,12,270-->
+<!--SR:!2027-02-11,45,290-->
 - Hvilke malariaceller optages i myg?:: Gametocytter (kønnet), de omdannes til sporozoitter i myggen
 - Hvorfor sker cyklisk feber ved malaria?:: Alle blodceller lyseres på en gang, dermed udsendes mange parasitter og dermed mange PAMPs
 <!--SR:!2026-10-30,15,290-->
@@ -79,7 +79,7 @@
 3. Svedestadiet (Meget sved, temp og hovedpine falder)
 ## Diagnostik
 - Hvordan diagnosticeres malaria overordnet?:: Blodudstryg + bloddyrkning eller PCR
-<!--SR:!2026-10-30,15,290-->
+<!--SR:!2027-03-01,63,310-->
 	- Hvordan ses malaria på en blodytrykgning i stadie 1 og 2?:: Lilla ring i erytrocytterne (større i stadie 2)
 	- Hvordan ses malaria på en blodudstrykgning i stadie 3?:: Brune prikker
 		- Hvorfor kan malaria giev bruge prikker i erytrocytterne?:: De omdanner [[Hæmoglobin]] til Hæmozoin

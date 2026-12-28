@@ -22,7 +22,7 @@ Mutere meget
 
 ## Symptomer og komplikationer
 - Hvor ofte giver hepatitis C [[Kronisk leversygdom]]?:: 80% af alle der får symptomer får kronisk leversygdom
-<!--SR:!2026-12-28,67,310-->
+<!--SR:!2027-10-17,293,330-->
 - Hvornår giver hepatitis C symptomer?:: Typisk først når det er kronisk
 <!--SR:!2026-11-04,15,290-->
 

@@ -12,7 +12,7 @@ Dugdråbe på et rosenblad (skoldkopper)
 - Udover udslet hvilke symptomer giver skoldkopper hos børn?:: Feber og kløen men barnet er typisk ikke mega påvirket
 <!--SR:!2026-12-12,58,310-->
 - Hvordan er udviklingen af udslettet i skoldkopper?:: Blæner popper op i ca 4 dage, herefter dannes der skorper på blærene
-<!--SR:!2026-12-09,57,310-->
+<!--SR:!2027-08-27,242,330-->
 
 - Hvordan forebygges skoldkopper?:: [[Levende svækkede vacciner]]
 <!--SR:!2026-12-12,58,310-->

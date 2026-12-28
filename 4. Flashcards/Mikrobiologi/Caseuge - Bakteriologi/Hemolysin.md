@@ -7,7 +7,7 @@
 - Hvad gør hemolysin overordnet?:: Lysere erytrocytter
 <!--SR:!2026-11-21,54,310-->
 - Hvilken bakterie udskiller $\alpha$-hemolysin?:: [[Staphylococcus aureus+]]
-<!--SR:!2026-11-29,61,310-->
+<!--SR:!2027-09-10,256,330-->
 - Hvilken effekt har $\alpha$-hemolysin i en infektion med [[Staphylococcus aureus+]]?:: Ikke nogen, men man kan se de producere det når man gror dem
 <!--SR:!2026-12-02,65,310-->
 - 

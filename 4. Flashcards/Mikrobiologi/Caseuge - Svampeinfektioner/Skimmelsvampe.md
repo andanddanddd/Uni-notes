@@ -3,7 +3,7 @@
 - Hvor hurtigt vokser skimmelsvampe?:: Langsommere end [[Gærsvampe]]
 <!--SR:!2026-12-09,63,310-->
 - Hvor i kroppen bor skimmelsvampe normalt?:: Det gør de normalt ikke
-<!--SR:!2026-12-06,61,310-->
+<!--SR:!2027-09-16,262,330-->
 - Hvem får oftest systemiske infektioner med skimmelsvampe?:: Immunkomprimiterede
 <!--SR:!2026-12-12,66,310-->
 - Hvilke infektioner giver skimmelsvampe oftest?:: Hud, hår og neglesvamp

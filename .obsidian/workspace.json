@@ -86,9 +86,21 @@
               "icon": "lucide-file",
               "title": "Mikrobiologi"
             }
+          },
+          {
+            "id": "55b84dc144d2c9d9",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "Externe dokumenter/MIkrobiologi/Parasitologi/Slides - Malaria og andre protozoer.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "Slides - Malaria og andre protozoer"
+            }
           }
         ],
-        "currentTab": 1
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -291,8 +303,11 @@
       "obsidian-spaced-repetition:Review flashcards": false
     }
   },
-  "active": "81448c0c0dac6c04",
+  "active": "4cc1ebc42539beb0",
   "lastOpenFiles": [
+    "3. Forelæsninger/Mikrobiologi/Caseuge - Parasitologi/Forelæsning - Malaria og andre protozoa.md",
+    "Externe dokumenter/MIkrobiologi/Parasitologi/Slides - Malaria og andre protozoer.pdf",
+    "0. De allervigtigste/Eksamensplan 5 sem.md",
     "4. Flashcards/Mikrobiologi/Caseuge - parasitologi/Malaria+.md",
     "4. Flashcards/Mikrobiologi/Caseuge - parasitologi/Plasmodium falciparum.md",
     "Plasmodium knowlesi.md",
@@ -301,7 +316,6 @@
     "Plasmodium vivax.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Sporozoitter.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Streptococcus pneumoniae+.md",
-    "0. De allervigtigste/Eksamensplan 5 sem.md",
     "4. Flashcards/Mikrobiologi/Caseuge - virus/Influenzavirus+.md",
     "1. Fag/Mikrobiologi.md",
     "4. Flashcards/Mikrobiologi/Caseuge - virus/Coronavirus+.md",
@@ -319,8 +333,6 @@
     "Unavngivet.base",
     "4. Flashcards/Mikrobiologi/Caseuge - virus/HPV.md",
     "4. Flashcards/Mikrobiologi/Caseuge - børnesygdomme og meningitis/Børnevaccinationsprogrammet i DK.md",
-    "Mumps virus.md",
-    "Rubulavirus+.md",
     "Externe dokumenter/MIkrobiologi/Børnesygdomme og meningitis/Slides - Vaccinationsimmunologi.pdf",
     "Pasted image 20261222114627.png",
     "Externe dokumenter/MIkrobiologi/Virus/Slides - Virus struktur, genetik og klassifikation 2026.pdf",
@@ -337,7 +349,6 @@
     "Billeder/Statistik/Kursusgang 10/Pasted image 20261218123919.png",
     "Externe dokumenter/Statistik/Slides/Slides - dag 6 statistik.pdf",
     "Billeder/Statistik/Kursusgang 9/Pasted image 20261217161625.png",
-    "4. Flashcards/Statistik/Kursusgang 10",
     "Billeder/Statistik/Kursusgang 8/Pasted image 20261217094405.png",
     "Untitled.canvas"
   ]

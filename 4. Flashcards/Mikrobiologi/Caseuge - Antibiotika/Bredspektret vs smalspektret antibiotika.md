@@ -10,4 +10,4 @@
 ?
 - Større risiko for at udvikle resistens senere
 - Mere skadeligt for mikrobiota
-<!--SR:!2026-11-25,63,310-->
+<!--SR:!2027-07-10,194,310-->

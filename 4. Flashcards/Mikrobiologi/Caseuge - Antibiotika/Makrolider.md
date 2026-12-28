@@ -5,7 +5,7 @@
 - Hvilken type antibiotika er makrolider? (bakteriecider eller bakteriestatiske):: [[Bakteriostatisk virkende stoffer]]
 <!--SR:!2027-04-17,113,290-->
 - Hvilken målstruktur har makrolider?:: Den store subunit (50S) af det bakterielle ribosom
-<!--SR:!2026-11-19,58,310-->
+<!--SR:!2027-01-27,30,290-->
 - Hvilken administrationsvej har makrolider?:: PO men nogle kan også administreres IV
 <!--SR:!2027-07-10,201,310-->
 - Hvad bruges makrolider typisk til?:: Luftvejsinfektioner

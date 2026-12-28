@@ -6,7 +6,7 @@
 - Hvilken form har kapslen på morbilli virus?:: Helical
 <!--SR:!2027-02-03,43,290-->
 - Har morbilli virusen lipidmembran?:: Ja
-<!--SR:!2026-12-19,60,310-->
+<!--SR:!2027-09-09,255,330-->
 - Hvilken type arvematriale bruger morbilli virus?:: RNA-
 <!--SR:!2026-10-26,7,190-->
 - Hvilken struktur har morbilli virus arvematriale
@@ -73,7 +73,7 @@
 - Hvorfor får vi først morbililvirus-vaccinen når vi er 15 mdr i DK i stedet for ved 9 mdr i andre dele af verdenen?:: Der er ikke store problemer med mæslinger i DK så det er ikke et problem at vente, ved at vente er der færre der har antistoffer fra deres mor og dermed er der flere der laver et godt respons
 <!--SR:!2026-10-23,16,290-->
 - Hvorfor var det "nemt" at lave en vaccine mod morbillivirus?:: Der er kun 1 serotype
-<!--SR:!2026-10-22,16,290-->
+<!--SR:!2027-03-05,67,310-->
 
 
 

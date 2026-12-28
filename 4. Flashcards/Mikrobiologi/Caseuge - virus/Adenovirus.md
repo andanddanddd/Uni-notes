@@ -6,7 +6,7 @@
 - Hvilken form har kapslen på adenovirus?:: Icesadral
 <!--SR:!2026-12-16,58,310-->
 - Har adenovirus en lipidmembran?:: Nej
-<!--SR:!2026-11-10,26,270-->
+<!--SR:!2027-04-03,96,290-->
 - Hvilken type arvematriale bruger adenovirus?:: dsDNA
 <!--SR:!2026-10-16,1,130-->
 - Hvilken struktur har adenovirus´ arvematriale?:: Lineært (1 segment)

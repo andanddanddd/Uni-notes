@@ -2,7 +2,7 @@
 
 ## Statistik
 - Hvilke typer patogener giver oftest meningitis?:: Vira efterfulgt af bakterier
-<!--SR:!2026-11-21,39,290-->
+<!--SR:!2027-04-20,113,290-->
 
 - Hvilke bakterier giver oftest meningitis?
 ?
