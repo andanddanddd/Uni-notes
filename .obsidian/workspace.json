@@ -12,10 +12,17 @@
             "id": "c952ac84299fc518",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "4. Flashcards/Mikrobiologi/Caseuge - virus/Humane Herpes Virus (HHV).md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Humane Herpes Virus (HHV)"
             }
           }
         ]
@@ -106,7 +113,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "helmi",
+                "query": "herpe",
                 "matchingCase": true,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -130,7 +137,8 @@
               "title": "Bookmarks"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -273,9 +281,10 @@
       "obsidian-spaced-repetition:Review flashcards": false
     }
   },
-  "active": "942ca3a833743c09",
+  "active": "c952ac84299fc518",
   "lastOpenFiles": [
     "1. Fag/Mikrobiologi.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - virus/Humane Herpes Virus (HHV).md",
     "Externe dokumenter/MIkrobiologi/Parasitologi/Slides - Børneorm, Spoleorm og andre Metazoa.pdf",
     "4. Flashcards/Mikrobiologi/Caseuge - parasitologi/Enterobiasis (Børneorm).md",
     "3. Forelæsninger/Mikrobiologi/Caseuge - Parasitologi/Forelæsning - Børneorm, spoleorm og andre metazoa.md",
