@@ -31,9 +31,10 @@
 ## Patogenese
 - Hvilken "art" af malaria er farligst?:: [[Plasmodium falciparum]]
 <!--SR:!2026-12-24,4,230-->
-- Hvilke celler inficere malaria først i mennesker?:: Leverceller
+- Hvad kaldes malaria når de er i myg?:: [[Sporozoitter]]
+- Hvilke celler inficere malaria først i mennesker?:: Leverceller (parenchymalceller, dvs nok bare [[Hepatocytter]])
 <!--SR:!2026-10-31,16,290-->
-- Hvor længe er malaria i leverceller?:: 1-2 uger
+- Hvor længe er malaria i leverceller?:: 1-2 uger for nogle arter, og måneder til år for andre
 <!--SR:!2027-02-21,58,310-->
 - Hvad kaldes malaria når de frigives fra leverecellerne?:: Merozoitter
 <!--SR:!2026-12-24,2,150-->
@@ -55,6 +56,7 @@
 <!--SR:!2026-10-30,15,290-->
 - Hvordan beskytter genet for [[Seglcelleanæmi]] mod malaria?:: Det bidrager til at inficerede celler opdages og dræbes
 <!--SR:!2026-10-27,14,290-->
+	- Hvilken type malaria er mennesker med Sejlcelleanæmi særligt beskyttet overfor og hvorfor?:: [[Plasmodium vivax]] da de mangler receptoren til at optage plasmodium vivax
 
 ## Symptomer og komplikationer
 - Hvilke symptomer ses oftest  ved malaria?:: Symptomer der ligner influenze (hovedpine, feber, ledsmerter, manglende appatit, opkast, diarre, hoste og utilpashed)
