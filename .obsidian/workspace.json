@@ -14,7 +14,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "4. Flashcards/Mikrobiologi/Caseuge - virus/Alfaherpesvirus.md",
+                "file": "4. Flashcards/Mikrobiologi/Caseuge - virus/Humane Herpes Virus (HHV).md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -22,7 +22,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Alfaherpesvirus"
+              "title": "Humane Herpes Virus (HHV)"
             }
           }
         ]
@@ -77,9 +77,21 @@
               "icon": "lucide-file",
               "title": "Mikrobiologi"
             }
+          },
+          {
+            "id": "c258d31ad50d3637",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "Externe dokumenter/MIkrobiologi/Virus/Slides - Herpesvirus forelæsning 2026.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "Slides - Herpesvirus forelæsning 2026"
+            }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -283,11 +295,15 @@
   },
   "active": "c952ac84299fc518",
   "lastOpenFiles": [
+    "Externe dokumenter/MIkrobiologi/Virus/Slides - Herpesvirus forelæsning 2026.pdf",
+    "3. Forelæsninger/Mikrobiologi/Caseuge - Virus/Forelæsning - Herpesvirus.md",
+    "2. Caseuger/MIkrobiologi/Caseuge - Virus.md",
+    "1. Fag/Mikrobiologi.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - virus/Humane Herpes Virus (HHV).md",
+    "4. Flashcards/Mikrobiologi/Caseuge - virus/Alfaherpesvirus.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - virus/VZV+.md",
     "4. Flashcards/Mikrobiologi/Caseuge - virus/HSV-1+.md",
     "4. Flashcards/Mikrobiologi/Caseuge - virus/Gingivostomatitis.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - virus/Alfaherpesvirus.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - virus/Humane Herpes Virus (HHV).md",
-    "1. Fag/Mikrobiologi.md",
     "Externe dokumenter/MIkrobiologi/Parasitologi/Slides - Børneorm, Spoleorm og andre Metazoa.pdf",
     "4. Flashcards/Mikrobiologi/Caseuge - parasitologi/Enterobiasis (Børneorm).md",
     "3. Forelæsninger/Mikrobiologi/Caseuge - Parasitologi/Forelæsning - Børneorm, spoleorm og andre metazoa.md",
@@ -309,10 +325,6 @@
     "4. Flashcards/Mikrobiologi/Caseuge - parasitologi/Entamoeba histolytika.md",
     "4. Flashcards/Mikrobiologi/Caseuge - parasitologi/Malaria+.md",
     "4. Flashcards/Mikrobiologi/Caseuge - parasitologi/Plasmodium falciparum.md",
-    "Plasmodium knowlesi.md",
-    "Plasmodium malariae.md",
-    "Plasmodium ovale.md",
-    "Plasmodium vivax.md",
     "Externe dokumenter/MIkrobiologi/Børnesygdomme og meningitis/Slides - Bakterier_børnesygdomme.pdf",
     "Unavngivet.base",
     "Externe dokumenter/MIkrobiologi/Børnesygdomme og meningitis/Slides - Vaccinationsimmunologi.pdf",

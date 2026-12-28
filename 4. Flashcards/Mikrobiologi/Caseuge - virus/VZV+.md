@@ -1,10 +1,12 @@
 #flashcards/5/Mikrobiologi 
 
 
-- Hvordan smitter VZV?:: Ved inhalation
+- Hvordan smitter VZV?:: Ved inhalation (af aerosoler fra huden)
 <!--SR:!2027-09-27,281,330-->
 - Hvordan kan VZV sprede sig systematisk i modsætning til de andre [[Alfaherpesvirus]]er?:: Den starter sin infektion i [[Tonsillerne]] og bruger derfor immunceller til at sprede sig systematisk
 <!--SR:!2026-12-16,62,310-->
+- Hvordan spreder VZV sig fra celle til celle?:: Den får cellerne til at fusionere på et punkt så virusen kan komme igennem
+- Hvorfor kommer virusen ud af epidermis istedet for bare at gå fra celle til celle som normalt?:: Der er ikke de rigtige receptorer (manose-receptorer) på overfladen af cellerne dermed kommer virussen ikke ind i et endosom og bliver ødelagt men i stedet bevæger den sig bare ud af cellen
 - Hvilken sygdom giver VZV som primær infektion?:: [[Varicella (skoldkopper)]]
 <!--SR:!2026-12-25,67,310-->
 - Hvilken sygdom giver VZV ved reaktivering?:: [[Helvedes ild]]
