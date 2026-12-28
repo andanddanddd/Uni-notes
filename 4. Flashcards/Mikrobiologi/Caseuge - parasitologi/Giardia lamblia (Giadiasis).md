@@ -7,13 +7,20 @@
 
 
 ### Etiologi
-- Hvordan smitter G. lamblia?:: Fæcal-oralt
+- Hvordan smitter G. lamblia?:: Fæcal-oralt (også gennem mad og vand)
 - Hvor ses flest tilfælde af G. lamblia?:: Steder med dårlig hygiejne
 
 ### Klinisk præsentation
 - Hvad kendetegner afføringen ved G. lamblia-infektion?:: De variere meget den kan være vandig, løs, fedtet og eller ildelugtende
 <!--SR:!2027-04-27,125,290-->
-- Hvilke symptomer giver G. lamblia?:: Diarre, træthed, mavekramper, kvalme og oppustethed
+- Hvilke symptomer giver G. lamblia?
+?
+- Diarre
+- Træthed
+- Mavekramper
+- Kvalme 
+- Oppustethed
+- (Kan også være asymptomatisk)
 <!--SR:!2026-10-21,12,270-->
 
 ### Komplikationer
@@ -24,7 +31,7 @@
 - Hvad hedder de 2 former for G. lamblia?:: Cysts og tropozoitter
 - Hvordan ser en tropozoit af G. lamblia ud?:: 2 kerner med flageller
 - I hvilken del af tarmen giver G, lamblia infektion?:: [[Jejunum]]
-- Hvad sker med tro
+- Hvad sker med tropozoiter (G, lamblia) i colon?:: De omdannes til cyster
 
 ### Diagnose
 - Hvordan diagnosticeres G. lamblia?:: PCR

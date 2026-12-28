@@ -173,9 +173,9 @@ Parasitologi
 
 Protozoa
 
-- [ ] Malaria
-- [ ] Entamoeba
-- [ ] Giardia
+- [x] Malaria
+- [x] Entamoeba
+- [x] Giardia
 - [ ] Toxoplasma gondii
 
 Helminther

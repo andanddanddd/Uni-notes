@@ -1,14 +1,12 @@
 #flashcards/5/Mikrobiologi 
 
-- Hvilken sygdom giver T. gondii?:: [[Toxoplasmose]]
+- Hvilken sygdom giver T. gondii?:: [[Toxoplasmose (Haresyge)]]
 <!--SR:!2027-02-11,45,290-->
-- Hvilken sygdom giver toxoplasma gondii?:: [[Haresyge]]
-<!--SR:!2027-04-20,120,290-->
 - Hvilken type patogen er T. gondii?:: [[Protozoa]]
 <!--SR:!2027-02-22,56,310-->
 - Hvilken type [[Protozoa]] er T. gondii?:: [[Sporozoa]]
 <!--SR:!2026-12-28,8,270-->
-- Hvilke dyr inficere T. gondii?:: De fleste varmblodede dyr (særligt katte)
+- Hvilke dyr inficere T. gondii?:: De fleste varmblodede dyr (særligt katte), mus bruges som mellemhvert
 <!--SR:!2026-11-13,24,270-->
 - Hvilken effekt har T. gondii på gnavere?:: De bliver mere risikovillige
 <!--SR:!2027-02-24,63,310-->
@@ -18,5 +16,5 @@
 <!--SR:!2026-12-29,4,190-->
 - Hvordan behandles T. gondii?:: Oftest selvlimiterende
 <!--SR:!2026-11-19,31,270-->
-- Hvordan forebygges T. gondii?:: Det er særligt kogenit [[Toxoplasmose]] der skal forebygges, det gøres ved at undgå råt kød, vaske grøntsager grundigt, have godhygiejne ved kontakt med jord og undgå direkte kontakt med kattebakke
+- Hvordan forebygges T. gondii?:: Det er særligt kogenit [[Toxoplasmose/Haresyge]] der skal forebygges, det gøres ved at undgå råt kød, vaske grøntsager grundigt, have godhygiejne ved kontakt med jord og undgå direkte kontakt med kattebakke
 <!--SR:!2027-02-02,43,290-->
