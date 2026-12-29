@@ -60,6 +60,7 @@ Hvordan genkendes den?
 - Hvordan forebygges C. diphtheriae?:: Vaccine
 <!--SR:!2026-12-15,63,310-->
 - Hvordan behandles C. diphtheriae?:: [[Benzylpenicillin]] eller [[Makrolider]] ved allergi (evt antitoksin)
+<!--SR:!2026-12-30,1,230-->
 - Hvordan forebygges C. diphtheriae overordnet?
 - Hvordan testes om en stamme af C. diphtheriae kan producere toksid?:: Eleks test (agar plade med antitoksin)
 <!--SR:!2027-01-12,15,290-->

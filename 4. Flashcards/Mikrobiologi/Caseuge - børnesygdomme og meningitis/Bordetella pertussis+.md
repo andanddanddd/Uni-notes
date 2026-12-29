@@ -48,7 +48,7 @@
 - Hvornår er det nemmeste at dyrke B. pertussis?:: Den første uge af infektion (stadie 1) herefter er bakterien måske død ellers har den bare bevæget sig ned i dybere lag
 <!--SR:!2027-10-09,291,330-->
 - Hvorfor kan det være svært at diagnostocere B. pertussis ved dyrkning?:: Der er klart mest bakterie i starter og der ligner det bare en forkølelse
-<!--SR:!2026-12-12,58,310-->
+<!--SR:!2027-09-03,248,330-->
 - Hvor poder man når man vil dyrke B. pertussis?:: Bagvæggen af nasopharynx
 <!--SR:!2026-12-16,62,310-->
 - Når man skal dyrke B. pertussis behandler man prøven med penicilin, hvorfor? og hvorfor er man ikke bange for at dræbe B. pertussis?:: Den har naturlig resistens så alle stammer er resistente, man gør det altså for at forhindre "støj" fra andre bakterier

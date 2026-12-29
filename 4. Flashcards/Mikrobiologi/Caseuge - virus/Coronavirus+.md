@@ -21,7 +21,7 @@
 
 ## Livscyklus
 - Hvilke celler inficere coronavirus?:: Epitelceller i luftvejene
-<!--SR:!2026-12-13,55,310-->
+<!--SR:!2027-08-21,235,330-->
 - Hvilken receptor bruger SARS-COV-1/2 til at komme ind i cellerne med?:: ACE-2
 <!--SR:!2027-08-22,245,330-->
 - Hvordan kommer coronavirus ind i cellen? (mekanisme):: Membranfusion
@@ -68,5 +68,6 @@
 - Hvad kendetegner [[Covid-19]]-vaccinen?:: mRNA-vaccine mod spike-proteiner
 <!--SR:!2027-02-24,66,310-->
 - Hvem vaccineres mod covis-19?:: Mennesker over 65 og immunkomprimenterede (eller på andenvis i risiko)
+<!--SR:!2027-01-02,4,270-->
 
 

@@ -6,6 +6,7 @@
 <!--SR:!2026-12-12,60,310-->
 - Hvordan præsentere nyfødte med kighoste sig typisk?:: Mere gispen efter luft end host, derudover tydelige tegn på iltmangel inkl cyanose
 - Hvad er inkubationstiden af kighoste?:: 1 uge
+<!--SR:!2027-01-02,4,270-->
 #### Stadie 1
 - Hvad er symptomerne i stadie 1 af kighoste?:: Det ligner forkølelse (snottet, tårer og hoste)
 <!--SR:!2027-08-12,233,330-->

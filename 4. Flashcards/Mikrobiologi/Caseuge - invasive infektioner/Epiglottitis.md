@@ -3,7 +3,7 @@
 
 ## Epidimologi
 - Hvem får oftest epiglotitis?:: Børn (under 5)
-<!--SR:!2026-10-17,12,270-->
+<!--SR:!2027-01-30,32,270-->
 
 ## Subtyper
 ## Patogenese

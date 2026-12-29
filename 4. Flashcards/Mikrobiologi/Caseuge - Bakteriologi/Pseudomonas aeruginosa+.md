@@ -26,7 +26,7 @@
 - Hvilket eksotoksin producere P. aeruginosa?:: Eksotoksin a (det ligner toksinet dannet af [[Corynebacterium diphtheriae]])
 <!--SR:!2026-12-30,7,270-->
 - Hvilken del af ECM nedbrydes af P. aeruginosa?:: Elastin
-<!--SR:!2026-10-29,16,290-->
+<!--SR:!2027-01-06,8,270-->
 
 
 ## Smitte og epidimologi
@@ -39,7 +39,7 @@
 - Hvilken tendens har smittetilfælde med P. aeruginosa
 - Hvordan smitter P. aeruginosa?
 - Hvem bliver oftest smittet af P. aeruginosa?:: Cancer-patienter, patienter med cystisk fibrose eller forbrændinger
-<!--SR:!2026-10-27,14,290-->
+<!--SR:!2027-01-05,7,270-->
 
 ## Symptomer og komplikationer
 - Hvilke infektioner giver P. aeruginosa?:: Der den lige kan komme til, hud, sår, ører, luftveje, blod

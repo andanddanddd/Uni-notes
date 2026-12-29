@@ -19,3 +19,4 @@
 - Hvem får VZV-vaccinen mod helvedesild?:: Mennesker over 50 (særligt immunkomprimenterede)
 <!--SR:!2027-01-02,4,270-->
 - Beskriv dosering af VZV-vaccination mod helvedesild?:: 2 doser (2 mdr mellemrum), de vides ikke om booster er nødvendigt
+<!--SR:!2027-01-02,4,270-->

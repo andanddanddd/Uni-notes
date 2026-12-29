@@ -26,6 +26,7 @@
 - Hvor laves og modificeres selve monosakkariderne til murein?:: Cytoplasma
 <!--SR:!2026-11-22,61,310-->
 	Hvordan modificeres NAM og NAG så de kan indgå i murein?:: Der tilføjes først UDP der efterfølegnde fjernes ved tilføjes den kyrdsbindende peptidkæde (alt sammen i cytoplasma)
+<!--SR:!2026-12-30,1,230-->
 - Hvordan kommer de modificerede monosakkarider ud af cellen?:: En "lipid-carrier" (bactoprenol) sættes fast på polysakkariden med peptidkæden derpå, hvorefter den flipper ud på ydsersiden
 <!--SR:!2027-01-01,4,270-->
 - Hvad er en unit der transporetres ud af bakteriens til brug i peptidoglykanlaget?:: En unit består af både NAM og NAG med påsat peptidkæde
@@ -44,6 +45,7 @@
 - Hvilken modificering kan ske til lysin i de krydsbindende peptidkæder?:: Carboxylering af sidekæden
 <!--SR:!2027-07-18,210,310-->
 - Hvilken aminosyre kløves væk i transpeptidationen?:: D-alanin
+<!--SR:!2027-01-02,4,270-->
 - Hvor sammensættes de modificerede monosakkarider til strenge?:: Udenfor cellen dvs i [[Det periplasitiske rum]] eller i selve peptidoglykanlaget
 <!--SR:!2026-12-27,4,270-->
 

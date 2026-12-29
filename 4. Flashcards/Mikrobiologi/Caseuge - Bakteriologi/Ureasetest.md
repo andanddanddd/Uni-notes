@@ -1,7 +1,7 @@
 #flashcards/5/Mikrobiologi 
 
 - Hvad gør urease?:: Neutralisere syre omkring bakterien
-<!--SR:!2026-11-28,60,310-->
+<!--SR:!2027-09-06,251,330-->
 - Hvilke bakterier bruges ureasetest til?:: De store enterobakterier
 <!--SR:!2027-09-05,257,330-->
 - Hvordan laves ureasetest overordnet?:: Podepind med bakterier tilsættes til et ureaserør (indeholder vist noget syre og  en indikator)

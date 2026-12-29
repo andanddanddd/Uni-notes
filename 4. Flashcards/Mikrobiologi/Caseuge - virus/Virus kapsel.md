@@ -3,7 +3,7 @@
 - Hvor mange proteiner består kapsel typisk af?:: En del men typisk ikke mange forskellige (3 ish)
 <!--SR:!2027-09-14,267,330-->
 - Hvilke virus har en head-tail-kapsel?:: Kun [[Bakteriofager]]
-<!--SR:!2026-12-03,58,310-->
+<!--SR:!2027-09-05,250,330-->
 - Hvordan samles viras kapsel?:: Den samler sig selv
 <!--SR:!2026-12-09,63,310-->
 - Hvilke 3 former kan kapslen på en virus have?
@@ -11,7 +11,7 @@
 - Ikosaedrisk
 - Helical/spiral (filamentous på engelsk)
 - Head tail (Kompleks)
-<!--SR:!2026-11-16,44,290-->
+<!--SR:!2027-06-23,176,310-->
 
 ![[Virus kapsel.png]]
 #### Occlusion

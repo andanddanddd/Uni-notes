@@ -48,7 +48,7 @@
 - Hvilke dyr kan mennesker videregi B. burdorferi til?:: Ingen
 <!--SR:!2026-10-25,16,290-->
 - Hvornår på året sker flest flåtbid og hvorfor?:: Forår og sommer (det er der flåter er aktive og der vi er mest udenfor)
-<!--SR:!2026-10-23,16,290-->
+<!--SR:!2027-03-05,66,310-->
 ![[Pasted image 20260929103441.png]]
 ## Symptomer og komplikationer
 - Hvilke infektioner giver B. burgdorferi?:: Borrelia
@@ -101,4 +101,4 @@ Hvordan genkendes den?
 - Hvordan forebygges B. burgdorferi?:: Være opmærksom på flåter og fjern dem hurtigt (man kan give profylaktisk antibiotika ved flåtbid)
 <!--SR:!2026-12-09,57,310-->
 - Hvordan behandles B. burgdorferi?:: [[Doxycyklin]] (eller [[Ceftriaxon]] hvis det er langt)
-<!--SR:!2026-10-27,19,230-->
+<!--SR:!2027-01-07,9,210-->

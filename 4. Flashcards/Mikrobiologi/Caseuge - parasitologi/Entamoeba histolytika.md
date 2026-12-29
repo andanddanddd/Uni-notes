@@ -28,4 +28,5 @@
 - Nekrose
 
 - Hvordan diagnosticeres E. histolytika?:: PCR eller antigentest af fæces
+<!--SR:!2027-01-02,4,270-->
 

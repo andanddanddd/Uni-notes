@@ -19,7 +19,7 @@
 - Hvordan spreder staphylcoccer sig typisk?:: Direkte kontakt mellem mennesker eller partikler i luften
 <!--SR:!2027-09-17,268,330-->
 - Hvordan kommer staphylcoccer ned i dybere hudlag?:: De kan kun komme derned hvis der er åbent dertil  fx ved forbræninger eller sår
-<!--SR:!2026-12-01,63,310-->
+<!--SR:!2027-09-29,274,330-->
 - Hvad findes udenpå kapslen af staphylcoccer?:: Slim
 <!--SR:!2027-08-25,246,330-->
 

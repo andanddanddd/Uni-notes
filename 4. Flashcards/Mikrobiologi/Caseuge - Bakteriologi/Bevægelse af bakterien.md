@@ -11,6 +11,6 @@
 - Hvorfor sker tumbling?:: Fordi flagellerne bliver viklet ind i hinanden
 <!--SR:!2027-07-24,211,310-->
 - I hvilken situration svømmer bakterien?:: Når den er tiltrukket af noget
-<!--SR:!2026-11-21,60,310-->
+<!--SR:!2027-09-07,252,330-->
 - I hvilken situration tumbler bakterien?:: Når den vil væk fra noget
 <!--SR:!2027-09-08,260,330-->

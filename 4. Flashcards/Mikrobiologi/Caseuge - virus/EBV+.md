@@ -3,7 +3,7 @@
 
 
 - Hvilken sygdom giver EBV hvis man ikke smittes som barn?:: [[Mononukleose]]
-<!--SR:!2026-12-24,66,310-->
+<!--SR:!2027-10-13,288,330-->
 - Hvilke celler inficere EBV?:: [[B-celler]] og epitelceller
 <!--SR:!2027-06-17,176,310-->
 - I hvilke celler ligger EBV latent?:: [[B-celler]]

@@ -45,7 +45,7 @@
 - (evt let feber, hovedpine og muskelsmerter)
 <!--SR:!2026-09-30,16,290-->
 - Hvad kendetegner afføringen af en noroviruspatient?:: Den er ikke blodig
-<!--SR:!2026-12-15,57,310-->
+<!--SR:!2027-08-28,242,330-->
 ## Diagonstik
 - Hvordan diagnosticeres norovirus?:: RT-PCR af fæcesprøver (den detektere RNA)
 <!--SR:!2027-06-27,187,310-->

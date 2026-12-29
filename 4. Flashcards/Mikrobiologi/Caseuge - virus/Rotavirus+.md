@@ -33,13 +33,13 @@
 ## Smitte og epidemiologi
 - Tendens i tilfælde
 - Hvor "lever" rotavirus normalt?:: Både mennesker og andre dyr
-<!--SR:!2026-11-15,31,270-->
+<!--SR:!2027-03-25,86,270-->
 - Hvordan smitter rotavirus?:: Fæcalt-oralt (sjældent igennem mad eller vand)
 <!--SR:!2026-10-20,15,290-->
 - Hvem smittes ofte af rotavirus?:: Børn (det er den mest almindelige virale årsag til diarre hos børn)
 <!--SR:!2027-03-02,63,310-->
 - Hvornår bliver voksne smittet af rotavirus?:: Typisk kun hvis de får meget høje doser af virus og selv der får de oftest kun milde symptomer (eks forældre til små børn)
-<!--SR:!2026-10-21,16,290-->
+<!--SR:!2027-03-04,65,310-->
 ## Symptomer og komplikationer
 - Hvilken sygdom giver rotavirus?:: [[Gastroenteritis]]
 <!--SR:!2027-01-08,64,310-->

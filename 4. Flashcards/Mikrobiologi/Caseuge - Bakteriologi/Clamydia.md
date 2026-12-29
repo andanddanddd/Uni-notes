@@ -1,7 +1,7 @@
 #flashcards/5/Mikrobiologi 
 
 - Hvad kendetegner clamydias vækst?:: Den kan kun dele sig inde i andre celler
-<!--SR:!2026-11-20,60,310-->
+<!--SR:!2027-07-03,186,310-->
 - Hvilken type cellevæg har clamydia?:: Det minder mest om en gram-negativ men den har ingen murein så den er atypisk (den har murein ifølge bogen)
 <!--SR:!2026-12-09,63,310-->
 - Hvor store er clamydia?:: Små

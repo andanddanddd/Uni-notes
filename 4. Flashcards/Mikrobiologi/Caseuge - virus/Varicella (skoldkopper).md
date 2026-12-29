@@ -15,5 +15,5 @@ Dugdråbe på et rosenblad (skoldkopper)
 <!--SR:!2027-08-27,242,330-->
 
 - Hvordan forebygges skoldkopper?:: [[Levende svækkede vacciner]]
-<!--SR:!2026-12-12,58,310-->
+<!--SR:!2027-06-28,181,310-->
 - 

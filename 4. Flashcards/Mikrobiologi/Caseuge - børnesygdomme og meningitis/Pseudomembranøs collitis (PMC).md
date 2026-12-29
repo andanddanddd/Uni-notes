@@ -13,7 +13,7 @@
 - Løs afføring/diarre (kan være blodig)
 - Feber
 - Mavesmerter
-<!--SR:!2026-10-24,4,270-->
+<!--SR:!2027-01-08,10,270-->
 
 - Hvilken komplikation kan PMC lede til?:: [[Toksisk megacolon]]
-<!--SR:!2026-12-23,2,230-->
+<!--SR:!2027-01-05,7,250-->

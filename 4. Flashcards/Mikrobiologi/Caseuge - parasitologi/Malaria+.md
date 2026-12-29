@@ -59,7 +59,7 @@
 - Hvor længe er malaria inde i en erytrocyt?:: 2-3 dage før den brister og de skal finde en ny erytrocyt
 <!--SR:!2026-12-28,8,270-->
 - Hvordan kommer malaria ud af erytrocytter?:: Lyse
-<!--SR:!2026-10-31,16,290-->
+<!--SR:!2027-03-06,67,310-->
 - Hvad kaldes malaria når de frigives fra røde blodceller?:: Merozoitter
 - Hvordan reproducere malaria?:: Typisk haploid (celledeling), men i blodlumen kan de udvikle køn hvorefter de kan dele sig sexuelt i myggen
 <!--SR:!2027-02-13,54,310-->

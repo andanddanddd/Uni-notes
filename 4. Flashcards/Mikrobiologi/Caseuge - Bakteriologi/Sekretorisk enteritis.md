@@ -9,6 +9,6 @@
 - Eksempel på bakterie der kan give sekretorisk enteritis?:: [[Enteropatogene escherichia coli (EPEC)+]] og [[Enterotoksigene Escherichia coli (ETEC)+]]
 <!--SR:!2027-07-11,195,310-->
 - Hvilken del af tarmen bliver påvirker af sekretorisk enteritis?:: Typisk tyndtarmen
-<!--SR:!2026-11-29,61,310-->
+<!--SR:!2027-09-17,262,330-->
 - Hvordan behandles sekretorisk enteritis typisk?:: Væske, antibiotika er sjældent nødvendigt
 <!--SR:!2027-10-13,294,330-->

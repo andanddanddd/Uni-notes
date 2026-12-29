@@ -9,7 +9,7 @@
 - Hvor mange børn er smittet af børneorm i DK?:: Omrking 20%
 <!--SR:!2026-10-31,16,290-->
 - Hvem bliver oftest smittet af børneorm?:: Børn i alderen 5-11
-<!--SR:!2026-10-29,16,290-->
+<!--SR:!2027-03-02,63,310-->
 - Hvilke symptomer giver børnorm?:: Perinal kløe (oftest asymptomatisk)
 <!--SR:!2027-02-22,61,310-->
 - Hvornår ses særligt kløe ved børneorm?:: Om natten (der bliver det ikke skjult, hvis det klør så klør vi)

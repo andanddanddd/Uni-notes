@@ -27,7 +27,7 @@ Hvad kaldes hepatitis B også og hvorfor?:: Serum hepatitis da den kan overføre
 
 ## Symptomer og komplikationer
 - Hvilken "type" leversygdom giver hepatitis B?:: Det kan både være [[Akut leversygdom]] og [[Kronisk leversygdom]]
-<!--SR:!2026-12-27,66,310-->
+<!--SR:!2027-10-12,287,330-->
 - Hvilke komplikationer kan hepatitis B have?:: Akut [[Leverinsufficiens]] eller [[Kronisk leversygdom]]
 <!--SR:!2027-02-06,48,290-->
 
@@ -47,4 +47,5 @@ Hvad kaldes hepatitis B også og hvorfor?:: Serum hepatitis da den kan overføre
 - Folk med tæt kontakt til mennesker med hepatitis B (bofælle, sundhedspersonale)
 
 - Beskriv dosering af hepatitis B-vacinen?:: 2 doser (giver minimum 40 års immunitet)
+<!--SR:!2027-01-01,3,250-->
 - Hvilken vaccine er typisk kombineret med hepatitis B?:: [[Hepatitis A]]

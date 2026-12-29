@@ -7,7 +7,7 @@
 - Har buniavirus en lipidmembran?:: Ja
 <!--SR:!2027-08-21,241,330-->
 - Hvilken type arvematriale bruger buniavirus?:: RNA-
-<!--SR:!2026-10-22,13,230-->
+<!--SR:!2027-01-28,30,230-->
 - Hvilken struktur har buniavirus´ arvematriale?:: Lineært segmenteret
 <!--SR:!2027-02-23,63,250-->
 ## Livscyklus

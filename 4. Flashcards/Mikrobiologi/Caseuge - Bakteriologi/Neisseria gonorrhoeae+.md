@@ -42,7 +42,7 @@ Overlever godt i neutrofile granulocytter
 - Hvilken type epitelcelle interagere N. gonorrhoeae særligt med?:: Dem med cilia
 <!--SR:!2026-11-18,43,290-->
 - Hvordan inducere N. gonorrhoeae inflammation?:: [[Lipooligosaccharide (LOS)]]
-<!--SR:!2026-12-01,57,310-->
+<!--SR:!2027-08-27,241,330-->
 - Hvordan kan N. gomorrhoeae ændre sin pili?:: I dens DNA findes 1 egentligt gen til pili og mange (15 ish) kodende sekvnser for pili der mangler en promoterregion, gonokkoken kan så kopiere en del af en af de ekstra pili-sekvenser hen til pili-sekvenser med promoterregion
 <!--SR:!2027-01-13,22,270-->
 - Hvilke 2 måder kan fasevariation ske på?

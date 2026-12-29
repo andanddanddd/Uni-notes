@@ -1,7 +1,7 @@
 #flashcards/5/Mikrobiologi 
 
 - Hvad er $\alpha$-hæmolyse overordnet?:: Ufuldstændig hæmolyse
-<!--SR:!2026-11-27,66,310-->
+<!--SR:!2027-10-14,289,330-->
 - Hvordan ses $\alpha$-hæmolyse?:: Grønlin misfarvning
 <!--SR:!2027-10-11,293,330-->
 - Hvad er $\beta$-hæmolyse overordnet?:: Fuldstændig hæmolyse

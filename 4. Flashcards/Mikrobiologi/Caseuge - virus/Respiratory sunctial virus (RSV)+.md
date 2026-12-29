@@ -5,7 +5,7 @@
 ## Struktur
 - Hvilken form har kapslen på RS-virus
 - Har RS-virus en lipidmembran?:: Ja
-<!--SR:!2026-10-25,16,290-->
+<!--SR:!2027-03-03,64,310-->
 - Hvilken type arvematriale bruger RS-virus:: RNA-
 <!--SR:!2027-01-07,15,250-->
 - Hvilken struktur har RS-virus´ arvematriale
@@ -41,6 +41,7 @@
 - Hvordan behandles RS-virus?:: Symptombehandling
 <!--SR:!2027-03-03,65,310-->
 - Hvordan forebygges RSV?:: Vaccination
+<!--SR:!2027-01-02,4,270-->
 - Hvad kendetegner RSV-vaccinationen?:: Rekombineret proteinvaccine ([[Ikke-levende vacciner]])
 - Hvem vaccineres mod RSV?:: Gravide, ældre og immunkomprimenterede
 - Hvorfor vaccineres gravide mod RSV?:: Det er en af de hyppigste indlæggelsesårsager hos spædbørn, ved at vaccinere gravide får de noget mere passiv immunisering
