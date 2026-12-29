@@ -16,7 +16,7 @@
 - Hvordan kommer HIV ind i celler?:: Membranfusion med cellemembranen
 <!--SR:!2026-12-15,63,310-->
 - Hvornår laver HIV mRNA?:: Udfra DNA når det er integreret i værtcellens genom
-<!--SR:!2026-12-10,58,310-->
+<!--SR:!2027-09-05,250,330-->
 - Hvorfor er der så mange "variationer" af HIV?:: Revers transkribase har høj fejlrate (1:10.000)
 <!--SR:!2026-12-18,64,310-->
 - Hvordan kommer HIV ud af celler?:: Budding

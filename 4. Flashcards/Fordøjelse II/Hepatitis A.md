@@ -34,7 +34,7 @@
 <!--SR:!2026-12-04,46,290-->
 
 - Hvor ofte udvikler en infektion med hepatitis A til en kronisk infektion?:: Aldrig
-<!--SR:!2026-12-28,67,310-->
+<!--SR:!2027-10-19,294,330-->
 - Hvad kendetegner leversygdommen der kommer af hepatitis A?:: [[Akut leversygdom]]
 <!--SR:!2026-12-28,67,310-->
 - Hvilken komplikation kan hepatitis A have?:: Akut [[Leverinsufficiens]]

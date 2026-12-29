@@ -18,7 +18,7 @@
 - Hvor længe varer stadie 2 af kighoste?:: 1-6 uger (2-8 uger ifølge bogen)
 <!--SR:!2026-12-15,61,310-->
 - Hvad kaldes stadie 2 af kighoste?:: Paroxysmal stadiet
-<!--SR:!2026-12-20,66,310-->
+<!--SR:!2027-10-15,290,330-->
 #### Stadie 3
 - Hvad er symptomerne i stadie 3 af kighoste?:: Her falder [[Paroxysms]] i hyppighed og sværhedsgrad
 <!--SR:!2027-06-22,181,310-->

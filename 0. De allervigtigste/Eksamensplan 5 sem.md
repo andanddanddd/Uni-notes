@@ -44,7 +44,7 @@
 	- [ ] **Bacteroides fragilis**
 	- [ ] Helicobactor pylori
 	- [ ] 300 flashcards
-	- [ ] 1 eksamenssæt
+	- [x] 1 eksamenssæt
 - [ ] **30/12-26** (Antibiotika)
 	- [ ] Antibiotika slides x2
 	- [ ] Antibiotika fra listen

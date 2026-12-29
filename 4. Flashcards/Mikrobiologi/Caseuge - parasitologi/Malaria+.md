@@ -2,7 +2,7 @@
 
 
 - Hvor bor malaria?:: Erytrocytter
-<!--SR:!2026-10-20,11,270-->
+<!--SR:!2027-01-28,30,270-->
 - Hvilken type parasit er malaria?:: [[Protozoa]] specifikt [[Sporozoa]]
 <!--SR:!2027-02-25,65,310-->
 - Hvilket "genus" har malaria?:: Plasmodium
@@ -47,7 +47,7 @@
 - Hvor længe er malaria i leverceller?:: 1-2 uger for nogle arter, og måneder til år for andre
 <!--SR:!2027-02-21,58,310-->
 - Hvad kaldes malaria når de frigives fra leverecellerne?:: Merozoitter
-<!--SR:!2026-12-24,2,150-->
+<!--SR:!2026-12-30,1,130-->
 - Hvilke typer af malaria producere [[Hypnozoiter]]?:: [[Plasmodium vivax]] og [[Plasmodium ovale]]
 <!--SR:!2026-10-24,11,270-->
 - Hvordan kan nogle typer af malaria give tilbagefald?:: De kan lave [[Hypnozoiter]] (inaktive malaria i leverceller)

@@ -14,7 +14,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Non-tyfoid salmonella.md",
+                "file": "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Salmonella enterica.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -22,7 +22,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Non-tyfoid salmonella"
+              "title": "Salmonella enterica"
             }
           }
         ]
@@ -48,10 +48,17 @@
             "id": "81448c0c0dac6c04",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
+              "type": "markdown",
+              "state": {
+                "file": "0. De allervigtigste/Eksamensplan 5 sem.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Eksamensplan 5 sem"
             }
           },
           {
@@ -69,18 +76,6 @@
               },
               "icon": "lucide-file",
               "title": "Mikrobiologi"
-            }
-          },
-          {
-            "id": "c258d31ad50d3637",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "Externe dokumenter/MIkrobiologi/Virus/Slides - Herpesvirus forelæsning 2026.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "Slides - Herpesvirus forelæsning 2026"
             }
           }
         ],
@@ -286,9 +281,10 @@
       "obsidian-spaced-repetition:Review flashcards": false
     }
   },
-  "active": "c952ac84299fc518",
+  "active": "81448c0c0dac6c04",
   "lastOpenFiles": [
     "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Salmonella enterica.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Non-tyfoid salmonella.md",
     "4. Flashcards/Mikrobiologi/Caseuge - parasitologi/Malaria+.md",
     "4. Flashcards/Mikrobiologi/Caseuge - virus/EBV+.md",
     "0. De allervigtigste/Eksamensplan 5 sem.md",
@@ -318,7 +314,6 @@
     "Toxoplasmose (Haresyge).md",
     "Toxoplasmose/Haresyge.md",
     "Toxoplasmose",
-    "4. Flashcards/Mikrobiologi/Caseuge - parasitologi/Giardia lamblia (Giadiasis).md",
     "Externe dokumenter/MIkrobiologi/Børnesygdomme og meningitis/Slides - Bakterier_børnesygdomme.pdf",
     "Unavngivet.base",
     "Externe dokumenter/MIkrobiologi/Børnesygdomme og meningitis/Slides - Vaccinationsimmunologi.pdf",

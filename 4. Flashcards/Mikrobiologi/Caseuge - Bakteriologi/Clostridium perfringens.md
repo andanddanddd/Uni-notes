@@ -10,7 +10,7 @@
 
 ## Generalt
 - Hvilken type cellevæg har C. perfringes?:: [[Gram-positive bakterier]]
-<!--SR:!2026-11-25,43,290-->
+<!--SR:!2027-05-02,124,290-->
 - Hvilken form har C. perfringes?:: Stav
 <!--SR:!2027-09-16,270,330-->
 - Hvordan lejres C. perfringes?

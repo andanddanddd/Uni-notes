@@ -17,7 +17,7 @@
 - Hvilke patogenesefaktorer har C. botulinum?:: Dens toksin er MEGET potent (bogen siger den kan bruges som biovåben)
 <!--SR:!2027-09-06,257,330-->
 - Hvilken type toksin er C. boutulinums toksiner?:: Neurotoksiner
-<!--SR:!2026-12-21,67,310-->
+<!--SR:!2027-10-19,294,330-->
 
 
 ## Smitte og epidimologi

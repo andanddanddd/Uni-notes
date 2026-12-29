@@ -29,7 +29,7 @@
 - Hvilken blodtype får oftest cystitis?:: O
 <!--SR:!2026-12-08,67,310-->
 - Hvorfor giver blodtype O oftere cystitis end A,B og AB?:: A og B antigener seceneres fra slimhinder hvilket forhindre bakterier at binde dertil
-<!--SR:!2026-12-08,67,310-->
+<!--SR:!2027-10-16,291,330-->
 - Hvilke præventionstype giver øget risiko for cystitis og hvorfor?:: Spermacider dræber normalfloraen og pessar kan forhindre blæren i at blive tømt helt (de bliver ofte brugt sammen)
 <!--SR:!2026-12-08,67,310-->
 - Hvilke risikofaktorer har mænd for at få cystitis?:: Ny sexuel partner og analsex
@@ -61,7 +61,7 @@
 - [[Ciprofloxacin]]
 - [[Sulfamethizol]] + [[Trimethoprim]]
 - Hvadend bakterien respondere på
-<!--SR:!2026-12-06,52,250--> 
+<!--SR:!2027-01-24,26,230--> 
 
 ## Komplikationer
 - Hvad er de 2 typiske komplikationer til cystitis?
