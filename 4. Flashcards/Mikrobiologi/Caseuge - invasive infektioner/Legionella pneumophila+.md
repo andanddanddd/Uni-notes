@@ -8,7 +8,7 @@
 - Hvilken form har L. pneumophila?:: Stav
 <!--SR:!2027-02-26,65,310-->
 - Hvor lever L. pneumophila normalt?:: Vand (og intracellulært i ferskvandsamøber og [[Protozoa]])
-<!--SR:!2026-10-25,16,290-->
+<!--SR:!2027-03-04,65,310-->
 - Hvilket oxidativt miljø lever L. pneumophila bedst i?:: Aerob
 <!--SR:!2027-06-26,185,310-->
 

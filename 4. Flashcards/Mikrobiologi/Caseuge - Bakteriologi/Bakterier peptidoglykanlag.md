@@ -32,6 +32,7 @@
 - Hvad er en unit der transporetres ud af bakteriens til brug i peptidoglykanlaget?:: En unit består af både NAM og NAG med påsat peptidkæde
 <!--SR:!2027-01-12,14,290-->
 - Hvornår sammenslttes NAM og NAG?:: I cytoplasma efter peptidkæden er påsat NAM (og så selvfølgelig igen ektracellulært med en anden unit)
+<!--SR:!2027-01-02,4,270-->
 - I hvilken rækkefølge sker den ekstracellulære samling af murein?:: Først sammensættes sukkerklderne og derefter sker krydsbindingerne
 <!--SR:!2027-07-14,206,310-->
 - Hvad kaldes processen hvor de 2 polysakkarider krydsbindes med peptidkæder?:: Transpeptidation

@@ -9,7 +9,7 @@
 - Hvilken administrationsvej har makrolider?:: PO men nogle kan også administreres IV
 <!--SR:!2027-07-10,201,310-->
 - Hvad bruges makrolider typisk til?:: Luftvejsinfektioner
-<!--SR:!2026-10-17,29,270-->
+<!--SR:!2027-03-20,81,270-->
 - Hvad gør makrolider overordnet?:: Stopper proteinsyntese ved at stoppe ribosomet fra at bevæge sig hen langs mRNA
 <!--SR:!2027-05-03,131,290-->
 

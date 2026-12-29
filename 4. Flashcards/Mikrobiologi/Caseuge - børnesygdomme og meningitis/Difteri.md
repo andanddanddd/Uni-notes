@@ -6,6 +6,7 @@
 ### Etiologi
 ### Klinisk præsentation
 - Hvad er inkubationstiden af difteri?:: 2-4 dage
+<!--SR:!2027-01-02,4,270-->
 - Hvilke symptomer har difteri?
 ?
 - Tonsilitis
