@@ -15,6 +15,9 @@
 - [[Plasmodium malariae]]
 - [[Plasmodium knowlesi]]
 ## Smitte
+- Hvilken art af malaria er mest almindelig i Afrika?:: [[Plasmodium falciparum]]
+- Hvilken art af malaria er mest almidnelig i Sydamerika?:: [[Plasmodium vivax]]
+- Hvilke arter af malaria er mest almindelige i asien?:: [[Plasmodium vivax]] og [[Plasmodium knowlesi]]
 - Hvor forekommer malaria?:: Primært Afrika men også det norlige Sydamerika, Asien og nordlige Oceanien
 <!--SR:!2026-10-29,16,290-->
 - Hvordan smitter malaria?:: Myg(gestik), deling af blod (blodtransfusion eller IV stofmisbrug)
