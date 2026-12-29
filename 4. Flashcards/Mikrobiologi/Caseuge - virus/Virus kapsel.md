@@ -17,7 +17,7 @@
 #### Occlusion
 
 ![[Virus kapsel former]]A?:: Ikosaedrisk
-<!--SR:!2026-11-18,46,290-->
+<!--SR:!2027-07-02,185,310-->
 ![[Virus kapsel former]]B?:: Helical/spiral (filamentous på engelsk)
 <!--SR:!2026-11-19,47,290-->
 ![[Virus kapsel former]]C?:: Head tail (Kompleks)

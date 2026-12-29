@@ -44,7 +44,7 @@
 <!--SR:!2026-12-24,4,230-->
 - Hvad kaldes malaria når de er i myg?:: [[Sporozoitter]]
 - Hvilke celler inficere malaria først i mennesker?:: Leverceller (parenchymalceller, dvs nok bare [[Hepatocytter]])
-<!--SR:!2026-10-31,16,290-->
+<!--SR:!2027-03-05,66,310-->
 - Hvor længe er malaria i leverceller?:: 1-2 uger for nogle arter, og måneder til år for andre
 <!--SR:!2027-02-21,58,310-->
 - Hvad kaldes malaria når de frigives fra leverecellerne?:: Merozoitter

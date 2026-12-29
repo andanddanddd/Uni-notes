@@ -8,7 +8,7 @@
 - Hvad kendetegner smittet af tyfus i DK?:: Næsten alle tilfælde af tyfus i DK har været smittet i udelandet
 <!--SR:!2026-11-22,55,310-->
 - Hvordan smitter tyfus?:: Kun gennem mennesker (oftest fæces eller vand)
-<!--SR:!2026-11-05,41,290-->
+<!--SR:!2027-06-10,163,310-->
 
 - Hvilke 2 tilstande kan S. typhi gi?
 ?

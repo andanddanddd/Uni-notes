@@ -76,4 +76,4 @@ Hvordan genkendes den?
 <!--SR:!2026-12-27,7,270-->
 - Hvordan forebygges P. aeruginosa?
 - Hvordan behandles P. aeruginosa?:: [[Carbapenemer]], [[Aminoglykosider]] eller [[Flourquinoloner]]
-<!--SR:!2026-10-22,9,250-->
+<!--SR:!2027-01-03,5,230-->

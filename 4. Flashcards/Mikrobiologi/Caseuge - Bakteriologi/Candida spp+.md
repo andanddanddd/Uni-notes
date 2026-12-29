@@ -5,7 +5,7 @@
 - Hvilken candida art er mest virulent?:: [[Candida albicans]]
 <!--SR:!2027-01-07,79,270-->
 - Hvor giver candida typisk infektioner?:: Hud og slimhinder (sjældent systemisk)
-<!--SR:!2026-12-02,62,310-->
+<!--SR:!2027-09-22,267,330-->
 - Hvad er candida balanitis?:: Candida på forhuden
 <!--SR:!2026-12-03,63,310-->
 - Hvad er candida intertrigo?:: Candida mellem hudfolder

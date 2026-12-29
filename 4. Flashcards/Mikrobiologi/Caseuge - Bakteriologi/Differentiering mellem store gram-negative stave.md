@@ -5,4 +5,4 @@
 - [[Motilitetstest]]
 - Vækst på [[MacConkey plade]]r
 - [[Ureasetest]]
-<!--SR:!2026-12-24,66,310-->
+<!--SR:!2027-10-15,290,330-->

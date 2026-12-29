@@ -26,7 +26,7 @@
 - Hvordan smitter C. botulinum?:: Indtagelse af dens toksin eller spore gennem mad eller vand
 <!--SR:!2027-09-24,270,330-->
 - Hvilken madvarer bliver "ofte" kontamineret med C. botulinum?:: Dåsemad
-<!--SR:!2026-12-20,66,310-->
+<!--SR:!2027-10-11,286,330-->
 
 ## Symptomer og komplikationer
 - Hvilke infektioner giver C. botulinum?

@@ -18,7 +18,7 @@
 
 ## Klinisk præsentation
 - Hvordan sidder et menneske (særligt børn) med epiglottitis?:: Tungen ude og bukket fremad
-<!--SR:!2026-12-26,4,270-->
+<!--SR:!2027-01-12,14,290-->
 - Hvilke symptomer har epiglottitis?
 ?
 - Feber

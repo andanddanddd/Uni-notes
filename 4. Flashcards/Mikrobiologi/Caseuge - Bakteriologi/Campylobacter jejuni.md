@@ -1,7 +1,7 @@
 #flashcards/5/Mikrobiologi 
 
 - Hvilken form har campylobacter?:: Spiral/kurveformet
-<!--SR:!2026-12-11,57,250-->
+<!--SR:!2027-01-26,28,230-->
 - Hvordan er bevægeligheden af campylobacter?:: God (den har flageller)
 <!--SR:!2027-01-05,16,250-->
 - Hvordan smitter campylobacter?:: Primært gennem fjerkræ (dvs hvis en fugl skider på en bær og det ikke skyldes ordenligt kan det fx og smitte derigennem)

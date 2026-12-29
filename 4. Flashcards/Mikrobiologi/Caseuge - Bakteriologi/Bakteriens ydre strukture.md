@@ -7,4 +7,4 @@
 - [[Pili (og pilus)]]
 - [[Flagel]]
 - Kapsel [[Bakteriens kapsel]]
-<!--SR:!2026-11-25,64,310-->
+<!--SR:!2027-10-06,281,330-->

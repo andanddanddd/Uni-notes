@@ -7,7 +7,7 @@
 - Hvornår er L. monocytogenes bevægelig?:: Ved 25 grader
 <!--SR:!2027-04-22,122,290-->
 - Hvad sker med L. monocytogenes ved køleskabstempertur?:: Den formere sig
-<!--SR:!2026-11-24,57,310-->
+<!--SR:!2027-08-31,245,330-->
 - Hvilke madvarer har oftest L. monocytogenes i sig?:: Dem med lang holdbarhed
 <!--SR:!2027-10-11,293,330-->
 - Hvad gør listeriolysin O?:: Muliggør at L. monocytogenes kan flygte fra fagolysosomet

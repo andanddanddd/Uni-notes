@@ -14,7 +14,7 @@
 - Hvilken receptor binder HIV til?:: Cd4 (og 2 chemokinreceptorer, CCR5 og CxCR4)
 <!--SR:!2027-09-23,277,330-->
 - Hvordan kommer HIV ind i celler?:: Membranfusion med cellemembranen
-<!--SR:!2026-12-15,63,310-->
+<!--SR:!2027-09-27,272,330-->
 - Hvornår laver HIV mRNA?:: Udfra DNA når det er integreret i værtcellens genom
 <!--SR:!2027-09-05,250,330-->
 - Hvorfor er der så mange "variationer" af HIV?:: Revers transkribase har høj fejlrate (1:10.000)
@@ -26,7 +26,7 @@
 - Hvor spreder en infektion sig hen fra slimhinder?:: I starter spreder den sig ikke meget kun slimhinden og lokale lymfeknuder
 <!--SR:!2026-12-21,67,310-->
 - Hvorfor "dør" en lokal infektion typisk?:: HIV løb tør for celler
-<!--SR:!2026-12-20,66,310-->
+<!--SR:!2027-10-15,290,330-->
 - Hvorfor "løber HIV ikke altid tør for celler at inficere" når den kun er lokalt i starten?:: Den inducere inflammation og der tilkaldes derfor flere immunceller og dermed flere celler den kan inficere
 <!--SR:!2027-09-23,269,330-->
 
@@ -86,7 +86,7 @@
 
 ## Forebyggelse og behandling
 - Hvordan forebygges vertikal smitte af HIV?:: Hvis moderen er behandlet er der en <2% risiko for at barnet bliver inficeret
-<!--SR:!2026-12-08,54,310-->
+<!--SR:!2027-08-15,229,330-->
 - Hvordan undgås at HIV smitter i befolkning?:: Generalt undgå risikoadfærd og hvis dem med HIV er i behandling vil de have mindre vira i deres blod (og andre væsker) så de har sværre ved at smitte
 <!--SR:!2027-09-29,280,330-->
 - Hvor længe skal en person med HIV være i behandling?:: Altid (pga latente vira)

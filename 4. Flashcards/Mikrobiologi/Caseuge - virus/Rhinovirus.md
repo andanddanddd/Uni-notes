@@ -6,7 +6,7 @@
 ## Struktur
 - Hvilken form har kapslen på rhinovirus
 - Har rhinovirus en lipidmembran?:: Nej
-<!--SR:!2026-10-18,10,270-->
+<!--SR:!2027-02-06,39,290-->
 - Hvilken type arvematriale bruger rhinovirus?:: RNA+
 <!--SR:!2027-01-11,67,310-->
 - Hvilken struktur har rhinovirus´ arvematriale?:: 1 RNAmolekyle

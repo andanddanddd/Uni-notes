@@ -36,7 +36,7 @@
 - Hvorfor er inkubationstiden af morbillivirus så lang?:: Efter den har inficeret luftvejsepitelet spreder den sig i blodet, herefter går der et par dage til der igen ses store mængder virus i blodet, først anden gang der er virus i blodet kommer symptomerne
 <!--SR:!2027-02-27,66,310-->
 - Hvordan gør morbillivirus os syge?:: Det dræber epitelceller men mange af symptomerne kommer fra immunresponset
-<!--SR:!2026-10-18,10,270-->
+<!--SR:!2027-01-25,27,270-->
 - Hvilken sygdom giver morbillivirus?:: [[Mæslinger]]
 <!--SR:!2027-10-06,287,330-->
 - Hvordan er sygdomsforløbet af morbillivirus overordnet?:: 2-3 dage med feber før der kommer et karakteristisk udslet

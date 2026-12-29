@@ -27,11 +27,11 @@
 - Hvorfor får kvinder oftere cystitis?:: Kortere urethra
 <!--SR:!2027-10-08,292,330-->
 - Hvilken blodtype får oftest cystitis?:: O
-<!--SR:!2026-12-08,67,310-->
+<!--SR:!2027-10-19,294,330-->
 - Hvorfor giver blodtype O oftere cystitis end A,B og AB?:: A og B antigener seceneres fra slimhinder hvilket forhindre bakterier at binde dertil
 <!--SR:!2027-10-16,291,330-->
 - Hvilke præventionstype giver øget risiko for cystitis og hvorfor?:: Spermacider dræber normalfloraen og pessar kan forhindre blæren i at blive tømt helt (de bliver ofte brugt sammen)
-<!--SR:!2026-12-08,67,310-->
+<!--SR:!2027-07-28,211,310-->
 - Hvilke risikofaktorer har mænd for at få cystitis?:: Ny sexuel partner og analsex
 <!--SR:!2027-10-15,294,330-->
 ## Symptomer

@@ -1,7 +1,7 @@
 #flashcards/5/Mikrobiologi 
 
 - Hvad er plasmodium falciparum?:: Malaria
-<!--SR:!2026-10-29,16,290-->
+<!--SR:!2027-03-06,67,310-->
 - Hvad kendetegner cyklisk feber for P. plasmodium?:: Det variere hvor ofte der kommer feber nogle gange hver 48 time og nogle gange hver 2 time (og nogle gange udeladt)
 - Hvilke erytrocytter kan P. falciparum inficere?:: Dem alle (alle faser)
 <!--SR:!2026-10-28,15,290-->
@@ -18,3 +18,4 @@
 - Nyrene
 - Milten
 ![[Pasted image 20261005133613.png]]
+<!--SR:!2027-01-02,4,270-->

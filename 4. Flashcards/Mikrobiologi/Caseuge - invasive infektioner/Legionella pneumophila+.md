@@ -30,7 +30,7 @@
 - Hvad kendetegner L. pneumophilas emperaturtolerance/preferance?:: Den kan vækste i temperaturer op mod 45 grader C og dør ikke før meget højere temperaturer
 <!--SR:!2027-02-07,46,290-->
 - Hvornår skifter L. pneumophilia phenotype?:: Når der mangler næring særligt nukleisyre
-<!--SR:!2026-10-22,16,290-->
+<!--SR:!2027-01-06,8,270-->
 - Hvad kendetegner L. pneumophilias 2 phenotyper?
 ?
 - Den replikative form når der er næring inde i en makrofag

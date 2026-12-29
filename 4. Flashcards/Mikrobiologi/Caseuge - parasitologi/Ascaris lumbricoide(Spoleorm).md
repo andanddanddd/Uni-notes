@@ -1,7 +1,7 @@
 #flashcards/5/Mikrobiologi 
 
 - Hvilken form har spoleorm?:: [[Rundorm]]
-<!--SR:!2026-10-30,15,290-->
+<!--SR:!2027-02-10,43,290-->
 - Hvor sker flest infektioner med spoleorm?:: Tropiske og subtropiske områder
 <!--SR:!2027-01-02,58,310-->
 - Hvordan smitter spoleorm?:: Indtagelse af dens æg (befrugted æg)

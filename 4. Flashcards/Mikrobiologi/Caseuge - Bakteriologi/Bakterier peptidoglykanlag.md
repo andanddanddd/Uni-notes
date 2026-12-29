@@ -1,7 +1,7 @@
 #flashcards/5/Mikrobiologi 
 
 - Hvad kaldes peptidoglykanlaget i makteriecellevæggen også?:: Murein
-<!--SR:!2026-11-19,59,310-->
+<!--SR:!2027-09-08,253,330-->
 - I hvilken type bakterie har murein den største beskyttende effekt?:: [[Gram-positive bakterier]]
 <!--SR:!2026-11-17,57,310-->
 - Hvordan er bakterier peptidoglykanlag overordnet opbygget?:: Sukkerkæder krydsbundet med peptider
@@ -19,7 +19,7 @@
 <!--SR:!2027-01-13,23,270-->
 
 - Hvilken monoskakkrid har påkoplet den krydsbindende peptidkæde?:: NAM
-<!--SR:!2026-10-17,31,270-->
+<!--SR:!2027-04-26,118,290-->
 - Hvilket særligt mplekyle har gram-positive bakterier i deres peptidoglykanlag?:: [[Lipoteichoinsyre (LTA)]] og [[Techoinsyre]]
 
 ## Syntese
