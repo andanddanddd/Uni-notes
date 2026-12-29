@@ -14,7 +14,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Cryptococcus neoformans.md",
+                "file": "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Pneumocystis jiroveci (carinii).md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -22,7 +22,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Cryptococcus neoformans"
+              "title": "Pneumocystis jiroveci (carinii)"
             }
           }
         ]
@@ -113,7 +113,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "cryp",
+                "query": "pneumoc",
                 "matchingCase": true,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -283,11 +283,12 @@
   },
   "active": "942ca3a833743c09",
   "lastOpenFiles": [
+    "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Pneumocystis jiroveci (carinii).md",
     "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Cryptococcus neoformans.md",
+    "1. Fag/Mikrobiologi.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Candida spp+.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Svampeinfektioner/Candida albicans.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Salmonella enterica.md",
-    "1. Fag/Mikrobiologi.md",
     "0. De allervigtigste/Eksamensplan 5 sem.md",
     "4. Flashcards/Mikrobiologi/Caseuge - parasitologi/Malaria+.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Non-tyfoid salmonella.md",
@@ -312,7 +313,6 @@
     "3. Forelæsninger/Mikrobiologi/Caseuge - Parasitologi/Forelæsning - Malaria og andre protozoa.md",
     "4. Flashcards/Mikrobiologi/Caseuge - parasitologi/Fladorm.md",
     "4. Flashcards/Mikrobiologi/Caseuge - parasitologi/Metazoa (Helminter).md",
-    "4. Flashcards/Mikrobiologi/Caseuge - parasitologi/Rundorm.md",
     "Toxoplasmose",
     "Externe dokumenter/MIkrobiologi/Børnesygdomme og meningitis/Slides - Bakterier_børnesygdomme.pdf",
     "Unavngivet.base",
