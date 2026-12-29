@@ -14,7 +14,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Pneumocystis jiroveci (carinii).md",
+                "file": "3. Forelæsninger/Mikrobiologi/Caseuge - Svampeinfektioner/Forelæsning - Svampeinfektioner.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -22,7 +22,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Pneumocystis jiroveci (carinii)"
+              "title": "Forelæsning - Svampeinfektioner"
             }
           }
         ]
@@ -42,6 +42,18 @@
               "pinned": true,
               "icon": "lucide-git-fork",
               "title": "Graph view"
+            }
+          },
+          {
+            "id": "5d1d536bdb5b0f2e",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "Externe dokumenter/MIkrobiologi/Svampe/Slides - Bachelor 2026 Svampeinfektioner.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "Slides - Bachelor 2026 Svampeinfektioner"
             }
           },
           {
@@ -79,7 +91,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -113,7 +125,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "pneumoc",
+                "query": "asper",
                 "matchingCase": true,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -137,8 +149,7 @@
               "title": "Bookmarks"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -281,11 +292,14 @@
       "obsidian-spaced-repetition:Review flashcards": false
     }
   },
-  "active": "942ca3a833743c09",
+  "active": "5d1d536bdb5b0f2e",
   "lastOpenFiles": [
+    "3. Forelæsninger/Mikrobiologi/Caseuge - Svampeinfektioner/Forelæsning - Svampeinfektioner.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Aspergillus.md",
+    "1. Fag/Mikrobiologi.md",
+    "Mumps virus.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Pneumocystis jiroveci (carinii).md",
     "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Cryptococcus neoformans.md",
-    "1. Fag/Mikrobiologi.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Candida spp+.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Svampeinfektioner/Candida albicans.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Salmonella enterica.md",
@@ -310,9 +324,6 @@
     "4. Flashcards/Mikrobiologi/Caseuge - parasitologi/Cestodes (Bændelorm).md",
     "Externe dokumenter/Studieordning for bacheloruddannelsen i medicin 2024.pdf",
     "Externe dokumenter/MIkrobiologi/Parasitologi/Slides - Malaria og andre protozoer.pdf",
-    "3. Forelæsninger/Mikrobiologi/Caseuge - Parasitologi/Forelæsning - Malaria og andre protozoa.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - parasitologi/Fladorm.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - parasitologi/Metazoa (Helminter).md",
     "Toxoplasmose",
     "Externe dokumenter/MIkrobiologi/Børnesygdomme og meningitis/Slides - Bakterier_børnesygdomme.pdf",
     "Unavngivet.base",

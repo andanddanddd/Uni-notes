@@ -9,3 +9,5 @@
 <!--SR:!2027-06-17,179,310-->
 - Hvornår er aspergillusallergi et problem?:: Sensommer og efterår
 <!--SR:!2027-09-01,246,330-->
+- Hvilket oxidativt miljø lever aspergillus i?:: Den er aerob
+- Hvordan smtter aspergillus?:: Inhalation

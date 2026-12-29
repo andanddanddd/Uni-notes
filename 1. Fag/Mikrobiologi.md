@@ -189,8 +189,8 @@ Opportunistiske svampe
 
 - [x] Candida spp.
 - [x] Cryptococcus neoformans
-- [ ] Pneumocystis jiroveci (carinii)
-- [ ] Aspergillus
+- [x] Pneumocystis jiroveci (carinii)
+- [x] Aspergillus
 
 Antibiotika
 
