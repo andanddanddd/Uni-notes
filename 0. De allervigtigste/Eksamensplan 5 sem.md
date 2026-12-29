@@ -39,8 +39,8 @@
 	- [x] Helminter (fra listen)
 	- [x] Herpesvirus (+ slides)
 - [ ] **29/12-26** (Svampe mm)
-	- [ ] Svampe slides
-	- [ ] Oppertunistiske svampe (fra listen)
+	- [x] Svampe slides
+	- [x] Oppertunistiske svampe (fra listen)
 	- [ ] **Bacteroides fragilis**
 	- [ ] Helicobactor pylori
 	- [x] 300 flashcards
