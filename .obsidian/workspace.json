@@ -31,7 +31,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Bacteroides fragilis+.md",
+                "file": "B.fragilis toksin.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -39,7 +39,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Bacteroides fragilis+"
+              "title": "B.fragilis toksin"
             }
           }
         ],
@@ -314,6 +314,7 @@
   "active": "eaf274167618c07b",
   "lastOpenFiles": [
     "Bacteroides fragilis+.md",
+    "B.fragilis toksin.md",
     "0. De allervigtigste/Mikrobiologi/Gram-negative bakterier.md",
     "1. Fag/Mikrobiologi.md",
     "0. De allervigtigste/Eksamensplan 5 sem.md",
@@ -341,7 +342,6 @@
     "Externe dokumenter/MIkrobiologi/Parasitologi/Slides - Børneorm, Spoleorm og andre Metazoa.pdf",
     "4. Flashcards/Mikrobiologi/Caseuge - parasitologi/Enterobiasis (Børneorm).md",
     "3. Forelæsninger/Mikrobiologi/Caseuge - Parasitologi/Forelæsning - Børneorm, spoleorm og andre metazoa.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - parasitologi/Ascaris lumbricoide(Spoleorm).md",
     "Externe dokumenter/Studieordning for bacheloruddannelsen i medicin 2024.pdf",
     "Externe dokumenter/MIkrobiologi/Parasitologi/Slides - Malaria og andre protozoer.pdf",
     "Toxoplasmose",
