@@ -187,8 +187,8 @@ Helminther
 
 Opportunistiske svampe
 
-- [ ] Candida spp.
-- [ ] Cryptococcus neoformans
+- [x] Candida spp.
+- [x] Cryptococcus neoformans
 - [ ] Pneumocystis jiroveci (carinii)
 - [ ] Aspergillus
 

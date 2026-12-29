@@ -14,7 +14,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Candida spp+.md",
+                "file": "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Cryptococcus neoformans.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -22,7 +22,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Candida spp+"
+              "title": "Cryptococcus neoformans"
             }
           }
         ]
@@ -113,7 +113,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "candida",
+                "query": "cryp",
                 "matchingCase": true,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -137,7 +137,8 @@
               "title": "Bookmarks"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -280,10 +281,11 @@
       "obsidian-spaced-repetition:Review flashcards": false
     }
   },
-  "active": "c952ac84299fc518",
+  "active": "942ca3a833743c09",
   "lastOpenFiles": [
-    "4. Flashcards/Mikrobiologi/Caseuge - Svampeinfektioner/Candida albicans.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Cryptococcus neoformans.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Candida spp+.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - Svampeinfektioner/Candida albicans.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Salmonella enterica.md",
     "1. Fag/Mikrobiologi.md",
     "0. De allervigtigste/Eksamensplan 5 sem.md",
@@ -311,7 +313,6 @@
     "4. Flashcards/Mikrobiologi/Caseuge - parasitologi/Fladorm.md",
     "4. Flashcards/Mikrobiologi/Caseuge - parasitologi/Metazoa (Helminter).md",
     "4. Flashcards/Mikrobiologi/Caseuge - parasitologi/Rundorm.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - parasitologi/Toxoplasma gondii.md",
     "Toxoplasmose",
     "Externe dokumenter/MIkrobiologi/Børnesygdomme og meningitis/Slides - Bakterier_børnesygdomme.pdf",
     "Unavngivet.base",
