@@ -17,6 +17,7 @@
 ## Smitte
 - Hvilken art af malaria er mest almindelig i Afrika?:: [[Plasmodium falciparum]]
 - Hvilken art af malaria er mest almidnelig i Sydamerika?:: [[Plasmodium vivax]]
+<!--SR:!2027-01-02,4,270-->
 - Hvilke arter af malaria er mest almindelige i asien?:: [[Plasmodium vivax]] og [[Plasmodium knowlesi]]
 <!--SR:!2027-01-02,4,270-->
 - Hvor forekommer malaria?:: Primært Afrika men også det norlige Sydamerika, Asien og nordlige Oceanien

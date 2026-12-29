@@ -8,7 +8,7 @@
 <!--SR:!2027-06-12,174,310-->
 ## Patogenese
 - Hvor hurtigt deler clamydia sig?:: Det tager op til 40 timer
-<!--SR:!2026-11-29,55,310-->
+<!--SR:!2027-08-22,236,330-->
 - Hvad kaldes strukturen af mange clamydiaholdige endosomer der har fusioneret?:: Inklusion
 <!--SR:!2026-11-20,38,250-->
 

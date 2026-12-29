@@ -17,4 +17,5 @@
 - Hvad karakterisere VZV-vaccinen mod helvedesild?:: Sub-unit-vaccine (overfladeprotein, se [[Ikke-levende vacciner]])
 <!--SR:!2026-12-27,4,270-->
 - Hvem får VZV-vaccinen mod helvedesild?:: Mennesker over 50 (særligt immunkomprimenterede)
+<!--SR:!2027-01-02,4,270-->
 - Beskriv dosering af VZV-vaccination mod helvedesild?:: 2 doser (2 mdr mellemrum), de vides ikke om booster er nødvendigt
