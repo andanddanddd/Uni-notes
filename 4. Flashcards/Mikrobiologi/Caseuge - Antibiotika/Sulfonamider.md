@@ -5,7 +5,7 @@
 - Hvorfor er sulfonamider langsomme til at inhibere bakterievækst?:: Bakterier har som udgangspunkt nok færdigsyntetiseret folsyre til at lave 4 delinger, først herefter kan de bliver påvirket af manglende folsyre [[Pricipper for valg af antibiotika]]
 <!--SR:!2027-09-23,272,330-->
 - Hvorfor er sulfonamider selektive overfor bakterier?:: Mennesker skal ikke selv syntetisere folsyre
-<!--SR:!2026-11-29,67,310-->
+<!--SR:!2027-10-18,293,330-->
 - Hvilken del af DNA hæmmes af sulfonamider?:: Pyrimidin-syntesen
 <!--SR:!2027-06-20,180,310-->
 - Hvad hedder de 2 mest almindelige sulfonamid?:: [[Sulfamethizol]] (kaldes også bare sulfa) og [[Trimethoprim]]

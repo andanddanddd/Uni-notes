@@ -18,6 +18,7 @@
 - Hvilken art af malaria er mest almindelig i Afrika?:: [[Plasmodium falciparum]]
 - Hvilken art af malaria er mest almidnelig i Sydamerika?:: [[Plasmodium vivax]]
 - Hvilke arter af malaria er mest almindelige i asien?:: [[Plasmodium vivax]] og [[Plasmodium knowlesi]]
+<!--SR:!2027-01-02,4,270-->
 - Hvor forekommer malaria?:: Primært Afrika men også det norlige Sydamerika, Asien og nordlige Oceanien
 <!--SR:!2026-10-29,16,290-->
 - Hvordan smitter malaria?:: Myg(gestik), deling af blod (blodtransfusion eller IV stofmisbrug)
@@ -69,6 +70,7 @@
 - Hvordan beskytter genet for [[Seglcelleanæmi]] mod malaria?:: Det bidrager til at inficerede celler opdages og dræbes
 <!--SR:!2026-10-27,14,290-->
 	- Hvilken type malaria er mennesker med Sejlcelleanæmi særligt beskyttet overfor og hvorfor?:: [[Plasmodium vivax]] da de mangler receptoren til at optage plasmodium vivax
+<!--SR:!2027-01-02,4,270-->
 
 ## Symptomer og komplikationer
 - Hvilke symptomer ses oftest  ved malaria?:: Symptomer der ligner influenze (hovedpine, feber, ledsmerter, manglende appatit, opkast, diarre, hoste og utilpashed)
@@ -88,7 +90,7 @@
 		- Hvorfor kan malaria giev bruge prikker i erytrocytterne?:: De omdanner [[Hæmoglobin]] til Hæmozoin
 - Hvornår mistænkes malaria?:: Feber på personer der for nyligt har været i en malariaområde
 <!--SR:!2027-02-05,44,290-->
-- Hvad kendetegner sesitivitet og fejl på hurtigttest mod malaria?:: De er meget sensitive men kan give falsk-negative (fanger 85% af tilfælde)
+- Hvad kendetegner sensitivitet og selektivitet på hurtigttest mod malaria?:: De er meget specifikke men kan give falsk-negative (fanger 85% af tilfælde)
 <!--SR:!2026-10-30,15,290-->
 - Hvad kan ses på en blodprøve af en person med malaria?
 ?

@@ -33,7 +33,7 @@
 - Hvilke celler inficere influenza?:: Epitelceller (primært uden cilia) i øvre og nedre luftvejssystem
 <!--SR:!2027-06-04,164,310-->
 - Hvordan kommer influenza ind i cellen?:: Enten ved fusion direkte på cellemembranen eller ved at blive optaget i et endosom og fusionere med den
-<!--SR:!2026-12-11,57,310-->
+<!--SR:!2027-06-24,177,310-->
 - Hvornår slipper influenza ud af endosomet?:: Når pH falder
 <!--SR:!2026-12-19,65,310-->
 - Hvor foregår transskription henne?:: Nucleus

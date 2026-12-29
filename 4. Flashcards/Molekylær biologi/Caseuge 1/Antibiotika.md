@@ -5,7 +5,7 @@ Hvad er anitibiotika?:: Gruppe af medikamenter der dræber eller hæmmer bakteri
 Hvordan virker antibiotika?:: De angriber metabolske processer som er anderledes fra dem i eukayote celler
 <!--SR:!2026-11-17,60,310-->
 - Hvad er forskellen på antibiotika og disinficerende midler?:: Disinficerende midler er også skadeligt overfor humane celler i samme concentrationer som er skadeligt overfor bakterier
-<!--SR:!2026-10-30,42,290-->
+<!--SR:!2027-06-14,167,310-->
 - Hvordan inddeles antibiotika?
 ?
 - [[Bakteriecider]]

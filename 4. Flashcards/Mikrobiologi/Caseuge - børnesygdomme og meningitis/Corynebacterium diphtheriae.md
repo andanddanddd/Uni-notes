@@ -10,7 +10,7 @@
 - Hvor lever C. diphtheriae normalt?:: Kun mennesker
 <!--SR:!2026-09-28,4,270-->
 - Hvilket oxidativt miljø lever C. diphtheriae bedst i?:: Fakultativt Anaerobt
-<!--SR:!2026-11-15,31,270-->
+<!--SR:!2027-04-25,117,290-->
 - Danner C. diphtheriae spore?:: Nej
 - Hvor motile er cornybacterium diphtheriae?:: Imobile
 <!--SR:!2026-12-27,4,270-->

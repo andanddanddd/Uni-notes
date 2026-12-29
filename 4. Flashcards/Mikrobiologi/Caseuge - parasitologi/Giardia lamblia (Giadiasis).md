@@ -31,6 +31,7 @@
 - Hvad hedder de 2 former for G. lamblia?:: Cysts og tropozoitter
 - Hvordan ser en tropozoit af G. lamblia ud?:: 2 kerner med flageller
 - I hvilken del af tarmen giver G, lamblia infektion?:: [[Jejunum]]
+<!--SR:!2027-01-02,4,270-->
 - Hvad sker med tropozoiter (G, lamblia) i colon?:: De omdannes til cyster
 
 ### Diagnose

@@ -10,7 +10,7 @@
 - Mange [[Kupfer celler]]
 - Akkumulation af galdesalte
 - Evt [[Steatose]]
-<!--SR:!2026-10-26,7,250-->
+<!--SR:!2027-01-02,4,230-->
 
 - Hvordan behandles viral hepatitis overordnet?:: Antivirale midler eller immunsuprimerende
 <!--SR:!2027-01-22,33,270-->

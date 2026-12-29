@@ -8,4 +8,4 @@
 - Hvordan påvirker aspergillus raske mennesker?:: De bliver typisk ikke syge men de kan give allergi og indgår derfor i pollental
 <!--SR:!2027-06-17,179,310-->
 - Hvornår er aspergillusallergi et problem?:: Sensommer og efterår
-<!--SR:!2026-12-03,58,310-->
+<!--SR:!2027-09-01,246,330-->

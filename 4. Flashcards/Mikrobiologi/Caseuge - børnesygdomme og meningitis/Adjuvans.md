@@ -11,4 +11,4 @@
 <!--SR:!2026-12-21,67,310-->
 
 - Hvad er det mest almindelige adjuvans?:: Aluminiumhydroxid
-<!--SR:!2026-12-16,62,310-->
+<!--SR:!2027-09-21,266,330-->

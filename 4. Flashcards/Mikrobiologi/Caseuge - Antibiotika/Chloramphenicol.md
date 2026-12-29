@@ -3,7 +3,7 @@
 - Hvad bruges chloramphenicol til?:: Øjendråber
 <!--SR:!2027-02-18,121,290-->
 - Hvilke bakterier virker chloramphenicol imod?:: Det hele det er meget bredspektret
-<!--SR:!2026-10-25,38,290-->
+<!--SR:!2027-05-31,153,310-->
 - Hvad gør chloamphenicol overordnet?:: Inhibere dannelsen af peptidbinding i de nye proteiner
 <!--SR:!2026-10-24,29,270-->
 - Hvad er chloramphenicols målstruktur?:: 50S subunit af bakteriernes ribosom

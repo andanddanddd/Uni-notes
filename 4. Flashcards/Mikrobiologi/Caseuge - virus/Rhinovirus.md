@@ -35,7 +35,7 @@
 - Hvilken "sygdom" giver rhinovirus oftest?:: [[Forkølelse]]
 <!--SR:!2026-12-22,63,310-->
 - Udover forkølelse hvilke infektioner kan rhinovirus give?:: Infektioner i nedre luftveje ([[Pneumoni]])
-<!--SR:!2026-12-28,6,250-->
+<!--SR:!2027-01-01,3,230-->
 
 ## Diagonstik
 - Hvordan diagnosticeres rhinovirus?:: Dyrkning, men oftest bliver det ikke diagnosticeret

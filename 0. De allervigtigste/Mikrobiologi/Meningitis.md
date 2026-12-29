@@ -31,7 +31,7 @@
 ## Patogenese
 
 - Hvad er meningitis overordnet?:: Infektion i [[Subaraknoidalrummet]]
-<!--SR:!2026-12-24,65,310-->
+<!--SR:!2027-10-05,280,330-->
 - Hvor i [[Subaraknoidalrummet]] er der særligt meget infektion under en meningitisinfektion?:: [[Virchow robin]]
 <!--SR:!2027-01-14,23,270-->
 - Hvorfor er det svært for immunforsvaret at bekæmpe meningitis?:: Det er ikke meningen at hverken bakterier eller immunceller kan komme igennem blod-hjerne-barrieren
@@ -61,10 +61,10 @@
 - Proteinkoncentration
 - Glykose
 - Laktat
-<!--SR:!2026-12-22,64,310-->
+<!--SR:!2027-07-15,198,310-->
 
 - Hvad kendetegner meningitis grundet [[Streptococcus pneumoniae+]]?:: Tidligere eller nuværende infektion med enten [[Otitis media]], [[Sinuitis]] eller [[Pneumoni]], meningitistriade
-<!--SR:!2026-12-21,67,310-->
+<!--SR:!2027-02-02,35,290-->
 - Hvad kendetegner meningitis grundet [[Neisseria meningitidis+]]?:: Yngre pt med huduslet og normalt bevisthedsniveu
 <!--SR:!2026-11-26,44,290-->
 - Hvad kendetegner meningitis grundet [[Listeria monocytogenes+]]?:: Gammel (>50 år), immundefekter, lang symptomvarighed

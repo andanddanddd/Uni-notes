@@ -15,7 +15,7 @@
 - Hvordan kommer RS-virus ind i cellen? (mekanisme)
 - Replikation
 - Hvordan gør RS-virus os syge?:: Det er cytotoksisk og det ødelægger cillier
-<!--SR:!2026-12-04,45,290-->
+<!--SR:!2027-06-27,180,310-->
 ## Smitte og epidemiologi
 - Hvem bliver oftest smittet med RS-virus?:: Børn (det er den hyppigste årsag til infektion i de nedre luftveje hos børn)
 <!--SR:!2026-12-14,55,310-->

@@ -1,6 +1,7 @@
 #flashcards/3/Immunologi #flashcards/5/Mikrobiologi 
 
 - Hvad kaldes en ekstracellulær virus?:: Virion
+<!--SR:!2027-01-02,4,270-->
 ## Ankomst til cellen
 - Hvordan kommer virus ind i en celle?:: Enten receptormedieret endocytose eller fusion med cellemembranen
 <!--SR:!2027-09-22,271,330-->

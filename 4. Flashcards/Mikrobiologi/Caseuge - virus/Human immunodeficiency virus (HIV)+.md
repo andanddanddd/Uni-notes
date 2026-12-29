@@ -57,7 +57,7 @@
 - Sexuel kontakt
 - Nåle
 - Mor til barn (gennem modermælk eller ved fødsel fra cervix)
-<!--SR:!2026-12-17,63,310-->
+<!--SR:!2027-09-26,271,330-->
 
 ## Symptomer og komplikationer
 - Hvilken sygdom kan den initielle HIV-infektion ofte forveksles med?:: [[Mononukleose]]

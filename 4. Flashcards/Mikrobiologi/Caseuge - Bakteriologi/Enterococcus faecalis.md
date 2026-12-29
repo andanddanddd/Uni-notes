@@ -26,7 +26,7 @@
 - Hvilken effekt har penicilin på E. faecalis?:: Det er kun bakteriestatisk
 <!--SR:!2027-05-28,157,310-->
 - Hvordan er E. faecalis resistent mod [[Aminoglykosider]]?:: Den har gjort sin membran impermeabel
-<!--SR:!2026-12-06,67,310-->
+<!--SR:!2027-10-17,292,330-->
 - Hvordan behandles med [[Aminoglykosider]] når E. faecalis egentlig er resistent?:: Det gives sammen med penicilin så membranen ødelægges lidt så Aminoglykosiderne kan trænge igennem
 <!--SR:!2027-09-13,265,330-->
 - Hvilken nyere antibiotika bruges til behanlding af E. faecalis?:: [[Linezolid]]

@@ -18,7 +18,7 @@
 <!--SR:!2026-12-04,63,310-->
 
 - Hvem får oftest candida eosephagitis?:: Kvinder i den fertile alder, immunsvækkede og folk efter de har fået antibiotikabehandling
-<!--SR:!2026-11-19,47,290-->
+<!--SR:!2027-05-15,137,290-->
 - Hvem får oftest oral candidiasis?:: Spædbørn, ældre, immunsvækkede og folk efter de har fået antibiotikabehandling
 <!--SR:!2027-04-14,113,290-->
 - Hvem får oftest candida intertrigo?:: Ældre (og andre der har fugtige hudfolder)
