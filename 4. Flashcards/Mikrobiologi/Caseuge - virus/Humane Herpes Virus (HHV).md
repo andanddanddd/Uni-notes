@@ -47,7 +47,7 @@ Ku celler der gar virus i sig kan phosporylere acyclovir (hvorfor rammer det ikk
 ### Forebyggelse og behandling
 
 - Hvad hedder det mest almindelige antivirale lægemiddel mod HHV?:: [[Acyclorvir]]
-<!--SR:!2026-11-09,32,270-->
+<!--SR:!2027-04-28,120,290-->
 
 
 

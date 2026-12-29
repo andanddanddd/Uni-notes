@@ -41,7 +41,7 @@
 <!--SR:!2027-02-22,63,310-->
 ## Patogenese
 - Hvilken "art" af malaria er farligst?:: [[Plasmodium falciparum]]
-<!--SR:!2026-12-24,4,230-->
+<!--SR:!2027-01-10,12,250-->
 - Hvad kaldes malaria når de er i myg?:: [[Sporozoitter]]
 - Hvilke celler inficere malaria først i mennesker?:: Leverceller (parenchymalceller, dvs nok bare [[Hepatocytter]])
 <!--SR:!2027-03-05,66,310-->

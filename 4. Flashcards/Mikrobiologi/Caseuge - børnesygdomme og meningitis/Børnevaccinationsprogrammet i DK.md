@@ -17,7 +17,7 @@
 - [[Morbillivirus+]]
 - [[Mumps virus]]
 - [[Rubulavirus+]]
-<!--SR:!2026-12-26,4,270-->
+<!--SR:!2027-01-13,15,290-->
 
 - Hvilken virus vaccineres imod i 12-års alderen?:: [[Humane Herpes Virus (HHV)]]
 <!--SR:!2026-12-26,4,270-->

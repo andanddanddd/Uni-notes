@@ -26,4 +26,4 @@
 - Grundig håndvask (og undgå at spise direkte med hænder)
 - Daglige bade
 - Kogevask af sengetøj
-<!--SR:!2026-10-29,16,290-->
+<!--SR:!2027-03-06,67,310-->

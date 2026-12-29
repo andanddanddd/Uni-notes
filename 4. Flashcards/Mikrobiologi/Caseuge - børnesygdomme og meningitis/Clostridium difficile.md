@@ -32,7 +32,7 @@
 - Hvem får oftest en infektion med C. difficile?:: Kvinder oftere end mænd men det er primært ældre og indlagte
 <!--SR:!2026-12-14,62,310-->
 - Hvad kan øge en persons risiko for at blive inficeret med C. difficile?:: Specifike antibiotikabehandlinger
-<!--SR:!2026-12-16,62,310-->
+<!--SR:!2027-01-29,31,290-->
 
 ## Symptomer og komplikationer
 - Hvad er det mest almindelige symptom af C. difficile?:: Diarre

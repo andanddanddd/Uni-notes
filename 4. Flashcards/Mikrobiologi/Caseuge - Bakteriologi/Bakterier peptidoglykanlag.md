@@ -29,7 +29,7 @@
 - Hvordan kommer de modificerede monosakkarider ud af cellen?:: En "lipid-carrier" (bactoprenol) sættes fast på polysakkariden med peptidkæden derpå, hvorefter den flipper ud på ydsersiden
 <!--SR:!2027-01-01,4,270-->
 - Hvad er en unit der transporetres ud af bakteriens til brug i peptidoglykanlaget?:: En unit består af både NAM og NAG med påsat peptidkæde
-<!--SR:!2026-12-29,4,270-->
+<!--SR:!2027-01-12,14,290-->
 - Hvornår sammenslttes NAM og NAG?:: I cytoplasma efter peptidkæden er påsat NAM (og så selvfølgelig igen ektracellulært med en anden unit)
 - I hvilken rækkefølge sker den ekstracellulære samling af murein?:: Først sammensættes sukkerklderne og derefter sker krydsbindingerne
 <!--SR:!2027-07-14,206,310-->

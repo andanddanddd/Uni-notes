@@ -19,6 +19,7 @@
 - Hvordan kommer tetanospasmin hen til axonenden?:: Det bevæger dig retrograd (fra axonende til dendrit) herfra går det over synapsekløften og ender derfor i axonenden på 1. moterneuron
 <!--SR:!2027-08-29,250,330-->
 - Hvorfor er det særligt fødder (træde på et tøm) der giver tetanus?:: Der er typisk lidt værre blodforsyning i foden (c. tetani er obligat anerob)
+<!--SR:!2027-01-02,4,270-->
 - Hvilke patogenesefaktorer har C. tetani?
 ?
 - [[Tetanospasmin]]

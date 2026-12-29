@@ -113,4 +113,4 @@ Hvordan genkendes den?
 - Hvordan behandles L. pneumophila?:: [[Makrolider]] eller [[Flourquinoloner]] (dog er den til tider resistent mod [[Azithromycin]])
 <!--SR:!2027-01-13,15,250-->
 - Hvilke krav er der til antibiotika mod L. pneumophilia?:: Det skal penetrere vores celler
-<!--SR:!2026-10-22,16,290-->
+<!--SR:!2027-03-03,64,310-->

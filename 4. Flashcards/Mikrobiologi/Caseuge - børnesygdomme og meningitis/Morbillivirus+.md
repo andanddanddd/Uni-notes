@@ -55,7 +55,7 @@
 - Hvilken næringsmangel gør morbillivirus infektion markant værre?:: [[A-vitamin]]-mangel
 <!--SR:!2026-10-20,15,290-->
 - Hvilken infektioner giver morbillivirus ofte i patienter der mangelr [[A-vitamin]]?:: Infektioner i øjet
-<!--SR:!2026-11-16,27,270-->
+<!--SR:!2027-01-11,13,250-->
 ## Diagonstik
 - Hvornår i sygdomsforløbet kan man finde antistoffer mod morbillivirus i blodet?:: Når udslettet kommer
 <!--SR:!2027-02-05,47,290-->
