@@ -24,8 +24,26 @@
               "icon": "lucide-file",
               "title": "Forelæsning - Svampeinfektioner"
             }
+          },
+          {
+            "id": "eaf274167618c07b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Bacteroides fragilis+.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Bacteroides fragilis+"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       },
       {
         "id": "0cb335fa4bd2962c",
@@ -62,7 +80,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "0. De allervigtigste/Eksamensplan 5 sem.md",
+                "file": "0. De allervigtigste/Mikrobiologi/Gram-negative bakterier.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -70,7 +88,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Eksamensplan 5 sem"
+              "title": "Gram-negative bakterier"
             }
           },
           {
@@ -91,7 +109,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -125,7 +143,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "asper",
+                "query": "fragilis",
                 "matchingCase": true,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -149,7 +167,8 @@
               "title": "Bookmarks"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -292,19 +311,21 @@
       "obsidian-spaced-repetition:Review flashcards": false
     }
   },
-  "active": "81448c0c0dac6c04",
+  "active": "eaf274167618c07b",
   "lastOpenFiles": [
+    "Bacteroides fragilis+.md",
+    "0. De allervigtigste/Mikrobiologi/Gram-negative bakterier.md",
+    "1. Fag/Mikrobiologi.md",
+    "0. De allervigtigste/Eksamensplan 5 sem.md",
     "Externe dokumenter/MIkrobiologi/Svampe/Slides - Bachelor 2026 Svampeinfektioner.pdf",
     "3. Forelæsninger/Mikrobiologi/Caseuge - Svampeinfektioner/Forelæsning - Svampeinfektioner.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Aspergillus.md",
-    "1. Fag/Mikrobiologi.md",
     "Mumps virus.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Pneumocystis jiroveci (carinii).md",
     "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Cryptococcus neoformans.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Candida spp+.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Svampeinfektioner/Candida albicans.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Salmonella enterica.md",
-    "0. De allervigtigste/Eksamensplan 5 sem.md",
     "4. Flashcards/Mikrobiologi/Caseuge - parasitologi/Malaria+.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Non-tyfoid salmonella.md",
     "4. Flashcards/Mikrobiologi/Caseuge - virus/EBV+.md",
@@ -321,7 +342,6 @@
     "4. Flashcards/Mikrobiologi/Caseuge - parasitologi/Enterobiasis (Børneorm).md",
     "3. Forelæsninger/Mikrobiologi/Caseuge - Parasitologi/Forelæsning - Børneorm, spoleorm og andre metazoa.md",
     "4. Flashcards/Mikrobiologi/Caseuge - parasitologi/Ascaris lumbricoide(Spoleorm).md",
-    "4. Flashcards/Mikrobiologi/Caseuge - parasitologi/Schistosomiasis (sneglefeber-Bilharziose).md",
     "Externe dokumenter/Studieordning for bacheloruddannelsen i medicin 2024.pdf",
     "Externe dokumenter/MIkrobiologi/Parasitologi/Slides - Malaria og andre protozoer.pdf",
     "Toxoplasmose",
@@ -330,7 +350,6 @@
     "Externe dokumenter/MIkrobiologi/Børnesygdomme og meningitis/Slides - Vaccinationsimmunologi.pdf",
     "Pasted image 20261222114627.png",
     "Externe dokumenter/MIkrobiologi/Virus/Slides - Virus struktur, genetik og klassifikation 2026.pdf",
-    "Externe dokumenter/MIkrobiologi/Bakteriologi/Slides - Bakteriestruktur_2026.pdf",
     "Billeder/Statistik/Kursusgang 10/Pasted image 20261218123425.png",
     "Billeder/Statistik/Kursusgang 10/Pasted image 20261218125513.png",
     "Billeder/Statistik/Kursusgang 10/Pasted image 20261218125414.png",
