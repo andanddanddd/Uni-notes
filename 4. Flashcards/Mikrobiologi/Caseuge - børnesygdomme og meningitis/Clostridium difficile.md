@@ -17,7 +17,7 @@
 - Hvordan skader C. difficile tarmvæggen?:: Dens toksiner gør
 <!--SR:!2027-07-08,192,310-->
 - Hvad gør C. difficile toksin A?:: Øger permabilitet af enterocytter (forårsager diarre)
-<!--SR:!2026-11-18,40,290-->
+<!--SR:!2027-01-17,19,270-->
 - Hvad gør C. difficile toksin B?:: Ødelægger cytoskelet af enterocytter
 <!--SR:!2027-01-10,21,270-->
 - Hvilke patogenesefaktorer har C. difficile?

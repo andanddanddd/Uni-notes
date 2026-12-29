@@ -15,7 +15,7 @@
 - Hvor motile er cornybacterium diphtheriae?:: Imobile
 <!--SR:!2026-12-27,4,270-->
 - Hvilken type hæmolyse kan C. diphteriae lave på blod-ager-plader?:: $\beta$-hæmolyse
-<!--SR:!2026-12-27,4,270-->
+<!--SR:!2027-01-13,15,290-->
 
 ## Patogenese
 - Hvilke celler inficere C. diphtheriae?
@@ -33,7 +33,7 @@
 - Hvilken tendens har smittetilfælde med C. diphtheriae
 - Hvordan smitter C. diphtheriae?
 - Hvem smittes typisk af C. diphtheriae?:: Mennesker der ikke er vaccineret eller har nedsat immunforsvar
-<!--SR:!2026-12-26,4,270-->
+<!--SR:!2027-01-12,14,290-->
 
 ## Symptomer og komplikationer
 - Hvilke infektioner giver C. diphtheriae?

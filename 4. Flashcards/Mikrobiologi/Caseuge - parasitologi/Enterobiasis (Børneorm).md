@@ -15,7 +15,7 @@
 - Hvornår ses særligt kløe ved børneorm?:: Om natten (der bliver det ikke skjult, hvis det klør så klør vi)
 <!--SR:!2027-03-02,63,310-->
 - Hvordan smitter børneorm?:: Ofte autoinfektion (smittet af sin egen tidligere børneorm) ellers fæcal-oralt
-<!--SR:!2026-10-29,16,290-->
+<!--SR:!2027-03-05,66,310-->
 - Hvordan diagnosticeres børneorm?:: Mikroskopi af æg eller ved fund af orme
 <!--SR:!2027-02-24,58,310-->
 - Hvor store er ormene i børneorm?:: 1 cm lange

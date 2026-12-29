@@ -64,7 +64,7 @@
 
 ## Forebyggelse og behandling
 - Hvordan forebygges morbillivirus?:: Vaccination
-<!--SR:!2026-12-22,63,310-->
+<!--SR:!2027-09-24,269,330-->
 #### Vaccine
 - Hvornår gives morbilli-virus-vaccinationen?:: 15 mdr og 4 år
 <!--SR:!2027-08-30,250,330-->

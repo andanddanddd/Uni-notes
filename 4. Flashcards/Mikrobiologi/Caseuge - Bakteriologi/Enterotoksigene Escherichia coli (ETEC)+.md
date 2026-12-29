@@ -7,7 +7,7 @@
 - Hvilke 2 enterotoksiner kan ETEC producere?:: LT og ST
 <!--SR:!2027-01-27,30,290-->
 - Hvilken type diarre giver ETEC?:: [[Sekretorisk enteritis]]
-<!--SR:!2026-11-13,44,290-->
+<!--SR:!2027-05-04,126,290-->
 - Hvordan behandles ETEC?:: Væske og elektrolytter
 <!--SR:!2027-08-22,237,330-->
 ## Toksinerne

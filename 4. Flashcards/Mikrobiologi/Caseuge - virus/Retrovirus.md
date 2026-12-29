@@ -25,4 +25,4 @@
 - Hvad koder *gag* for?:: De strukturelle komponenter (precursers)
 <!--SR:!2027-04-29,128,290-->
 - Hvad koder *env* for?:: Glykoproteiner (precurser)
-<!--SR:!2026-11-02,27,270-->
+<!--SR:!2027-04-11,103,290-->

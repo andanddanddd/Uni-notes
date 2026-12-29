@@ -5,6 +5,7 @@
 - Hvilken type metazo er schistosomiasis?:: Flukes/trematodes bladformet orm
 - Hvor i kroppen lever Schistosomiasis?:: Urogeitale organer hvor den spiser erytrocytter
 - Hvor lever Schistosomiasis normalt?:: Bulnius sneglen
+<!--SR:!2027-01-01,3,250-->
 - Hvordan udskiller vi Schistosomiasis æg?:: Med urin
 - Hvilke komplikationer kan Schistosomiasis give?:: Urinblærekræft
 - Hvilke 2 tilstande kan sneglefeber give?

@@ -17,7 +17,7 @@
 - Hvilke celler inficere M. tuberculosis?:: Makrofager
 <!--SR:!2027-02-25,65,310-->
 - Hvilke patogenesefaktorer har M. tuberculosis?:: Hæmning af fagosom-lysosom fusion
-<!--SR:!2026-11-26,37,290-->
+<!--SR:!2027-05-28,150,310-->
 - Hvordan bevæger M. tuberculosis sig rundt i kroppen?:: I makrofager (her kommer de blandt andet til lymfeknuder)
 <!--SR:!2026-11-12,28,270-->
 

@@ -37,9 +37,9 @@
 - Hvilke sygdomme giver C. trachomatis hos nyfødte?:: [[Ophthalmia neonatorum]] og [[Pneumoni]]
 <!--SR:!2027-02-27,69,230-->
 - Hvor kan clamydia sprede sig hen fra vagina?:: Rectum og højre op dvs det kan give [[Endometritis]] og [[Pelvic inflammatory disease (PID)]]
-<!--SR:!2026-11-28,54,310-->
+<!--SR:!2027-08-14,228,330-->
 - Hvilken type cancer kan kvinder med tidligere C. trachomatis infektion være i øget risiko for at få?:: Ovariecancer
-<!--SR:!2026-12-09,63,310-->
+<!--SR:!2027-09-25,270,330-->
 
 ![[Trachoma]]
 ## Diagnostik/behandling

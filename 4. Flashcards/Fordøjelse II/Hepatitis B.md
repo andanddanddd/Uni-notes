@@ -38,6 +38,7 @@ Hvad kaldes hepatitis B også og hvorfor?:: Serum hepatitis da den kan overføre
 
 - Hvordan forebygges hepatitis B?:: Vaccination og god hygiejne
 - Hvad kendetegner hepatitis B-vaccinationen?:: Subunit vaccine ([[Ikke-levende vacciner]])
+<!--SR:!2026-12-30,1,230-->
 - Hvem får hepatitis B vaccine?
 ?
 - Det er en god ide til mange rejsedestinationer udenfor EU

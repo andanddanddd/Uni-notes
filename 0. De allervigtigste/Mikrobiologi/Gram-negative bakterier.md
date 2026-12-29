@@ -5,7 +5,7 @@
 - Hvilken farve bliver gram-negative bakterier ved [[Gram-farvning]]?:: Røde
 <!--SR:!2026-11-15,55,310-->
 - Hvordan kan små hydrophile stoffer komme igennem cellevæg+membran på gramnegative bakterier?:: Poriner
-<!--SR:!2026-11-20,60,310-->
+<!--SR:!2027-09-09,254,330-->
 - Hvordan kan store hydrophile stoffer komme igennem cellevæg+membran på gramnegative bakterier?:: De har hver deres mekanisme
 <!--SR:!2026-11-20,60,310-->
 - Hvad hedder området mellem de 2 doppeltlipidlag i en gram-negativ bakterier?:: [[Det periplasitiske rum]]/periplasma

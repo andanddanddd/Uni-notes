@@ -7,7 +7,7 @@
 - Hvad er $\beta$-hæmolyse overordnet?:: Fuldstændig hæmolyse
 <!--SR:!2027-09-30,282,330-->
 - Hvordan ses $\beta$-hæmolyse overordnet?:: Agaren bliver gennemsigtig
-<!--SR:!2026-11-14,54,310-->
+<!--SR:!2027-08-13,227,330-->
 - Hvad er $\gamma$-hemolyse?:: Ingen hemolyse
 <!--SR:!2027-09-11,262,330-->
 ![[Pasted image 20260908083831.png]]

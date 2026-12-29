@@ -3,7 +3,7 @@
 - Hvad kaldes peptidoglykanlaget i makteriecellevæggen også?:: Murein
 <!--SR:!2027-09-08,253,330-->
 - I hvilken type bakterie har murein den største beskyttende effekt?:: [[Gram-positive bakterier]]
-<!--SR:!2026-11-17,57,310-->
+<!--SR:!2027-08-30,244,330-->
 - Hvordan er bakterier peptidoglykanlag overordnet opbygget?:: Sukkerkæder krydsbundet med peptider
 <!--SR:!2027-08-19,240,330-->
 - Hvad beskytter bakterier peptidoglykanlag imod?:: Lavt extracellulært osmotisk tryk (antilyserende) (særligt for grampositive bakterier)

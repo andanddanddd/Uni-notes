@@ -5,7 +5,7 @@
 - Hvilke virus har en head-tail-kapsel?:: Kun [[Bakteriofager]]
 <!--SR:!2027-09-05,250,330-->
 - Hvordan samles viras kapsel?:: Den samler sig selv
-<!--SR:!2026-12-09,63,310-->
+<!--SR:!2027-09-26,271,330-->
 - Hvilke 3 former kan kapslen på en virus have?
 ?
 - Ikosaedrisk

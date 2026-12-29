@@ -17,7 +17,7 @@
 - Hvilke celler inficere B. burgdorferi?
 - Hvilke patogenesefaktorer har B. burgdorferi?
 - Hvilke næringsstoffer skal B. burgdorferi finde i sne opgivelser? (dem den ikke selv kan lave):: Aminosyrer, fedtsyrer og nukleotider
-<!--SR:!2026-10-22,16,290-->
+<!--SR:!2027-02-13,46,290-->
 - Hvor hurtigt deler B. burgdorferi sig?:: Hver 8-12 time
 <!--SR:!2027-01-31,33,270-->
 - Hvorfor bliver vi typisk ikke smittet hvis vi fjerner flåten indenfor 24 timer?:: B. burgdorferi skal lave nogle modifikationer hvilket tager tid (fx skal de overleve ved en højere temperatur)
@@ -44,7 +44,7 @@
 - Hvordan smitter B. burgdorferi?:: Gennem flåter
 <!--SR:!2027-02-24,64,310-->
 - Hvilket dyr "bor" B. burgdorferi normalt i?:: Mus
-<!--SR:!2026-10-17,12,270-->
+<!--SR:!2027-02-12,45,290-->
 - Hvilke dyr kan mennesker videregi B. burdorferi til?:: Ingen
 <!--SR:!2026-10-25,16,290-->
 - Hvornår på året sker flest flåtbid og hvorfor?:: Forår og sommer (det er der flåter er aktive og der vi er mest udenfor)
@@ -92,7 +92,7 @@ Hvordan genkendes den?
 - Hvordan diagnosticeres B. burgdorferi?:: Serologi og anamnese (kræver til tider en lumbalpunktur)
 <!--SR:!2027-08-24,244,330-->
 - Hvornår kan det være svært at diagnosticere B. burgdorferi og hvorfor?:: I stadie 3, eftersom den er bekæmpet systemisk men stadig giver lokale problemer (det kan fx findes i ledvæske)
-<!--SR:!2026-10-21,16,290-->
+<!--SR:!2027-03-03,64,310-->
 - Hvorfor dyrker man ikke B. burgdorferi?:: Det tager lang tid og spiraler er generalt sværre at genkende
 <!--SR:!2026-12-22,63,310-->
 

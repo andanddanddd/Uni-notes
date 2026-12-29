@@ -58,7 +58,7 @@
 
 ## Diagonstik
 - Hvordan diagnosticeres coronavirus oftest?:: De endemiske diagnosticeres typisk ikke man bruger PCR til [[Covid-19]]
-<!--SR:!2026-12-14,56,310-->
+<!--SR:!2027-08-24,238,330-->
 
 ## Forebyggelse og behandling
 - Hvordan behandles coronavirus?:: Symptombehandling

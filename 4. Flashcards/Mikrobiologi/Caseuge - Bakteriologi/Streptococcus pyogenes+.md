@@ -8,7 +8,7 @@
 
 ## Smitte
 - Hvor findes streptococcus pyogenes normalt?:: Den kan findes på hud og ofte i næseborene om vinteren
-<!--SR:!2026-12-05,66,310-->
+<!--SR:!2027-10-15,290,330-->
 - Hvad sker med streptococcus pyogenes når den udtørre?:: Den dør (i modsætning til [[Staphylococcus aureus+]])
 <!--SR:!2027-07-04,195,310-->
 - Hvordan smitter streptococcus pyogenes?:: Dråber (eller når man deler mad)

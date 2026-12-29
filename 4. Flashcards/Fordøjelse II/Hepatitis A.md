@@ -31,7 +31,7 @@
 - Kvalme
 - Manglende appatit
 - Muskel og ledsmerter
-<!--SR:!2026-12-04,46,290-->
+<!--SR:!2027-07-01,184,310-->
 
 - Hvor ofte udvikler en infektion med hepatitis A til en kronisk infektion?:: Aldrig
 <!--SR:!2027-10-19,294,330-->

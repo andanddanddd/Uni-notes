@@ -45,7 +45,7 @@
 - Hvor længe tager det for [[Genetisk drift]] at "lave" en virus som igen kan smitte et tidligere inficeret menneske?:: 3-5 år
 <!--SR:!2027-09-11,265,330-->
 - Hvornår er der flest tilfælde af influenza A+B?:: Vinterhalvåretet (Oktober til april i den norlige hemisphere)
-<!--SR:!2026-12-12,58,310-->
+<!--SR:!2027-09-01,246,330-->
 - Hvornår er der flest tilfælde af influenza C?:: Den er ikke sæsonafhængig men smitter primært børn under 4 år
 <!--SR:!2027-09-16,267,330-->
 
@@ -78,6 +78,7 @@
 - Hvordan forebygges influenza?:: Vacciner
 <!--SR:!2027-09-19,271,330-->
 - Hvad kendetegner influenzavaccinen?:: Subunitvaccine ([[Ikke-levende vacciner]])
+<!--SR:!2027-01-02,4,270-->
 - Hvem vaccineres mod influenza?:: Ældre over 65 og udsatte (immunkomprimenterede, kronisk syge osv)
 - Hvordan virker antivirale lægemidler mod influenza?
 ?

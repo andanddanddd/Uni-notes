@@ -24,7 +24,7 @@
 ![[Pasted image 20260921115642.png]]
 ## Igangsættelse og fortsættelse af infektion
 - Hvor spreder en infektion sig hen fra slimhinder?:: I starter spreder den sig ikke meget kun slimhinden og lokale lymfeknuder
-<!--SR:!2026-12-21,67,310-->
+<!--SR:!2027-10-19,294,330-->
 - Hvorfor "dør" en lokal infektion typisk?:: HIV løb tør for celler
 <!--SR:!2027-10-15,290,330-->
 - Hvorfor "løber HIV ikke altid tør for celler at inficere" når den kun er lokalt i starten?:: Den inducere inflammation og der tilkaldes derfor flere immunceller og dermed flere celler den kan inficere
@@ -82,7 +82,7 @@
 - Hvordan diagnosticeres HIV typisk?:: Antistoffer (på en ELISA) men man kan også lave PCR eller serologi
 <!--SR:!2027-07-12,196,310-->
 - Hvornår kan en person være inficeret med HIV uden at man kan detektere antistoffer?:: I starten og i sen AIDS
-<!--SR:!2026-12-26,67,310-->
+<!--SR:!2027-10-16,291,330-->
 
 ## Forebyggelse og behandling
 - Hvordan forebygges vertikal smitte af HIV?:: Hvis moderen er behandlet er der en <2% risiko for at barnet bliver inficeret

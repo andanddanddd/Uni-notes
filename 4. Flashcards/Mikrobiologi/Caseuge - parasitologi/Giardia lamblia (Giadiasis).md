@@ -33,6 +33,7 @@
 - I hvilken del af tarmen giver G, lamblia infektion?:: [[Jejunum]]
 <!--SR:!2027-01-02,4,270-->
 - Hvad sker med tropozoiter (G, lamblia) i colon?:: De omdannes til cyster
+<!--SR:!2027-01-02,4,270-->
 
 ### Diagnose
 - Hvordan diagnosticeres G. lamblia?:: PCR

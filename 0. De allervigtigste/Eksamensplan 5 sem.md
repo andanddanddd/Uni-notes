@@ -43,7 +43,7 @@
 	- [ ] Oppertunistiske svampe (fra listen)
 	- [ ] **Bacteroides fragilis**
 	- [ ] Helicobactor pylori
-	- [ ] 300 flashcards
+	- [x] 300 flashcards
 	- [x] 1 eksamenssæt
 - [ ] **30/12-26** (Antibiotika)
 	- [ ] Antibiotika slides x2
