@@ -18,6 +18,7 @@
 <!--SR:!2027-06-23,183,310-->
 - Hvilken bivirkning har aminoglykosider?:: Det påvirker [[N. vestibulocochlearis]]
 <!--SR:!2027-01-10,20,270-->
-
-[[Gentamicin]]
-[[Tobramycin]]
+- 2 eksemple rpå aminoglykosiedr?
+?
+- [[Gentamicin]]
+- [[Tobramycin]]

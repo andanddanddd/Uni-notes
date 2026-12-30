@@ -12,7 +12,8 @@
 <!--SR:!2027-03-20,81,270-->
 - Hvad gør makrolider overordnet?:: Stopper proteinsyntese ved at stoppe ribosomet fra at bevæge sig hen langs mRNA
 <!--SR:!2027-05-03,131,290-->
-
-[[Clarithromycin]]
-[[Azithromycin]]
-[[Roxithromycin]]
+- 3 eksempler på makrolider?
+?
+- [[Clarithromycin]]
+- [[Azithromycin]]
+- [[Roxithromycin]]
