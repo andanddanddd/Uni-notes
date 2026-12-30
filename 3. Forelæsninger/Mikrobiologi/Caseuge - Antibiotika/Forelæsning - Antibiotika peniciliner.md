@@ -14,3 +14,5 @@
 ![[Resistente bakterier]]
 
 ![[Polymixiner]]
+
+![[Vancomyocin]]
