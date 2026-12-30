@@ -1,4 +1,4 @@
-#flashcards/5/Mikrobiologi 
+#flashcards/5/Mikrobiologi/Antibiotika  
 [[Slides - Antibiotika-penicilliner_2026.pdf]]
 
 ![[Beta-lactamere]]

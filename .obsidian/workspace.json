@@ -14,7 +14,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Makrolider.md",
+                "file": "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Antibiotika der påvirker proteinsyntesen.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -31,7 +31,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Makrolider"
+              "title": "Antibiotika der påvirker proteinsyntesen"
             }
           },
           {
@@ -40,7 +40,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "3. Forelæsninger/Mikrobiologi/Caseuge - Antibiotika/Forelæsning - Antibiotika peniciliner.md",
+                "file": "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Penicilinresistens.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -57,7 +57,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Forelæsning - Antibiotika peniciliner"
+              "title": "Penicilinresistens"
             }
           },
           {
@@ -86,7 +86,8 @@
               "title": "Polymixiner"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       },
       {
         "id": "0cb335fa4bd2962c",
@@ -372,9 +373,27 @@
       "obsidian-spaced-repetition:Review flashcards": false
     }
   },
-  "active": "c952ac84299fc518",
+  "active": "eaf274167618c07b",
   "lastOpenFiles": [
+    "0. De allervigtigste/Mikrobiologi/Penicilin.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Beta-lactamere.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Carbapenemer.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Beta-lactamase resistente penicilliner.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Væsentligt udvidet spektrum penicilin.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Cefalosporiner.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Ceftriaxon.md",
+    "3. Forelæsninger/Mikrobiologi/Caseuge - Antibiotika/Forelæsning - Antibiotika peniciliner.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Polymixiner.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Vancomyocin.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Udvidet spektrum penicilin.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Ampicillin.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Smalspektret penicilin.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Phenoxymethylpenicillin.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Benzylpenicillin.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Antibiotika der påvirker proteinsyntesen.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Clindamycin.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Makrolider.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Azithromycin.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Tetracykliner.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Doxycyklin.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Bakteriostatisk virkende stoffer.md",
@@ -382,24 +401,6 @@
     "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Linezolid.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Aminoglykosider.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Bakteriecider.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Makrolider.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - invasive infektioner/Legionella pneumophila+.md",
-    "3. Forelæsninger/Mikrobiologi/Caseuge - Antibiotika/Forelæsning - Antibiotika med metaboliske angrebspunkter.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Sulfonamider.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Sulfamethizol.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Trimethoprim.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - invasive infektioner/Mycobacterium tuberculosis+.md",
-    "3. Forelæsninger/Mikrobiologi/Caseuge - Antibiotika/Forelæsning - Antibiotika peniciliner.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Vancomyocin.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Cefalosporiner.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Ceftriaxon.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Staphylococcus aureus+.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Clindamycin.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Flourquinoloner.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Metronidazol.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Polymixiner.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Beta-lactamase inhibitorer.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Tazobactam.md",
     "Externe dokumenter/MIkrobiologi/Svampe/Slides - Bachelor 2026 Svampeinfektioner.pdf",
     "Externe dokumenter/MIkrobiologi/Virus/Slides - Herpesvirus forelæsning 2026.pdf",
     "Externe dokumenter/MIkrobiologi/Parasitologi/Slides - Børneorm, Spoleorm og andre Metazoa.pdf",

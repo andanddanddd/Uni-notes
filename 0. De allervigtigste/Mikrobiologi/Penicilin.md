@@ -1,4 +1,4 @@
-#flashcards/5/Mikrobiologi 
+#flashcards/5/Mikrobiologi/Antibiotika  
 
 - Hvorfor virker penicilin dårligt mod bakterier der ikke vokser?:: Penicilin hæmmer kun dannelsen af nye krydsbindinger i murein, hvis den ikke vokser skal der ikke laves mange nye krydsbindinger, penicilin har derfor kun en lille effet
 <!--SR:!2027-08-30,250,330-->

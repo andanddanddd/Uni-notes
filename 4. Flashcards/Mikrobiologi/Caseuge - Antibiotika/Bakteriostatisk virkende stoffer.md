@@ -4,4 +4,4 @@
 ?
 - Bakterierne kan blive resistente
 - De bakterier der allerede er der kan stadig skade
-<!--SR:!2026-11-29,67,310-->
+<!--SR:!2027-10-17,291,330-->

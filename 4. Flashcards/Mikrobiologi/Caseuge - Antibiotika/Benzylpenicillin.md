@@ -1,4 +1,4 @@
-#flashcards/5/Mikrobiologi 
+#flashcards/5/Mikrobiologi/Antibiotika  
 
 - Hvad kaldes benzylpenicilin også?:: Penicilin G
 <!--SR:!2027-01-10,21,270-->

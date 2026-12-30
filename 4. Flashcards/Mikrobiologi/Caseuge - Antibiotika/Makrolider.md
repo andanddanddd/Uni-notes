@@ -1,4 +1,4 @@
-#flashcards/5/Mikrobiologi 
+#flashcards/5/Mikrobiologi/Antibiotika  
 
 - Hvordan opnås resistense mod makrolider?:: Enten transporteres det ud af cellen (ligesom [[Tetracykliner]]) ellers methyleres den lille subunit (målstrukturen) af ribosomet
 <!--SR:!2027-01-25,102,290-->
@@ -14,15 +14,17 @@
 <!--SR:!2027-05-03,131,290-->
 - Hvilke bakterier (specifikke) bruge smakrolider til?
 ?
-- [[Legionella pneumophila+]] 
-- [[Mycoplasma pneumoniae]] 
+- [[Legionella pneumophila+]]
+- [[Mycoplasma pneumoniae]]
 - [[Campylobacter jejuni]]
 - [[Chlamydia trachomatis+]]
-- [[Neisseria gonorrhoeae+]] 
+- [[Neisseria gonorrhoeae+]]
 - [[Helicobacter pylori]]
+<!--SR:!2027-01-03,4,270-->
 
 - 3 eksempler på makrolider?
 ?
 - [[Clarithromycin]]
 - [[Azithromycin]]
 - [[Roxithromycin]]
+<!--SR:!2027-01-03,4,270-->

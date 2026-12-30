@@ -5,7 +5,7 @@
 - Hvilke bakterier virker chloramphenicol imod?:: Det hele det er meget bredspektret
 <!--SR:!2027-05-31,153,310-->
 - Hvad gør chloamphenicol overordnet?:: Inhibere dannelsen af peptidbinding i de nye proteiner
-<!--SR:!2026-10-24,29,270-->
+<!--SR:!2027-01-15,16,250-->
 - Hvad er chloramphenicols målstruktur?:: 50S subunit af bakteriernes ribosom
 <!--SR:!2027-04-26,127,290-->
 - Hvor bruges der meget chloramphenicol henne?:: Asien
