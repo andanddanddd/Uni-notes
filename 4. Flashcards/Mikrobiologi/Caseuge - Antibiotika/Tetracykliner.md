@@ -1,4 +1,4 @@
-#flashcards/5/Mikrobiologi 
+#flashcards/5/Mikrobiologi/Antibiotika  
 
 - Hvilken type bakterier bruges tetracykliner imod?:: Nærmest alle bakterier (de er meget bredspektret), men scheaters agde [[Gram-negative bakterier]]
 <!--SR:!2027-09-10,259,330-->

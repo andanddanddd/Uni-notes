@@ -1,4 +1,4 @@
-#flashcards/5/Mikrobiologi 
+#flashcards/5/Mikrobiologi/Antibiotika  
 
 - Hvorfor er det ikke altid godt bare at hæmme væksten af bakterier?
 ?

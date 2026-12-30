@@ -1,4 +1,4 @@
-#flashcards/5/Mikrobiologi 
+#flashcards/5/Mikrobiologi/Antibiotika  
 
 - Hvilken type bakterie bruges linezolid imod?:: [[Gram-positive bakterier]]
 <!--SR:!2027-01-18,29,290-->

@@ -14,7 +14,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Aminoglykosider.md",
+                "file": "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Makrolider.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -31,7 +31,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Aminoglykosider"
+              "title": "Makrolider"
             }
           },
           {
@@ -375,6 +375,13 @@
   "active": "c952ac84299fc518",
   "lastOpenFiles": [
     "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Antibiotika der påvirker proteinsyntesen.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Tetracykliner.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Doxycyklin.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Bakteriostatisk virkende stoffer.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Chloramphenicol.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Linezolid.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Aminoglykosider.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Bakteriecider.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Makrolider.md",
     "4. Flashcards/Mikrobiologi/Caseuge - invasive infektioner/Legionella pneumophila+.md",
     "3. Forelæsninger/Mikrobiologi/Caseuge - Antibiotika/Forelæsning - Antibiotika med metaboliske angrebspunkter.md",
@@ -386,7 +393,6 @@
     "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Vancomyocin.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Cefalosporiner.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Ceftriaxon.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Aminoglykosider.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Staphylococcus aureus+.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Clindamycin.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Flourquinoloner.md",
@@ -394,12 +400,6 @@
     "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Polymixiner.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Beta-lactamase inhibitorer.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Tazobactam.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Clavulansyre.md",
-    "3. Forelæsninger/Mikrobiologi/Caseuge - Svampeinfektioner/Forelæsning - Svampeinfektioner.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Beta-lactamere.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Carbapenemer.md",
-    "4. Flashcards/Molekylær biologi/Caseuge 1/Antibiotika.md",
-    "Bacteroides fragilis+.md",
     "Externe dokumenter/MIkrobiologi/Svampe/Slides - Bachelor 2026 Svampeinfektioner.pdf",
     "Externe dokumenter/MIkrobiologi/Virus/Slides - Herpesvirus forelæsning 2026.pdf",
     "Externe dokumenter/MIkrobiologi/Parasitologi/Slides - Børneorm, Spoleorm og andre Metazoa.pdf",

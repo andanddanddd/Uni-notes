@@ -1,4 +1,4 @@
-#flashcards/5/Mikrobiologi 
+#flashcards/5/Mikrobiologi/Antibiotika  
 
 - Hvad bruges chloramphenicol til?:: Øjendråber
 <!--SR:!2027-02-18,121,290-->

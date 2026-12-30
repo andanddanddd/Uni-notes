@@ -1,4 +1,4 @@
-#flashcards/5/Mikrobiologi 
+#flashcards/5/Mikrobiologi/Antibiotika 
 
 - Hvilken type bakterie bruges aminoglykosider til ?:: [[Gram-negative bakterier]] særligt aerobe stave, men det kan også bruges til grampositive bakterier
 <!--SR:!2026-11-03,33,250-->
