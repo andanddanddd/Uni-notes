@@ -14,7 +14,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Antibiotika der påvirker proteinsyntesen.md",
+                "file": "3. Forelæsninger/Mikrobiologi/Caseuge - Antibiotika/Forelæsning - Antibiotika med metaboliske angrebspunkter.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -31,7 +31,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Antibiotika der påvirker proteinsyntesen"
+              "title": "Forelæsning - Antibiotika med metaboliske angrebspunkter"
             }
           },
           {
@@ -66,7 +66,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Methicillin-resistant S aureus (MRSA).md",
+                "file": "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Polymixiner.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -83,11 +83,11 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Methicillin-resistant S aureus (MRSA)"
+              "title": "Polymixiner"
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       },
       {
         "id": "0cb335fa4bd2962c",
@@ -116,6 +116,18 @@
               },
               "icon": "lucide-file-text",
               "title": "Slides - Antibiotika-penicilliner_2026"
+            }
+          },
+          {
+            "id": "ee4b3b49b0ab9fd9",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "Externe dokumenter/MIkrobiologi/Antibiotika/Slides - Antibiotika_med_metaboliske_angrebspunkter_2026.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "Slides - Antibiotika_med_metaboliske_angrebspunkter_2026"
             }
           },
           {
@@ -183,7 +195,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -217,7 +229,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "aure",
+                "query": "colis",
                 "matchingCase": true,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -386,11 +398,16 @@
       "obsidian-spaced-repetition:Review flashcards": false
     }
   },
-  "active": "3764888fe7dac303",
+  "active": "ee4b3b49b0ab9fd9",
   "lastOpenFiles": [
-    "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Staphylococcus aureus+.md",
-    "Dicloxacillin.md",
+    "3. Forelæsninger/Mikrobiologi/Caseuge - Antibiotika/Forelæsning - Antibiotika med metaboliske angrebspunkter.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Antibiotika der påvirker proteinsyntesen.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Polymixiner.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Colistin.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Resistente bakterier.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Staphylococcus aureus+.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Methicillin-resistant S aureus (MRSA).md",
+    "Dicloxacillin.md",
     "Externe dokumenter/MIkrobiologi/Antibiotika/Slides - Antibiotika-penicilliner_2026.pdf",
     "3. Forelæsninger/Mikrobiologi/Caseuge - Antibiotika/Forelæsning - Antibiotika peniciliner.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Beta-lactamere.md",
@@ -407,14 +424,9 @@
     "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Smalspektret penicilin.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Phenoxymethylpenicillin.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Benzylpenicillin.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Antibiotika der påvirker proteinsyntesen.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Clindamycin.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Makrolider.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Azithromycin.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Tetracykliner.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Doxycyklin.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Bakteriostatisk virkende stoffer.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Chloramphenicol.md",
     "Externe dokumenter/MIkrobiologi/Svampe/Slides - Bachelor 2026 Svampeinfektioner.pdf",
     "Externe dokumenter/MIkrobiologi/Virus/Slides - Herpesvirus forelæsning 2026.pdf",
     "Externe dokumenter/MIkrobiologi/Parasitologi/Slides - Børneorm, Spoleorm og andre Metazoa.pdf",
