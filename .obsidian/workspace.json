@@ -14,7 +14,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Staphylococcus aureus+.md",
+                "file": "3. Forelæsninger/Mikrobiologi/Caseuge - Antibiotika/Forelæsning - Antibiotika med metaboliske angrebspunkter.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -31,7 +31,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Staphylococcus aureus+"
+              "title": "Forelæsning - Antibiotika med metaboliske angrebspunkter"
             }
           },
           {
@@ -40,7 +40,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "3. Forelæsninger/Mikrobiologi/Caseuge - Antibiotika/Forelæsning - Antibiotika peniciliner.md",
+                "file": "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Ceftriaxon.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -57,7 +57,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Forelæsning - Antibiotika peniciliner"
+              "title": "Ceftriaxon"
             }
           },
           {
@@ -86,7 +86,8 @@
               "title": "Polymixiner"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       },
       {
         "id": "0cb335fa4bd2962c",
@@ -372,16 +373,17 @@
       "obsidian-spaced-repetition:Review flashcards": false
     }
   },
-  "active": "c952ac84299fc518",
+  "active": "eaf274167618c07b",
   "lastOpenFiles": [
-    "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Clindamycin.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Staphylococcus aureus+.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Aminoglykosider.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Cefalosporiner.md",
+    "3. Forelæsninger/Mikrobiologi/Caseuge - Antibiotika/Forelæsning - Antibiotika peniciliner.md",
     "3. Forelæsninger/Mikrobiologi/Caseuge - Antibiotika/Forelæsning - Antibiotika med metaboliske angrebspunkter.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Aminoglykosider.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Staphylococcus aureus+.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Clindamycin.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Makrolider.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Flourquinoloner.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Metronidazol.md",
-    "3. Forelæsninger/Mikrobiologi/Caseuge - Antibiotika/Forelæsning - Antibiotika peniciliner.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Sulfonamider.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Polymixiner.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Beta-lactamase inhibitorer.md",
@@ -400,7 +402,6 @@
     "Externe dokumenter/MIkrobiologi/Svampe/Slides - Bachelor 2026 Svampeinfektioner.pdf",
     "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Aspergillus.md",
     "Mumps virus.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Pneumocystis jiroveci (carinii).md",
     "Externe dokumenter/MIkrobiologi/Virus/Slides - Herpesvirus forelæsning 2026.pdf",
     "Externe dokumenter/MIkrobiologi/Parasitologi/Slides - Børneorm, Spoleorm og andre Metazoa.pdf",
     "Externe dokumenter/Studieordning for bacheloruddannelsen i medicin 2024.pdf",

@@ -50,7 +50,7 @@
 <!--SR:!2026-11-30,63,310-->
 - Hvad kaldes de stammer af s. aureus der er meget resistente?:: [[Methicillin-resistant S aureus (MRSA)]])
 <!--SR:!2027-09-25,278,330-->
-
+- Hvilke antibiotika kan bruges til behandling af S. aureus? (ikke MRSA):: [[Cefalosporiner]]
 - Hvilken antibiotika kan forhindre toxindannelsen i s. aureus?:: [[Clindamycin]]
 <!--SR:!2026-10-26,32,270-->
 
