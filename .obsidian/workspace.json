@@ -31,7 +31,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "B.fragilis toksin.md",
+                "file": "Bacteroides fragilis+.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -39,7 +39,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "B.fragilis toksin"
+              "title": "Bacteroides fragilis+"
             }
           }
         ],
@@ -80,7 +80,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "0. De allervigtigste/Mikrobiologi/Gram-negative bakterier.md",
+                "file": "0. De allervigtigste/Eksamensplan 5 sem.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -88,7 +88,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Gram-negative bakterier"
+              "title": "Eksamensplan 5 sem"
             }
           },
           {
@@ -109,7 +109,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -311,12 +311,12 @@
       "obsidian-spaced-repetition:Review flashcards": false
     }
   },
-  "active": "eaf274167618c07b",
+  "active": "81448c0c0dac6c04",
   "lastOpenFiles": [
+    "1. Fag/Mikrobiologi.md",
+    "0. De allervigtigste/Mikrobiologi/Gram-negative bakterier.md",
     "Bacteroides fragilis+.md",
     "B.fragilis toksin.md",
-    "0. De allervigtigste/Mikrobiologi/Gram-negative bakterier.md",
-    "1. Fag/Mikrobiologi.md",
     "0. De allervigtigste/Eksamensplan 5 sem.md",
     "Externe dokumenter/MIkrobiologi/Svampe/Slides - Bachelor 2026 Svampeinfektioner.pdf",
     "3. Forelæsninger/Mikrobiologi/Caseuge - Svampeinfektioner/Forelæsning - Svampeinfektioner.md",

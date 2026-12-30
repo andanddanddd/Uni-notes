@@ -38,11 +38,11 @@
 	- [x] Protozoer (fra listen)
 	- [x] Helminter (fra listen)
 	- [x] Herpesvirus (+ slides)
-- [ ] **29/12-26** (Svampe mm)
+- [x] **29/12-26** (Svampe mm)
 	- [x] Svampe slides
 	- [x] Oppertunistiske svampe (fra listen)
-	- [ ] **Bacteroides fragilis**
-	- [ ] Helicobactor pylori
+	- [x] **Bacteroides fragilis**
+	- [x] Helicobactor pylori
 	- [x] 300 flashcards
 	- [x] 1 eksamenssæt
 - [ ] **30/12-26** (Antibiotika)

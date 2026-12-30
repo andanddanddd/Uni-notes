@@ -138,7 +138,7 @@ Gram-negative bakterier
     - [ ] S. flexneri
     - [ ] S. dysenteriae
 - [ ] Campylobacter jejuni
-- [ ] Helicobacter pylori
+- [x] Helicobacter pylori
 - [ ] Chlamydia trachomatis
 - [ ] Chlamydia pneumoniae
 - [ ] Chlamydia psittaci
@@ -149,7 +149,7 @@ Gram-negative bakterier
 
 Gram negative anaerobe
 
-- [ ] Bacteroides fragilis
+- [x] Bacteroides fragilis
 
 Virus
 
