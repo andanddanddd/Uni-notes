@@ -7,3 +7,4 @@ IKKE LÆNGERE REGISTRERET TIL BRUG I DANMARK
 <!--SR:!2026-11-18,57,310-->
 - Hvor opnås høje koncentrationer af clindamycin henne?:: Det samles i neutrofile granulocytter, dermed opnås høje koncentrationer i abcesser og knoglevæv
 <!--SR:!2027-09-20,264,330-->
+- Hvilken antibitikaklasse er clindamycnín i?:: [[Linocosamider]]

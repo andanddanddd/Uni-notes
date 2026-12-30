@@ -198,32 +198,32 @@ Antibiotikabehandling på modulet følger danske retningslinjer for antibiotikab
 
 Penicilliner (beta-lactamer):
 
-- [ ] Smalspektret (Benzylpenicillin (IV)/Phenoxymethylpenicillin (PO))
-- [ ] Udvidet spektrum (Ampicillin (IV/PO))
-- [ ] Væsentligt udvidet spektrum (Amoxicillin (PO), Piperacillin (IV))
-- [ ] Beta-lactamase resistente penicilliner (Dicloxacillin (PO))
-- [ ] Pivmecillinam (PO) Mecillinam (IV)
-- [ ] Cefalosporiner (Ceftriaxon (IV/IM))
-- [ ] Carbapenemer (Meropenem (IV))
+- [x] Smalspektret (Benzylpenicillin (IV)/Phenoxymethylpenicillin (PO))
+- [x] Udvidet spektrum (Ampicillin (IV/PO))
+- [x] Væsentligt udvidet spektrum (Amoxicillin (PO), Piperacillin (IV))
+- [x] Beta-lactamase resistente penicilliner (Dicloxacillin (PO))
+- [x] Pivmecillinam (PO) Mecillinam (IV)
+- [x] Cefalosporiner (Ceftriaxon (IV/IM))
+- [x] Carbapenemer (Meropenem (IV))
 
 Beta-lactamase inhibitorer i kombination med penicilliner
 
-- [ ] Clavulansyre (+ amoxacillin) (PO)
-- [ ] Tazobactam (+ piperacillin) (IV)
+- [x] Clavulansyre (+ amoxacillin) (PO)
+- [x] Tazobactam (+ piperacillin) (IV)
 
 Andre antibiotika
 
-- [ ] Linezolid (Linezolid (IV/PO))
-- [ ] Linocosamider (Clindamycin (IV/topical))
-- [ ] Fluorquinoloner (Ciprofloxacin (PO/IV))
-- [ ] Makrolider (Clarithromycin (IV), Azithromycin (PO;IV), Roxithromycin (PO))
-- [ ] Aminoglyukosider (Gentamicin (IV), Tobramycin (IV/topical - øjendråber/salve))
-- [ ] Tetracykliner (doxycyklin (PO))
-- [ ] Metronidazol (metronidazol (PO, IV))
-- [ ] Sulfonamider (Sulfamethizol)
-- [ ] Glykopeptider (Vancomycin (IV))
-- [ ] Polymyxiner (Colistin (topical, IV))
-- [ ] Chloramphenicol (topical - øjendråber/salve)
+- [x] Linezolid (Linezolid (IV/PO))
+- [x] Linocosamider (Clindamycin (IV/topical))
+- [x] Fluorquinoloner (Ciprofloxacin (PO/IV))
+- [x] Makrolider (Clarithromycin (IV), Azithromycin (PO;IV), Roxithromycin (PO))
+- [x] Aminoglyukosider (Gentamicin (IV), Tobramycin (IV/topical - øjendråber/salve))
+- [x] Tetracykliner (doxycyklin (PO))
+- [x] Metronidazol (metronidazol (PO, IV))
+- [x] Sulfonamider (Sulfamethizol)
+- [x] Glykopeptider (Vancomycin (IV))
+- [x] Polymyxiner (Colistin (topical, IV))
+- [x] Chloramphenicol (topical - øjendråber/salve)
 
 Vacciner
 

@@ -40,7 +40,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "3. Forelæsninger/Mikrobiologi/Caseuge - Antibiotika/Forelæsning - Antibiotika peniciliner.md",
+                "file": "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Beta-lactamere.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -57,7 +57,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Forelæsning - Antibiotika peniciliner"
+              "title": "Beta-lactamere"
             }
           },
           {
@@ -86,8 +86,7 @@
               "title": "Polymixiner"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       },
       {
         "id": "0cb335fa4bd2962c",
@@ -116,30 +115,6 @@
               },
               "icon": "lucide-file-text",
               "title": "Slides - Antibiotika-penicilliner_2026"
-            }
-          },
-          {
-            "id": "ee4b3b49b0ab9fd9",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "Externe dokumenter/MIkrobiologi/Antibiotika/Slides - Antibiotika_med_metaboliske_angrebspunkter_2026.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "Slides - Antibiotika_med_metaboliske_angrebspunkter_2026"
-            }
-          },
-          {
-            "id": "5d1d536bdb5b0f2e",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "Externe dokumenter/MIkrobiologi/Svampe/Slides - Bachelor 2026 Svampeinfektioner.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "Slides - Bachelor 2026 Svampeinfektioner"
             }
           },
           {
@@ -195,7 +170,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -398,9 +373,16 @@
       "obsidian-spaced-repetition:Review flashcards": false
     }
   },
-  "active": "ee4b3b49b0ab9fd9",
+  "active": "c952ac84299fc518",
   "lastOpenFiles": [
+    "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Clindamycin.md",
     "3. Forelæsninger/Mikrobiologi/Caseuge - Antibiotika/Forelæsning - Antibiotika med metaboliske angrebspunkter.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Beta-lactamere.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Carbapenemer.md",
+    "1. Fag/Mikrobiologi.md",
+    "0. De allervigtigste/Eksamensplan 5 sem.md",
+    "3. Forelæsninger/Mikrobiologi/Caseuge - Antibiotika/Forelæsning - Antibiotika peniciliner.md",
+    "Externe dokumenter/MIkrobiologi/Antibiotika/Slides - Antibiotika_med_metaboliske_angrebspunkter_2026.pdf",
     "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Antibiotika der påvirker proteinsyntesen.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Polymixiner.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Colistin.md",
@@ -409,11 +391,8 @@
     "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Methicillin-resistant S aureus (MRSA).md",
     "Dicloxacillin.md",
     "Externe dokumenter/MIkrobiologi/Antibiotika/Slides - Antibiotika-penicilliner_2026.pdf",
-    "3. Forelæsninger/Mikrobiologi/Caseuge - Antibiotika/Forelæsning - Antibiotika peniciliner.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Beta-lactamere.md",
     "0. De allervigtigste/Mikrobiologi/Penicilin.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Penicilinresistens.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Carbapenemer.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Beta-lactamase resistente penicilliner.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Væsentligt udvidet spektrum penicilin.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Cefalosporiner.md",
@@ -424,9 +403,6 @@
     "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Smalspektret penicilin.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Phenoxymethylpenicillin.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Benzylpenicillin.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Clindamycin.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Makrolider.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Azithromycin.md",
     "Externe dokumenter/MIkrobiologi/Svampe/Slides - Bachelor 2026 Svampeinfektioner.pdf",
     "Externe dokumenter/MIkrobiologi/Virus/Slides - Herpesvirus forelæsning 2026.pdf",
     "Externe dokumenter/MIkrobiologi/Parasitologi/Slides - Børneorm, Spoleorm og andre Metazoa.pdf",
@@ -435,7 +411,6 @@
     "Toxoplasmose",
     "Externe dokumenter/MIkrobiologi/Børnesygdomme og meningitis/Slides - Bakterier_børnesygdomme.pdf",
     "Unavngivet.base",
-    "Externe dokumenter/MIkrobiologi/Børnesygdomme og meningitis/Slides - Vaccinationsimmunologi.pdf",
     "Pasted image 20261222114627.png",
     "Billeder/Statistik/Kursusgang 10/Pasted image 20261218123425.png",
     "Billeder/Statistik/Kursusgang 10/Pasted image 20261218125513.png",

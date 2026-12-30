@@ -45,9 +45,9 @@
 	- [x] Helicobactor pylori
 	- [x] 300 flashcards
 	- [x] 1 eksamenssæt
-- [ ] **30/12-26** (Antibiotika)
-	- [ ] Antibiotika slides x2
-	- [ ] Antibiotika fra listen
+- [x] **30/12-26** (Antibiotika)
+	- [x] Antibiotika slides x2
+	- [x] Antibiotika fra listen
 - [ ] **31/12-26** (Nytår)
 	- [ ] Staphylkokker + slides
 	- [ ] Streptokokker + slides
