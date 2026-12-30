@@ -31,7 +31,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Bacteroides fragilis+.md",
+                "file": "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Carbapenemer.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -39,7 +39,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Bacteroides fragilis+"
+              "title": "Carbapenemer"
             }
           }
         ],
@@ -143,7 +143,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "fragilis",
+                "query": "antibio",
                 "matchingCase": true,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -311,13 +311,15 @@
       "obsidian-spaced-repetition:Review flashcards": false
     }
   },
-  "active": "81448c0c0dac6c04",
+  "active": "eaf274167618c07b",
   "lastOpenFiles": [
+    "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Beta-lactamere.md",
+    "4. Flashcards/Molekylær biologi/Caseuge 1/Antibiotika.md",
+    "Bacteroides fragilis+.md",
+    "0. De allervigtigste/Eksamensplan 5 sem.md",
     "1. Fag/Mikrobiologi.md",
     "0. De allervigtigste/Mikrobiologi/Gram-negative bakterier.md",
-    "Bacteroides fragilis+.md",
     "B.fragilis toksin.md",
-    "0. De allervigtigste/Eksamensplan 5 sem.md",
     "Externe dokumenter/MIkrobiologi/Svampe/Slides - Bachelor 2026 Svampeinfektioner.pdf",
     "3. Forelæsninger/Mikrobiologi/Caseuge - Svampeinfektioner/Forelæsning - Svampeinfektioner.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Aspergillus.md",
@@ -340,8 +342,6 @@
     "4. Flashcards/Mikrobiologi/Caseuge - virus/HSV-1+.md",
     "4. Flashcards/Mikrobiologi/Caseuge - virus/Gingivostomatitis.md",
     "Externe dokumenter/MIkrobiologi/Parasitologi/Slides - Børneorm, Spoleorm og andre Metazoa.pdf",
-    "4. Flashcards/Mikrobiologi/Caseuge - parasitologi/Enterobiasis (Børneorm).md",
-    "3. Forelæsninger/Mikrobiologi/Caseuge - Parasitologi/Forelæsning - Børneorm, spoleorm og andre metazoa.md",
     "Externe dokumenter/Studieordning for bacheloruddannelsen i medicin 2024.pdf",
     "Externe dokumenter/MIkrobiologi/Parasitologi/Slides - Malaria og andre protozoer.pdf",
     "Toxoplasmose",
