@@ -14,15 +14,24 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "3. Forelæsninger/Mikrobiologi/Caseuge - Svampeinfektioner/Forelæsning - Svampeinfektioner.md",
+                "file": "3. Forelæsninger/Mikrobiologi/Caseuge - Antibiotika/Forelæsning - Antibiotika med metaboliske angrebspunkter.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
                 "propertiesDisplay": null,
-                "inlineTitle": null
+                "inlineTitle": null,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
               },
               "icon": "lucide-file",
-              "title": "Forelæsning - Svampeinfektioner"
+              "title": "Forelæsning - Antibiotika med metaboliske angrebspunkter"
             }
           },
           {
@@ -31,19 +40,53 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Carbapenemer.md",
+                "file": "3. Forelæsninger/Mikrobiologi/Caseuge - Antibiotika/Forelæsning - Antibiotika peniciliner.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
                 "propertiesDisplay": null,
-                "inlineTitle": null
+                "inlineTitle": null,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
               },
               "icon": "lucide-file",
-              "title": "Carbapenemer"
+              "title": "Forelæsning - Antibiotika peniciliner"
+            }
+          },
+          {
+            "id": "3764888fe7dac303",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Polymixiner.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Polymixiner"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       },
       {
         "id": "0cb335fa4bd2962c",
@@ -85,7 +128,16 @@
                 "source": false,
                 "backlinks": null,
                 "propertiesDisplay": null,
-                "inlineTitle": null
+                "inlineTitle": null,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
               },
               "icon": "lucide-file",
               "title": "Eksamensplan 5 sem"
@@ -102,7 +154,16 @@
                 "source": false,
                 "backlinks": null,
                 "propertiesDisplay": null,
-                "inlineTitle": null
+                "inlineTitle": null,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
               },
               "icon": "lucide-file",
               "title": "Mikrobiologi"
@@ -143,7 +204,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "antibio",
+                "query": "polymix",
                 "matchingCase": true,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -311,9 +372,21 @@
       "obsidian-spaced-repetition:Review flashcards": false
     }
   },
-  "active": "eaf274167618c07b",
+  "active": "c952ac84299fc518",
   "lastOpenFiles": [
+    "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Metronidazol.md",
+    "3. Forelæsninger/Mikrobiologi/Caseuge - Antibiotika/Forelæsning - Antibiotika med metaboliske angrebspunkter.md",
+    "3. Forelæsninger/Mikrobiologi/Caseuge - Antibiotika/Forelæsning - Antibiotika peniciliner.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Sulfonamider.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Polymixiner.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Beta-lactamase inhibitorer.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Tazobactam.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Clavulansyre.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Antibiotika der påvirker proteinsyntesen.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Aminoglykosider.md",
+    "3. Forelæsninger/Mikrobiologi/Caseuge - Svampeinfektioner/Forelæsning - Svampeinfektioner.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Beta-lactamere.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Carbapenemer.md",
     "4. Flashcards/Molekylær biologi/Caseuge 1/Antibiotika.md",
     "Bacteroides fragilis+.md",
     "0. De allervigtigste/Eksamensplan 5 sem.md",
@@ -321,7 +394,6 @@
     "0. De allervigtigste/Mikrobiologi/Gram-negative bakterier.md",
     "B.fragilis toksin.md",
     "Externe dokumenter/MIkrobiologi/Svampe/Slides - Bachelor 2026 Svampeinfektioner.pdf",
-    "3. Forelæsninger/Mikrobiologi/Caseuge - Svampeinfektioner/Forelæsning - Svampeinfektioner.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Aspergillus.md",
     "Mumps virus.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Pneumocystis jiroveci (carinii).md",
@@ -329,18 +401,7 @@
     "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Candida spp+.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Svampeinfektioner/Candida albicans.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Salmonella enterica.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - parasitologi/Malaria+.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Non-tyfoid salmonella.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - virus/EBV+.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - virus/Humane Herpes Virus (HHV).md",
-    "Acyclorvir.md",
     "Externe dokumenter/MIkrobiologi/Virus/Slides - Herpesvirus forelæsning 2026.pdf",
-    "3. Forelæsninger/Mikrobiologi/Caseuge - Virus/Forelæsning - Herpesvirus.md",
-    "2. Caseuger/MIkrobiologi/Caseuge - Virus.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - virus/Alfaherpesvirus.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - virus/VZV+.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - virus/HSV-1+.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - virus/Gingivostomatitis.md",
     "Externe dokumenter/MIkrobiologi/Parasitologi/Slides - Børneorm, Spoleorm og andre Metazoa.pdf",
     "Externe dokumenter/Studieordning for bacheloruddannelsen i medicin 2024.pdf",
     "Externe dokumenter/MIkrobiologi/Parasitologi/Slides - Malaria og andre protozoer.pdf",

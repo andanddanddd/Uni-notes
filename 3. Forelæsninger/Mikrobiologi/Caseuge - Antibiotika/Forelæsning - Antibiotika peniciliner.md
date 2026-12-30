@@ -12,3 +12,5 @@
 ![[Pricipper for valg af antibiotika]]
 
 ![[Resistente bakterier]]
+
+![[Polymixiner]]
