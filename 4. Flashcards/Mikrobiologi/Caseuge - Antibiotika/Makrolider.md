@@ -12,6 +12,15 @@
 <!--SR:!2027-03-20,81,270-->
 - Hvad gør makrolider overordnet?:: Stopper proteinsyntese ved at stoppe ribosomet fra at bevæge sig hen langs mRNA
 <!--SR:!2027-05-03,131,290-->
+- Hvilke bakterier (specifikke) bruge smakrolider til?
+?
+- [[Legionella pneumophila+]] 
+- [[Mycoplasma pneumoniae]] 
+- [[Campylobacter jejuni]]
+- [[Chlamydia trachomatis+]]
+- [[Neisseria gonorrhoeae+]] 
+- [[Helicobacter pylori]]
+
 - 3 eksempler på makrolider?
 ?
 - [[Clarithromycin]]

@@ -12,4 +12,4 @@
 <!--SR:!2027-01-08,80,270-->
 - Hvordan kan en bakterie blive resistent overfor sulfonamider?:: Den "lærer" at optage folsyre så den ikke selv skal syntetisere det
 <!--SR:!2027-10-18,293,330-->
-
+- Hvorfor giver det god mening af give [[Sulfamethizol]] og [[Trimethoprim]] sammen selvom de har samme slutprodukt?:: De rammer forskellige dele af folsyresyntesen 
