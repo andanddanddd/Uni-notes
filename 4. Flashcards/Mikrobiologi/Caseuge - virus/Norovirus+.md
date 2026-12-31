@@ -1,4 +1,4 @@
-#flashcards/5/Mikrobiologi 
+#flashcards/5/Mikrobiologi/GI-Patogener  
 
 
 - Hvad kaldes norovirus også?:: Roskildesyge

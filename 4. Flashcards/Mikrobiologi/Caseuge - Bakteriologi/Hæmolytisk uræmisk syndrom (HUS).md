@@ -1,4 +1,4 @@
-#flashcards/5/Mikrobiologi 
+#flashcards/5/Mikrobiologi/GI-Patogener  
 
 - Hvilke konsekvenser har HUS overordnet?
 ?

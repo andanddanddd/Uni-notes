@@ -46,7 +46,7 @@
 - Hvilket dyr "bor" B. burgdorferi normalt i?:: Mus
 <!--SR:!2027-02-12,45,290-->
 - Hvilke dyr kan mennesker videregi B. burdorferi til?:: Ingen
-<!--SR:!2026-10-25,16,290-->
+<!--SR:!2027-03-07,66,310-->
 - Hvornår på året sker flest flåtbid og hvorfor?:: Forår og sommer (det er der flåter er aktive og der vi er mest udenfor)
 <!--SR:!2027-03-05,66,310-->
 ![[Pasted image 20260929103441.png]]

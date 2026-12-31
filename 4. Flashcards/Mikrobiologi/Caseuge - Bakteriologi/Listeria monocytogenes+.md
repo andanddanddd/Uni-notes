@@ -1,4 +1,4 @@
-#flashcards/5/Mikrobiologi 
+#flashcards/5/Mikrobiologi/GI-Patogener  
 
 - Hvilken form har L. monocytogenes?:: Stav
 <!--SR:!2027-09-30,273,330-->

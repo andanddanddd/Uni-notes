@@ -1,4 +1,4 @@
-#flashcards/5/Mikrobiologi 
+#flashcards/5/Mikrobiologi/GI-Patogener  
 
 - Hvilken komplikation giver S. dysenteriae ofte?:: [[Bacterieæmi]]
 <!--SR:!2027-02-21,60,250-->

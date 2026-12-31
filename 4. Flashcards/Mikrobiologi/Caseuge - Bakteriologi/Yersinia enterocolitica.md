@@ -1,4 +1,4 @@
-#flashcards/5/Mikrobiologi 
+#flashcards/5/Mikrobiologi/GI-Patogener  
 
 - Hvilken form har Y. enterocolitica?:: Stav
 <!--SR:!2026-11-26,58,310-->

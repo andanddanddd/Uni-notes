@@ -4,7 +4,7 @@
 ?
 - Når bakterien ikke kan identificeres
 - Når patienten er immunokomprimeret og derfor sagtens kunne have flere infektioner på en gang
-<!--SR:!2026-11-25,63,310-->
+<!--SR:!2027-10-01,274,330-->
 
 - Hvad er ulemperne ved bredspektret antibiotika?
 ?

@@ -11,7 +11,7 @@
 - Tårer
 - Cyanose
 - Fremskudt tunge
-<!--SR:!2026-12-19,65,310-->
+<!--SR:!2027-10-12,285,330-->
 
 - Hvad sker typisk efter endt paroxysms?:: Opkast
 <!--SR:!2027-08-25,248,330-->

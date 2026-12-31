@@ -19,6 +19,6 @@
 ![[Virus kapsel former]]A?:: Ikosaedrisk
 <!--SR:!2027-07-02,185,310-->
 ![[Virus kapsel former]]B?:: Helical/spiral (filamentous på engelsk)
-<!--SR:!2026-11-19,47,290-->
+<!--SR:!2027-07-09,190,310-->
 ![[Virus kapsel former]]C?:: Head tail (Kompleks)
 <!--SR:!2027-10-03,285,330-->

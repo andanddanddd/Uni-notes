@@ -1,4 +1,4 @@
-#flashcards/5/Mikrobiologi 
+#flashcards/5/Mikrobiologi/GI-Patogener  
 
 ## Generalt
 - Hvilken gruppe af bakterier har shigella udviklet sig fra [[Escherichia coli+]]

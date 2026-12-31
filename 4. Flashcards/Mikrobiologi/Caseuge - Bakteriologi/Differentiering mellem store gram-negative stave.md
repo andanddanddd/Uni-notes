@@ -1,4 +1,4 @@
-#flashcards/5/Mikrobiologi 
+#flashcards/5/Mikrobiologi/GI-Patogener  
 
 - Hvilke test laver man for at skeldne mellem de store gram-negative stave?
 ?

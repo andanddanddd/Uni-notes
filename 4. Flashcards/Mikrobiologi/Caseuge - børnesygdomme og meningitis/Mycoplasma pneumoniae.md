@@ -14,10 +14,10 @@
 
 ## Patogenese
 - Hvilke celler inficere M. pneumoniae?:: Det gør den ikke de
-<!--SR:!2026-11-03,19,250-->
+<!--SR:!2027-01-09,9,230-->
 - Hvilke patogenesefaktorer har M. pneumoniae?
 - Hvad sker med cellerne i respirationssystemet når M. pneumoniae binder dertil?:: Ciliostase
-<!--SR:!2026-12-04,46,290-->
+<!--SR:!2027-01-23,23,270-->
 
 
 ## Smitte og epidimologi

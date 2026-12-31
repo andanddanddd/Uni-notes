@@ -9,7 +9,7 @@
 - Hvad beskytter bakterier peptidoglykanlag imod?:: Lavt extracellulært osmotisk tryk (antilyserende) (særligt for grampositive bakterier)
 <!--SR:!2026-11-27,66,310-->
 - Hvilken polaritet har murein og hvilken effekt har det?:: Meget hydrofil, dermed kan hydrophofe stoffer ikke gennemtrænge bakteriecellevæggen på trods af at de kan komme igennem doppeltlippidlaget (særligt for grampositive bakterier)
-<!--SR:!2026-11-14,54,310-->
+<!--SR:!2027-08-17,229,330-->
 - Hvilken forskel er der på peptidbroerne i [[Gram-positive bakterier]] og [[Gram-negative bakterier]]?:: Gram positive bakterier har 5 ekstra glycin til at binde de 2 peptidkæder sammen
 <!--SR:!2027-07-05,197,310-->
 - Hvad hedder de 2 modificerde monosakkarider som Murein består af? (forkortet)
@@ -60,7 +60,7 @@
 
 <!--SR:!2026-11-14,54,310-->
 - Hvilken [[Antibiotika]] ligner D-alanin-dimere?:: [[Penicilin]]
-<!--SR:!2026-11-21,60,310-->
+<!--SR:!2027-01-30,30,290-->
 
 
 

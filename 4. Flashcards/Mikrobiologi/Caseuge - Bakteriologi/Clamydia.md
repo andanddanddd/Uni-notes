@@ -9,7 +9,7 @@
 - Hvad betyder autotrofisk?:: At en organisme ikke kan syntetisere et stof nødvendigt for vækst
 <!--SR:!2026-10-16,9,270-->
 - Hvordan kommer clamydia ind i celler?:: Ved at sætte sig på overlafden og injicere (med [[Type III Sekretion]]) toksiner ind  cellen der inducere "endocytose" (eller fagocytose)
-<!--SR:!2026-11-20,45,290-->
+<!--SR:!2027-07-04,185,310-->
 - Hvordan undergår clamydia at blive dræbt at lysosomale stoffer?:: De ændre membranen af endosomet for at undgå fusion med lysosomet
 <!--SR:!2027-09-01,252,330-->
 - Hvilken effekt har interferon-$\gamma$ på clamydia?:: Det inducere nedbrydning af tryptofan hvilket clamydia optager fra celler, dermed stoppes clmydias deling

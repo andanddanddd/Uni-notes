@@ -9,7 +9,7 @@
 - Hvad hedder svampen der først producerede penicilin?:: Penicillium
 <!--SR:!2027-01-11,94,290-->
 - Hvorfor var penicil svært at fremstille syntetisk?:: Det nedbrydes nemt
-<!--SR:!2026-11-30,67,310-->
+<!--SR:!2027-10-21,294,330-->
 - Hvad sker med penicilins effekt når concentrationen øges?:: Penicilin skal bare være over en hvis concentration for det virker, det virker ikke bedre over den concentration
 <!--SR:!2027-09-27,278,330-->
 

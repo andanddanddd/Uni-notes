@@ -14,6 +14,7 @@
 ?
 - Cyster (findes i naturen, formen vi indtager)
 - tropozoitter (den aktive form der inficere tarmen)
+<!--SR:!2027-01-03,3,250-->
 
 - Hvor i tarmen omdannes cyster til tropozoitter
 - Hvilken del af tarmen inficeres af E. histolytika?:: Colon

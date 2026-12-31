@@ -1,4 +1,4 @@
-#flashcards/5/Mikrobiologi 
+#flashcards/5/Mikrobiologi/GI-Patogener  
 
 - Hvilken effekt har shiga-toksin på protein-syntese?:: Nedbryder 60S delen af ribosomet dermed stoppes proteinsyntese
 <!--SR:!2027-10-01,285,330-->

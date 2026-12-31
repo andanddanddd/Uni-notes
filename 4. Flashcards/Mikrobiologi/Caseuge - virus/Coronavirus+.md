@@ -38,7 +38,7 @@
 - Hvor "lever" $\alpha$ og $\beta$ coronavirus normalt?:: Pattedyr (inkl mennesker)
 <!--SR:!2026-11-09,25,270-->
 - Hvor lever $\delta$ og $\gamma$ coronavirus normalt?:: Fugle
-<!--SR:!2026-10-23,16,290-->
+<!--SR:!2027-03-08,67,310-->
 - I hvilket dyr bor flest forskellige coronavirus og hvorfor?:: Flagermuse, det ligner ikke de bliver syge af det
 <!--SR:!2027-02-27,66,310-->
 - Hvordan smitter coronavirus?:: Dråber eller aerosoler

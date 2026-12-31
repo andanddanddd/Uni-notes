@@ -20,7 +20,9 @@
 - Hvilke komplikationer har C. neoformans?:: [[Meningitis]]
 ### Diagnostik
 - Hvordan diagnosticeres C. neoformans?:: Dyrkning
+<!--SR:!2027-01-04,4,270-->
 - Hvordan ses cryptocossus neoformans på en dyrkning?:: Runde celler med en tyk kapsel
+<!--SR:!2027-01-04,4,270-->
 
 ### Forebyggelse og behandling
 

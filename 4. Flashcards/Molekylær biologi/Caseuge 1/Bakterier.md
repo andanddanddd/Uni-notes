@@ -29,6 +29,6 @@
 - Hvilken effekt har det for prokayoternes proteinsyntese at de ikke har en kernemembran?:: Translation og transskribtion kan ske samtidig, dermed kan det ske hurtigt
 <!--SR:!2027-09-02,247,330-->
 - Hvad hedder strukturen bestående af et lag bakterier der sidder sammen af lipopolysakkarider?:: [[Biofilm]]
-<!--SR:!2026-11-24,63,310-->
+<!--SR:!2027-09-23,266,330-->
 - Hvor hurtigt er bakteriers metabolisme i forhold til eukaryoters?:: Bakteriers metabolisme er ofte meget hurtigere, derfor kan de dele sig meget hurtigt
 <!--SR:!2027-08-23,244,330-->

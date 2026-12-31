@@ -1,4 +1,4 @@
-#flashcards/2/Ernæring-Endokrinologi #flashcards/5/Mikrobiologi #flashcards/5/Fordøjelsessystemet-II 
+#flashcards/2/Ernæring-Endokrinologi #flashcards/5/Mikrobiologi/GI-Patogener  #flashcards/5/Fordøjelsessystemet-II 
 
 - Hvilken type cellevæg har H. pylori?:: [[Gram-negative bakterier]]
 <!--SR:!2027-02-06,48,290-->

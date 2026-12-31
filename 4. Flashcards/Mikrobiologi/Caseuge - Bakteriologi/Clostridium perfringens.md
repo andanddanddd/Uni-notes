@@ -23,7 +23,7 @@
 - Hvad er inkubtionstiden på madforgiftning grundet C. perfringens?:: 8-24 timer
 <!--SR:!2027-06-24,186,310-->
 - Hvilke celler inficere C. perfringes?:: Det gør den ikke, den laver kolonier og secenere toksiner
-<!--SR:!2026-12-12,60,310-->
+<!--SR:!2027-09-12,255,330-->
 - Hvilke patogenesefaktorer har C. perfringes?
 
 

@@ -9,7 +9,7 @@ Konjuktioner e rvigtigt så der er en T-celleepitop så der er en T-celle til at
 - Rekombinante vacciner
 - Toksidvacciner
 - Konjugatvacciner
-<!--SR:!2026-11-25,43,290-->
+<!--SR:!2027-06-25,176,310-->
 
 - Hvad er rekombinante vacciner?:: Vaccinerlavetudfra genteknologi
 <!--SR:!2026-12-28,3,250-->

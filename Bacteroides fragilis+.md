@@ -24,7 +24,9 @@
 <!--SR:!2027-01-04,4,270-->
 
 - Hvornår giver B. Fragilis problemer?:: Ved tarume eller kirugi der tilader at den kan gå fra tarmen til blodbanen
+<!--SR:!2027-01-04,4,270-->
 - Hvorfor kan B. fragilis til tider give infektioner i miljøer med ilt?:: HVis der er aerobe bakterier med til at spise ilten
+<!--SR:!2027-01-04,4,270-->
 - Hvilken effekt har galdesalte på B. fragilis?:: Det stimulere vækst
 
 

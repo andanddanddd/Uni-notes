@@ -6,6 +6,7 @@
 - Hvad sker med mandlige enterobiasis når de har reproduceret?:: De dør
 - Hvad sker med knidelige enterobiasis når de har reproduceret?:: De bevæger sig mod anus
 - Hvor lægger enteorbiasis æg henne?:: LIge udenfor anus
+<!--SR:!2027-01-04,4,270-->
 - Hvor mange børn er smittet af børneorm i DK?:: Omrking 20%
 <!--SR:!2026-10-31,16,290-->
 - Hvem bliver oftest smittet af børneorm?:: Børn i alderen 5-11

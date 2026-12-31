@@ -20,12 +20,13 @@
 ## Patogenese
 - Hvilke celler inficere C. diphtheriae?
 - Hvor i kroppen findes C. diphteri under en infektion?:: Typisk jar den koloniseret slimhinder uden at bevæge sig dybere i vævene eller blodet
+<!--SR:!2027-01-04,4,270-->
 - Hvilke patogenesefaktorer har C. diphtheriae?
 ?
 - Toksin (vigtigst)
 - Pili
 - Neuraminidate (hjælper med kolonisering)
-<!--SR:!2026-12-29,4,270-->
+<!--SR:!2027-01-10,10,270-->
 
 - Hvorfor er det kun nogle stammer af c. diphteriae der kan producere toksin?:: De skal være inficeret med en bakteriofag
 

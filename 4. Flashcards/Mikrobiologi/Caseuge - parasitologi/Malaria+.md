@@ -27,7 +27,7 @@
 - Hvad kendetegner myggestikket der giver malaria?:: Der er intet særligt ved det, det klør ikke ekstra
 <!--SR:!2027-03-07,66,310-->
 - Hvor længe går der fra myggestik til man opdager malaria for P. falciparum?:: 7-30 dage
-<!--SR:!2026-10-31,16,290-->
+<!--SR:!2027-03-05,64,310-->
 - Hvor længe går der fra myggestik til man opdager malaria for P. ovale?:: Der kan gå flere måneder
 <!--SR:!2026-10-28,15,290-->
 - Hvor længe går der fra myggestik til man opdager malaria for P. vivax?:: Der kan gå flere år
@@ -77,7 +77,7 @@
 - Hvilke symptomer ses oftest  ved malaria?:: Symptomer der ligner influenze (hovedpine, feber, ledsmerter, manglende appatit, opkast, diarre, hoste og utilpashed)
 <!--SR:!2027-04-05,106,290-->
 - Hvor ofte giver malaria cycklisk feber?:: Sjældent
-<!--SR:!2026-10-31,16,290-->
+<!--SR:!2027-03-06,65,310-->
 - Hvad er cyklisk feber?
 ?
 1. Kuldestadiet (kulderystelser uden feber)
