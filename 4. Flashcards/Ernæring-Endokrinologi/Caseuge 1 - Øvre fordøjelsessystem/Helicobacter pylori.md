@@ -5,7 +5,7 @@
 - Hvad gør helicobactor pylori?:: Sænker pH
 <!--SR:!2027-07-09,200,310-->
 - Hvordan smitter H. pylori?:: Oral-oral eller fæcal-oral (dvs mellem mennesker)
-<!--SR:!2026-12-03,64,310-->
+<!--SR:!2027-10-06,279,330-->
 - Hvornår bliver man oftest smittet med H. pylori?:: I barndommen
 <!--SR:!2027-08-08,231,330-->
 - Hvor ofte fører H. pylori til en ulcussygedom?:: I 10-15% af smittede
@@ -15,4 +15,4 @@
 
 ### Behandling
 - Hvad består tripelterapi mod H. pylori overodnet af?:: [[Syrepumpehæmmer]] + 2 antibiotika
-<!--SR:!2026-11-04,16,290-->
+<!--SR:!2027-03-04,63,310-->

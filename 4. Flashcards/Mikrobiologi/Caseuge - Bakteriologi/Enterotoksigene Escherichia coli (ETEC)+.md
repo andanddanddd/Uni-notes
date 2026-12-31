@@ -12,7 +12,7 @@
 <!--SR:!2027-08-22,237,330-->
 ## Toksinerne
 - Hvad gør LT overordnet?:: Øger cAMP
-<!--SR:!2026-11-12,44,290-->
+<!--SR:!2026-12-31,1,250-->
 - Hvad gør ST overordnet?:: Øger cGMP
 <!--SR:!2026-12-06,67,310-->
 - Hvordan håndtere LT varme?:: Den er varmelabil (heat-Labil-Toxin)

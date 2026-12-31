@@ -5,11 +5,11 @@
 - Hvor i tarmen inficere shigella?:: Colon
 <!--SR:!2027-06-07,167,310-->
 - Hvor bevægelige er shigella?:: Det er de ikke (de har ingen flaggel)
-<!--SR:!2026-11-24,56,310-->
+<!--SR:!2027-08-28,240,330-->
 
 ## Patogenese 
 - Hvordan er patogenesen af shigella overordnet?:: Invadere colon igennem [[M-celler]], her undslipper den vakuolen og deler sig intracellulært før den bevæger sig ind i naboceller
-<!--SR:!2026-11-07,43,290-->
+<!--SR:!2027-06-22,173,310-->
 - Hvordan smitter shigella?:: Fækal-oralt mellem mennesker (typisk via kontaminere mad eller vand)
 <!--SR:!2027-09-04,253,330-->
 - Hvad kendetegner smitte med shigella?:: Der skal meget få bakterier til at inficere et menneske (hundrede til et par tusind)
@@ -19,7 +19,7 @@
 - Hvordan kommer shigella fra en celle til en anden?:: Den udskiller IcsA hvilket rearrangere aktin bag bakterien, det får aktin til aggere moter der skubber shigella ind i nabocellen (dvs shigella ender inde i 2 membraner i den nye celle, 1 fra den gamle og 1 fra den nye celle
 <!--SR:!2027-09-24,267,330-->
 - Hvordan kan shigella komme ind i entercytter?:: Igennem den basolaterale side eller fra en anden enterocyt af
-<!--SR:!2026-12-02,63,310-->
+<!--SR:!2027-10-02,275,330-->
 - Hvorfor er det smart for shigella at forårsage inflammation?:: Det løsner tight junktions så shigella kan komme igennem og finde den basolaterale overflade af enterocytter
 <!--SR:!2026-12-01,63,310-->
 - Hvad kendetegner tilstanden af shigella når den udskilles via afføring?:: Den er i sin syreresistente tilstand så den nemmere kan inficere en ny person
@@ -37,10 +37,10 @@
 - Feber
 - Mavekramper
 - Diarre (evt blodigt eller slimet)
-<!--SR:!2026-12-07,67,310-->
+<!--SR:!2027-10-14,287,330-->
 
 - Hvordan kendes forskel på de 4 typer shigella?:: [[O-antigen]]
-<!--SR:!2026-12-03,64,310-->
+<!--SR:!2027-10-07,280,330-->
 [[S. sonnei+]]
 [[S. flexneri]]
 - Hvilken art af shigella giver værst diarre?:: [[Shigella dysenteriae]]

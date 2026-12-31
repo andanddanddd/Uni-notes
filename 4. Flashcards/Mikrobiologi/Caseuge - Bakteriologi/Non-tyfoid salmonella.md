@@ -1,7 +1,7 @@
 #flashcards/5/Mikrobiologi/GI-Patogener  
 
 - Hvordan smitter non-tyfoid salmonella?:: Zoonotisk og gennem fødevarer (typisk kylling, æg og mælkeprodukter)
-<!--SR:!2026-12-22,68,270-->
+<!--SR:!2027-09-11,254,290-->
 - Hvad er inkubationstid og varighed på non-tyfoid salmonella?:: Inkubationstid = 6-72 tomer og det vare 2-7 dage
 <!--SR:!2027-09-09,254,330-->
 - Hvad er symptomrene på non-tyfoid salmonella?: Akut feber, mavekramper og diarre

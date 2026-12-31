@@ -51,7 +51,7 @@
 - [ ] **31/12-26** (Nytår)
 	- [ ] Staphylkokker + slides
 	- [ ] Streptokokker + slides
-	- [ ] 200 flashcards
+	- [x] 200 flashcards
 - [ ] **1/1-27** 
 	- [ ] Clostrium
 	- [ ] 300 flashcards

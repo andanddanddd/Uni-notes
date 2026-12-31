@@ -5,4 +5,4 @@
 - Hemolytisk anæmi
 - Thrombocytopenia
 - Nyresvigt
-<!--SR:!2026-12-23,69,270-->
+<!--SR:!2027-09-16,259,290-->

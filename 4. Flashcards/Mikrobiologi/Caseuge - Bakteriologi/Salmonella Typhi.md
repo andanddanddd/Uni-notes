@@ -14,4 +14,4 @@
 ?
 - [[Inflammatorisk enterocolitis]]
 - [[Tyfoid feber]]
-<!--SR:!2026-11-29,61,310-->
+<!--SR:!2027-02-01,32,290-->

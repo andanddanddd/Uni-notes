@@ -11,9 +11,9 @@
 - Hvilke madvarer har oftest L. monocytogenes i sig?:: Dem med lang holdbarhed
 <!--SR:!2027-10-11,293,330-->
 - Hvad gør listeriolysin O?:: Muliggør at L. monocytogenes kan flygte fra fagolysosomet
-<!--SR:!2026-10-30,32,270-->
+<!--SR:!2027-03-28,87,270-->
 - Hvordan "spreder" L. monocytogenes i kroppen?:: Den kan gå direkte fra celle til celle
-<!--SR:!2026-11-03,39,290-->
+<!--SR:!2027-06-04,155,310-->
 - Hvad er de 3 hovedformer af L. monocytogenes?
 ?
 - Blodforgiftning

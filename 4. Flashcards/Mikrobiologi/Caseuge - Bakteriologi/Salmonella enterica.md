@@ -11,7 +11,7 @@
 - Hvordan kommer salmonella ind i cellerne i tarmen?:: De kommer ind i [[M-celler]] via "ruffling" dvs de selv inducere fagocytose af dem selv
 <!--SR:!2027-08-17,237,290-->
 - Hvad sker ofte med salmonella når det kommer igennem M-cellerne?:: Det indtræder i blodbanen
-<!--SR:!2026-12-01,63,310-->
+<!--SR:!2027-09-22,265,330-->
 
 ![[Non-tyfoid salmonella]]
 
