@@ -14,7 +14,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "3. Forelæsninger/Mikrobiologi/Caseuge - Antibiotika/Forelæsning - Antibiotika med metaboliske angrebspunkter.md",
+                "file": "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Streptococcer.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -31,7 +31,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Forelæsning - Antibiotika med metaboliske angrebspunkter"
+              "title": "Streptococcer"
             }
           },
           {
@@ -170,7 +170,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -204,7 +204,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "colis",
+                "query": "tag:#flashcards/5/Mikrobiologi/streptococ",
                 "matchingCase": true,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -233,8 +233,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 308.05348205566406,
-    "collapsed": true
+    "width": 308.05348205566406
   },
   "right": {
     "id": "7b58e3336d696721",
@@ -369,39 +368,40 @@
       "bases:Create new base": false,
       "obsidian-excalidraw-plugin:New drawing": false,
       "obsidian-git:Open Git source control": false,
-      "table-editor-obsidian:Advanced Tables Toolbar": false
+      "table-editor-obsidian:Advanced Tables Toolbar": false,
+      "obsidian-spaced-repetition:Review flashcards": false
     }
   },
-  "active": "0620d66ef0f3a4b2",
+  "active": "c952ac84299fc518",
   "lastOpenFiles": [
+    "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Streptococcus pneumoniae+.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - børnesygdomme og meningitis/Pneumolysin.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Streptococcer.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Streptococcus agalactiae.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/M-protein.md",
+    "3. Forelæsninger/Mikrobiologi/Caseuge - Bakteriologi/Forelæsning -  Streptococcus.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Streptococcus pyogenes+.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Staphylococcus saprophyticus.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Staphylcoccer.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Staphylococcus epidermidis.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Staphylococcus aureus+.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Toxic shock syndrome (TSS).md",
+    "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/S. aureus enterotoxin.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Methicillin-resistant S aureus (MRSA).md",
+    "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Staphylcoccal scalded skin syndrome (SSSS).md",
     "3. Forelæsninger/Mikrobiologi/Caseuge - Antibiotika/Forelæsning - Antibiotika med metaboliske angrebspunkter.md",
+    "0. De allervigtigste/Eksamensplan 5 sem.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Clindamycin.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Beta-lactamere.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Carbapenemer.md",
     "1. Fag/Mikrobiologi.md",
-    "0. De allervigtigste/Eksamensplan 5 sem.md",
     "3. Forelæsninger/Mikrobiologi/Caseuge - Antibiotika/Forelæsning - Antibiotika peniciliner.md",
     "Externe dokumenter/MIkrobiologi/Antibiotika/Slides - Antibiotika_med_metaboliske_angrebspunkter_2026.pdf",
     "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Antibiotika der påvirker proteinsyntesen.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Polymixiner.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Colistin.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Resistente bakterier.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Staphylococcus aureus+.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Methicillin-resistant S aureus (MRSA).md",
-    "Dicloxacillin.md",
     "Externe dokumenter/MIkrobiologi/Antibiotika/Slides - Antibiotika-penicilliner_2026.pdf",
-    "0. De allervigtigste/Mikrobiologi/Penicilin.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Penicilinresistens.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Beta-lactamase resistente penicilliner.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Væsentligt udvidet spektrum penicilin.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Cefalosporiner.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Ceftriaxon.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Vancomyocin.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Udvidet spektrum penicilin.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Ampicillin.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Smalspektret penicilin.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Phenoxymethylpenicillin.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Benzylpenicillin.md",
     "Externe dokumenter/MIkrobiologi/Svampe/Slides - Bachelor 2026 Svampeinfektioner.pdf",
     "Externe dokumenter/MIkrobiologi/Virus/Slides - Herpesvirus forelæsning 2026.pdf",
     "Externe dokumenter/MIkrobiologi/Parasitologi/Slides - Børneorm, Spoleorm og andre Metazoa.pdf",

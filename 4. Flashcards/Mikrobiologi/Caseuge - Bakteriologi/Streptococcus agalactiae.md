@@ -1,4 +1,4 @@
-#flashcards/5/Mikrobiologi 
+#flashcards/5/Mikrobiologi/Streptococ  
 
 - Hvad kaldes S. agalactiae også?:: Strep B
 <!--SR:!2027-07-13,205,310-->

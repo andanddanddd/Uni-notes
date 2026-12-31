@@ -1,4 +1,4 @@
-#flashcards/5/Mikrobiologi 
+#flashcards/5/Mikrobiologi/Streptococ  
 
 - Hvad gør M-protein overordnet?:: Hæmmer fagocytose (ved at undgå at blive opsoineret) og binder til keratinocytter
 <!--SR:!2026-11-27,59,310-->

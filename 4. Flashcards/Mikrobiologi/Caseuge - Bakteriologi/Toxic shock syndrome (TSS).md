@@ -1,7 +1,7 @@
-#flashcards/5/Mikrobiologi 
+#flashcards/5/Mikrobiologi/Staphylcoc  
 
 - Hvilken bakterie forårsager TSS?:: [[Staphylococcus aureus+]]
-<!--SR:!2026-11-25,58,310-->
+<!--SR:!2027-09-06,249,330-->
 - Hvilken toxin forårsager TSS?:: Toxic shock syndrome toxin-1 (TSST-1)
 <!--SR:!2027-09-26,280,330-->
 - Hvilken type [[Eksotoksiner]] er TSST-1?:: Superantigen
@@ -9,7 +9,7 @@
 - Hvilket stof er essentielt for udviklingen af TSS?:: Ilt
 <!--SR:!2027-09-27,273,330-->
 - Hvorfor kan man få TSS gentgende?:: Eftersom TSST-1 er et superantigen er det svært for immunforsvaret at "gemme" den rigtige T-celle
-<!--SR:!2026-12-04,67,310-->
+<!--SR:!2027-01-04,4,270-->
 - Hvilke symptomer har TSS?
 ?
 - Feber

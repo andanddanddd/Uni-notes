@@ -1,4 +1,4 @@
-#flashcards/5/Mikrobiologi 
+#flashcards/5/Mikrobiologi/Staphylcoc  
 
 - Hvilke symptomer har madforgiftning grundes S. aureus entereotoksin?:: Kvalme, opkast, mavekramper evt diarre (ingen feber), se [[Præformeret toksin (gastroenteritis)]]
 <!--SR:!2026-11-11,43,290-->

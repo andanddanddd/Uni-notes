@@ -1,4 +1,4 @@
-#flashcards/5/Mikrobiologi 
+#flashcards/5/Mikrobiologi/Streptococ  
 
 - Hvad gør pneumolysin?:: Lysere vores celler, særligt neutrofile granulocytter (danner porer)
 <!--SR:!2027-02-28,70,270-->

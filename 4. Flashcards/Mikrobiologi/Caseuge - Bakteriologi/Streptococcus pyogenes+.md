@@ -1,4 +1,4 @@
-#flashcards/5/Mikrobiologi 
+#flashcards/5/Mikrobiologi/Streptococ  
 
 ## Generalt 
 - Hvordan kan S. pyogenes genkendes?:: Den laver $\beta$-hemolyse
