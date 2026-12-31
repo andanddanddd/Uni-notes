@@ -37,7 +37,7 @@
 
 ## Forebyggelse og behandling
 - Giver det immunitet at være smittet tidligere?:: Det gør senere infektioner mildere
-<!--SR:!2026-10-20,15,290-->
+<!--SR:!2027-03-02,61,310-->
 - Hvordan behandles RS-virus?:: Symptombehandling
 <!--SR:!2027-03-03,65,310-->
 - Hvordan forebygges RSV?:: Vaccination

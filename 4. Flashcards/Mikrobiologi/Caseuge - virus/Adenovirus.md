@@ -8,7 +8,7 @@
 - Har adenovirus en lipidmembran?:: Nej
 <!--SR:!2027-04-03,96,290-->
 - Hvilken type arvematriale bruger adenovirus?:: dsDNA
-<!--SR:!2026-12-29,1,130-->
+<!--SR:!2027-01-01,1,130-->
 - Hvilken struktur har adenovirus´ arvematriale?:: Lineært (1 segment)
 <!--SR:!2026-11-29,41,290-->
 - Hvad kendetgener adenovirus udssende?:: I hver hjørne af kapslen er der et langt protein![[Pasted image 20260928103415.png]]

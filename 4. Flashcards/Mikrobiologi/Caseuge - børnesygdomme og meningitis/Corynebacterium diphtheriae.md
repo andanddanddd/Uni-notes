@@ -6,7 +6,7 @@
 - Hvilken form har C. diphtheriae?:: Stav dog pleiomoph
 <!--SR:!2027-03-27,94,250-->
 - Hvordan lejres C. diphtheriae?:: "Kinesiske skriftstegn" ![[Pasted image 20260921142601.png]]
-<!--SR:!2026-12-19,65,310-->
+<!--SR:!2027-02-03,34,290-->
 - Hvor lever C. diphtheriae normalt?:: Kun mennesker
 <!--SR:!2026-09-28,4,270-->
 - Hvilket oxidativt miljø lever C. diphtheriae bedst i?:: Fakultativt Anaerobt

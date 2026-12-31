@@ -36,7 +36,7 @@
 
 ## Symptomer og komplikationer
 - Hvad er det mest almindelige symptom af C. difficile?:: Diarre
-<!--SR:!2026-12-13,61,310-->
+<!--SR:!2027-07-07,188,310-->
 - Hvilken "sygdom" C. difficile?:: [[Pseudomembranøs collitis (PMC)]]
 <!--SR:!2027-02-06,45,250-->
 - Hvilke infektioner giver C. difficile?
@@ -55,4 +55,4 @@ Hvordan genkendes den?
 - Hvordan forebygges C. difficile?:: Hygiejne og undgå at give specifikke antibiotika til folk i risikogruppen for C. difficile
 <!--SR:!2026-12-15,61,310-->
 - Hvordan behandles C. difficile?:: Nogle gange skal den antibiotiakkur der førte til infektionen stoppes ellers kan [[Vancomyocin]] eller [[Metronidazol]] gives
-<!--SR:!2026-11-28,44,290-->
+<!--SR:!2027-01-22,22,270-->

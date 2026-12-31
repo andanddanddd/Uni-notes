@@ -3,7 +3,7 @@
 
 ## Generalt
 - Hvilken type cellevæg har B. pertussis?:: [[Gram-negative bakterier]]
-<!--SR:!2026-10-29,22,250-->
+<!--SR:!2027-01-10,10,230-->
 - Hvilken form har B. pertussis?:: Kokker (kan ligne korte )
 <!--SR:!2026-11-01,25,290-->
 - Hvor lever B. pertussis normalt?:: I mennesker (den giver forkølelse i ellers raske voksne dermed kan de smitte til børn der bliver meget syge)
@@ -50,7 +50,7 @@
 - Hvorfor kan det være svært at diagnostocere B. pertussis ved dyrkning?:: Der er klart mest bakterie i starter og der ligner det bare en forkølelse
 <!--SR:!2027-09-03,248,330-->
 - Hvor poder man når man vil dyrke B. pertussis?:: Bagvæggen af nasopharynx
-<!--SR:!2026-12-16,62,310-->
+<!--SR:!2027-07-13,194,310-->
 - Når man skal dyrke B. pertussis behandler man prøven med penicilin, hvorfor? og hvorfor er man ikke bange for at dræbe B. pertussis?:: Den har naturlig resistens så alle stammer er resistente, man gør det altså for at forhindre "støj" fra andre bakterier
 <!--SR:!2026-12-17,63,310-->
 - Hvordan diagnosticeres B. pertussi oftest?:: Fluroscerende antistoftest, dyrkning eller PCR
@@ -68,6 +68,6 @@
 - Hvad kendetegner B. pertussis vaccinen?:: [[Subunitvacciner]] der indeholder toksiner samt adhæsionsproteiner
 <!--SR:!2027-06-30,192,310-->
 - Hvornår gives B. pertussis vaccinen?:: ved 3, 5, 12 mdr, 5 år og i 3. trimester af graviditet
-<!--SR:!2026-12-20,66,310-->
+<!--SR:!2027-10-11,284,330-->
 - Hvordan har B. perussis-vaccinen udviklet sig?:: Det startede som en levende svækkede bakterie men nu er den en toksidvaccine
 <!--SR:!2027-08-20,243,330-->

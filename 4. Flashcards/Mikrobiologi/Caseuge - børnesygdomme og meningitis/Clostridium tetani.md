@@ -4,9 +4,9 @@
 - Hvilket oxidativt forhold lever C. tetani bedst i?:: Anaerob (obligat)
 <!--SR:!2026-12-21,67,310-->
 - Hvilken type cellemembran har C. tetani?:: [[Gram-positive bakterier]]
-<!--SR:!2026-12-21,67,310-->
+<!--SR:!2027-10-18,291,330-->
 - Hvilken form har C. tetani?:: Stav
-<!--SR:!2026-12-18,64,310-->
+<!--SR:!2027-10-04,277,330-->
 - Hvor lever C. tetani normalt?:: Jord, og GI af mennesker
 <!--SR:!2027-09-11,263,330-->
 - Hvordan smittes man typisk med C. tetani?:: Stiksår (kan ske uden man har ste såret)

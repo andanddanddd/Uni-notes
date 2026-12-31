@@ -53,7 +53,7 @@
 - Hvilke komplikationer kan P. aeruginosa give?:: [[Sepsis]] (den er god til at lave inflammation)
 <!--SR:!2026-10-29,16,290-->
 - Hvilken infektion kan forekomme hvis man bader i varmt vand inficeret med P. aeruginosa?:: [[Foliculitis]]
-<!--SR:!2026-10-24,11,270-->
+<!--SR:!2027-01-31,31,270-->
 ## Diagnostik
 Dyrkningsmedie?
 Hvordan genkendes den?

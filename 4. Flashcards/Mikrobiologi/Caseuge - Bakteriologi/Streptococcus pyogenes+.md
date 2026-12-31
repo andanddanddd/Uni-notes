@@ -4,7 +4,7 @@
 - Hvordan kan S. pyogenes genkendes?:: Den laver $\beta$-hemolyse
 <!--SR:!2027-06-26,186,310-->
 - Hvad kaldes streptococcus pyogenes også?:: Strep A
-<!--SR:!2026-11-21,54,310-->
+<!--SR:!2027-08-18,230,330-->
 
 ## Smitte
 - Hvor findes streptococcus pyogenes normalt?:: Den kan findes på hud og ofte i næseborene om vinteren
@@ -35,11 +35,11 @@
 - Hvilken effekt har det at S. pyogenes har C5a-peptidase?::Der sker mindre inflammation
 <!--SR:!2027-09-25,279,330-->
 - Hvilken effekt har det at S. pyogenes har hyaluronsyre i sin kapsel?:: Det ligner mere eukaryote celler dermed har komplement sværre ved at se det
-<!--SR:!2026-12-01,64,310-->
+<!--SR:!2027-07-21,202,310-->
 - Hvad gør streptolysin?:: Lysere erytrocytter
 <!--SR:!2027-02-06,109,310-->
 - Hvad gør streptokinase?:: Nedbryder plasminogen til plasmin (nedbryder koaguleres blod)
-<!--SR:!2026-11-18,41,250-->
+<!--SR:!2027-01-21,21,230-->
 - Hvad gør SpeB-cystein protease?:: Aktivere enzymer til nedbrydning af ECM
 <!--SR:!2027-01-22,94,290-->
 
@@ -54,11 +54,11 @@
 - Hvad er den mest normale sygdom forårsaget af streptococcus pyogenes?:: Pharyngitis
 <!--SR:!2027-09-24,276,330-->
 - Hvilken lokal komplikation har pharyngitis forårsaget af S. pyogenes?:: [[Peritonsilære abscesser]]
-<!--SR:!2026-11-22,55,310-->
+<!--SR:!2027-01-27,27,290-->
 - Hvem får oftest pharyngitis forårsaget af S. pyogenes?:: Skolebørn (5-15 år)
-<!--SR:!2026-12-06,67,310-->
+<!--SR:!2027-10-21,294,330-->
 - Hvad kaldes tilstanden når S. pyogenes trænger i gennem alle hudens lag, fascia og muskler?:: [[Nekrotisrende fasciitis]]
-<!--SR:!2026-11-30,63,310-->
+<!--SR:!2027-10-02,275,330-->
 - Hvordan kommer streptococcus pyogenes igennem huden?:: Den skal være brudt på den ene eller anden måde
 <!--SR:!2027-07-05,194,310-->
 
@@ -66,4 +66,4 @@
 - Hvordan behandles pharyngitis forårsaget af S. pyogenes?:: [[Penicilin]] (PO)
 <!--SR:!2027-08-21,241,330-->
 - Hvorfor er det vigtigt at fortsætte en antibiotikakur imod S. pyogenes?:: Ellers er der risiko for komplikationer ([[Reumatisk feber]] og [[Glomerulonephritis]])
-<!--SR:!2026-12-06,67,310-->
+<!--SR:!2027-02-04,35,290-->

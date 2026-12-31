@@ -29,11 +29,11 @@
 - Hvordan smitter rhinovirus?:: Dråber og direkte kontakt
 <!--SR:!2027-01-08,64,310-->
 - Hvor "lever" rhinovirus normalt?:: Kun mennesker
-<!--SR:!2026-10-23,16,290-->
+<!--SR:!2027-03-07,66,310-->
 
 ## Symptomer og komplikationer
 - Hvilken "sygdom" giver rhinovirus oftest?:: [[Forkølelse]]
-<!--SR:!2026-12-22,63,310-->
+<!--SR:!2027-09-27,270,330-->
 - Udover forkølelse hvilke infektioner kan rhinovirus give?:: Infektioner i nedre luftveje ([[Pneumoni]])
 <!--SR:!2027-01-01,3,230-->
 

@@ -3,7 +3,7 @@
 
 ## Generalt
 - Hvilken type cellevæg har S. pneumoniae?:: [[Gram-positive bakterier]]
-<!--SR:!2026-12-18,64,310-->
+<!--SR:!2027-10-07,280,330-->
 - Hvilken form har S. pneumoniae?:: Kokker
 <!--SR:!2027-02-28,67,310-->
 - Hvordan lejres S. pneumoniae?:: Diplokok (end to end)
@@ -22,9 +22,9 @@ Celler inficeret
 ## Smitte og epidimologi
 Tendens
 - Hvilken smittevej har S. pneumoniae overordnet?:: Dråbesmitte der starter med at kolonisere nasopharynx
-<!--SR:!2026-10-23,16,290-->
+<!--SR:!2027-03-08,67,310-->
 - Hvilken risikofakter øger risikoen for at få pneumoni men S. pneimoniae?:: Alkohol
-<!--SR:!2026-12-03,44,290-->
+<!--SR:!2027-01-22,22,270-->
 
 ## Symptomer og komplikationer
 - Hvilke sygdomme giver streptococcus pneumoniae?
@@ -37,7 +37,7 @@ Tendens
 <!--SR:!2026-10-18,27,290-->
 #### Pneumoni
 - Hvilke langtidsvarende komplikation/skader giver S. pneumoniae ved [[Pneumoni]]?:: Ingen, det skader ikke de alveolære vægge'
-<!--SR:!2026-10-21,16,290-->
+<!--SR:!2027-03-07,66,310-->
 - Hvor længe bruger S. pneumoniae på at sprede sig fra en lobe til andre lober?:: 10 dage
 <!--SR:!2027-02-05,47,290-->
 - Hvad er de 4 stadier af pneumoni grundet S. pneumoniae?
@@ -46,7 +46,7 @@ Tendens
 - Rødt hepatisationsstadium
 - Gråt hepatisationsstadium
 - Resolutionsfasen
-<!--SR:!2026-12-01,43,290-->
+<!--SR:!2027-06-22,173,310-->
 
 ###### Serøse fase
 - Hvor længe varer den serøse fase af pnuemoni grundet s. pneumoniae?:: 1 dag (dag 1)
@@ -67,7 +67,7 @@ Tendens
 <!--SR:!2027-06-29,182,310-->
 ###### Resolulationsfase
 - Hvad sker overordnet i resolutionsfasen?:: Oprydning lavet af makrofager, eksudat forsvinder
-<!--SR:!2026-10-20,15,290-->
+<!--SR:!2027-03-04,63,310-->
 ## Diagnostik
 
 - Hvordan kan streptococcus pneumoniae genkendes?:: Den laver falde kolonier og laver $\alpha$-hæmolyse
@@ -82,13 +82,14 @@ Resistens
 - Hvordan behandles S. pneumoniae?:: [[Penicilin]]
 <!--SR:!2027-02-24,63,270-->
 - Hvordan forebygges S. pneumoniae?:: Vaccination
-<!--SR:!2026-12-14,60,310-->
+<!--SR:!2027-09-08,251,330-->
 
 #### Vaccination
 - Hvad kendetegner S. pneumoniae vaccinationen?:: Kapsidvaccine ([[Subunitvacciner]])
-<!--SR:!2026-12-15,63,310-->
+<!--SR:!2027-10-03,276,330-->
 - Hvornår vaccineres man mod S. pneumoniae?:: 3,5,12 mdr (og udsatte voksne)
-<!--SR:!2026-12-11,57,310-->
+<!--SR:!2027-08-29,241,330-->
 - Hvorfor kan man blive inficeret med S. pneumoniae selvom man er vaccineret?:: Der er ca 90 forskellige kapsler og vi vaccinere ikke mod dem allle
 <!--SR:!2027-09-27,279,330-->
 - Hvad kaldes pneumokokvaccinationen der gives i børnevaccinationsprogrammet og hvad betdyer det?:: PCV 15 dvs 15 serotyper altså 15 forskellige kapsler(OBS blev ændre i 2025)
+<!--SR:!2027-01-04,4,270-->

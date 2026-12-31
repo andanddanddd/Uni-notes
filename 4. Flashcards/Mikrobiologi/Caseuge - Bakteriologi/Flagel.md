@@ -21,5 +21,6 @@
 - Lophotrichous (flere flageller i samme ende (polare flaggeler))
 - Amphitrichous (flageller i begge ender, typisk en i hver)
 - Peritrichous (flageller lidt all over)
+<!--SR:!2027-01-04,4,270-->
 
 ![[Bevægelse af bakterien]]

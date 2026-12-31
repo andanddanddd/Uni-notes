@@ -25,7 +25,7 @@
 - Hvordan smitter malaria?:: Myg(gestik), deling af blod (blodtransfusion eller IV stofmisbrug)
 <!--SR:!2027-02-22,63,310-->
 - Hvad kendetegner myggestikket der giver malaria?:: Der er intet særligt ved det, det klør ikke ekstra
-<!--SR:!2026-10-29,16,290-->
+<!--SR:!2027-03-07,66,310-->
 - Hvor længe går der fra myggestik til man opdager malaria for P. falciparum?:: 7-30 dage
 <!--SR:!2026-10-31,16,290-->
 - Hvor længe går der fra myggestik til man opdager malaria for P. ovale?:: Der kan gå flere måneder
@@ -69,7 +69,7 @@
 - Hvorfor sker cyklisk feber ved malaria?:: Alle blodceller lyseres på en gang, dermed udsendes mange parasitter og dermed mange PAMPs
 <!--SR:!2026-10-30,15,290-->
 - Hvordan beskytter genet for [[Seglcelleanæmi]] mod malaria?:: Det bidrager til at inficerede celler opdages og dræbes
-<!--SR:!2026-10-27,14,290-->
+<!--SR:!2027-02-27,58,310-->
 	- Hvilken type malaria er mennesker med Sejlcelleanæmi særligt beskyttet overfor og hvorfor?:: [[Plasmodium vivax]] da de mangler receptoren til at optage plasmodium vivax
 <!--SR:!2027-01-02,4,270-->
 
@@ -92,7 +92,7 @@
 - Hvornår mistænkes malaria?:: Feber på personer der for nyligt har været i en malariaområde
 <!--SR:!2027-02-05,44,290-->
 - Hvad kendetegner sensitivitet og selektivitet på hurtigttest mod malaria?:: De er meget specifikke men kan give falsk-negative (fanger 85% af tilfælde)
-<!--SR:!2026-10-30,15,290-->
+<!--SR:!2027-03-01,60,310-->
 - Hvad kan ses på en blodprøve af en person med malaria?
 ?
 - Thrombocypeni

@@ -1,7 +1,7 @@
 #flashcards/5/Mikrobiologi/Staphylcoc  
 
 - Hvilke symptomer har madforgiftning grundes S. aureus entereotoksin?:: Kvalme, opkast, mavekramper evt diarre (ingen feber), se [[Præformeret toksin (gastroenteritis)]]
-<!--SR:!2026-11-11,43,290-->
+<!--SR:!2027-05-05,125,290-->
 - Hvad er inkubationstiden på madforgiftning grundet S. aureus enterotoksin?:: 30 min - 6 timer
 <!--SR:!2027-08-11,232,330-->
 - Hvordan smitter madforgiftning grundet S. aureus enterotoksin?:: Det smitter ikke fra menneske til menneske kun gennem fødevarer

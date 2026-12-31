@@ -10,6 +10,7 @@ Man kan være koloniseret uden at være syg
 ?
 - Aseksuelt (celledeling)
 - Seksuelt hvilket leder til en cyste med spore
+<!--SR:!2027-01-03,3,250-->
 
 ### Smitte og epidimologi
 ### Symptomer og komplikationer

@@ -11,7 +11,7 @@ Gram-farvning
 - Hvilket oxidativt miljø lever H. influenza i?:: Facultativt anaerob
 <!--SR:!2027-01-01,4,270-->
 - Hvor mobil er h. influenza?:: Non motil
-<!--SR:!2026-12-26,4,270-->
+<!--SR:!2027-01-16,16,290-->
 - Hvad H. influenza en kapsel?:: Nogle har, men eftersom vi vaccinere imod kapslen har dem giver sygdom i dag sjældent en kapsel
 <!--SR:!2026-12-27,4,270-->
 - Hvor har H. influenza fået sit navn fra?:: Den blev fundet under en influenzza pandemi og man troede derfor den gav infuenza

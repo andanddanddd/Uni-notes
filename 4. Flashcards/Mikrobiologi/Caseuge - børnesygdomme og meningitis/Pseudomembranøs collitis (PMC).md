@@ -3,7 +3,7 @@
 - Hvilken bakterie giver PMC?:: [[Clostridium difficile]]
 <!--SR:!2027-01-20,29,290-->
 - Hvad er PMC overordnet?:: Bakterielle ulcerationer i colon
-<!--SR:!2026-12-13,61,310-->
+<!--SR:!2027-09-14,257,330-->
 - Hvordan ser pseudomembranøs collitis ud makroskopisk?:: Lyse grågule/hvidlige belægninger (pseudomembraner)
 <!--SR:!2026-10-23,3,250-->
 - Hvad består pseudomembraner af?:: Inflammatorisk eksudat (slim, fibrin og cellerester)

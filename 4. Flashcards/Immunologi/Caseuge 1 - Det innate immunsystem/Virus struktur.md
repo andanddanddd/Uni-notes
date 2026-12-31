@@ -33,7 +33,7 @@
 ![[Excalidraw/Mikrobiologi/Virus struktur|Virus struktur]] B?:: Nukleotid (genom)
 <!--SR:!2027-09-10,255,330-->
 ![[Excalidraw/Mikrobiologi/Virus struktur|Virus struktur]] C?:: Protein kapsel
-<!--SR:!2026-12-14,67,310-->
+<!--SR:!2027-10-20,293,330-->
 ![[Excalidraw/Mikrobiologi/Virus struktur|Virus struktur]] D:: Tegument
 <!--SR:!2027-01-05,16,250-->
 ![[Excalidraw/Mikrobiologi/Virus struktur|Virus struktur]] E?:: Lipidmembran

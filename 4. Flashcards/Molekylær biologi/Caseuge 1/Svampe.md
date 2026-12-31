@@ -15,4 +15,4 @@
 - Hvad er en hyfe?:: En streng svampeceller med sammenhængende cellevæg
 <!--SR:!2027-09-26,277,330-->
 - Hvad er en pseudohyfe?:: Svampeceller der ligger i forlængelse af hinanden men med små indsmøringer mellem cellerne og derfor ligner en hyfe men uden en sammenhængende cellevæg
-<!--SR:!2026-12-01,57,310-->
+<!--SR:!2027-08-27,239,330-->

@@ -24,6 +24,6 @@
 - Hvad er symptomerne i stadie 3 af kighoste?:: Her falder [[Paroxysms]] i hyppighed og sværhedsgrad
 <!--SR:!2027-06-22,181,310-->
 - Hvor længe varer stadie 3 af kighoste?:: 2-3 uger (op til 6 mdr ifølge bogen)
-<!--SR:!2026-12-15,63,310-->
+<!--SR:!2027-09-26,269,330-->
 - Hvad kaldes stadie 3 af kighoste?:: Rekonvalescens stadie:
 <!--SR:!2027-03-03,71,230-->

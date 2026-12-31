@@ -9,4 +9,4 @@
 - Risus sardonicus (Rigide/låste muskler som en evig spasme)
 
 - Hvilken bakterie forårsager stivkrampe?:: [[Clostridium tetani]] (egentligt dens toksin)
-<!--SR:!2026-12-15,63,310-->
+<!--SR:!2027-09-28,271,330-->

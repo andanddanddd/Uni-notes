@@ -7,6 +7,7 @@
 - Hvor lever B. fragilis normalt?:: Colon
 - Hvilket oxidativt miljø lever B. fragilis bedst i?:: Anerob
 - Hvad kendetegner mobiliteten af B. fragilis:: Non-motil
+<!--SR:!2027-01-04,4,270-->
 - Danner B. fragilis spore?:: Nej
 
 ### Patogenese
@@ -19,7 +20,8 @@
 - Succininsyre (hjælper med at overleve efter at være fagocyteret)
 - [[B.fragilis toksin]] 
 
-- Hvad sker der amkroskopisk når B. fragilis inficere perotoneum?:: Abcessor
+- Hvad sker der makroskopisk når B. fragilis inficere perotoneum?:: Abcessor
+<!--SR:!2027-01-04,4,270-->
 
 - Hvornår giver B. Fragilis problemer?:: Ved tarume eller kirugi der tilader at den kan gå fra tarmen til blodbanen
 - Hvorfor kan B. fragilis til tider give infektioner i miljøer med ilt?:: HVis der er aerobe bakterier med til at spise ilten

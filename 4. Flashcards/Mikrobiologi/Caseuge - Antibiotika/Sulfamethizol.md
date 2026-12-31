@@ -7,4 +7,4 @@
 - Hvilken type bakterier bruegs sulfamethizol imod?:: [[Gram-negative bakterier]]
 <!--SR:!2027-01-20,29,290-->
 - Hvilket stof kombineres sulfamethizol ofte med?:: [[Trimethoprim]]
-<!--SR:!2026-11-11,27,230-->
+<!--SR:!2027-03-29,88,250-->

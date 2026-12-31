@@ -8,7 +8,7 @@
 - Har rotavirus en lipidmembran?:: nej, men den har en indre og ydre kapsel
 <!--SR:!2027-02-04,43,290-->
 - Hvilken type arvematriale bruger rotavirus?:: dsRNA
-<!--SR:!2026-12-05,46,290-->
+<!--SR:!2027-01-23,23,270-->
 - Hvilken struktur har rotavirus´ arvematriale?:: Segmentret (11 segmenter)
 <!--SR:!2027-01-30,38,230-->
 ## Livscyklus
@@ -35,7 +35,7 @@
 - Hvor "lever" rotavirus normalt?:: Både mennesker og andre dyr
 <!--SR:!2027-03-25,86,270-->
 - Hvordan smitter rotavirus?:: Fæcalt-oralt (sjældent igennem mad eller vand)
-<!--SR:!2026-10-20,15,290-->
+<!--SR:!2027-03-03,62,310-->
 - Hvem smittes ofte af rotavirus?:: Børn (det er den mest almindelige virale årsag til diarre hos børn)
 <!--SR:!2027-03-02,63,310-->
 - Hvornår bliver voksne smittet af rotavirus?:: Typisk kun hvis de får meget høje doser af virus og selv der får de oftest kun milde symptomer (eks forældre til små børn)
@@ -46,7 +46,7 @@
 - Hvad er latenstiden på rotavirus?:: Ca 2 dage
 <!--SR:!2026-10-21,16,290-->
 - Hvordan er sygdomsforløbet af rotavirus overordnet?:: Det starter med 2 dages opkast efterfulgt af 3-8 dages diarre
-<!--SR:!2026-11-20,31,270-->
+<!--SR:!2027-04-30,120,290-->
 - Hvilke symptomer har rotavirus?
 ?
 - Opkast

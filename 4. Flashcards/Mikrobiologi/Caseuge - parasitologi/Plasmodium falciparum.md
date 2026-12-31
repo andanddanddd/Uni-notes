@@ -9,7 +9,7 @@
 <!--SR:!2027-01-01,10,230-->
 - Hvilke 2 ting leder til organsvigt ved P. falciparum?:: Hæmolytisk anæmi og iskemi fra mikrothromber
 - Hvorfor er P. falciparum meget mere virulent end de andre malaria?:: Det inficere alle stadier af erytrocytter
-<!--SR:!2026-10-31,16,290-->
+<!--SR:!2027-03-08,67,310-->
 - Hvilke organer påvirkes oftest af P. falciparum?
 ?
 - Hjernen (vigtig)

@@ -90,7 +90,7 @@
 - Hvad er "meningitistriaden"?:: [[Nakke-ryg-stivhed]], feber og ændret bevisthedsniveu
 <!--SR:!2027-09-09,262,330-->
 - Hvad er forskellen i symptombillede mellem meningitis og [[Encephalitis]]?:: ENcephalitis giver flere neurale udfald
-<!--SR:!2026-12-17,63,310-->
+<!--SR:!2027-09-25,268,330-->
 
 ## Behandling
 - Hvorfor er der mange af de meningitispatienter der får antibiotika præhospitalt der dør?:: Det er dem der er sygest

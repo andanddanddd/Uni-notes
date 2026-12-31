@@ -24,4 +24,5 @@
 
 - Hvornår gived vaccinen mod mums virus?:: 15 mdr og 4 år
 - Hviklen type vaccine er vaccinen mod mumps virus?:: Levende svækket
+<!--SR:!2027-01-03,3,250-->
 
