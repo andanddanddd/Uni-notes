@@ -1,4 +1,4 @@
-#flashcards/5/Mikrobiologi 
+#flashcards/5/Mikrobiologi/GI-Patogener  
 
 - Hvorfor sker sekretorisk diarre overordnet?:: Bakterier eller toksiner øger sekretion af vand og elektrolytter i tyndtarmen
 <!--SR:!2027-09-02,253,330-->

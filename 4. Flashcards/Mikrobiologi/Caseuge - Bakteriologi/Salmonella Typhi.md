@@ -1,4 +1,4 @@
-#flashcards/5/Mikrobiologi 
+#flashcards/5/Mikrobiologi/GI-Patogener  
 
 - Kan værea symptomatisk
 - I hvilke tilfælde skal salmonella typhi behandles?:: Alle

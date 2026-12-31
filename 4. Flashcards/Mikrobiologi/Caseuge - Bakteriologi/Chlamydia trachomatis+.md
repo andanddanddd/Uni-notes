@@ -32,7 +32,7 @@
 - [[Reaktiv arthritis]]
 - [[Conjunctivitis]]
 - [[Reithers syndrom]]
-<!--SR:!2026-11-03,31,270-->
+<!--SR:!2026-12-31,1,250-->
 
 - Hvilke sygdomme giver C. trachomatis hos nyfødte?:: [[Ophthalmia neonatorum]] og [[Pneumoni]]
 <!--SR:!2027-02-27,69,230-->

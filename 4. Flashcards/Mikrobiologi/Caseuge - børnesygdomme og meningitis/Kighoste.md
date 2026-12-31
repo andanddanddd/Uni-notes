@@ -17,7 +17,7 @@
 - Hvad er symptomerne i stadie 2 af kighoste?:: Hyppige slemme [[Paroxysms]]
 <!--SR:!2027-09-13,266,330-->
 - Hvor længe varer stadie 2 af kighoste?:: 1-6 uger (2-8 uger ifølge bogen)
-<!--SR:!2026-12-15,61,310-->
+<!--SR:!2027-09-13,256,330-->
 - Hvad kaldes stadie 2 af kighoste?:: Paroxysmal stadiet
 <!--SR:!2027-10-15,290,330-->
 #### Stadie 3

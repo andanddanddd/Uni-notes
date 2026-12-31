@@ -1,4 +1,4 @@
-#flashcards/5/Mikrobiologi 
+#flashcards/5/Mikrobiologi/GI-Patogener  
 
 - Hvordan smitter STEC?:: mellem mennesker eller fra drovtyggere (kvæg) dvs gennem upasturesieret mælk, kød eller grøntsager/vand med kontakt til dyr
 <!--SR:!2027-04-29,128,250-->

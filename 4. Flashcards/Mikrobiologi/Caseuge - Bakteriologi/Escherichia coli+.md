@@ -1,4 +1,4 @@
-#flashcards/5/Mikrobiologi 
+#flashcards/5/Mikrobiologi/GI-Patogener  
 
 
 - Hvor mange E. coli giver sygdom?:: Ikke særlig mange de fleste er en del af vores normalflora

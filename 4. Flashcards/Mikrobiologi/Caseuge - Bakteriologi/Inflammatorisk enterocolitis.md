@@ -1,4 +1,4 @@
-#flashcards/5/Mikrobiologi 
+#flashcards/5/Mikrobiologi/GI-Patogener  
 
 - Hvorfor sker inflammatorisk enterocolitis overordnet?:: Bakterier eller cytotoksiner beskadiger slimhinden hvilket giver inflammation
 <!--SR:!2026-12-04,65,310-->

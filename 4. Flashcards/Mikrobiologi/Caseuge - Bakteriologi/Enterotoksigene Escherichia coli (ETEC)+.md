@@ -1,4 +1,4 @@
-#flashcards/5/Mikrobiologi 
+#flashcards/5/Mikrobiologi/GI-Patogener  
 
 - Hvordan smitter ETEC?:: Fæces til mund
 <!--SR:!2027-06-15,177,310-->

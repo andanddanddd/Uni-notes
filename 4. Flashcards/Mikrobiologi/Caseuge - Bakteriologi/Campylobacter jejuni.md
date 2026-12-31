@@ -1,4 +1,4 @@
-#flashcards/5/Mikrobiologi 
+#flashcards/5/Mikrobiologi/GI-Patogener  
 
 - Hvilken form har campylobacter?:: Spiral/kurveformet
 <!--SR:!2027-01-26,28,230-->

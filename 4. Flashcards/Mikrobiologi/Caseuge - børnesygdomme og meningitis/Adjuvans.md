@@ -8,7 +8,7 @@
 ?
 - Fastholde antigenet så det kan sive ind i lymfeknuder
 - Fremkalde inflammation
-<!--SR:!2026-12-21,67,310-->
+<!--SR:!2027-10-21,294,330-->
 
 - Hvad er det mest almindelige adjuvans?:: Aluminiumhydroxid
 <!--SR:!2027-09-21,266,330-->

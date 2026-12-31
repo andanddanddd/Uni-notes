@@ -1,4 +1,4 @@
-#flashcards/5/Mikrobiologi 
+#flashcards/5/Mikrobiologi/GI-Patogener  
 
 - Hvad er en typisk komplikation af EHEC?:: [[Hæmolytisk uræmisk syndrom (HUS)]]
 <!--SR:!2027-01-27,33,290-->

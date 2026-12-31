@@ -1,4 +1,4 @@
-#flashcards/5/Mikrobiologi 
+#flashcards/5/Mikrobiologi/GI-Patogener  
 
 - Hvem bliver typisk inficeret med EPEC?:: Børn under 2 år
 <!--SR:!2026-11-03,39,290-->

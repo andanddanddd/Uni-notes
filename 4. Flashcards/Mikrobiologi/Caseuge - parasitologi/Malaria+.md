@@ -87,6 +87,7 @@
 - Hvordan diagnosticeres malaria overordnet?:: Blodudstryg + bloddyrkning eller PCR
 <!--SR:!2027-03-01,63,310-->
 	- Hvordan ses malaria på en blodytrykgning i stadie 1 og 2?:: Lilla ring i erytrocytterne (større i stadie 2)
+<!--SR:!2027-01-04,4,270-->
 	- Hvordan ses malaria på en blodudstrykgning i stadie 3?:: Brune prikker
 		- Hvorfor kan malaria giev bruge prikker i erytrocytterne?:: De omdanner [[Hæmoglobin]] til Hæmozoin
 - Hvornår mistænkes malaria?:: Feber på personer der for nyligt har været i en malariaområde

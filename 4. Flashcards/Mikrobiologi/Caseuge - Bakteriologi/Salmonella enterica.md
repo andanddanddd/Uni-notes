@@ -1,4 +1,4 @@
-#flashcards/5/Mikrobiologi 
+#flashcards/5/Mikrobiologi/GI-Patogener  
 
 - Hvilken type cellevæg har salmonella?:: Gram negativ
 <!--SR:!2027-10-07,286,330-->

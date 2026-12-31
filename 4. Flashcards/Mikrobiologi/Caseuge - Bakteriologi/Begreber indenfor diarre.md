@@ -1,4 +1,4 @@
-#flashcards/5/Mikrobiologi [[Forelæsning -  Fødevarebårne sygdomme]]
+#flashcards/5/Mikrobiologi/GI-Patogener  [[Forelæsning -  Fødevarebårne sygdomme]]
 
 
 - Hvad er diarre?:: 3 eller mere vandtynde afføringer pr døgn

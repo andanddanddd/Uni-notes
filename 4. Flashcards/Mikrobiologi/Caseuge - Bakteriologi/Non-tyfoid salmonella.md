@@ -1,4 +1,4 @@
-#flashcards/5/Mikrobiologi 
+#flashcards/5/Mikrobiologi/GI-Patogener  
 
 - Hvordan smitter non-tyfoid salmonella?:: Zoonotisk og gennem fødevarer (typisk kylling, æg og mælkeprodukter)
 <!--SR:!2026-12-22,68,270-->

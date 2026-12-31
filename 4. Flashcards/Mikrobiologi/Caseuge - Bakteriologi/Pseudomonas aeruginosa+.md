@@ -73,7 +73,7 @@ Hvordan genkendes den?
 <!--SR:!2026-12-25,3,190-->
 
 - Hvorfor er P. aeruginosa resistent overfor så mange antibiotika?:: Den er bare impermibel
-<!--SR:!2026-12-27,7,270-->
+<!--SR:!2027-01-04,4,250-->
 - Hvordan forebygges P. aeruginosa?
 - Hvordan behandles P. aeruginosa?:: [[Carbapenemer]], [[Aminoglykosider]] eller [[Flourquinoloner]]
 <!--SR:!2027-01-03,5,230-->

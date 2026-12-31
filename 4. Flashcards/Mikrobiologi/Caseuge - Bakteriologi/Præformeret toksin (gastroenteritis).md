@@ -1,4 +1,4 @@
-#flashcards/5/Mikrobiologi 
+#flashcards/5/Mikrobiologi/GI-Patogener  
 
 - Hvor længe er inkubationstiden på gastroenterritis forårsaget af et præformeret toksin?:: Få timer
 <!--SR:!2026-12-04,65,310-->

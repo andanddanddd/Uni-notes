@@ -1,4 +1,4 @@
-#flashcards/5/Mikrobiologi 
+#flashcards/5/Mikrobiologi/GI-Patogener  
 
 - Hvad er gastroenteritis?:: Akut diarra, oftest ledsaget af opkastning og maesamerter
 <!--SR:!2027-07-14,203,310-->

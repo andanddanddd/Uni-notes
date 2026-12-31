@@ -1,4 +1,4 @@
-#flashcards/5/Mikrobiologi 
+#flashcards/5/Mikrobiologi/GI-Patogener  
 
 - Hvor længe skal der have været diarre før man tester for patogener i ellers raske mennesker?:: Minimum 7 dage og efter 28 dage bør man altid teste (dvs ved persisterende diarre kan man teste og ved kronisk diarre skal man teste)
 <!--SR:!2027-08-16,237,330-->
