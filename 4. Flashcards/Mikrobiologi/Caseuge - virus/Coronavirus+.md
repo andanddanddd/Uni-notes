@@ -36,7 +36,7 @@
 - Hvad kendetegner smittetilfælde af coronavira?:: De har flere gange givet store epidemier/pandemier når en ny zoonose sker
 <!--SR:!2027-02-28,67,310-->
 - Hvor "lever" $\alpha$ og $\beta$ coronavirus normalt?:: Pattedyr (inkl mennesker)
-<!--SR:!2026-11-09,25,270-->
+<!--SR:!2027-03-12,70,270-->
 - Hvor lever $\delta$ og $\gamma$ coronavirus normalt?:: Fugle
 <!--SR:!2027-03-08,67,310-->
 - I hvilket dyr bor flest forskellige coronavirus og hvorfor?:: Flagermuse, det ligner ikke de bliver syge af det

@@ -18,6 +18,7 @@
 
 - Hvor i tarmen omdannes cyster til tropozoitter
 - Hvilken del af tarmen inficeres af E. histolytika?:: Colon
+<!--SR:!2027-01-05,4,270-->
 - Hvad menes med invasiv og non-invasiv entamoeba histolytika infektion?:: Hvorvidt parasitterne ender i eller udenfor enterocytterne (non-invasiv er typisk asymptomatisk)
 <!--SR:!2027-01-02,4,270-->
 - Hvad sker der hvis man indtager tropozoitter? (E. histolytika):: INtet de dør i mavesyren hvis de ikke alerede er døde

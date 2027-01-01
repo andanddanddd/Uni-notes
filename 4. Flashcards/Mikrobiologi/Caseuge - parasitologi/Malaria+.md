@@ -90,6 +90,7 @@
 <!--SR:!2027-01-04,4,270-->
 	- Hvordan ses malaria på en blodudstrykgning i stadie 3?:: Brune prikker
 		- Hvorfor kan malaria giev bruge prikker i erytrocytterne?:: De omdanner [[Hæmoglobin]] til Hæmozoin
+<!--SR:!2027-01-05,4,270-->
 - Hvornår mistænkes malaria?:: Feber på personer der for nyligt har været i en malariaområde
 <!--SR:!2027-02-05,44,290-->
 - Hvad kendetegner sensitivitet og selektivitet på hurtigttest mod malaria?:: De er meget specifikke men kan give falsk-negative (fanger 85% af tilfælde)

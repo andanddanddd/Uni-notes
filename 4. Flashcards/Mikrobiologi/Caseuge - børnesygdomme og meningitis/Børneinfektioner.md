@@ -21,7 +21,7 @@
 - [[Rubulavirus+]]
 - [[CMV+]]
 - [[Alfaherpesvirus]]
-<!--SR:!2026-11-18,30,230-->
+<!--SR:!2027-01-01,1,250-->
 
 - Hvorfor skal man være særlig opmærksom på feber ved små børn?:: De er generalt dårlige til at lave feber
 <!--SR:!2027-09-15,266,330-->

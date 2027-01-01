@@ -43,7 +43,7 @@
 - Hvilken effekt har [[Blod-hjerne-barrieren]] på hyppighed og sværhedsgrad af meningitis?:: Det beskytter som udgangspunkt mod infektioner i CNS men når der så kommer infektioner deri er det svært at bekæmpe
 <!--SR:!2027-09-30,272,330-->
 - Hvilke patogene giver oftest Aseptisk meningitis?:: Vira
-<!--SR:!2026-12-21,67,310-->
+<!--SR:!2027-10-22,294,330-->
 - Hvilken patogen giver oftest de værste sygdomstilfælde af meningitis?:: Bakterier
 <!--SR:!2027-06-22,181,310-->
 - Hvilken bakterie kan give kronisk meningitis?:: [[Mycobacterium tuberculosis+]]

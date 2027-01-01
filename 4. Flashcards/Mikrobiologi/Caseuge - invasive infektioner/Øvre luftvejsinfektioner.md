@@ -5,7 +5,7 @@
 
 ## Subtyper
 - Hvilken type øvre luftvejsinfektion er værst (dødeligst)?:: [[Epiglottitis]]
-<!--SR:!2026-12-19,60,310-->
+<!--SR:!2027-09-14,256,330-->
 ## Patogenese
 - Hvilken specifik patogen giver oftest øvre luftvejsinfektioner?:: [[Streptococcus pyogenes+]]
 <!--SR:!2027-04-06,98,290-->

@@ -14,7 +14,7 @@
 - P-bilirubin (leverskade)
 - P-kreatinin (nyreskade)
 - B-trombocyttal (koagulation)
-<!--SR:!2027-01-01,9,230-->
+<!--SR:!2027-01-06,5,210-->
 
 ## Patofyiologi
 - Hvordan "starter" sepsis?:: Ved en normal infektion dvs der udskilles mange [[Proinflammatoriske cytokiner]] eks [[TNF-alfa]], [[IL-1]], [[IL-6]], [[IL-8]], [[IL-12]] og [[IL-18]]

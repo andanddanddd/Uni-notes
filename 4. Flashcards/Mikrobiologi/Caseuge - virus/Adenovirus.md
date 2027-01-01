@@ -12,7 +12,7 @@
 - Hvilken struktur har adenovirus´ arvematriale?:: Lineært (1 segment)
 <!--SR:!2026-11-29,41,290-->
 - Hvad kendetgener adenovirus udssende?:: I hver hjørne af kapslen er der et langt protein![[Pasted image 20260928103415.png]]
-<!--SR:!2026-10-21,16,290-->
+<!--SR:!2027-01-08,7,270-->
 ## Livscyklus
 - Hvilke celler inficere adenovirus
 - Hvordan kommer adenovirus ind i cellen? (mekanisme):: Endocytose

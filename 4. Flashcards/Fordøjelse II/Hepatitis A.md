@@ -53,3 +53,4 @@
 - Hvem får hepatitis A vaccine?:: Det er en god ide til mange rejsedestinationer udenfor EU
 - Beskriv dosering af hepatitis A-vacinen?:: 2 doser (giver minimum 40 års immunitet)
 - Hvilken vaccine er typisk kombineret med hepatitis A?:: [[Hepatitis B]]
+<!--SR:!2027-01-05,4,270-->

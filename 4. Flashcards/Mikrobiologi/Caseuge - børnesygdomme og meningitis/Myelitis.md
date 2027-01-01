@@ -5,7 +5,7 @@
 
 ## Patogenese
 - Hvad er myelitis overordnet?:: Infektion i rygmarven
-<!--SR:!2026-12-25,67,310-->
+<!--SR:!2027-08-01,212,310-->
 
 ## Klinisk præsentation
 

@@ -18,6 +18,7 @@
 - Hvorfor kan cryptococcus neoformans overleve i kroppen?:: Den har en tyk kapsel
 <!--SR:!2027-01-03,12,250-->
 - Hvilke komplikationer har C. neoformans?:: [[Meningitis]]
+<!--SR:!2027-01-05,4,270-->
 ### Diagnostik
 - Hvordan diagnosticeres C. neoformans?:: Dyrkning
 <!--SR:!2027-01-04,4,270-->
