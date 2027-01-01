@@ -3,6 +3,7 @@
 ### Generalt
 - Hvilken type cellevæg har B. fragilis?:: [[Gram-negative bakterier]]
 - Hvilken form har B. fragilis?:: Stav (pleiomorf)
+<!--SR:!2027-01-05,4,270-->
 - Hvordan lejres B. fragilis?
 - Hvor lever B. fragilis normalt?:: Colon
 - Hvilket oxidativt miljø lever B. fragilis bedst i?:: Anerob

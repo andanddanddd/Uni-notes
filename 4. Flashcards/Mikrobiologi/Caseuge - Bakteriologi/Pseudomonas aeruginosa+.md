@@ -33,7 +33,7 @@
 - Hvad kendetegner smitte af P. aeruginosa?:: Det er den mest prævalente oppertunistiske patogen
 <!--SR:!2026-11-13,31,270-->
 - Hvor sker meget smitte med P. aeruginosa og hvorfor?:: Sygehuse, den er god til adaptagtioner og er meget resistent'
-<!--SR:!2026-10-27,14,290-->
+<!--SR:!2027-01-08,7,270-->
 - Hvilke infektioner giver P. aeruginosa i diabetespatienter og hvorfor?:: Infektioner af sår, de ahr dårlig circulation så der kommer færre immunceller til at dræbe dem
 <!--SR:!2026-10-31,16,290-->
 - Hvilken tendens har smittetilfælde med P. aeruginosa
@@ -58,7 +58,7 @@
 Dyrkningsmedie?
 Hvordan genkendes den?
 - Hvordan diagnosticeres P. aeruginosa?:: Dyrkning
-<!--SR:!2026-10-25,12,270-->
+<!--SR:!2027-01-07,6,250-->
 - Hvilket test laves for at differentiere P. aeruginosa fra eks [[Escherichia coli+]]?:: [[Oxidasetest]]
 <!--SR:!2027-01-07,6,250-->
 

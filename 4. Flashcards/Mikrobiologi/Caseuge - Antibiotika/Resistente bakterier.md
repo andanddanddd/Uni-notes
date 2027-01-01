@@ -29,6 +29,7 @@
 <!--SR:!2027-01-25,35,290-->
 
 - Hvordan opnås resistens mod cefalosporiner?:: Cefalosporinase
+<!--SR:!2027-01-05,4,270-->
 - Hvordan opnås resistens mod carbapenemere?:: Carbapenemase
 <!--SR:!2027-01-04,4,270-->
 ![[Pasted image 20260902102900.png]]

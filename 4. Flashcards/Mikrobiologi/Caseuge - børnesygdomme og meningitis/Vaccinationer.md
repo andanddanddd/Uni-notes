@@ -25,7 +25,7 @@
 ?
 - Antistoffer der forhindre virusens tilhæftning
 - Tc-respons
-<!--SR:!2026-12-17,63,310-->
+<!--SR:!2027-09-23,265,330-->
 
 - Hvad er målet at immunsystemet gør når vi vaccinere mod en bakterie
 ?

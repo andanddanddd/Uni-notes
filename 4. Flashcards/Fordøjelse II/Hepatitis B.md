@@ -2,11 +2,11 @@
 
 
 Hvad kaldes hepatitis B også og hvorfor?:: Serum hepatitis da den kan overføres via blod (også HBV)
-<!--SR:!2026-12-29,7,270-->
+<!--SR:!2027-01-26,25,290-->
 ## Struktur
 - Hvilken form har kapslen på hepatitis B
 - Har hepatitis B en lipidmembran?:: Ja
-<!--SR:!2026-12-28,67,310-->
+<!--SR:!2027-10-22,294,330-->
 - Hvilken type arvematriale bruger hepatitis B?:: Doppeltstrenget DNA
 <!--SR:!2027-01-19,29,290-->
 - Hvilken struktur har hepatitis B´ arvematriale

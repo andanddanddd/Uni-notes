@@ -10,7 +10,7 @@
 - Gennem nerver
 - Gennem blodbanen
 - Direkte (ved traumer)
-<!--SR:!2026-12-20,66,310-->
+<!--SR:!2027-10-12,284,330-->
 
 - Hvordan kommer patogener oftest ind i CNS?:: Gennem blodbanen
 <!--SR:!2027-09-19,271,330-->

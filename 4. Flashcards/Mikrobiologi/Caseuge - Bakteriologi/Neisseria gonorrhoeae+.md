@@ -38,9 +38,9 @@ Overlever godt i neutrofile granulocytter
 ![[Pasted image 20260915094444.png]]
 
 - Hvorfor vil N. gonorrhoeae gerne være i neutrofile granulocytter?:: De har mange måder at undgå at dø derinde så de chiller bare og er beskyttet
-<!--SR:!2026-12-07,62,310-->
+<!--SR:!2027-09-18,260,330-->
 - Hvilken type epitelcelle interagere N. gonorrhoeae særligt med?:: Dem med cilia
-<!--SR:!2026-11-18,43,290-->
+<!--SR:!2027-01-23,22,270-->
 - Hvordan inducere N. gonorrhoeae inflammation?:: [[Lipooligosaccharide (LOS)]]
 <!--SR:!2027-08-27,241,330-->
 - Hvordan kan N. gomorrhoeae ændre sin pili?:: I dens DNA findes 1 egentligt gen til pili og mange (15 ish) kodende sekvnser for pili der mangler en promoterregion, gonokkoken kan så kopiere en del af en af de ekstra pili-sekvenser hen til pili-sekvenser med promoterregion

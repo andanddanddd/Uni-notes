@@ -10,5 +10,5 @@ REAKTIVERING KAN VÆRE ASYMPTOMATISK
 ?
 - [[Herpes genitalis]]
 - [[Neonatal herpes]]
-<!--SR:!2026-12-14,60,310-->
+<!--SR:!2027-09-13,255,330-->
 

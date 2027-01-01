@@ -29,7 +29,7 @@
 <!--SR:!2026-10-22,16,290-->
 - Hvorfor sker hypotention i sepsis?
 - Hvorfor kan hypotention lede til organsvigt?:: Manglende oxygen kan give nekrose
-<!--SR:!2026-10-19,14,290-->
+<!--SR:!2027-02-28,58,310-->
 
 - Hvad sker med lungerne under sepsis?:: Alveolerne bliver fyldt med væske så de ikke kan lave gasudveksling
 <!--SR:!2027-03-05,67,310-->

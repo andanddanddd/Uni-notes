@@ -9,6 +9,7 @@ Meget dødelig hvis de når blodbanen
 - Hvilken type svamp er candida?:: Gærsvampe
 <!--SR:!2026-11-17,46,290-->
 - Hvordan ser kandida ud cellemæssigt?:: De kan både være alene, i hyfer eller i pseudohyfer
+<!--SR:!2027-01-05,4,270-->
 ### Patogenese
 - Hvilken candida art er mest virulent?:: [[Candida albicans]]
 <!--SR:!2027-01-07,79,270-->
@@ -27,7 +28,7 @@ Meget dødelig hvis de når blodbanen
 - Hvor giver candida typisk infektioner?:: Hud og slimhinder (sjældent systemisk)
 <!--SR:!2027-09-22,267,330-->
 - Hvad er candida balanitis?:: Candida på forhuden
-<!--SR:!2026-12-03,63,310-->
+<!--SR:!2027-10-02,274,330-->
 - Hvad er candida intertrigo?:: Candida mellem hudfolder
 <!--SR:!2027-10-10,291,330-->
 - Hvorfor hjælper en podning sjældent med at påvise candidainfektion?:: Ofte vil man bare påvise normalfloraen

@@ -33,7 +33,7 @@ Hvorfor skal vi varme dem op???? Ødelægger det ikke det vi skal teste for?
 
 ###### Occlusion
 ![[Gram-inddeling]] A?:: Gram positiv
-<!--SR:!2026-11-16,56,310-->
+<!--SR:!2027-08-27,238,330-->
 ![[Gram-inddeling]] B?:: Gram negativ
 <!--SR:!2026-11-24,63,310-->
 ![[Gram-inddeling]] C?:: Murein

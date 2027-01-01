@@ -23,14 +23,14 @@
 <!--SR:!2027-02-26,66,310-->
 
 - Hvordan giver det mening af smitte med arbovirus er sesonafhængig?:: Insekterne flytter sig eller går i hi eller noget
-<!--SR:!2026-12-17,58,310-->
+<!--SR:!2027-09-05,247,330-->
 - Hvorfor giver det mening at arbovirus er geografisk låst?:: For den kan sprede sig skal både insekterne og dyrene den der ikke er dead end host flytte sig
 <!--SR:!2026-12-22,63,310-->
 - Hvilke arbevirus er typisk spredt over det største geografiske areal?:: Dem der bruger fugle som hvert
 <!--SR:!2026-12-22,63,310-->
 
 - Hvordan diagnsoticeres arbovirus?:: God resjeannamsese sammen med serologi
-<!--SR:!2026-11-10,28,270-->
+<!--SR:!2027-04-16,105,290-->
 
 ![[Pasted image 20260929094141.png|323]]
 
