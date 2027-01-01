@@ -18,7 +18,7 @@
 - Hvornår laver HIV mRNA?:: Udfra DNA når det er integreret i værtcellens genom
 <!--SR:!2027-09-05,250,330-->
 - Hvorfor er der så mange "variationer" af HIV?:: Revers transkribase har høj fejlrate (1:10.000)
-<!--SR:!2026-12-18,64,310-->
+<!--SR:!2027-10-09,281,330-->
 - Hvordan kommer HIV ud af celler?:: Budding
 <!--SR:!2026-12-09,57,310-->
 ![[Pasted image 20260921115642.png]]
@@ -40,7 +40,7 @@
 - Hvad gør proteinet NeF?:: Mindsker antallet ah [[MHC-I molekyler]] på overfladen
 <!--SR:!2027-01-02,13,250-->
 - Hvad gør Vpx?:: Stopper en antiviral protein der forhindre revers transskription ved at mindske mængden af dNTP
-<!--SR:!2026-12-30,7,230-->
+<!--SR:!2027-01-05,4,210-->
 - Hvorfor er det svært at lave et godt adaptivt repons mod glykoproteinerne på HIV?:: Der er hypervariable regioner i *env* genet (der laver glykoproteinerne)
 <!--SR:!2027-09-22,274,330-->
 ## Smitte og epidimologi

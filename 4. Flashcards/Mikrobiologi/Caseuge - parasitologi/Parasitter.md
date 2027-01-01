@@ -7,7 +7,7 @@
 <!--SR:!2027-02-12,45,290-->
 
 - Hvad kommer ordet parasit fra?:: En person der spiser ved en andens bord
-<!--SR:!2026-10-31,16,290-->
+<!--SR:!2027-01-08,7,270-->
 
 - Hvad er endoparasitter overordnet:: Parasitter ind i kroppen
 <!--SR:!2027-01-02,58,310-->

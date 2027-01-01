@@ -3,7 +3,7 @@
 - Hvad betyder vaccination (vaccinus)?:: Fra koen
 <!--SR:!2026-11-22,62,310-->
 - Hvad er pasteurs fund?:: Efter han gav sine kyllinger en død bakterie (ved et uheld) blev de ikke længere syge af den levende bakterie
-<!--SR:!2026-12-13,59,310-->
+<!--SR:!2027-09-08,250,330-->
 ![[Pasted image 20260923131453.png]]
 
 ![[Adjuvans]]

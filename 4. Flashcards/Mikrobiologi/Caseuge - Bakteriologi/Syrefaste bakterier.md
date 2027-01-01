@@ -9,4 +9,4 @@
 - Hvad kendetegner væksten af de syrefaste bakterier?:: De deler sig langsomt
 <!--SR:!2027-08-20,240,330-->
 - Hvilken farvemetode bruges til at farve de syrefaste bakterier?:: Ziehl-Neelsen technique
-<!--SR:!2026-11-20,48,230-->
+<!--SR:!2027-01-01,1,250-->

@@ -20,7 +20,7 @@
 - Hvordan undgår L. pneumophila at dø intracellulært?:: Forhindre fusion af fagosom og lysosom
 <!--SR:!2027-02-28,67,310-->
 - Hvordan forhindre L. pneumophilia fagosom og lysosom i at fusionere?:: Injicere proteiner (>300) ind i cytoplasmaet af hvertcellen, den bruger [[Type II sekretion]] og [[Type IV secretion]]
-<!--SR:!2026-10-23,16,290-->
+<!--SR:!2027-02-14,44,290-->
 - Hvad sker med fagosomet som indeholder L. pneumophilia?:: Det bliver omkranset af ruER (of fusionere ikke med et lysosom)
 <!--SR:!2026-12-23,48,290-->
 - Hvor formere L. pneumophila sig?:: Den er fakultativ intracellulær særligt i makrofager

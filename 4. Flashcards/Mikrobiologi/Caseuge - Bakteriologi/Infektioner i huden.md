@@ -6,7 +6,7 @@
 - Hvad kaldes en infektion i hårsækken der udstråler til dermis?:: [[Furuncle]]
 <!--SR:!2027-09-19,270,330-->
 - Hvad kaldes en infektioner i hårsækken der udstråler dermis og subcutis?:: [[Carpuncle]]
-<!--SR:!2026-12-01,63,310-->
+<!--SR:!2027-09-26,268,330-->
 - Hvad kaldes det hvis der er en infektion i talgkirtlen i øjenlåget?:: Bygkorn
 <!--SR:!2026-11-09,46,290-->
 - Hvad kaldes infektioner i subcutis?:: [[Cellulitis]]

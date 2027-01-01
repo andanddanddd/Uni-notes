@@ -24,7 +24,7 @@ Mutere meget
 - Hvor ofte giver hepatitis C [[Kronisk leversygdom]]?:: 80% af alle der får symptomer får kronisk leversygdom
 <!--SR:!2027-10-17,293,330-->
 - Hvornår giver hepatitis C symptomer?:: Typisk først når det er kronisk
-<!--SR:!2026-11-04,15,290-->
+<!--SR:!2027-02-13,43,290-->
 
 ## Diagonstik
 - Hvordan diagnosticeres hepatitis C?:: Enten ved påvisning af antistoffer eller antigener

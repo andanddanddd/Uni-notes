@@ -24,7 +24,7 @@
 - Hvilken "normal" energikilde har P. aeruginosa svært ved at bruge?:: Den kan ikke nedbruge polysakarider (inkl sukrose og laktose)
 <!--SR:!2027-02-07,47,290-->
 - Hvilket eksotoksin producere P. aeruginosa?:: Eksotoksin a (det ligner toksinet dannet af [[Corynebacterium diphtheriae]])
-<!--SR:!2026-12-30,7,270-->
+<!--SR:!2027-01-05,4,250-->
 - Hvilken del af ECM nedbrydes af P. aeruginosa?:: Elastin
 <!--SR:!2027-01-06,8,270-->
 
@@ -60,7 +60,7 @@ Hvordan genkendes den?
 - Hvordan diagnosticeres P. aeruginosa?:: Dyrkning
 <!--SR:!2026-10-25,12,270-->
 - Hvilket test laves for at differentiere P. aeruginosa fra eks [[Escherichia coli+]]?:: [[Oxidasetest]]
-<!--SR:!2026-10-24,11,270-->
+<!--SR:!2027-01-07,6,250-->
 
 ## Forebyggelse og behandling
 - Hvilke antibiotika er P. aeruginosa resistente overfor?

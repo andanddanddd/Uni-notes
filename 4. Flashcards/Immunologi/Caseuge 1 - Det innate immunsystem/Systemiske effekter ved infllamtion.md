@@ -5,7 +5,7 @@
 - [[IL-1beta]]
 - [[IL-6]]
 - [[TNF-alfa]]
-<!--SR:!2026-12-25,4,270-->
+<!--SR:!2027-01-17,16,290-->
 
 - Hvilke stoffer stimulere produktionene af akutfaseproteiner?
 ?

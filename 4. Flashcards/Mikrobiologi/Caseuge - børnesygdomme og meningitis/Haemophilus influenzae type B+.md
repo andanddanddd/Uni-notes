@@ -9,7 +9,7 @@ Gram-farvning
 - Hvor lever H. influenzae normalt?:: Normalflora i øvre luftveje
 <!--SR:!2027-07-02,194,310-->
 - Hvilket oxidativt miljø lever H. influenza i?:: Facultativt anaerob
-<!--SR:!2027-01-01,4,270-->
+<!--SR:!2027-01-16,15,290-->
 - Hvor mobil er h. influenza?:: Non motil
 <!--SR:!2027-01-16,16,290-->
 - Hvad H. influenza en kapsel?:: Nogle har, men eftersom vi vaccinere imod kapslen har dem giver sygdom i dag sjældent en kapsel
@@ -60,6 +60,7 @@ Smitevej
 - Hvordan forebygges infektioner med H. influenzae type B?:: Vacciation
 <!--SR:!2027-08-21,242,330-->
 - Hvordan behandles H. influenza? (-meningitis):: [[Amoxicillin]] + [[Clavulansyre]]
+<!--SR:!2027-01-02,1,230-->
 - Hvordan behandles meningitis med H. influenza?:: [[Ceftriaxon]]
 <!--SR:!2026-12-25,3,250-->
 #### Vaccination

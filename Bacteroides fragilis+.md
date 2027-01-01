@@ -58,6 +58,8 @@ Hvordan genkendes den?
 
 ### Forebyggelse og behandling
 - Hvilke resistensmekanismer har B. fragilis?:: $\beta$-lactamase
+<!--SR:!2027-01-05,4,270-->
 - Hvordan forebygges B. fragilis?
 - Hvordan behandles B. fragilis typisk?:: [[Carbapenemer]] og [[Clindamycin]] (men typisk bredspektret ting da det er multibakteriel men de  er typisk effektive)
+<!--SR:!2027-01-02,1,230-->
 - Hvorfor er det smart at vælge bredspektret antibiotika til peritonelle infektioner med B. fragilis?:: INektionen er typisk multibakteriel, så man skal ramme meget forskelligt

@@ -10,6 +10,7 @@
 - Hvordan smitter G. lamblia?:: Fæcal-oralt (også gennem mad og vand)
 <!--SR:!2027-01-04,4,270-->
 - Hvor ses flest tilfælde af G. lamblia?:: Steder med dårlig hygiejne
+<!--SR:!2027-01-05,4,270-->
 
 ### Klinisk præsentation
 - Hvad kendetegner afføringen ved G. lamblia-infektion?:: De variere meget den kan være vandig, løs, fedtet og eller ildelugtende

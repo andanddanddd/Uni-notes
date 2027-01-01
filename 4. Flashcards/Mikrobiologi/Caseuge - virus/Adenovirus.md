@@ -39,7 +39,7 @@
 
 ## Forebyggelse og behandling
 - Hvordan behandles adenovirus?:: Typisk er symptombehandling nok
-<!--SR:!2026-10-20,15,290-->
+<!--SR:!2027-03-01,59,310-->
 - Hvordan forebygges adenovirus?:: God hygiejne, derudover er der en oral vaccine men den bruges kun meget lidt (militær i USA)
 <!--SR:!2027-06-19,181,310-->
 

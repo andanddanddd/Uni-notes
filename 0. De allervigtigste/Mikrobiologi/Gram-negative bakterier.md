@@ -3,7 +3,7 @@
 - Hvordan kendetegnes opbygningen af gram-negative bakterier overordnet?:: 2 doppeltlipidmembraner hvordan den yderste har LPS
 <!--SR:!2026-11-20,60,310-->
 - Hvilken farve bliver gram-negative bakterier ved [[Gram-farvning]]?:: Røde
-<!--SR:!2026-11-15,55,310-->
+<!--SR:!2027-08-21,232,330-->
 - Hvordan kan små hydrophile stoffer komme igennem cellevæg+membran på gramnegative bakterier?:: Poriner
 <!--SR:!2027-09-09,254,330-->
 - Hvordan kan store hydrophile stoffer komme igennem cellevæg+membran på gramnegative bakterier?:: De har hver deres mekanisme

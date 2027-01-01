@@ -55,7 +55,7 @@
 
 ## Behandling
 - Hvordan behandles simpel cystitis som udgangspunkt?:: [[Pivmecillinam]]
-<!--SR:!2026-11-15,43,290-->
+<!--SR:!2027-01-24,23,270-->
 - Udover [[Pivmecillinam]] hvad kan så bruges til behandling af cystitis?
 ?
 - [[Ciprofloxacin]]

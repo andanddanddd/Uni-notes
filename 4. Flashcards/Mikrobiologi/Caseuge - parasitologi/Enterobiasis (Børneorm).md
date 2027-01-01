@@ -4,6 +4,7 @@
 <!--SR:!2027-02-22,62,310-->
 - Udover mennesker hvilke dyr inficere enterobiasis?:: Ikke andre (de reproducere i os)
 - Hvad sker med mandlige enterobiasis når de har reproduceret?:: De dør
+<!--SR:!2027-01-05,4,270-->
 - Hvad sker med knidelige enterobiasis når de har reproduceret?:: De bevæger sig mod anus
 - Hvor lægger enteorbiasis æg henne?:: LIge udenfor anus
 <!--SR:!2027-01-04,4,270-->

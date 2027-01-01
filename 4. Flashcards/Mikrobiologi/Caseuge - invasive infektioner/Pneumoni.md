@@ -28,7 +28,7 @@
 ![[Pasted image 20260925081858.png]]
 ## Patogenese
 - Hvilke patogener giver oftest respirator-associeret pneumoni?:: [[Staphylococcus aureus+]] og gram-negative stave
-<!--SR:!2026-10-18,10,270-->
+<!--SR:!2027-01-06,5,250-->
 
 ## Kroppens forsvar
 - Hvilke overordnede forsvarsmekanismer har kroppen til at forhindre en pneumoni i at opstå?

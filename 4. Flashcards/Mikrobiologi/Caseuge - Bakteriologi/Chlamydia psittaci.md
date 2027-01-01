@@ -1,7 +1,7 @@
 #flashcards/5/Mikrobiologi 
 
 - Hvilke sygdomme giver C. psittaci?:: [[Pneumoni]] og [[Ornitose]] (starter ofte som forkølelse)
-<!--SR:!2026-11-16,44,290-->
+<!--SR:!2027-06-27,177,310-->
 - Hvordan smitter C. psittaci?:: Zoonotisk fra "eksotiske" fugle
 <!--SR:!2027-09-25,276,330-->
 - Hvordan behandles C. psittaci typisk?:: [[Makrolider]]

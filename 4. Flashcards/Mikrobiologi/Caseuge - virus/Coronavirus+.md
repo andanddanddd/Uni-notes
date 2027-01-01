@@ -11,7 +11,7 @@
 <!--SR:!2027-01-28,37,290-->
 - Hvilken struktur har coronavirus´ arvematriale
 - Hvad kendetegner strukturen/udseendet af coronavirus?:: Spike-proteiner
-<!--SR:!2026-10-21,16,290-->
+<!--SR:!2027-03-09,67,310-->
 
 ## Subtyper
 - Hvad hedder de 4 subtyper af coronavirus?:: $\alpha$-, $\beta$-, $\delta$- $\gamma$-coronavirus
@@ -52,7 +52,7 @@
 - Hvilke infektioner giver coronavirus oftest?:: Infektioner i luftvejene
 <!--SR:!2026-10-23,16,290-->
 - Hvilke symptomer giver endemisk coronavirus typisk?:: [[Forkølelse]]
-<!--SR:!2026-12-14,56,310-->
+<!--SR:!2027-08-30,241,330-->
 - Hvem for oftest slemem coronavirusinfektioner?:: Ældre (og immunkomprimiterede)
 <!--SR:!2027-02-16,56,310-->
 

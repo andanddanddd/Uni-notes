@@ -21,7 +21,7 @@
 - Hvor hurtigt deler B. burgdorferi sig?:: Hver 8-12 time
 <!--SR:!2027-01-31,33,270-->
 - Hvorfor bliver vi typisk ikke smittet hvis vi fjerner flåten indenfor 24 timer?:: B. burgdorferi skal lave nogle modifikationer hvilket tager tid (fx skal de overleve ved en højere temperatur)
-<!--SR:!2026-10-25,16,290-->
+<!--SR:!2027-03-09,67,310-->
 - Hvordan ændres overfladeproteinerne på B. burgdorferi når den skal inficere pattedyr?:: OspA erstattes med OspC
 <!--SR:!2027-01-30,32,270-->
 - Hvornår har B. burgdorferi OspC på sin overflade?:: Når den skal inficere mennesker (eller ander pattedyr) men det forsvinder ved stadie 2
@@ -61,7 +61,7 @@
 - Hvilke symptomer sker overordnet i stadie 1 af borrelia?:: Rundt udslet (skydeskive), derudover kan hovedpine, træthed og general utilpashed forekomme
 <!--SR:!2027-01-10,66,310-->
 - Hvor længe varer stadie 1 af borrelia?:: Par dage til flere uger
-<!--SR:!2026-10-23,16,290-->
+<!--SR:!2027-03-09,67,310-->
 - Hvad kaldes udslettet i stadie 1 af borrelia?:: Erythema migrans
 <!--SR:!2027-02-15,55,310-->
 #### Stadie 2

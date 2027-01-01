@@ -8,7 +8,7 @@ Methylblot på slide 8
 - Hvilken form har N. gonorrhoaea?:: Kokker (bønneformede)
 <!--SR:!2027-06-28,187,310-->
 - Hvordan er lejringen af N. gonorrhoaea?:: Diplokokker
-<!--SR:!2026-12-11,65,310-->
+<!--SR:!2027-10-11,283,330-->
 - Hvilken vækstmedie gror man typisk N. gonorrhoaea på?:: [[Chokoladeagerplader]]
 <!--SR:!2026-12-04,59,310-->
 

@@ -19,7 +19,7 @@
 - Hvad gør integrase?:: Inkoperere provirus i genomet
 <!--SR:!2027-10-15,291,330-->
 - Hvilket enzym bruger retrovirus til at lave RNA om til DNA?:: Revers transskripase
-<!--SR:!2026-12-17,63,310-->
+<!--SR:!2027-09-29,271,330-->
 - Hvad koder *pro* for?:: En protease til at kløve *gag* og *pol*
 <!--SR:!2026-11-23,39,290-->
 - Hvad koder *gag* for?:: De strukturelle komponenter (precursers)

@@ -4,7 +4,7 @@ Man kan være koloniseret uden at være syg
 
 ### Generalt
 - Hvad er pneumocystis jiroveci overordnet?:: En atypisk svamp (den minder lidt om en parasit)
-<!--SR:!2026-11-28,54,310-->
+<!--SR:!2027-01-28,27,290-->
 ### Patogenese
 - Beskriv de 2 måder en P. jiroveci kan reproducere på?
 ?
