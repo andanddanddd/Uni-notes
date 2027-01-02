@@ -14,7 +14,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Non-tyfoid salmonella.md",
+                "file": "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Shigatoksin-producerende escherichia coli (STEC)+.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -31,7 +31,33 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Non-tyfoid salmonella"
+              "title": "Shigatoksin-producerende escherichia coli (STEC)+"
+            }
+          },
+          {
+            "id": "991cb8660b04647b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Diagnostik af patogener i GI.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Diagnostik af patogener i GI"
             }
           }
         ]
@@ -322,21 +348,25 @@
   },
   "active": "c952ac84299fc518",
   "lastOpenFiles": [
-    "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Salmonella enterica.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Escherichia coli+.md",
+    "Diagnostik af patogener i GI.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Enteropatogene escherichia coli (EPEC)+.md",
     "3. Forelæsninger/Mikrobiologi/Caseuge - Bakteriologi/Forelæsning -  Fødevarebårne sygdomme.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Salmonella enterica.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Salmonella Typhi.md",
+    "Pasted image 20270102085708.png",
+    "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Non-tyfoid salmonella.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Diarre-udredning og statistik.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Campylobacter jejuni.md",
     "Externe dokumenter/MIkrobiologi/Bakteriologi/Slides - Fødevarebårne sygdomme 2026.pdf",
     "0. De allervigtigste/Eksamensplan 5 sem.md",
     "2. Caseuger/MIkrobiologi/Caseuge - Bakteriologi.md",
-    "Diagnostik af patogener i GI.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Diarre-udredning og statistik.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Bacillus cereus.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Clostridium perfringens.md",
     "4. Flashcards/Mikrobiologi/Caseuge - virus/Norovirus+.md",
     "4. Flashcards/Mikrobiologi/Caseuge - virus/Rotavirus+.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Listeria monocytogenes+ DIAGNOSTIK.md",
     "Pasted image 20270102082811.png",
-    "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Escherichia coli+.md",
     "1. Fag/Mikrobiologi.md",
     "4. Flashcards/Ernæring-Endokrinologi/Caseuge 1 - Øvre fordøjelsessystem/Helicobacter pylori.md",
     "1. Fag/Statistik.md",
@@ -347,9 +377,6 @@
     "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Shigella dysenteriae.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Shiga toksin.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Hæmolytisk uræmisk syndrom (HUS).md",
-    "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Enterohemorrhagic Escherichia coli (EHEC).md",
-    "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Shigatoksin-producerende escherichia coli (STEC)+.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Enteropatogene escherichia coli (EPEC)+.md",
     "Externe dokumenter/MIkrobiologi/Antibiotika/Slides - Antibiotika_med_metaboliske_angrebspunkter_2026.pdf",
     "Externe dokumenter/MIkrobiologi/Antibiotika/Slides - Antibiotika-penicilliner_2026.pdf",
     "Externe dokumenter/MIkrobiologi/Svampe/Slides - Bachelor 2026 Svampeinfektioner.pdf",
@@ -367,7 +394,6 @@
     "Billeder/Statistik/Kursusgang 10/Pasted image 20261218124454.png",
     "Billeder/Statistik/Kursusgang 10/Pasted image 20261218124203.png",
     "Billeder/Statistik/Kursusgang 10/Pasted image 20261218123919.png",
-    "Billeder/Statistik/Kursusgang 9/Pasted image 20261217161625.png",
     "Untitled.canvas"
   ]
 }

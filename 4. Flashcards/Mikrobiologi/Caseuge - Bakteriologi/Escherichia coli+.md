@@ -1,6 +1,6 @@
 #flashcards/5/Mikrobiologi/GI-Patogener  
 
-
+### Generalt
 - Hvor mange E. coli giver sygdom?:: Ikke særlig mange de fleste er en del af vores normalflora
 <!--SR:!2027-10-03,284,330-->
 - Hvilken type cellevæg har E. coli?:: Gram negativ ([[Gram-negative bakterier]])
@@ -13,6 +13,7 @@
 <!--SR:!2026-11-13,44,290-->
 - Hvad betyder det at en bakterie er fakultativ anaerob?:: Bakterien vækster lige godt aerobt og anaerobt
 <!--SR:!2027-10-17,290,330-->
+### Diagnostik
 - Hvordan skelner man mellem de forskellige E.coli?:: Man tester [[O-antigen]]en
 <!--SR:!2027-02-03,34,290-->
 
