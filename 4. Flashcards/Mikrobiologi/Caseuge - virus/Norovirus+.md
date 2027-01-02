@@ -1,4 +1,4 @@
-#flashcards/5/Mikrobiologi/GI-Patogener  
+#flashcards/5/Mikrobiologi/GI-Patogener  [[Rotavirus+]]
 
 
 - Hvad kaldes norovirus også?:: Roskildesyge
@@ -47,7 +47,7 @@
 - Hvad kendetegner afføringen af en noroviruspatient?:: Den er ikke blodig
 <!--SR:!2027-08-28,242,330-->
 ## Diagonstik
-- Hvordan diagnosticeres norovirus?:: RT-PCR af fæcesprøver (den detektere RNA)
+- Hvordan diagnosticeres norovirus?:: RT-PCR af fæcesprøver (den detektere RNA, og er en del af diarreudredning ([[Diarre-udredning og statistik]]))
 <!--SR:!2027-06-27,187,310-->
 
 ## Forebyggelse og behandling

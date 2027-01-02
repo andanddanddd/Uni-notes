@@ -10,7 +10,7 @@
 - [[Staphylococcus aureus+]]
 - [[Neisseria meningitidis+]]
 - [[Haemophilus influenzae type B+]]
-- [[Listeria monocytogenes+]]
+- [[Listeria monocytogenes+ DIAGNOSTIK]]
 - [[Escherichia coli+]]
 - [[Streptococcus agalactiae]]
 <!--SR:!2027-03-21,89,270-->
@@ -67,7 +67,7 @@
 <!--SR:!2027-02-02,35,290-->
 - Hvad kendetegner meningitis grundet [[Neisseria meningitidis+]]?:: Yngre pt med huduslet og normalt bevisthedsniveu
 <!--SR:!2026-11-26,44,290-->
-- Hvad kendetegner meningitis grundet [[Listeria monocytogenes+]]?:: Gammel (>50 år), immundefekter, lang symptomvarighed
+- Hvad kendetegner meningitis grundet [[Listeria monocytogenes+ DIAGNOSTIK]]?:: Gammel (>50 år), immundefekter, lang symptomvarighed
 <!--SR:!2026-11-09,31,270-->
 - Hvad kendetegner menigitis grundet [[Haemophilus influenzae type B+]]?:: Ældre, tidligere eller nuværende infektioner med [[Otitis media]] eller [[Sinuitis]], potentielt defekt i [[Basis cranii]]
 <!--SR:!2026-10-22,17,250-->
@@ -97,7 +97,7 @@
 <!--SR:!2027-08-23,245,330-->
 - Hvad er initialbehandling til meningitis inden man kender patogenet?:: [[Ceftriaxon]] og [[Penicilin]]
 <!--SR:!2026-12-26,67,310-->
-- Hvorfor gives der både ceftriacon og penicin som initialbehandling?:: [[Ceftriaxon]] virker overfor det meste men [[Listeria monocytogenes+]] er resistent derfor
+- Hvorfor gives der både ceftriacon og penicin som initialbehandling?:: [[Ceftriaxon]] virker overfor det meste men [[Listeria monocytogenes+ DIAGNOSTIK]] er resistent derfor
 <!--SR:!2026-12-18,64,310-->
 - Hvorfor vælger man at behandle med $\beta$-lactamere selvom de ikke går meget igennem [[Blod-hjerne-barrieren]]? (der opnås 6-gange så høje concentrationer i serum end i CSF):: De har et højt [[Terapeutisk index]]
 <!--SR:!2027-09-27,278,330-->

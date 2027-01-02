@@ -11,7 +11,7 @@
 [[Enterococcus faecalis]]
 [[Mycoplasma pneumoniae]]
 [[Mycobacterium tuberculosis+]]
-[[Listeria monocytogenes+]]
+[[Listeria monocytogenes+ DIAGNOSTIK]]
 [[Mycoplasma pneumoniae]]
 [[Mycolpasma genitalium]]
 [[Bacillus cereus]]

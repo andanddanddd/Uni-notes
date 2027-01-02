@@ -30,7 +30,7 @@
 ## Smitte og epidimologi
 - Hvilken tendens har smittetilfælde med C. perfringes
 - Hvordan smitter C. perfringes?
-- Hvilke madvarer er ofte kontamineret med C. perfringens?:: Kød og fjerkræ (særligt når de er tilberedt i store portiner)
+- Hvilke madvarer er ofte kontamineret med C. perfringens enterotoksin?:: Kød og fjerkræ (særligt når de er tilberedt i store portiner)
 <!--SR:!2027-01-11,19,270-->
 - Hvad sker med C. perfringens når det bliver varmt?:: Bakterier dør men spore overlever (Som så kan vækste når maden køles ned)
 <!--SR:!2026-11-21,54,310-->

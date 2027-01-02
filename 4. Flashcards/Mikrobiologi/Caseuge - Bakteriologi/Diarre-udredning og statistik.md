@@ -12,3 +12,4 @@
 <!--SR:!2026-11-23,56,310-->
 - Hvorfor har bakterier nemmere ved at inficere tarmen når de indtages sammen med mad?:: Maden bruges som buffer i mavesækken så pH midlertidigt stiger
 <!--SR:!2027-09-20,263,330-->
+![[Pasted image 20270102082811.png]]

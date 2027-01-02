@@ -54,7 +54,7 @@
 - Mavesmerter
 - Feber
 ## Diagonstik
-- Hvordan diagnosticeres rotavirus?:: Antigentest på fæcesprøver (eller elektronmikroskopi)
+- Hvordan diagnosticeres rotavirus?:: Antigentest eller PCR på fæcesprøver (den er en del af diarre-udredning (se [[Diarre-udredning og statistik]]) (man kan også lave eller elektronmikroskopi)
 <!--SR:!2027-02-26,68,270-->
 
 ## Forebyggelse og behandling

@@ -3,6 +3,9 @@
 [[Slides - Fødevarebårne sygdomme 2025.pdf]]
 [[Slides - Fødevarebårne sygdomme 2026.pdf]]
 
+[[Salmonella enterica]]
+[[Escherichia coli+]]
+
 Emperisk behanlding = Behandling med ntibiotika uden man ved hvilken mikroorganisme der behandles
 Målrettet behanlding = behandling mod specifik bakterie (eller anden mikroorganisme?)
 
@@ -14,19 +17,17 @@ Målrettet behanlding = behandling mod specifik bakterie (eller anden mikroorgan
 
 ![[Campylobacter jejuni]]
 
-![[Salmonella enterica]]
-
-![[Escherichia coli+]]
-
 ![[Shigella]]
 
 ![[Hæmolytisk uræmisk syndrom (HUS)]]
 
 ![[Yersinia enterocolitica]]
 
-![[Listeria monocytogenes+]]
+![[Listeria monocytogenes+ DIAGNOSTIK]]
 
 ![[Helicobacter pylori]]
+
+![[Clostridium perfringens]]
 
 ![[Norovirus+]]
 
