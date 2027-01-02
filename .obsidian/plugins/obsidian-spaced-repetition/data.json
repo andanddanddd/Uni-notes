@@ -72,10 +72,8 @@
     "showParserDebugMessages": false,
     "preferredDateFormatForNoteReviewQueue": "MMM DD YYYY"
   },
-  "buryDate": "2027-01-01",
-  "buryList": [
-    "d3dcc3a54f8dd"
-  ],
+  "buryDate": "2027-01-02",
+  "buryList": [],
   "historyDeck": null,
   "scheduleData": {
     "version": 1,
