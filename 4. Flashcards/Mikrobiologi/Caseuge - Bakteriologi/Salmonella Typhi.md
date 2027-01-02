@@ -9,6 +9,8 @@
 <!--SR:!2027-08-23,235,330-->
 - Hvordan smitter tyfus?:: Kun gennem mennesker (oftest fæces eller vand)
 <!--SR:!2027-06-10,163,310-->
+- Hvem får oftest salmonella?:: Børn og ælder (<5 og >60)
+- Hvornår på året er flest tilfælde af salmonella?:: Sommeren
 ### Symptomer og komplikationer
 - Hvilket meget specifikt symptom giver typhoid salmonella?:: Rædlige pletter på maven
 - Hvilke 2 tilstande kan S. typhi gi?
