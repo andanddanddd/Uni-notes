@@ -66,6 +66,7 @@
 	- [ ] (Clostridium dif og per)
 	- [ ] Kap 59 af bogen (digestive system infektions)
 	- [ ] Kap 75 af bogen (foodborne ilness)
+	- [ ] Case
 - [ ] **3/1-27** (Virus)
 	- [ ] Proteus miribalis
 	- [ ] **Rubulavirus**  
