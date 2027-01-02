@@ -61,6 +61,7 @@
 	- [ ] Baccilus cerius
 	- [x] **E-coli**
 	- [ ] **Salmonella**
+	- [ ] **Shigella**
 	- [ ] **Campylobactor**
 	- [ ] Yersinia enterocolitica
 	- [ ] (Clostridium dif og per)
