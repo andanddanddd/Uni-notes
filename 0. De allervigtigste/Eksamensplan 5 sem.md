@@ -56,7 +56,7 @@
 	- [ ] Clostrium
 	- [x] 300 flashcards
 - [ ] **2/1-27** (enterobakterier)
-	- [ ] Slides enterobakterie
+	- [x] Slides enterobakterie
 	- [ ] **Listeria monocytogenes**
 	- [ ] Baccilus cerius
 	- [ ] **E-coli**
