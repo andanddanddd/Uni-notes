@@ -78,6 +78,8 @@
 - Hvad kendetegner meningitis grundet [[Escherichia coli+]]?:: Spædbørn og ældre, bakterieæmi
 <!--SR:!2026-11-08,30,270-->
 
+- Hvad er den hyppigste bakterielle årsag til meningitis hos voksne?:: [[Listeria monocytogenes+ DIAGNOSTIK]]
+
 ## Klinisk præsentatin
 - Hvad er de 4 hyppigste symptomer på meningitis?
 ?
