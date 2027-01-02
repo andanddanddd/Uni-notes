@@ -19,6 +19,14 @@
 - Hvad er resultatet af E. coli på en oxidasetest?:: Den er oxidase -
 ### Patogenese
 - Hvorfor kan en E-coli der har levet i tarmen i lang tid pludselig blive patogen?:: Den får en plasmid med virulens-faktor
+- Hvordan starter sepsis med E. coli typisk?:: Som en UTI
+### Symptomer og komplikationer
+- Hvilke sygdomme/tilstande giver E. coli?
+?
+- [[Urinvejsinfektioner]]
+- [[Meningitis]] (neonatal)
+- [[Sepsis]]
+- [[Gastroenteritis]]
 ### Diagnostik
 - Hvordan skelner man mellem de forskellige E.coli?:: Man tester [[O-antigen]]en og H-protein (H-protein er en del af flaggelen)
 <!--SR:!2027-02-03,34,290-->
@@ -29,6 +37,6 @@
 
 ![[Enteropatogene escherichia coli (EPEC)+]]
 
-![[Shigatoksin-producerende escherichia coli (STEC)+]]
+![[Shigatoksin-producerende escherichia coli (STEC og EHEC)+]]
 
 ![[Enterohemorrhagic Escherichia coli (EHEC)]]
