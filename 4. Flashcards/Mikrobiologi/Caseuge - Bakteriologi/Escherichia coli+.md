@@ -17,9 +17,10 @@
 <!--SR:!2027-09-22,273,330-->
 - Kan E. coli fermentere lactose?:: Ja
 - Hvad er resultatet af E. coli på en oxidasetest?:: Den er oxidase -
-
+### Patogenese
+- Hvorfor kan en E-coli der har levet i tarmen i lang tid pludselig blive patogen?:: Den får en plasmid med virulens-faktor
 ### Diagnostik
-- Hvordan skelner man mellem de forskellige E.coli?:: Man tester [[O-antigen]]en
+- Hvordan skelner man mellem de forskellige E.coli?:: Man tester [[O-antigen]]en og H-protein (H-protein er en del af flaggelen)
 <!--SR:!2027-02-03,34,290-->
 
 ![[Extraintestinal Pathogenic E. coli (ExPEC)+]]

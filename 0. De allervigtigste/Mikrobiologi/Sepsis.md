@@ -11,3 +11,6 @@
 <!--SR:!2027-01-07,63,310-->
 - Hvilke antibiotika bruges til sepsis med ukendt etiologi?:: [[Ampicillin]] + [[Gentamicin]]
 <!--SR:!2027-01-02,10,230-->
+
+### Diagnostik
+- Hvilken bakterier forårsager oftest sepsis?:: [[Escherichia coli+]]

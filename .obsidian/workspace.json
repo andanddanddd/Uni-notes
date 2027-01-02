@@ -85,8 +85,35 @@
               "icon": "lucide-file",
               "title": "Meningitis"
             }
+          },
+          {
+            "id": "1523357c244108a6",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "0. De allervigtigste/Mikrobiologi/Sepsis.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Sepsis"
+            }
           }
-        ]
+        ],
+        "currentTab": 3
       },
       {
         "id": "0cb335fa4bd2962c",
@@ -204,7 +231,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "meni",
+                "query": "seps",
                 "matchingCase": true,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -233,8 +260,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 308.05348205566406,
-    "collapsed": true
+    "width": 308.05348205566406
   },
   "right": {
     "id": "7b58e3336d696721",
@@ -373,8 +399,9 @@
       "obsidian-spaced-repetition:Review flashcards": false
     }
   },
-  "active": "c952ac84299fc518",
+  "active": "1523357c244108a6",
   "lastOpenFiles": [
+    "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Escherichia coli+.md",
     "3. Forelæsninger/Mikrobiologi/Caseuge - Bakteriologi/Forelæsning -  Fødevarebårne sygdomme.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Listeria monocytogenes+ DIAGNOSTIK.md",
     "0. De allervigtigste/Eksamensplan 5 sem.md",
@@ -383,7 +410,6 @@
     "Diagnostik af patogener i GI.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Diarre-udredning og statistik.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Yersinia enterocolitica.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Escherichia coli+.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Shigatoksin-producerende escherichia coli (STEC)+.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Enteropatogene escherichia coli (EPEC)+.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Salmonella enterica.md",
