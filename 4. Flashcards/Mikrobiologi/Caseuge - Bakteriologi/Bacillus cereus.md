@@ -1,4 +1,4 @@
-#flashcards/5/Mikrobiologi 
+#flashcards/5/Mikrobiologi/GI-Patogener  
 
 - Hvorfor giver B. cereus nogle gange primært opkast og nogle gange primært diarre?:: Hvis der allerede er toksin i maden giver det opkastningsformen og hvis der i stedet er levende bakterier som selv skal danne toksin giver det diarreformen
 <!--SR:!2027-09-25,278,330-->

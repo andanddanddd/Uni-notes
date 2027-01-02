@@ -13,6 +13,8 @@ Målrettet behanlding = behandling mod specifik bakterie (eller anden mikroorgan
 
 ![[Diarre-udredning og statistik]]
 
+![[Diagnostik af patogener i GI]]
+
 ![[Gastroenteritis]]
 
 ![[Campylobacter jejuni]]
@@ -28,6 +30,8 @@ Målrettet behanlding = behandling mod specifik bakterie (eller anden mikroorgan
 ![[Helicobacter pylori]]
 
 ![[Clostridium perfringens]]
+
+![[Bacillus cereus]]
 
 ![[Norovirus+]]
 
