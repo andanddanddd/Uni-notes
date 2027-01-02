@@ -6,6 +6,9 @@
 <!--SR:!2027-06-07,167,310-->
 - Hvor bevægelige er shigella?:: Det er de ikke (de har ingen flaggel)
 <!--SR:!2027-08-28,240,330-->
+- Hvad er resultatet af en oxidasetest på shigella?:: Oxidase -
+- Hvor bor shigella normalt?:: Kun mennesker
+- Hvor motil er shigella?:: NON-motella
 
 ## Patogenese 
 - Hvordan er patogenesen af shigella overordnet?:: Invadere colon igennem [[M-celler]], her undslipper den vakuolen og deler sig intracellulært før den bevæger sig ind i naboceller
@@ -35,8 +38,9 @@
 - Hvilke symptomer har en shigella-infektioner?
 ?
 - Feber
-- Mavekramper
-- Diarre (evt blodigt eller slimet)
+- Mavekramper (særligt i nedre del af maven)
+- Diarre (tit blodigt nogle gange slimet)
+- [[Tenesmi]]
 <!--SR:!2027-10-14,287,330-->
 
 - Hvordan kendes forskel på de 4 typer shigella?:: [[O-antigen]]
@@ -46,3 +50,8 @@
 - Hvilken art af shigella giver værst diarre?:: [[Shigella dysenteriae]]
 <!--SR:!2027-01-24,33,290-->
 
+### Forbyggelse og behandling
+- Hvordan forebygges shigella?:: God hygiejne
+- Hvoradn behandles shigella?:: Væske  + elektrolytter (men man må godt bruge antibiotika i modsætning til [[Shigatoksin-producerende escherichia coli (STEC og EHEC)+]])
+
+![[Shiga toksin]]

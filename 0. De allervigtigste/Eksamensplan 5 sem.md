@@ -60,7 +60,7 @@
 	- [x] **Listeria monocytogenes**
 	- [ ] Baccilus cerius
 	- [x] **E-coli**
-	- [ ] **Salmonella**
+	- [x] **Salmonella**
 	- [ ] **Shigella**
 	- [ ] **Campylobactor**
 	- [ ] Yersinia enterocolitica

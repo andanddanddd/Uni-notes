@@ -129,7 +129,7 @@ Gram-negative bakterier
 - [ ] Proteus mirabilis
 - [ ] Legionella pneumophila
 - [ ] Pseudomonas aeruginosa
-- [ ] Salmonella enteriditis
+- [x] Salmonella enteriditis
 - [ ] Salmonella Typhimurium
 - [ ] Salmonella Typhi
 - [ ] Yersinia enterocolitica
