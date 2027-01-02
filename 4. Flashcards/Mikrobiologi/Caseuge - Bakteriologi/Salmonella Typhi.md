@@ -10,12 +10,19 @@
 - Hvordan smitter tyfus?:: Kun gennem mennesker (oftest fæces eller vand)
 <!--SR:!2027-06-10,163,310-->
 ### Symptomer og komplikationer
+- Hvilket meget specifikt symptom giver typhoid salmonella?:: Rædlige pletter på maven
 - Hvilke 2 tilstande kan S. typhi gi?
 ?
 - [[Inflammatorisk enterocolitis]]
 - [[Tyfoid feber]]
 <!--SR:!2027-02-01,32,290-->
+- Hvilke komplikationer kan typhoid salmonella give?
+?
+- Hepatosplenomegali
+- [[Septisk shock]]
+- [[Meningitis]]
 
+- Hvilken type cancer kan typoid salmonella øge risikoen for og hvorfor?:: Cancer i [[Galdeblæren]] eftersom S. typhi kan være der kronisk
 ### Diagnostik
 ### Forebyggelse og behandling
 - I hvilke tilfælde skal salmonella typhi behandles?:: Alle

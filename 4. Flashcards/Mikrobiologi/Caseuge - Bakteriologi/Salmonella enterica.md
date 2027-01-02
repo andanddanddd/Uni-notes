@@ -21,8 +21,7 @@
 - Hvilke patogenesefaktorer har salmonella?
 ?
 - Vi antigen (Forhindre fagocytose)
-- Flaggel
-- [[Type III Sekretion]]
+- Flaggel der æaver [[Type III Sekretion]]
 - [[Lipopolysakkarid (LPS)]]
 
 
