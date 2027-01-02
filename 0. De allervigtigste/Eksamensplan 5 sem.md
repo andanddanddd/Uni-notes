@@ -57,7 +57,7 @@
 	- [x] 300 flashcards
 - [ ] **2/1-27** (enterobakterier)
 	- [x] Slides enterobakterie
-	- [ ] **Listeria monocytogenes**
+	- [x] **Listeria monocytogenes**
 	- [ ] Baccilus cerius
 	- [ ] **E-coli**
 	- [ ] **Salmonella**

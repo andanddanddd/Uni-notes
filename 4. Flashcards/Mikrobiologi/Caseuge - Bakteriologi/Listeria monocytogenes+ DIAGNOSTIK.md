@@ -31,7 +31,7 @@
 <!--SR:!2027-10-11,293,330-->
 - Hvem smittes oftest af L. monocytogenes?:: Gravide og immunkomprimenterede
 - Hvad kendetegner L. monocytogenes epidimologisk?:: Der er typisk meget lidt smitte indtil der sker en kontaminering hvor maneg lige pludselig bliver syge
-- Hvilken type immunsvækkelse giver særlig risiko for L. monocytogenes?:: Manglende NK eller Tc-celler (eftersom bakterien går fra celle til celle kan de humorale komponenter ikke gøre meget)
+- Hvilken type immunsvækkelse giver særlig risiko for L. monocytogenes?:: cellemedieret immunitet (eftersom bakterien går fra celle til celle kan de humorale komponenter ikke gøre meget)
 ### Symptomer og komplikationer
 - Hvilke "tilstande"/sygdomme giver L. monocytogenes
 ?
@@ -43,7 +43,10 @@
 <!--SR:!2027-04-07,153,310-->
 ### Diagnostik
 - Hvorfor kan man potentielt se L. monocytogenes i en lumbalpunktur uden der er L. monocytogenes i CSF?:: De bor på huden så den skal være desinficeret ordenligt
+- Hvorfor kan en dyrkning af L. monocytogenes i CSF ligne mere en virus end en bakterie?:: Der er mange lymfocytter og man finder ikke altid bakterier (begge fordi den er glad for at være intracellulær)
+- Hvad kan gøres med en prøve der hjælper L. monocytogenes med at gro?:: Putte den i køleskabet
 
 ### Forebyggelse og behandling
 - Hvordan behandles L. monocytogenes?:: [[Ampicillin]] (og måske [[Gentamicin]]) (kun hvis det er systematisk selvfølgelig)
+- Hvordan forebygges L. monocytogenes?:: Bakterien undgås (særligt vigtigt for gravide)
 

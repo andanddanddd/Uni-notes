@@ -104,7 +104,7 @@ Gram-positive bakterier
 - [ ] Enterocuccus faecalis
 - [ ] Mycoplasma pneumoniae
 - [ ] Mycobacterium tuberculosis
-- [ ] Listeria monocytogenes
+- [x] Listeria monocytogenes
 - [ ] Mycoplasma pneumoniae
 - [ ] Mycolpasma genitalium
 - [ ] Bacillus cereus
