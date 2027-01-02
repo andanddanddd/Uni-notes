@@ -16,7 +16,7 @@
 <!--SR:!2027-04-29,128,250-->
 - Hvem smittes oftest af STEX?:: Børn under 4 år gammel
 ### Symptomer og komplikationer
-- Hvilke symptomer har STEC?:: Vandig diarre (evt blodig) svære mavekræmper (typisk ingen eller meget lidt feber)
+- Hvilke symptomer har STEC?:: Vandig diarre (evt blodig) svære mavekræmper (typisk ingen eller meget lidt feber), nogle for opkast
 <!--SR:!2027-04-25,124,290-->
 - Hvad er en typisk komplikation af EHEC?:: [[Hæmolytisk uræmisk syndrom (HUS)]]
 <!--SR:!2027-01-27,33,290-->

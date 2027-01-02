@@ -59,7 +59,7 @@
 	- [x] Slides enterobakterie
 	- [x] **Listeria monocytogenes**
 	- [ ] Baccilus cerius
-	- [ ] **E-coli**
+	- [x] **E-coli**
 	- [ ] **Salmonella**
 	- [ ] **Campylobactor**
 	- [ ] Yersinia enterocolitica

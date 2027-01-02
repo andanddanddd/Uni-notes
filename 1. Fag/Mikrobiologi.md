@@ -121,10 +121,10 @@ Gram-negative bakterier
 
 - [ ] Neisseria meningitidis
 - [ ] Neisseria gonorrhoeae
-- [ ] Escherichia coli
-    - [ ] Shiga toxin-producing E. coli (EHEC/VTEC/STEC)
-    - [ ] Enterotoksigene E. coli (rejsediarré)
-    - [ ] Extraintestinal Pathogenic E. coli (ExPEC)/Uropathogenic E. coli (UPEC)
+- [x] Escherichia coli
+    - [x] Shiga toxin-producing E. coli (EHEC/VTEC/STEC)
+    - [x] Enterotoksigene E. coli (rejsediarré)
+    - [x] Extraintestinal Pathogenic E. coli (ExPEC)/Uropathogenic E. coli (UPEC)
 - [ ] Klebsiella pneumoniae
 - [ ] Proteus mirabilis
 - [ ] Legionella pneumophila

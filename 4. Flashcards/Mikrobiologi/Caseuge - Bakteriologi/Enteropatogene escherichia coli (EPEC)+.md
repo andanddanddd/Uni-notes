@@ -17,5 +17,9 @@
 ### Smitte og epidimologi
 - Hvem bliver typisk inficeret med EPEC?:: Børn under 2 år
 <!--SR:!2027-01-20,20,270-->
+- Hvor lever EPEC normalt?:: Kun mennesker
 ### Symptomer og komplikationer
+- Hvilke symptomer giver EPEC?:: Vandig diarre, feber  og opkast
+### Forebyggelse og behandling
+- Hvordan behandles EPEC?:: Typisk selvlimiterende (væske + elektrolytter)
 

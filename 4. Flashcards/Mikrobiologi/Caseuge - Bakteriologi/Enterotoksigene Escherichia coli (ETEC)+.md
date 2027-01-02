@@ -7,12 +7,13 @@
 #### Toksinerne
 - Hvad gør LT overordnet?:: Øger cAMP
 <!--SR:!2026-12-31,1,250-->
-- Hvad gør ST overordnet?:: Øger cGMP (Leder til stor volumen af vandig diarre)
+- Hvad gør ST overordnet?:: Øger cGMP 
 <!--SR:!2026-12-06,67,310-->
 - Hvordan håndtere LT varme?:: Den er varmelabil (heat-Labil-Toxin)
 <!--SR:!2027-10-07,288,330-->
 - Hvordan håndtere ST varme?:: Den er varmestabil (heat-Stabil-Toxin)
 <!--SR:!2027-09-18,261,330-->
+- Hvilken effekt har det når cGMP øges?:: Hypersekretion af væske
 - Hvilken effekt har det når cAMP øges?:: Der optages mindre Na og sekreres Cl (osmose resultere dermed i mere vand i lumen)
 <!--SR:!2026-12-07,67,310-->
 ### Smitte og epidimologi
