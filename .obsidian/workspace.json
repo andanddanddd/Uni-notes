@@ -14,7 +14,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "4. Flashcards/Ernæring-Endokrinologi/Caseuge 1 - Øvre fordøjelsessystem/Helicobacter pylori.md",
+                "file": "3. Forelæsninger/Mikrobiologi/Caseuge - Bakteriologi/Forelæsning -  Fødevarebårne sygdomme.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -31,59 +31,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Helicobacter pylori"
-            }
-          },
-          {
-            "id": "eaf274167618c07b",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Beta-lactamere.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "Beta-lactamere"
-            }
-          },
-          {
-            "id": "3764888fe7dac303",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "4. Flashcards/Mikrobiologi/Caseuge - Antibiotika/Polymixiner.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "Polymixiner"
+              "title": "Forelæsning -  Fødevarebårne sygdomme"
             }
           }
         ]
@@ -106,15 +54,15 @@
             }
           },
           {
-            "id": "d9b1222bea7d7178",
+            "id": "a76608e7861008b9",
             "type": "leaf",
             "state": {
               "type": "pdf",
               "state": {
-                "file": "Externe dokumenter/MIkrobiologi/Antibiotika/Slides - Antibiotika-penicilliner_2026.pdf"
+                "file": "Externe dokumenter/MIkrobiologi/Bakteriologi/Slides - Fødevarebårne sygdomme 2026.pdf"
               },
               "icon": "lucide-file-text",
-              "title": "Slides - Antibiotika-penicilliner_2026"
+              "title": "Slides - Fødevarebårne sygdomme 2026"
             }
           },
           {
@@ -170,7 +118,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -204,7 +152,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "Clo",
                 "matchingCase": true,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -232,7 +180,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 308.05348205566406
+    "width": 308.05348205566406,
+    "collapsed": true
   },
   "right": {
     "id": "7b58e3336d696721",
@@ -367,21 +316,28 @@
       "bases:Create new base": false,
       "obsidian-excalidraw-plugin:New drawing": false,
       "obsidian-git:Open Git source control": false,
-      "table-editor-obsidian:Advanced Tables Toolbar": false
+      "table-editor-obsidian:Advanced Tables Toolbar": false,
+      "obsidian-spaced-repetition:Review flashcards": false
     }
   },
-  "active": "81448c0c0dac6c04",
+  "active": "c952ac84299fc518",
   "lastOpenFiles": [
-    "4. Flashcards/Ernæring-Endokrinologi/Caseuge 1 - Øvre fordøjelsessystem/Helicobacter pylori.md",
-    "0. De allervigtigste/Eksamensplan 5 sem.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Escherichia coli+.md",
     "3. Forelæsninger/Mikrobiologi/Caseuge - Bakteriologi/Forelæsning -  Fødevarebårne sygdomme.md",
+    "Externe dokumenter/MIkrobiologi/Bakteriologi/Slides - Fødevarebårne sygdomme 2026.pdf",
+    "0. De allervigtigste/Eksamensplan 5 sem.md",
+    "2. Caseuger/MIkrobiologi/Caseuge - Bakteriologi.md",
+    "1. Fag/Mikrobiologi.md",
+    "4. Flashcards/Ernæring-Endokrinologi/Caseuge 1 - Øvre fordøjelsessystem/Helicobacter pylori.md",
+    "1. Fag/Statistik.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - børnesygdomme og meningitis/Clostridium difficile.md",
+    "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Clostridium perfringens.md",
     "4. Flashcards/Mikrobiologi/Caseuge - virus/Norovirus+.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Differentiering mellem store gram-negative stave.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Listeria monocytogenes+.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Yersinia enterocolitica.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Shigella.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Shigella dysenteriae.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Escherichia coli+.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Shiga toksin.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Hæmolytisk uræmisk syndrom (HUS).md",
     "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Enterohemorrhagic Escherichia coli (EHEC).md",
@@ -392,12 +348,6 @@
     "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Salmonella enterica.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Salmonella Typhi.md",
     "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Non-tyfoid salmonella.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Campylobacter jejuni.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - virus/Gastroenteritis.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Inflammatorisk enterocolitis.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Sekretorisk enteritis.md",
-    "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Præformeret toksin (gastroenteritis).md",
-    "4. Flashcards/Mikrobiologi/Caseuge - Bakteriologi/Diarre-udredning og statistik.md",
     "Externe dokumenter/MIkrobiologi/Antibiotika/Slides - Antibiotika_med_metaboliske_angrebspunkter_2026.pdf",
     "Externe dokumenter/MIkrobiologi/Antibiotika/Slides - Antibiotika-penicilliner_2026.pdf",
     "Externe dokumenter/MIkrobiologi/Svampe/Slides - Bachelor 2026 Svampeinfektioner.pdf",
@@ -407,7 +357,6 @@
     "Externe dokumenter/MIkrobiologi/Parasitologi/Slides - Malaria og andre protozoer.pdf",
     "Toxoplasmose",
     "Externe dokumenter/MIkrobiologi/Børnesygdomme og meningitis/Slides - Bakterier_børnesygdomme.pdf",
-    "Unavngivet.base",
     "Pasted image 20261222114627.png",
     "Billeder/Statistik/Kursusgang 10/Pasted image 20261218123425.png",
     "Billeder/Statistik/Kursusgang 10/Pasted image 20261218125513.png",

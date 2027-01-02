@@ -1,4 +1,4 @@
-#flashcards/5/Mikrobiologi 
+#flashcards/5/Mikrobiologi/GI-Patogener  
 
 [[Slides - Fødevarebårne sygdomme 2025.pdf]]
 [[Slides - Fødevarebårne sygdomme 2026.pdf]]

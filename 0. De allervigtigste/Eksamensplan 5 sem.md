@@ -62,6 +62,10 @@
 	- [ ] **E-coli**
 	- [ ] **Salmonella**
 	- [ ] **Campylobactor**
+	- [ ] Yersinia enterocolitica
+	- [ ] (Clostridium dif og per)
+	- [ ] Kap 59 af bogen (digestive system infektions)
+	- [ ] Kap 75 af bogen (foodborne ilness)
 - [ ] **3/1-27** (Virus)
 	- [ ] Proteus miribalis
 	- [ ] **Rubulavirus**  
@@ -91,6 +95,7 @@
 	- [ ] Legionella pneumophila
 	- [ ] Chlamydia pneumoniae
 	- [ ] Chlamydia psittaci
+	- [ ] Proteus miribalis
 	- [ ] 300 flashcards
 	- [ ] 1 eksamensæt
 - [ ] **7/1-27** 
